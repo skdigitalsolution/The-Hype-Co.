@@ -13,6 +13,7 @@ import { AboutSection } from './AboutSection';
 import { HeroMedia } from './HeroMedia';
 import { MarqueeSection } from './MarqueeSection';
 import { ServicesSection } from './ServicesSection/ServicesSection';
+
 import { ShowcaseSection } from './ShowcaseSection/ShowcaseSection';
 import { homeContent } from './homeContent';
 import './hero.css';

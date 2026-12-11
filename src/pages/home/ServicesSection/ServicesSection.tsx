@@ -10,7 +10,7 @@ import { SERVICES_PATH_MOTION, getActivationThreshold } from './servicesMotion';
 
 function getIsMobileViewport(): boolean {
   if (typeof window === 'undefined') return false;
-  return window.matchMedia(`(max-width: ${SERVICES_PATH_MOTION.mobileMaxWidthPx}px)`).matches;
+  return window.matchMedia(SERVICES_PATH_MOTION.mobileMediaQuery).matches;
 }
 
 /**
@@ -26,7 +26,7 @@ export function ServicesSection({ ready }: { ready: boolean }) {
   const [isMobile, setIsMobile] = useState<boolean>(getIsMobileViewport);
 
   useEffect(() => {
-    const mq = window.matchMedia(`(max-width: ${SERVICES_PATH_MOTION.mobileMaxWidthPx}px)`);
+    const mq = window.matchMedia(SERVICES_PATH_MOTION.mobileMediaQuery);
     const update = () => setIsMobile(mq.matches);
     update();
     mq.addEventListener('change', update);

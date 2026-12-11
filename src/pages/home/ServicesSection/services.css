@@ -7,7 +7,7 @@
     max-width: 100%;
     min-width: 0;
     padding-top: clamp(3.5rem, 8svh, 6.5rem);
-    padding-bottom: clamp(5rem, 12svh, 9rem);
+    padding-bottom: clamp(5.5rem, 12svh, 9.5rem);
     overflow-x: clip;
   }
 
@@ -59,6 +59,7 @@
     position: relative;
     width: 100%;
     margin-inline: auto;
+    --badge-size: clamp(2.5rem, 4.2em, 4.75rem);
   }
 
   .home-services-stage--desktop {
@@ -145,8 +146,8 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: clamp(2.5rem, 1.18em, 4.75rem);
-    height: clamp(2.5rem, 1.18em, 4.75rem);
+    width: var(--badge-size);
+    height: var(--badge-size);
     border-radius: 50%;
     transform-origin: center center;
     will-change: transform, opacity;
@@ -201,13 +202,12 @@
 
   /* ---- Tablet (768px - 1024px) Width Safety & Minimum Readable Capsule Floor ---- */
   @media screen and (max-width: 1024px) {
-    .home-services-node-heading {
-      font-size: clamp(1.35rem, 2.35em, 2.25rem);
+    .home-services-stage {
+      --badge-size: clamp(2rem, 2.8em, 3rem);
     }
 
-    .home-services-badge {
-      width: clamp(2rem, 1.12em, 2.9rem);
-      height: clamp(2rem, 1.12em, 2.9rem);
+    .home-services-node-heading {
+      font-size: clamp(1.35rem, 2.35em, 2.25rem);
     }
 
     .home-services-capsule {
@@ -216,8 +216,8 @@
     }
   }
 
-  /* ---- Mobile Layout (<= 767px) — Centered 2-Line Stacked Badges Over Simple S-Curve ---- */
-  @media screen and (max-width: 767px) {
+  /* ---- Mobile Layout (< 768px) — Pocket-Aligned Badges Over Smooth S-Curve ---- */
+  @media screen and (max-width: 767.98px) {
     .home-services-header {
       margin-bottom: 0;
     }
@@ -233,39 +233,88 @@
       font-size: clamp(3rem, 14vw, 4.6rem);
     }
 
+    .home-services-stage {
+      --badge-size: clamp(2.15rem, 10.5vw, 2.85rem);
+    }
+
     .home-services-node {
-      max-width: calc(100vw - 1.5rem);
+      max-width: calc(100vw - 1.25rem);
+    }
+
+    /* Odd nodes sit at left bend (18.5%), opening rightward into cream pocket */
+    .home-services-node--odd {
+      transform: translate(calc(-0.5 * var(--badge-size)), calc(-0.5 * var(--badge-size)));
+    }
+
+    .home-services-node--odd .home-services-node-card {
+      align-items: flex-start;
+    }
+
+    .home-services-node--odd .home-services-lockup {
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    .home-services-node--odd .home-services-line-top {
+      flex-direction: row-reverse;
+    }
+
+    .home-services-node--odd .home-services-word-after {
+      padding-left: calc(var(--badge-size) + 0.24em);
+      text-align: left;
+    }
+
+    .home-services-node--odd .home-services-capsule-tilt {
+      margin-left: calc(var(--badge-size) + 0.45rem);
+    }
+
+    /* Even nodes sit at right bend (81.5%), opening leftward into cream pocket */
+    .home-services-node--even {
+      transform: translate(calc(-100% + 0.5 * var(--badge-size)), calc(-0.5 * var(--badge-size)));
+    }
+
+    .home-services-node--even .home-services-node-card {
+      align-items: flex-end;
+    }
+
+    .home-services-node--even .home-services-lockup {
+      align-items: flex-end;
+      text-align: right;
+    }
+
+    .home-services-node--even .home-services-line-top {
+      flex-direction: row;
+    }
+
+    .home-services-node--even .home-services-word-after {
+      padding-right: calc(var(--badge-size) + 0.24em);
+      text-align: right;
+    }
+
+    .home-services-node--even .home-services-capsule-tilt {
+      margin-right: calc(var(--badge-size) + 0.45rem);
     }
 
     .home-services-node-heading {
-      font-size: clamp(1.85rem, 9.2vw, 2.9rem);
-      white-space: normal;
-      text-align: center;
+      font-size: clamp(1.45rem, 7.6vw, 2.55rem);
+      white-space: nowrap;
     }
 
     .home-services-lockup {
       display: flex;
       flex-direction: column;
-      align-items: center;
-      gap: 0.08em;
+      gap: 0.06em;
     }
 
     .home-services-line-top {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
       gap: 0.24em;
     }
 
     .home-services-word-before,
     .home-services-word-after {
       justify-self: auto;
-      text-align: center;
-    }
-
-    .home-services-badge {
-      width: clamp(2.15rem, 11vw, 3rem);
-      height: clamp(2.15rem, 11vw, 3rem);
     }
 
     .home-services-capsule-tilt {
@@ -277,7 +326,7 @@
       padding: 0.24rem 0.65rem;
       white-space: normal;
       text-align: center;
-      max-width: min(84vw, 17rem);
+      max-width: min(64vw, 15.5rem);
     }
   }
 
