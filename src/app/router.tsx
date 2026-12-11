@@ -11,27 +11,32 @@ import { HomePage } from '@/pages/home/HomePage';
  * Preserves DesignSystemPage cleanly under a dev-only route without shipping dev specimens
  * as public navigation items.
  */
-export const appRouter = createBrowserRouter([
+export const appRouter = createBrowserRouter(
+  [
+    {
+      path: APP_ROUTES.HOME,
+      element: <RootLayout />,
+      children: [
+        {
+          index: true,
+          element: <HomePage />,
+        },
+        ...(import.meta.env.DEV
+          ? [
+              {
+                path: 'dev/design-system',
+                element: <DesignSystemPage />,
+              },
+            ]
+          : []),
+        {
+          path: '*',
+          element: <NotFoundFallback />,
+        },
+      ],
+    },
+  ],
   {
-    path: APP_ROUTES.HOME,
-    element: <RootLayout />,
-    children: [
-      {
-        index: true,
-        element: <HomePage />,
-      },
-      ...(import.meta.env.DEV
-        ? [
-            {
-              path: 'dev/design-system',
-              element: <DesignSystemPage />,
-            },
-          ]
-        : []),
-      {
-        path: '*',
-        element: <NotFoundFallback />,
-      },
-    ],
+    basename: import.meta.env.BASE_URL,
   },
-]);
+);
