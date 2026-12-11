@@ -1,0 +1,959 @@
+{
+  "views": [
+    {
+      "name": "1920x1080",
+      "file": "desktop/1920x1080.png",
+      "scrollY": 618,
+      "hero": [
+        0,
+        -618,
+        1905,
+        1229.2
+      ],
+      "section": [
+        0,
+        575.2,
+        1905,
+        504.8
+      ],
+      "ribbon": [
+        0,
+        575.2,
+        1905,
+        444.8
+      ],
+      "font": "96px",
+      "cycle": 1347.271240234375,
+      "thickness": 187.2,
+      "height": 1698,
+      "overflow": false,
+      "offset": -40.891579,
+      "pathLength": 5141.2333984375,
+      "textLength": 6737.607421875,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • ",
+      "count": 1,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "poster": 1280,
+      "lenis": true,
+      "wordWrappers": 8
+    },
+    {
+      "name": "1440x900",
+      "file": "desktop/1440x900.png",
+      "scrollY": 384,
+      "hero": [
+        0,
+        -384,
+        1425,
+        921.89
+      ],
+      "section": [
+        0,
+        501.89,
+        1425,
+        398.41
+      ],
+      "ribbon": [
+        0,
+        501.89,
+        1425,
+        338.41
+      ],
+      "font": "73.44px",
+      "cycle": 1030.734375,
+      "thickness": 143.208,
+      "height": 1284,
+      "overflow": false,
+      "offset": -105.134906,
+      "pathLength": 3900.18896484375,
+      "textLength": 5155.234375,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • ",
+      "count": 1,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "poster": 1280,
+      "lenis": true,
+      "wordWrappers": 8
+    },
+    {
+      "name": "1280x800",
+      "file": "desktop/1280x800.png",
+      "scrollY": 353,
+      "hero": [
+        0,
+        -353,
+        1265,
+        827.09
+      ],
+      "section": [
+        0,
+        438.09,
+        1265,
+        361.69
+      ],
+      "ribbon": [
+        0,
+        438.09,
+        1265,
+        301.69
+      ],
+      "font": "65.28px",
+      "cycle": 916.1824340820312,
+      "thickness": 127.29599999999999,
+      "height": 1153,
+      "overflow": false,
+      "offset": -146.912623,
+      "pathLength": 3465.11962890625,
+      "textLength": 4582.3193359375,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • ",
+      "count": 1,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "poster": 1280,
+      "lenis": true,
+      "wordWrappers": 8
+    },
+    {
+      "name": "1024x768",
+      "file": "desktop/1024x768.png",
+      "scrollY": 190,
+      "hero": [
+        0,
+        -190,
+        1009,
+        685.47
+      ],
+      "section": [
+        0,
+        464.75,
+        1009,
+        302.95
+      ],
+      "ribbon": [
+        0,
+        464.75,
+        1009,
+        242.95
+      ],
+      "font": "52.224px",
+      "cycle": 732.922607421875,
+      "thickness": 101.8368,
+      "height": 958,
+      "overflow": false,
+      "offset": -140.867725,
+      "pathLength": 2768.96484375,
+      "textLength": 3665.86376953125,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • ",
+      "count": 1,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "poster": 1280,
+      "lenis": true,
+      "wordWrappers": 8
+    },
+    {
+      "name": "992x900",
+      "file": "tablet/992x900.png",
+      "scrollY": 34,
+      "hero": [
+        0,
+        -34,
+        977,
+        668.05
+      ],
+      "section": [
+        0,
+        604.3,
+        977,
+        295.61
+      ],
+      "ribbon": [
+        0,
+        604.3,
+        977,
+        235.61
+      ],
+      "font": "50.592px",
+      "cycle": 709.940673828125,
+      "thickness": 98.6544,
+      "height": 934,
+      "overflow": false,
+      "offset": -158.958559,
+      "pathLength": 2681.82080078125,
+      "textLength": 3551.2685546875,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • ",
+      "count": 1,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "poster": 1280,
+      "lenis": true,
+      "wordWrappers": 8
+    },
+    {
+      "name": "768x1024",
+      "file": "tablet/768x1024.png",
+      "scrollY": 0,
+      "hero": [
+        0,
+        0,
+        768,
+        723.39
+      ],
+      "section": [
+        0,
+        700.36,
+        768,
+        244.2
+      ],
+      "ribbon": [
+        0,
+        700.36,
+        768,
+        184.2
+      ],
+      "font": "39.168px",
+      "cycle": 549.609375,
+      "thickness": 76.3776,
+      "height": 1024,
+      "overflow": false,
+      "offset": -140.67252,
+      "pathLength": 2088.0029296875,
+      "textLength": 2749.53125,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • ",
+      "count": 1,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "poster": 1280,
+      "lenis": true,
+      "wordWrappers": 8
+    },
+    {
+      "name": "767x900",
+      "file": "mobile/767x900.png",
+      "scrollY": 255,
+      "hero": [
+        0,
+        -255,
+        752,
+        933.88
+      ],
+      "section": [
+        0,
+        655.88,
+        752,
+        243.98
+      ],
+      "ribbon": [
+        0,
+        655.88,
+        752,
+        183.98
+      ],
+      "font": "39.117px",
+      "cycle": 548.968505859375,
+      "thickness": 76.27815,
+      "height": 1155,
+      "overflow": false,
+      "offset": -5.023062,
+      "pathLength": 2070.170654296875,
+      "textLength": 2745.8583984375,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • ",
+      "count": 1,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+      "poster": 720,
+      "lenis": true,
+      "wordWrappers": 8
+    },
+    {
+      "name": "430x932",
+      "file": "mobile/430x932.png",
+      "scrollY": 0,
+      "hero": [
+        0,
+        0,
+        430,
+        687.2
+      ],
+      "section": [
+        0,
+        703.2,
+        430,
+        169.05
+      ],
+      "ribbon": [
+        0,
+        703.2,
+        430,
+        109.05
+      ],
+      "font": "25.8px",
+      "cycle": 362.109375,
+      "thickness": 45.15,
+      "height": 932,
+      "overflow": false,
+      "offset": -15.190488,
+      "pathLength": 1287.5279541015625,
+      "textLength": 1811.953125,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • ",
+      "count": 1,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+      "poster": 720,
+      "lenis": true,
+      "wordWrappers": 8
+    },
+    {
+      "name": "390x844",
+      "file": "mobile/390x844.png",
+      "scrollY": 0,
+      "hero": [
+        0,
+        0,
+        390,
+        628.38
+      ],
+      "section": [
+        0,
+        644.38,
+        390,
+        159.64
+      ],
+      "ribbon": [
+        0,
+        644.38,
+        390,
+        99.64
+      ],
+      "font": "23.4px",
+      "cycle": 328.3362121582031,
+      "thickness": 40.949999999999996,
+      "height": 844,
+      "overflow": false,
+      "offset": -23.363853,
+      "pathLength": 1167.653076171875,
+      "textLength": 1642.77880859375,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • ",
+      "count": 1,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+      "poster": 720,
+      "lenis": true,
+      "wordWrappers": 8
+    },
+    {
+      "name": "375x812",
+      "file": "mobile/375x812.png",
+      "scrollY": 0,
+      "hero": [
+        0,
+        0,
+        375,
+        607.47
+      ],
+      "section": [
+        0,
+        623.47,
+        375,
+        156.13
+      ],
+      "ribbon": [
+        0,
+        623.47,
+        375,
+        96.13
+      ],
+      "font": "22.5px",
+      "cycle": 315.796875,
+      "thickness": 39.375,
+      "height": 812,
+      "overflow": false,
+      "offset": -32.971701,
+      "pathLength": 1122.586669921875,
+      "textLength": 1580.15625,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • ",
+      "count": 1,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+      "poster": 720,
+      "lenis": true,
+      "wordWrappers": 8
+    },
+    {
+      "name": "320x568",
+      "file": "mobile/320x568.png",
+      "scrollY": 125,
+      "hero": [
+        0,
+        -125,
+        305,
+        529.19
+      ],
+      "section": [
+        0,
+        420.19,
+        305,
+        148.09
+      ],
+      "ribbon": [
+        0,
+        420.19,
+        305,
+        88.09
+      ],
+      "font": "22px",
+      "cycle": 308.78125,
+      "thickness": 38.5,
+      "height": 693,
+      "overflow": false,
+      "offset": -42.294891,
+      "pathLength": 1035.007080078125,
+      "textLength": 1544.921875,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • ",
+      "count": 1,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+      "poster": 720,
+      "lenis": true,
+      "wordWrappers": 8
+    }
+  ],
+  "loops": [
+    {
+      "w": 1440,
+      "h": 900,
+      "cycle": 1030.734375,
+      "samples": [
+        [
+          1796976285707,
+          -167.902812
+        ],
+        [
+          1796976286711,
+          -220.211392
+        ],
+        [
+          1796976287716,
+          -271.746939
+        ],
+        [
+          1796976288722,
+          -323.282486
+        ],
+        [
+          1796976289734,
+          -375.642601
+        ],
+        [
+          1796976290747,
+          -428.054252
+        ],
+        [
+          1796976291758,
+          -479.589799
+        ],
+        [
+          1796976292767,
+          -532.052986
+        ],
+        [
+          1796976293782,
+          -584.413102
+        ],
+        [
+          1796976294790,
+          -636.000184
+        ],
+        [
+          1796976295797,
+          -688.308764
+        ],
+        [
+          1796976296811,
+          -740.771951
+        ],
+        [
+          1796976297828,
+          -793.080531
+        ],
+        [
+          1796976298843,
+          -844.564542
+        ],
+        [
+          1796976299855,
+          -897.1308
+        ],
+        [
+          1796976300868,
+          -949.387845
+        ],
+        [
+          1796976301884,
+          -1001.851031
+        ],
+        [
+          1796976302887,
+          -22.624105
+        ],
+        [
+          1796976303900,
+          -74.984221
+        ],
+        [
+          1796976304905,
+          -127.138194
+        ],
+        [
+          1796976305918,
+          -179.240632
+        ],
+        [
+          1796976306933,
+          -231.394605
+        ],
+        [
+          1796976307936,
+          -282.930152
+        ],
+        [
+          1796976308939,
+          -334.465699
+        ],
+        [
+          1796976309946,
+          -385.949711
+        ],
+        [
+          1796976310962,
+          -439.18593
+        ],
+        [
+          1796976311976,
+          -490.773013
+        ],
+        [
+          1796976312986,
+          -543.133129
+        ],
+        [
+          1796976313988,
+          -594.61714
+        ],
+        [
+          1796976315001,
+          -647.080327
+        ],
+        [
+          1796976316006,
+          -698.564338
+        ],
+        [
+          1796976317016,
+          -751.027525
+        ],
+        [
+          1796976318032,
+          -803.38764
+        ]
+      ],
+      "resets": 1,
+      "elapsed": 32325
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "cycle": 328.3362121582031,
+      "samples": [
+        [
+          1796976319234,
+          -13.560286
+        ],
+        [
+          1796976320245,
+          -30.272599
+        ],
+        [
+          1796976321260,
+          -46.952078
+        ],
+        [
+          1796976322276,
+          -63.647975
+        ],
+        [
+          1796976323289,
+          -80.048369
+        ],
+        [
+          1796976324304,
+          -96.760682
+        ],
+        [
+          1796976325308,
+          -113.161076
+        ],
+        [
+          1796976326311,
+          -129.856972
+        ],
+        [
+          1796976327328,
+          -146.536451
+        ],
+        [
+          1796976328338,
+          -162.953262
+        ],
+        [
+          1796976329351,
+          -179.731243
+        ],
+        [
+          1796976330360,
+          -196.345055
+        ],
+        [
+          1796976331366,
+          -212.729032
+        ],
+        [
+          1796976332378,
+          -229.441345
+        ],
+        [
+          1796976333394,
+          -246.120825
+        ],
+        [
+          1796976334409,
+          -262.816721
+        ],
+        [
+          1796976335425,
+          -279.233532
+        ],
+        [
+          1796976336431,
+          -295.913011
+        ],
+        [
+          1796976337438,
+          -312.329822
+        ],
+        [
+          1796976338454,
+          -0.985009
+        ],
+        [
+          1796976339492,
+          -17.91074
+        ],
+        [
+          1796976340508,
+          -34.623054
+        ],
+        [
+          1796976341523,
+          -51.023447
+        ],
+        [
+          1796976342532,
+          -67.719344
+        ],
+        [
+          1796976343548,
+          -84.41524
+        ],
+        [
+          1796976344555,
+          -100.832051
+        ],
+        [
+          1796976345564,
+          -117.527947
+        ],
+        [
+          1796976346566,
+          -133.944758
+        ],
+        [
+          1796976347578,
+          -150.607821
+        ],
+        [
+          1796976348592,
+          -167.320134
+        ],
+        [
+          1796976349595,
+          -183.720528
+        ],
+        [
+          1796976350610,
+          -200.432841
+        ],
+        [
+          1796976351625,
+          -217.11232
+        ]
+      ],
+      "resets": 1,
+      "elapsed": 32391
+    }
+  ],
+  "tests": {
+    "hero": {
+      "wrappers": 8,
+      "pills": 3,
+      "poster": 1280,
+      "plays": true,
+      "radius": "4px"
+    },
+    "offscreenPaused": true,
+    "resize": true,
+    "mobileRequests": [
+      {
+        "url": "http://127.0.0.1:4173/",
+        "bytes": 880,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+        "bytes": 22784,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+        "bytes": 14520,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-B1VY-q5c.js",
+        "bytes": 11748,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 911,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/vendor-gsap-DUMqESBb.js",
+        "bytes": 63051,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/vendor-react-Dm0VNC3S.js",
+        "bytes": 95826,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 6569,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-YcExZj39.css",
+        "bytes": 8506,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+        "bytes": 14624,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/posters/hero-mobile-poster.webp",
+        "bytes": 128528,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/brand/optimized/the-hype-co-logo-400w.webp",
+        "bytes": 10886,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+        "bytes": 2307129,
+        "status": 206
+      }
+    ],
+    "pause": true,
+    "resume": true,
+    "mobileNav": true,
+    "rapidMobileScroll": {
+      "scrollY": 0,
+      "hero": [
+        0,
+        0,
+        390,
+        628.38
+      ],
+      "section": [
+        0,
+        644.38,
+        390,
+        159.64
+      ],
+      "ribbon": [
+        0,
+        644.38,
+        390,
+        99.64
+      ],
+      "font": "23.4px",
+      "cycle": 328.3362121582031,
+      "thickness": 40.949999999999996,
+      "height": 844,
+      "overflow": false,
+      "offset": -42.273287,
+      "pathLength": 1167.572998046875,
+      "textLength": 1642.77880859375,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • ",
+      "count": 1,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+      "poster": 720,
+      "lenis": true,
+      "wordWrappers": 8
+    },
+    "reduced": {
+      "scrollY": 125,
+      "hero": [
+        0,
+        -125,
+        305,
+        529.19
+      ],
+      "section": [
+        0,
+        420.19,
+        305,
+        148.09
+      ],
+      "ribbon": [
+        0,
+        420.19,
+        305,
+        88.09
+      ],
+      "font": "22px",
+      "cycle": 308.78125,
+      "thickness": 40.949999999999996,
+      "height": 693,
+      "overflow": false,
+      "offset": 552.1561024863057,
+      "pathLength": 1081.0999755859375,
+      "textLength": 294,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES",
+      "count": 1,
+      "poster": 720,
+      "lenis": false,
+      "wordWrappers": 0
+    },
+    "refresh": true,
+    "desktopHover": true,
+    "magnetic": true,
+    "routeBack": true,
+    "development": {
+      "scrollY": 384,
+      "hero": [
+        0,
+        -384,
+        1425,
+        921.89
+      ],
+      "section": [
+        0,
+        501.89,
+        1425,
+        398.41
+      ],
+      "ribbon": [
+        0,
+        501.89,
+        1425,
+        338.41
+      ],
+      "font": "73.44px",
+      "cycle": 1030.734375,
+      "thickness": 143.208,
+      "height": 1284,
+      "overflow": false,
+      "offset": -13.810817,
+      "pathLength": 3900.02978515625,
+      "textLength": 5155.234375,
+      "text": "EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • EVENTS • EXHIBITIONS • EXPERIENCES • ",
+      "count": 1,
+      "video": "http://127.0.0.1:5173/assets/videos/hero/hero-desktop-720p.mp4",
+      "poster": 1280,
+      "lenis": true,
+      "wordWrappers": 8
+    }
+  },
+  "desktopRequests": [
+    {
+      "url": "http://127.0.0.1:4173/",
+      "bytes": 880,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+      "bytes": 22784,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+      "bytes": 14520,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-B1VY-q5c.js",
+      "bytes": 11748,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/rolldown-runtime-Dl_DZoUm.js",
+      "bytes": 911,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/vendor-gsap-DUMqESBb.js",
+      "bytes": 63051,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/vendor-react-Dm0VNC3S.js",
+      "bytes": 95826,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/vendor-lenis-B5Dkc5Zd.js",
+      "bytes": 6569,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-YcExZj39.css",
+      "bytes": 8506,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+      "bytes": 14624,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/brand/optimized/the-hype-co-logo-400w.webp",
+      "bytes": 10886,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/posters/hero-desktop-poster.webp",
+      "bytes": 157578,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/brand/optimized/the-hype-co-logo-400w.webp",
+      "bytes": 10886,
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "bytes": 2314725,
+      "status": 206
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "recordingFrames": 195
+}

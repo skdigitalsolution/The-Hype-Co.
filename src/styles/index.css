@@ -1,0 +1,31 @@
+@layer theme, base, components, utilities;
+@import 'tailwindcss';
+@import './fonts.css';
+@import './tokens.css';
+@import './reset.css';
+@import './typography.css';
+@import './layout.css';
+@import './utilities.css';
+@import './motion.css';
+@import '../components/layout/Header/header.css';
+@import '../components/layout/Preloader/preloader.css';
+@import '../pages/home/ShowcaseSection/showcase.css';
+@import '../pages/home/ServicesSection/services.css';
+
+@theme {
+  --color-brand-primary: #ff5400;
+  --color-brand-cream: #fdf8f5;
+  --color-brand-black: #000000;
+  --color-brand-blush: #f9e2e1;
+  --color-brand-cream-secondary: #f3e6de;
+  --color-brand-peach: #f8b89b;
+  --color-brand-path-inactive: #f9c8b3;
+
+  --font-display: 'Barlow Condensed', Arial, sans-serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  --breakpoint-mobile-lg: 480px;
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 992px;
+  --breakpoint-wide: 1440px;
+}

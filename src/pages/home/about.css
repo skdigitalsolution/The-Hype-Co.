@@ -1,0 +1,119 @@
+﻿.home-about {
+  background: var(--color-bg-primary);
+  padding-bottom: clamp(3rem, 12svh, 9rem);
+}
+
+.home-about-stage {
+  display: grid;
+  align-items: center;
+  min-height: 100svh;
+  padding: calc(max(4.5rem, 4.65em) + 1rem + env(safe-area-inset-top, 0px)) var(--space-gutter)
+    clamp(2rem, 4svh, 4rem);
+  background: var(--color-bg-primary);
+}
+
+.home-about-copy {
+  width: 100%;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.home-about-label {
+  margin-bottom: clamp(1.5rem, 4vw, 4rem);
+  font-size: max(0.875rem, 1em);
+  letter-spacing: 0.015em;
+}
+
+.home-about-editorial {
+  position: relative;
+  width: min(100%, 13em);
+  margin-inline: auto;
+  font-size: clamp(2rem, 5.55vw, 7rem);
+}
+
+.home-about-manifesto {
+  /* Peach darkened for readable large text and RGB interpolation in the scrub. */
+  --about-inactive: #b38670;
+  color: var(--color-text-primary);
+  font-size: 1em;
+  font-weight: 800;
+  line-height: 1.04;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.home-about-annotations {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem clamp(0.75rem, 2vw, 2rem);
+  margin-top: clamp(1.25rem, 3vw, 2.5rem);
+  font-size: var(--size-font);
+}
+
+.home-about-pill {
+  color: var(--color-brand-black);
+  padding: 0.52em 1em;
+}
+
+@media (min-width: 768px) {
+  .home-about-stage {
+    padding-bottom: clamp(3rem, 12svh, 8rem);
+  }
+}
+
+@media (768px <= width <= 991px) {
+  .home-about-editorial {
+    font-size: clamp(3.25rem, 6.7vw, 3.625rem);
+  }
+}
+
+@media (min-width: 1200px) {
+  .home-about-editorial {
+    width: min(100%, 11.75em);
+  }
+
+  .home-about-annotations {
+    position: absolute;
+    inset: 0;
+    display: block;
+    margin: 0;
+    pointer-events: none;
+  }
+
+  .home-about-annotation {
+    position: absolute;
+  }
+
+  .home-about-annotation:nth-child(1) {
+    top: 23%;
+    left: 92%;
+  }
+
+  .home-about-annotation:nth-child(2) {
+    top: 54%;
+    right: 93%;
+  }
+
+  .home-about-annotation:nth-child(3) {
+    top: 85%;
+    left: 88%;
+  }
+}
+
+@media (max-width: 767px) {
+  .home-about-editorial {
+    font-size: clamp(1.875rem, 9vw, 3.5rem);
+  }
+
+  .home-about-annotation:nth-child(2) {
+    margin-top: 0.45rem;
+  }
+}
+
+@media (forced-colors: active) {
+  .home-about-manifesto .home-about-word {
+    color: CanvasText !important;
+  }
+}

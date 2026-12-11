@@ -1,0 +1,48 @@
+/* Full-Screen Blush Preloader Styles */
+@layer components {
+  .hype-preloader {
+    position: fixed;
+    inset: 0;
+    height: 100dvh;
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-brand-blush);
+    color: var(--color-brand-black);
+    padding: 1.5rem;
+    overflow: hidden;
+  }
+
+  .hype-preloader-stage {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: clamp(13rem, 22vw, 15.5rem);
+    height: clamp(13rem, 22vw, 15.5rem);
+  }
+
+  .hype-preloader-orbital-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .hype-preloader-logo-card {
+    position: relative;
+    z-index: 1;
+    width: 68%;
+    height: 68%;
+    padding: 0.65rem;
+    border-radius: 1.25rem;
+    background-color: var(--color-logo-canvas-black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+}

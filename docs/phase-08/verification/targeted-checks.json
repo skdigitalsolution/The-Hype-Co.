@@ -1,0 +1,16 @@
+{
+  "offscreenStayed": true,
+  "phaseRetained": true,
+  "aOffset": -63.540063,
+  "aCycle": 1030.734375,
+  "bOffset": -20.23465,
+  "bCycle": 328.3362121582031,
+  "staticBounds": {
+    "left": 4.3604865074157715,
+    "right": 300.91050481796265,
+    "viewWidth": 305,
+    "tagline": "EVENTS • EXHIBITIONS • EXPERIENCES"
+  },
+  "errors": [],
+  "failures": []
+}

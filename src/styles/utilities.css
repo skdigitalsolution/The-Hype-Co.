@@ -1,0 +1,39 @@
+/* Design System Surface, Media Containment & Icon Utilities */
+@layer components {
+  .surface-cream {
+    background-color: var(--color-brand-cream);
+    color: var(--color-text-primary);
+  }
+
+  .surface-blush {
+    background-color: var(--color-brand-blush);
+    color: var(--color-text-primary);
+  }
+
+  .surface-sand {
+    background-color: var(--color-brand-cream-secondary);
+    color: var(--color-text-primary);
+  }
+
+  .surface-orange {
+    background-color: var(--color-brand-primary);
+    color: var(--color-text-inverse);
+  }
+
+  .surface-black {
+    background-color: var(--color-brand-black);
+    color: var(--color-text-inverse);
+  }
+
+  .media-perspective-stage {
+    perspective: 800px;
+    transform-style: preserve-3d;
+  }
+
+  .icon-stroke {
+    stroke-width: var(--icon-stroke-width);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+  }
+}

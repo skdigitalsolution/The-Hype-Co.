@@ -1,0 +1,64 @@
+﻿.home-marquee {
+  --marquee-type: clamp(1.1875rem, 5.1vw, 6rem);
+  --marquee-band-ratio: 1.95;
+  position: relative;
+  background: var(--color-bg-primary);
+  margin-top: calc(-1 * clamp(0.75rem, 3vw, 2.25rem));
+}
+
+.home-marquee-ribbon {
+  height: calc(var(--marquee-type) * var(--marquee-band-ratio) + 13vw + 0.5rem);
+  overflow: hidden;
+}
+
+.home-marquee-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  font: 800 var(--marquee-type) / 1 var(--font-display);
+  fill: var(--color-brand-cream);
+  letter-spacing: -0.01em;
+}
+
+.home-marquee-fallback {
+  position: absolute;
+  inset: 0 0 auto;
+  padding: 0.5em var(--space-gutter);
+  background: var(--color-brand-primary);
+  color: var(--color-brand-cream);
+  font: 800 var(--marquee-type) / 1 var(--font-display);
+  text-align: center;
+}
+
+.home-marquee-controls {
+  display: flex;
+  justify-content: flex-end;
+  min-height: 3.75rem;
+  padding: 0.25rem var(--space-gutter) 0.75rem;
+}
+
+.home-marquee-toggle {
+  min-height: 2.75rem;
+  padding-inline: 0.875rem;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-pill);
+  color: var(--color-text-primary);
+  background: var(--color-bg-primary);
+  cursor: pointer;
+}
+
+@media (max-width: 479px) {
+  .home-marquee {
+    --marquee-type: clamp(1.375rem, 6vw, 1.75rem);
+    --marquee-band-ratio: 1.75;
+    margin-top: 1rem;
+  }
+
+  .home-marquee::before {
+    position: absolute;
+    inset: -1rem 0 auto;
+    height: 1rem;
+    background: var(--color-bg-hero);
+    content: '';
+  }
+}

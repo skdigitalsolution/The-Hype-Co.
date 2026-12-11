@@ -1,0 +1,7 @@
+# Responsive layout and accessibility
+
+The stage uses existing fluid gutters and header clearance. The desktop manifesto ranges from 55 to 107 px across the tested widths. The tablet refinement uses a 52–58 px range. The mobile paragraph ranges from 30 to 56 px and wraps to the available space. Tablet and phone annotations sit in normal flow to preserve readable words.
+
+Reduced motion, a viewport below 420 CSS px tall, or content too tall for the stage automatically switches to black text and visible tags in normal flow. All meaningful About text is rendered once. SplitText supplies one accessible string for the paragraph while its internal word wrappers are hidden from assistive technology. The H2 and annotation list preserve the normal reading order.
+
+Chrome verified the 844 × 390 static landscape presentation, a 720 × 450 effective layout viewport and a 48 px manifesto override in a 320 px viewport. The enlarged text case removed the pin and restored one pin when normal sizing returned. These are effective layout and text-size simulations, not physical browser zoom testing. Emulated touch advanced the pinned mobile page. No physical handset was tested. [Reduced motion](verification/animations/reduced-motion.png) · [Short landscape](verification/animations/landscape-static.png) · [Enlarged text](verification/animations/enlarged-text-static.png) · [Targeted checks](verification/targeted-checks.json)

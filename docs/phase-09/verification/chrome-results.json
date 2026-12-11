@@ -1,0 +1,3973 @@
+{
+  "results": [
+    {
+      "key": "1920x1080",
+      "bounds": {
+        "start": 1698,
+        "distance": 1350,
+        "max": 3178
+      },
+      "states": {
+        "0": {
+          "path": "desktop/1920x1080-0.png",
+          "scrollY": 1698,
+          "stage": [
+            0,
+            0,
+            1905,
+            1080
+          ],
+          "position": "static",
+          "manifesto": [
+            326.45,
+            301.36,
+            1252.08,
+            554.06
+          ],
+          "heading": [
+            40,
+            211.77,
+            1825,
+            25.59
+          ],
+          "font": "106.56px",
+          "leading": "110.822px",
+          "tracking": "-2.1312px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                1494.97,
+                432.57,
+                174.44,
+                39.8
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                213,
+                604.34,
+                183.62,
+                39.79
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                1448.49,
+                776.1,
+                212.19,
+                39.79
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "25": {
+          "path": "desktop/1920x1080-25.png",
+          "scrollY": 2036,
+          "stage": [
+            0,
+            0,
+            1905,
+            1080
+          ],
+          "position": "fixed",
+          "manifesto": [
+            326.45,
+            301.36,
+            1252.08,
+            554.06
+          ],
+          "heading": [
+            40,
+            211.77,
+            1825,
+            25.59
+          ],
+          "font": "106.56px",
+          "leading": "110.822px",
+          "tracking": "-2.1312px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(31, 10, 0)",
+            "rgb(127, 42, 0)",
+            "rgb(222, 73, 0)",
+            "rgb(236, 96, 28)",
+            "rgb(208, 115, 70)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                1494.97,
+                432.57,
+                174.44,
+                39.8
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                213,
+                604.34,
+                183.62,
+                39.79
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                1448.49,
+                776.1,
+                212.19,
+                39.79
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "50": {
+          "path": "desktop/1920x1080-50.png",
+          "scrollY": 2373,
+          "stage": [
+            0,
+            0,
+            1905,
+            1080
+          ],
+          "position": "fixed",
+          "manifesto": [
+            326.45,
+            301.36,
+            1252.08,
+            554.06
+          ],
+          "heading": [
+            40,
+            211.77,
+            1825,
+            25.59
+          ],
+          "font": "106.56px",
+          "leading": "110.822px",
+          "tracking": "-2.1312px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(32, 10, 0)",
+            "rgb(128, 42, 0)",
+            "rgb(223, 73, 0)",
+            "rgb(236, 97, 28)",
+            "rgb(208, 115, 70)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                1478.36,
+                428.78,
+                207.67,
+                47.38
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                213,
+                604.34,
+                183.62,
+                39.79
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                1448.49,
+                776.1,
+                212.19,
+                39.79
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "75": {
+          "path": "desktop/1920x1080-75.png",
+          "scrollY": 2711,
+          "stage": [
+            0,
+            0,
+            1905,
+            1080
+          ],
+          "position": "fixed",
+          "manifesto": [
+            326.45,
+            301.36,
+            1252.08,
+            554.06
+          ],
+          "heading": [
+            40,
+            211.77,
+            1825,
+            25.59
+          ],
+          "font": "106.56px",
+          "leading": "110.822px",
+          "tracking": "-2.1312px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(31, 10, 0)",
+            "rgb(127, 42, 0)",
+            "rgb(222, 73, 0)",
+            "rgb(236, 96, 28)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                1478.36,
+                428.78,
+                207.67,
+                47.38
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                195.52,
+                600.55,
+                218.59,
+                47.38
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                1448.49,
+                776.1,
+                212.19,
+                39.79
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "100": {
+          "path": "desktop/1920x1080-100.png",
+          "scrollY": 3048,
+          "stage": [
+            0,
+            0,
+            1905,
+            1080
+          ],
+          "position": "static",
+          "manifesto": [
+            326.45,
+            301.36,
+            1252.08,
+            554.06
+          ],
+          "heading": [
+            40,
+            211.77,
+            1825,
+            25.59
+          ],
+          "font": "106.56px",
+          "leading": "110.822px",
+          "tracking": "-2.1312px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                1478.36,
+                428.78,
+                207.67,
+                47.38
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                195.52,
+                600.55,
+                218.59,
+                47.38
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                1428.28,
+                772.31,
+                252.61,
+                47.38
+              ],
+              "opacity": 1
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        }
+      }
+    },
+    {
+      "key": "1440x900",
+      "bounds": {
+        "start": 1284,
+        "distance": 1125,
+        "max": 2517
+      },
+      "states": {
+        "0": {
+          "path": "desktop/1440x900-0.png",
+          "scrollY": 1284,
+          "stage": [
+            0,
+            0.3,
+            1425,
+            900
+          ],
+          "position": "static",
+          "manifesto": [
+            242.97,
+            272.11,
+            939.05,
+            415.55
+          ],
+          "heading": [
+            36,
+            195.33,
+            1353,
+            19.19
+          ],
+          "font": "79.92px",
+          "leading": "83.1168px",
+          "tracking": "-1.5984px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                1119.39,
+                370.55,
+                131.28,
+                30.25
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                157.39,
+                499.38,
+                138.15,
+                30.25
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                1084.53,
+                628.19,
+                159.59,
+                30.25
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "25": {
+          "path": "desktop/1440x900-25.png",
+          "scrollY": 1565,
+          "stage": [
+            0,
+            0.3,
+            1425,
+            900
+          ],
+          "position": "fixed",
+          "manifesto": [
+            242.97,
+            272.11,
+            939.05,
+            415.55
+          ],
+          "heading": [
+            36,
+            195.33,
+            1353,
+            19.19
+          ],
+          "font": "79.92px",
+          "leading": "83.1168px",
+          "tracking": "-1.5984px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(32, 11, 0)",
+            "rgb(128, 42, 0)",
+            "rgb(224, 74, 0)",
+            "rgb(236, 97, 28)",
+            "rgb(207, 115, 70)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                1119.39,
+                370.55,
+                131.28,
+                30.25
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                157.39,
+                499.38,
+                138.15,
+                30.25
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                1084.53,
+                628.19,
+                159.59,
+                30.25
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "50": {
+          "path": "desktop/1440x900-50.png",
+          "scrollY": 1847,
+          "stage": [
+            0,
+            0.3,
+            1425,
+            900
+          ],
+          "position": "fixed",
+          "manifesto": [
+            242.97,
+            272.11,
+            939.05,
+            415.55
+          ],
+          "heading": [
+            36,
+            195.33,
+            1353,
+            19.19
+          ],
+          "font": "79.92px",
+          "leading": "83.1168px",
+          "tracking": "-1.5984px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(31, 10, 0)",
+            "rgb(126, 42, 0)",
+            "rgb(222, 73, 0)",
+            "rgb(236, 96, 28)",
+            "rgb(208, 115, 70)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                1106.89,
+                367.67,
+                156.28,
+                36.02
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                157.39,
+                499.38,
+                138.15,
+                30.25
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                1084.53,
+                628.19,
+                159.59,
+                30.25
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "75": {
+          "path": "desktop/1440x900-75.png",
+          "scrollY": 2128,
+          "stage": [
+            0,
+            0.3,
+            1425,
+            900
+          ],
+          "position": "fixed",
+          "manifesto": [
+            242.97,
+            272.11,
+            939.05,
+            415.55
+          ],
+          "heading": [
+            36,
+            195.33,
+            1353,
+            19.19
+          ],
+          "font": "79.92px",
+          "leading": "83.1168px",
+          "tracking": "-1.5984px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(31, 10, 0)",
+            "rgb(127, 42, 0)",
+            "rgb(223, 73, 0)",
+            "rgb(236, 96, 28)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                1106.89,
+                367.67,
+                156.28,
+                36.02
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                144.23,
+                496.5,
+                164.47,
+                36.02
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                1084.53,
+                628.19,
+                159.59,
+                30.25
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "100": {
+          "path": "desktop/1440x900-100.png",
+          "scrollY": 2409,
+          "stage": [
+            0,
+            0.3,
+            1425,
+            900
+          ],
+          "position": "static",
+          "manifesto": [
+            242.97,
+            272.11,
+            939.05,
+            415.55
+          ],
+          "heading": [
+            36,
+            195.33,
+            1353,
+            19.19
+          ],
+          "font": "79.92px",
+          "leading": "83.1168px",
+          "tracking": "-1.5984px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                1106.89,
+                367.67,
+                156.28,
+                36.02
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                144.23,
+                496.5,
+                164.47,
+                36.02
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                1069.33,
+                625.31,
+                189.98,
+                36.02
+              ],
+              "opacity": 1
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        }
+      }
+    },
+    {
+      "key": "1280x800",
+      "bounds": {
+        "start": 1153,
+        "distance": 1000,
+        "max": 2249
+      },
+      "states": {
+        "50": {
+          "path": "desktop/1280x800-50.png",
+          "scrollY": 1653,
+          "stage": [
+            0,
+            -0.22,
+            1265,
+            800
+          ],
+          "position": "fixed",
+          "manifesto": [
+            215.14,
+            245.22,
+            834.72,
+            369.38
+          ],
+          "heading": [
+            32,
+            176.97,
+            1201,
+            17.06
+          ],
+          "font": "71.04px",
+          "leading": "73.8816px",
+          "tracking": "-1.4208px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(32, 10, 0)",
+            "rgb(128, 42, 0)",
+            "rgb(223, 73, 0)",
+            "rgb(236, 97, 28)",
+            "rgb(208, 115, 70)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                983.08,
+                330.17,
+                144.13,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                134.04,
+                447.34,
+                127.4,
+                28
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                963.7,
+                561.85,
+                147.14,
+                28
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "100": {
+          "path": "desktop/1280x800-100.png",
+          "scrollY": 2153,
+          "stage": [
+            0,
+            -0.22,
+            1265,
+            800
+          ],
+          "position": "static",
+          "manifesto": [
+            215.14,
+            245.22,
+            834.72,
+            369.38
+          ],
+          "heading": [
+            32,
+            176.97,
+            1201,
+            17.06
+          ],
+          "font": "71.04px",
+          "leading": "73.8816px",
+          "tracking": "-1.4208px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                983.08,
+                330.17,
+                144.13,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                121.91,
+                444.67,
+                151.67,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                949.69,
+                559.19,
+                175.17,
+                33.33
+              ],
+              "opacity": 1
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        }
+      }
+    },
+    {
+      "key": "1024x768",
+      "bounds": {
+        "start": 958,
+        "distance": 960,
+        "max": 2010
+      },
+      "states": {
+        "50": {
+          "path": "desktop/1024x768-50.png",
+          "scrollY": 1438,
+          "stage": [
+            0,
+            -0.3,
+            1009,
+            768
+          ],
+          "position": "fixed",
+          "manifesto": [
+            135.09,
+            260.28,
+            738.81,
+            236.38
+          ],
+          "heading": [
+            25.59,
+            202.53,
+            957.81,
+            16.8
+          ],
+          "font": "56.832px",
+          "leading": "59.1053px",
+          "tracking": "-1.13664px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(32, 10, 0)",
+            "rgb(128, 42, 0)",
+            "rgb(223, 73, 0)",
+            "rgb(236, 97, 28)",
+            "rgb(208, 115, 70)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                248.55,
+                527.38,
+                144.13,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                425.27,
+                530.04,
+                127.4,
+                28
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                599.3,
+                530.04,
+                147.14,
+                28
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "100": {
+          "path": "desktop/1024x768-100.png",
+          "scrollY": 1918,
+          "stage": [
+            0,
+            -0.3,
+            1009,
+            768
+          ],
+          "position": "static",
+          "manifesto": [
+            135.09,
+            260.28,
+            738.81,
+            236.38
+          ],
+          "heading": [
+            25.59,
+            202.53,
+            957.81,
+            16.8
+          ],
+          "font": "56.832px",
+          "leading": "59.1053px",
+          "tracking": "-1.13664px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                248.55,
+                527.38,
+                144.13,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                413.14,
+                527.38,
+                151.67,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                585.28,
+                527.38,
+                175.17,
+                33.33
+              ],
+              "opacity": 1
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        }
+      }
+    },
+    {
+      "key": "992x900",
+      "bounds": {
+        "start": 934,
+        "distance": 1125,
+        "max": 2167
+      },
+      "states": {
+        "50": {
+          "path": "tablet/992x900-50.png",
+          "scrollY": 1497,
+          "stage": [
+            0,
+            -0.09,
+            977,
+            900
+          ],
+          "position": "fixed",
+          "manifesto": [
+            130.64,
+            322.09,
+            715.72,
+            229
+          ],
+          "heading": [
+            24.8,
+            265.63,
+            927.41,
+            16.8
+          ],
+          "font": "55.056px",
+          "leading": "57.2582px",
+          "tracking": "-1.10112px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(31, 10, 0)",
+            "rgb(126, 42, 0)",
+            "rgb(222, 73, 0)",
+            "rgb(236, 96, 28)",
+            "rgb(208, 115, 70)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                233.19,
+                580.84,
+                144.13,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                409.27,
+                583.51,
+                127.4,
+                28
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                582.65,
+                583.51,
+                147.14,
+                28
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "100": {
+          "path": "tablet/992x900-100.png",
+          "scrollY": 2059,
+          "stage": [
+            0,
+            -0.09,
+            977,
+            900
+          ],
+          "position": "static",
+          "manifesto": [
+            130.64,
+            322.09,
+            715.72,
+            229
+          ],
+          "heading": [
+            24.8,
+            265.63,
+            927.41,
+            16.8
+          ],
+          "font": "55.056px",
+          "leading": "57.2582px",
+          "tracking": "-1.10112px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                233.19,
+                580.84,
+                144.13,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                397.14,
+                580.84,
+                151.67,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                568.64,
+                580.84,
+                175.17,
+                33.33
+              ],
+              "opacity": 1
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        }
+      }
+    },
+    {
+      "key": "768x1024",
+      "bounds": {
+        "start": 945,
+        "distance": 1280,
+        "max": 2347
+      },
+      "states": {
+        "0": {
+          "path": "tablet/768x1024-0.png",
+          "scrollY": 945,
+          "stage": [
+            0,
+            -0.44,
+            753,
+            1024
+          ],
+          "position": "static",
+          "manifesto": [
+            38.5,
+            381.98,
+            676,
+            216.31
+          ],
+          "heading": [
+            19.19,
+            333.59,
+            714.63,
+            17.67
+          ],
+          "font": "52px",
+          "leading": "54.08px",
+          "tracking": "-1.04px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                137.19,
+                623.99,
+                121.07,
+                28
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                297.27,
+                623.99,
+                127.4,
+                28
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                466.19,
+                623.99,
+                147.14,
+                28
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "25": {
+          "path": "tablet/768x1024-25.png",
+          "scrollY": 1265,
+          "stage": [
+            0,
+            -0.44,
+            753,
+            1024
+          ],
+          "position": "fixed",
+          "manifesto": [
+            38.5,
+            381.98,
+            676,
+            216.31
+          ],
+          "heading": [
+            19.19,
+            333.59,
+            714.63,
+            17.67
+          ],
+          "font": "52px",
+          "leading": "54.08px",
+          "tracking": "-1.04px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(32, 10, 0)",
+            "rgb(128, 42, 0)",
+            "rgb(223, 73, 0)",
+            "rgb(236, 97, 28)",
+            "rgb(208, 115, 70)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                137.19,
+                623.99,
+                121.07,
+                28
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                297.27,
+                623.99,
+                127.4,
+                28
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                466.19,
+                623.99,
+                147.14,
+                28
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "50": {
+          "path": "tablet/768x1024-50.png",
+          "scrollY": 1585,
+          "stage": [
+            0,
+            -0.44,
+            753,
+            1024
+          ],
+          "position": "fixed",
+          "manifesto": [
+            38.5,
+            381.98,
+            676,
+            216.31
+          ],
+          "heading": [
+            19.19,
+            333.59,
+            714.63,
+            17.67
+          ],
+          "font": "52px",
+          "leading": "54.08px",
+          "tracking": "-1.04px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(32, 10, 0)",
+            "rgb(128, 42, 0)",
+            "rgb(223, 73, 0)",
+            "rgb(236, 97, 28)",
+            "rgb(208, 115, 70)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                125.66,
+                621.33,
+                144.13,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                297.27,
+                623.99,
+                127.4,
+                28
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                466.19,
+                623.99,
+                147.14,
+                28
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "75": {
+          "path": "tablet/768x1024-75.png",
+          "scrollY": 1905,
+          "stage": [
+            0,
+            -0.44,
+            753,
+            1024
+          ],
+          "position": "fixed",
+          "manifesto": [
+            38.5,
+            381.98,
+            676,
+            216.31
+          ],
+          "heading": [
+            19.19,
+            333.59,
+            714.63,
+            17.67
+          ],
+          "font": "52px",
+          "leading": "54.08px",
+          "tracking": "-1.04px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(32, 10, 0)",
+            "rgb(128, 42, 0)",
+            "rgb(223, 73, 0)",
+            "rgb(236, 97, 28)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                125.66,
+                621.33,
+                144.13,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                285.14,
+                621.33,
+                151.67,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                466.19,
+                623.99,
+                147.14,
+                28
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "100": {
+          "path": "tablet/768x1024-100.png",
+          "scrollY": 2225,
+          "stage": [
+            0,
+            -0.44,
+            753,
+            1024
+          ],
+          "position": "static",
+          "manifesto": [
+            38.5,
+            381.98,
+            676,
+            216.31
+          ],
+          "heading": [
+            19.19,
+            333.59,
+            714.63,
+            17.67
+          ],
+          "font": "52px",
+          "leading": "54.08px",
+          "tracking": "-1.04px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                125.66,
+                621.33,
+                144.13,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                285.14,
+                621.33,
+                151.67,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                452.17,
+                621.33,
+                175.17,
+                33.33
+              ],
+              "opacity": 1
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": 1280,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        }
+      }
+    },
+    {
+      "key": "767x900",
+      "bounds": {
+        "start": 1155,
+        "distance": 810,
+        "max": 2073
+      },
+      "states": {
+        "50": {
+          "path": "mobile/767x900-50.png",
+          "scrollY": 1560,
+          "stage": [
+            0,
+            -0.14,
+            752,
+            900
+          ],
+          "position": "fixed",
+          "manifesto": [
+            19.17,
+            333.42,
+            713.66,
+            232.94
+          ],
+          "heading": [
+            19.17,
+            275.98,
+            713.66,
+            26.77
+          ],
+          "font": "56px",
+          "leading": "58.24px",
+          "tracking": "-1.12px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(32, 10, 0)",
+            "rgb(128, 42, 0)",
+            "rgb(223, 73, 0)",
+            "rgb(236, 97, 28)",
+            "rgb(208, 115, 70)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                145.52,
+                592.95,
+                217.11,
+                49.47
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                396.24,
+                600.5,
+                191.97,
+                41.55
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                265.07,
+                661.97,
+                221.85,
+                41.55
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "100": {
+          "path": "mobile/767x900-100.png",
+          "scrollY": 1965,
+          "stage": [
+            0,
+            -0.14,
+            752,
+            900
+          ],
+          "position": "static",
+          "manifesto": [
+            19.17,
+            333.42,
+            713.66,
+            232.94
+          ],
+          "heading": [
+            19.17,
+            275.98,
+            713.66,
+            26.77
+          ],
+          "font": "56px",
+          "leading": "58.24px",
+          "tracking": "-1.12px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                145.52,
+                592.95,
+                217.11,
+                49.47
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                377.95,
+                596.55,
+                228.53,
+                49.47
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                243.94,
+                658.02,
+                264.11,
+                49.47
+              ],
+              "opacity": 1
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        }
+      }
+    },
+    {
+      "key": "430x932",
+      "bounds": {
+        "start": 860,
+        "distance": 839,
+        "max": 1811
+      },
+      "states": {
+        "50": {
+          "path": "mobile/430x932-50.png",
+          "scrollY": 1280,
+          "stage": [
+            0,
+            0.25,
+            415,
+            932
+          ],
+          "position": "fixed",
+          "manifesto": [
+            16,
+            339.34,
+            383,
+            241.5
+          ],
+          "heading": [
+            16,
+            294.19,
+            383,
+            21.16
+          ],
+          "font": "38.7px",
+          "leading": "40.248px",
+          "tracking": "-0.774px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(31, 10, 0)",
+            "rgb(126, 42, 0)",
+            "rgb(222, 73, 0)",
+            "rgb(236, 96, 27)",
+            "rgb(208, 115, 69)",
+            "rgb(179, 134, 111)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                24.95,
+                604.44,
+                172.03,
+                39.52
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                223.47,
+                611.19,
+                152.09,
+                33.19
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                119.64,
+                662.71,
+                175.72,
+                33.19
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "100": {
+          "path": "mobile/430x932-100.png",
+          "scrollY": 1699,
+          "stage": [
+            0,
+            0.25,
+            415,
+            932
+          ],
+          "position": "static",
+          "manifesto": [
+            16,
+            339.34,
+            383,
+            241.5
+          ],
+          "heading": [
+            16,
+            294.19,
+            383,
+            21.16
+          ],
+          "font": "38.7px",
+          "leading": "40.248px",
+          "tracking": "-0.774px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                24.95,
+                604.44,
+                172.03,
+                39.52
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                208.98,
+                608.03,
+                181.06,
+                39.52
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                102.91,
+                659.55,
+                209.19,
+                39.52
+              ],
+              "opacity": 1
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        }
+      }
+    },
+    {
+      "key": "390x844",
+      "bounds": {
+        "start": 792,
+        "distance": 760,
+        "max": 1653
+      },
+      "states": {
+        "0": {
+          "path": "mobile/390x844-0.png",
+          "scrollY": 792,
+          "stage": [
+            0,
+            0.02,
+            375,
+            844
+          ],
+          "position": "static",
+          "manifesto": [
+            16,
+            306.86,
+            343,
+            218.91
+          ],
+          "heading": [
+            16,
+            263.67,
+            343,
+            19.19
+          ],
+          "font": "35.1px",
+          "leading": "36.504px",
+          "tracking": "-0.702px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                33.63,
+                552.24,
+                131.28,
+                30.25
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                202.56,
+                555.83,
+                138.15,
+                30.25
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                107.7,
+                603.85,
+                159.59,
+                30.25
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "25": {
+          "path": "mobile/390x844-25.png",
+          "scrollY": 982,
+          "stage": [
+            0,
+            0.02,
+            375,
+            844
+          ],
+          "position": "fixed",
+          "manifesto": [
+            16,
+            306.86,
+            343,
+            218.91
+          ],
+          "heading": [
+            16,
+            263.67,
+            343,
+            19.19
+          ],
+          "font": "35.1px",
+          "leading": "36.504px",
+          "tracking": "-0.702px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(32, 10, 0)",
+            "rgb(128, 42, 0)",
+            "rgb(223, 73, 0)",
+            "rgb(236, 97, 28)",
+            "rgb(208, 115, 70)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                33.63,
+                552.24,
+                131.28,
+                30.25
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                202.56,
+                555.83,
+                138.15,
+                30.25
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                107.7,
+                603.85,
+                159.59,
+                30.25
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "50": {
+          "path": "mobile/390x844-50.png",
+          "scrollY": 1172,
+          "stage": [
+            0,
+            0.02,
+            375,
+            844
+          ],
+          "position": "fixed",
+          "manifesto": [
+            16,
+            306.86,
+            343,
+            218.91
+          ],
+          "heading": [
+            16,
+            263.67,
+            343,
+            19.19
+          ],
+          "font": "35.1px",
+          "leading": "36.504px",
+          "tracking": "-0.702px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(32, 10, 0)",
+            "rgb(128, 42, 0)",
+            "rgb(223, 73, 0)",
+            "rgb(236, 97, 28)",
+            "rgb(208, 115, 70)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                21.13,
+                549.36,
+                156.28,
+                36.02
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                202.56,
+                555.83,
+                138.15,
+                30.25
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                107.7,
+                603.85,
+                159.59,
+                30.25
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "75": {
+          "path": "mobile/390x844-75.png",
+          "scrollY": 1362,
+          "stage": [
+            0,
+            0.02,
+            375,
+            844
+          ],
+          "position": "fixed",
+          "manifesto": [
+            16,
+            306.86,
+            343,
+            218.91
+          ],
+          "heading": [
+            16,
+            263.67,
+            343,
+            19.19
+          ],
+          "font": "35.1px",
+          "leading": "36.504px",
+          "tracking": "-0.702px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(32, 10, 0)",
+            "rgb(128, 42, 0)",
+            "rgb(223, 73, 0)",
+            "rgb(236, 97, 28)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                21.13,
+                549.36,
+                156.28,
+                36.02
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                189.41,
+                552.95,
+                164.47,
+                36.02
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                107.7,
+                603.85,
+                159.59,
+                30.25
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "100": {
+          "path": "mobile/390x844-100.png",
+          "scrollY": 1552,
+          "stage": [
+            0,
+            0.02,
+            375,
+            844
+          ],
+          "position": "static",
+          "manifesto": [
+            16,
+            306.86,
+            343,
+            218.91
+          ],
+          "heading": [
+            16,
+            263.67,
+            343,
+            19.19
+          ],
+          "font": "35.1px",
+          "leading": "36.504px",
+          "tracking": "-0.702px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                21.13,
+                549.36,
+                156.28,
+                36.02
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                189.41,
+                552.95,
+                164.47,
+                36.02
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                92.5,
+                600.97,
+                189.98,
+                36.02
+              ],
+              "opacity": 1
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        }
+      }
+    },
+    {
+      "key": "375x812",
+      "bounds": {
+        "start": 768,
+        "distance": 731,
+        "max": 1596
+      },
+      "states": {
+        "0": {
+          "path": "mobile/375x812-0.png",
+          "scrollY": 768,
+          "stage": [
+            0,
+            -0.41,
+            360,
+            812
+          ],
+          "position": "static",
+          "manifesto": [
+            16,
+            295,
+            328,
+            210.56
+          ],
+          "heading": [
+            16,
+            252.53,
+            328,
+            18.47
+          ],
+          "font": "33.75px",
+          "leading": "35.1px",
+          "tracking": "-0.675px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                31.78,
+                531.93,
+                126.26,
+                29.16
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                194.72,
+                535.53,
+                132.88,
+                29.16
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                103.26,
+                582.25,
+                153.48,
+                29.16
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "25": {
+          "path": "mobile/375x812-25.png",
+          "scrollY": 951,
+          "stage": [
+            0,
+            -0.41,
+            360,
+            812
+          ],
+          "position": "fixed",
+          "manifesto": [
+            16,
+            295,
+            328,
+            210.56
+          ],
+          "heading": [
+            16,
+            252.53,
+            328,
+            18.47
+          ],
+          "font": "33.75px",
+          "leading": "35.1px",
+          "tracking": "-0.675px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(31, 10, 0)",
+            "rgb(127, 42, 0)",
+            "rgb(222, 73, 0)",
+            "rgb(236, 96, 28)",
+            "rgb(208, 115, 70)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                31.78,
+                531.93,
+                126.26,
+                29.16
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                194.72,
+                535.53,
+                132.88,
+                29.16
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                103.26,
+                582.25,
+                153.48,
+                29.16
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "50": {
+          "path": "mobile/375x812-50.png",
+          "scrollY": 1134,
+          "stage": [
+            0,
+            -0.41,
+            360,
+            812
+          ],
+          "position": "fixed",
+          "manifesto": [
+            16,
+            295,
+            328,
+            210.56
+          ],
+          "heading": [
+            16,
+            252.53,
+            328,
+            18.47
+          ],
+          "font": "33.75px",
+          "leading": "35.1px",
+          "tracking": "-0.675px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(30, 10, 0)",
+            "rgb(126, 41, 0)",
+            "rgb(222, 73, 0)",
+            "rgb(236, 96, 27)",
+            "rgb(208, 115, 69)",
+            "rgb(179, 134, 111)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                19.75,
+                529.16,
+                150.31,
+                34.72
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                194.72,
+                535.53,
+                132.88,
+                29.16
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                103.26,
+                582.25,
+                153.48,
+                29.16
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "75": {
+          "path": "mobile/375x812-75.png",
+          "scrollY": 1316,
+          "stage": [
+            0,
+            -0.41,
+            360,
+            812
+          ],
+          "position": "fixed",
+          "manifesto": [
+            16,
+            295,
+            328,
+            210.56
+          ],
+          "heading": [
+            16,
+            252.53,
+            328,
+            18.47
+          ],
+          "font": "33.75px",
+          "leading": "35.1px",
+          "tracking": "-0.675px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(33, 11, 0)",
+            "rgb(128, 42, 0)",
+            "rgb(224, 74, 0)",
+            "rgb(236, 97, 28)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                19.75,
+                529.16,
+                150.31,
+                34.72
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                182.06,
+                532.75,
+                158.19,
+                34.72
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                103.26,
+                582.25,
+                153.48,
+                29.16
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "100": {
+          "path": "mobile/375x812-100.png",
+          "scrollY": 1499,
+          "stage": [
+            0,
+            -0.41,
+            360,
+            812
+          ],
+          "position": "static",
+          "manifesto": [
+            16,
+            295,
+            328,
+            210.56
+          ],
+          "heading": [
+            16,
+            252.53,
+            328,
+            18.47
+          ],
+          "font": "33.75px",
+          "leading": "35.1px",
+          "tracking": "-0.675px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                19.75,
+                529.16,
+                150.31,
+                34.72
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                182.06,
+                532.75,
+                158.19,
+                34.72
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                88.64,
+                579.47,
+                182.72,
+                34.72
+              ],
+              "opacity": 1
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        }
+      }
+    },
+    {
+      "key": "320x568",
+      "bounds": {
+        "start": 693,
+        "distance": 511,
+        "max": 1272
+      },
+      "states": {
+        "50": {
+          "path": "mobile/320x568-50.png",
+          "scrollY": 949,
+          "stage": [
+            0,
+            0.28,
+            305,
+            568
+          ],
+          "position": "fixed",
+          "manifesto": [
+            16,
+            163.53,
+            273,
+            187.13
+          ],
+          "heading": [
+            16,
+            122.73,
+            273,
+            16.8
+          ],
+          "font": "30px",
+          "leading": "31.2px",
+          "tracking": "-0.6px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(30, 10, 0)",
+            "rgb(125, 41, 0)",
+            "rgb(221, 73, 0)",
+            "rgb(237, 96, 27)",
+            "rgb(208, 115, 69)",
+            "rgb(180, 134, 111)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)",
+            "rgb(179, 134, 112)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                80.44,
+                370.66,
+                144.13,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                88.79,
+                425.84,
+                127.4,
+                28
+              ],
+              "opacity": 0
+            },
+            {
+              "box": [
+                78.92,
+                471.17,
+                147.14,
+                28
+              ],
+              "opacity": 0
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        },
+        "100": {
+          "path": "mobile/320x568-100.png",
+          "scrollY": 1204,
+          "stage": [
+            0,
+            0.28,
+            305,
+            568
+          ],
+          "position": "static",
+          "manifesto": [
+            16,
+            163.53,
+            273,
+            187.13
+          ],
+          "heading": [
+            16,
+            122.73,
+            273,
+            16.8
+          ],
+          "font": "30px",
+          "leading": "31.2px",
+          "tracking": "-0.6px",
+          "background": "rgb(253, 248, 245)",
+          "colors": [
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)",
+            "rgb(0, 0, 0)"
+          ],
+          "plain": "rgb(0, 0, 0)",
+          "pills": [
+            {
+              "box": [
+                80.44,
+                370.66,
+                144.13,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                76.66,
+                423.17,
+                151.67,
+                33.33
+              ],
+              "opacity": 1
+            },
+            {
+              "box": [
+                64.91,
+                468.5,
+                175.17,
+                33.33
+              ],
+              "opacity": 1
+            }
+          ],
+          "words": 17,
+          "spacers": 1,
+          "overflow": false,
+          "lenis": true,
+          "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "poster": 720,
+          "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+        }
+      }
+    }
+  ],
+  "tests": {
+    "hero": {
+      "words": 8,
+      "pills": 3,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "poster": 1280,
+      "radius": "4px"
+    },
+    "desktopRequests": [
+      {
+        "url": "http://127.0.0.1:4173/",
+        "bytes": 879,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+        "bytes": 22784,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+        "bytes": 14520,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-D6cTBx7v.js",
+        "bytes": 12486,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 911,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/vendor-gsap-DUMqESBb.js",
+        "bytes": 63051,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/vendor-react-Dm0VNC3S.js",
+        "bytes": 95826,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 6569,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-D28Spb_f.css",
+        "bytes": 8887,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+        "bytes": 14624,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/brand/optimized/the-hype-co-logo-400w.webp",
+        "bytes": 10886,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/posters/hero-desktop-poster.webp",
+        "bytes": 157578,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/brand/optimized/the-hype-co-logo-400w.webp",
+        "bytes": 10886,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+        "bytes": 2314725,
+        "status": 206
+      }
+    ],
+    "marqueeMoved": true,
+    "marqueePaused": true,
+    "mobileRequests": [
+      {
+        "url": "http://127.0.0.1:4173/",
+        "bytes": 879,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+        "bytes": 22784,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+        "bytes": 14520,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-D6cTBx7v.js",
+        "bytes": 12486,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 911,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/vendor-gsap-DUMqESBb.js",
+        "bytes": 63051,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/vendor-react-Dm0VNC3S.js",
+        "bytes": 95826,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 6569,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/index-D28Spb_f.css",
+        "bytes": 8887,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+        "bytes": 14624,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/posters/hero-mobile-poster.webp",
+        "bytes": 128528,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/brand/optimized/the-hype-co-logo-400w.webp",
+        "bytes": 10886,
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+        "bytes": 2307129,
+        "status": 206
+      }
+    ],
+    "scrollLongTasks": [],
+    "exit": {
+      "scrollY": 2479,
+      "stage": [
+        0,
+        -69.7,
+        1425,
+        900
+      ],
+      "position": "static",
+      "manifesto": [
+        242.97,
+        202.11,
+        939.05,
+        415.55
+      ],
+      "heading": [
+        36,
+        125.33,
+        1353,
+        19.19
+      ],
+      "font": "79.92px",
+      "leading": "83.1168px",
+      "tracking": "-1.5984px",
+      "background": "rgb(253, 248, 245)",
+      "colors": [
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)"
+      ],
+      "plain": "rgb(0, 0, 0)",
+      "pills": [
+        {
+          "box": [
+            1106.89,
+            297.67,
+            156.28,
+            36.02
+          ],
+          "opacity": 1
+        },
+        {
+          "box": [
+            144.23,
+            426.5,
+            164.47,
+            36.02
+          ],
+          "opacity": 1
+        },
+        {
+          "box": [
+            1069.33,
+            555.31,
+            189.98,
+            36.02
+          ],
+          "opacity": 1
+        }
+      ],
+      "words": 17,
+      "spacers": 1,
+      "overflow": false,
+      "lenis": true,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+      "poster": 720,
+      "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+    },
+    "reverse": {
+      "scrollY": 1565,
+      "stage": [
+        0,
+        0.3,
+        1425,
+        900
+      ],
+      "position": "fixed",
+      "manifesto": [
+        242.97,
+        272.11,
+        939.05,
+        415.55
+      ],
+      "heading": [
+        36,
+        195.33,
+        1353,
+        19.19
+      ],
+      "font": "79.92px",
+      "leading": "83.1168px",
+      "tracking": "-1.5984px",
+      "background": "rgb(253, 248, 245)",
+      "colors": [
+        "rgb(0, 0, 0)",
+        "rgb(32, 11, 0)",
+        "rgb(128, 42, 0)",
+        "rgb(224, 74, 0)",
+        "rgb(236, 97, 28)",
+        "rgb(207, 115, 70)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)"
+      ],
+      "plain": "rgb(0, 0, 0)",
+      "pills": [
+        {
+          "box": [
+            1119.39,
+            370.55,
+            131.28,
+            30.25
+          ],
+          "opacity": 0
+        },
+        {
+          "box": [
+            157.39,
+            499.38,
+            138.15,
+            30.25
+          ],
+          "opacity": 0
+        },
+        {
+          "box": [
+            1084.53,
+            628.19,
+            159.59,
+            30.25
+          ],
+          "opacity": 0
+        }
+      ],
+      "words": 17,
+      "spacers": 1,
+      "overflow": false,
+      "lenis": true,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+      "poster": 720,
+      "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+    },
+    "keyboard": {
+      "scrollY": 2352,
+      "stage": [
+        0,
+        0.3,
+        1425,
+        900
+      ],
+      "position": "fixed",
+      "manifesto": [
+        242.97,
+        272.11,
+        939.05,
+        415.55
+      ],
+      "heading": [
+        36,
+        195.33,
+        1353,
+        19.19
+      ],
+      "font": "79.92px",
+      "leading": "83.1168px",
+      "tracking": "-1.5984px",
+      "background": "rgb(253, 248, 245)",
+      "colors": [
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)"
+      ],
+      "plain": "rgb(0, 0, 0)",
+      "pills": [
+        {
+          "box": [
+            1106.89,
+            367.67,
+            156.28,
+            36.02
+          ],
+          "opacity": 1
+        },
+        {
+          "box": [
+            144.23,
+            496.5,
+            164.47,
+            36.02
+          ],
+          "opacity": 1
+        },
+        {
+          "box": [
+            1069.68,
+            625.38,
+            189.28,
+            35.88
+          ],
+          "opacity": 0.9767
+        }
+      ],
+      "words": 17,
+      "spacers": 1,
+      "overflow": false,
+      "lenis": true,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+      "poster": 720,
+      "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+    },
+    "refresh": {
+      "scrollY": 0,
+      "stage": [
+        0,
+        1284.3,
+        1425,
+        900
+      ],
+      "position": "static",
+      "manifesto": [
+        242.97,
+        1556.11,
+        939.05,
+        415.55
+      ],
+      "heading": [
+        36,
+        1479.33,
+        1353,
+        19.19
+      ],
+      "font": "79.92px",
+      "leading": "83.1168px",
+      "tracking": "-1.5984px",
+      "background": "rgb(253, 248, 245)",
+      "colors": [
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)"
+      ],
+      "plain": "rgb(0, 0, 0)",
+      "pills": [
+        {
+          "box": [
+            1119.39,
+            1654.55,
+            131.28,
+            30.25
+          ],
+          "opacity": 0
+        },
+        {
+          "box": [
+            157.39,
+            1783.38,
+            138.15,
+            30.25
+          ],
+          "opacity": 0
+        },
+        {
+          "box": [
+            1084.53,
+            1912.19,
+            159.59,
+            30.25
+          ],
+          "opacity": 0
+        }
+      ],
+      "words": 17,
+      "spacers": 1,
+      "overflow": false,
+      "lenis": true,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "poster": 1280,
+      "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+    },
+    "menu": {
+      "before": 1134,
+      "locked": 1146,
+      "after": 1134,
+      "colorsRetained": true,
+      "position": "fixed"
+    },
+    "touch": {
+      "before": 1134,
+      "after": 1399
+    },
+    "reduced": {
+      "scrollY": 792,
+      "stage": [
+        0,
+        0.02,
+        375,
+        844
+      ],
+      "position": "static",
+      "manifesto": [
+        16,
+        306.86,
+        343,
+        218.91
+      ],
+      "heading": [
+        16,
+        263.67,
+        343,
+        19.19
+      ],
+      "font": "35.1px",
+      "leading": "36.504px",
+      "tracking": "-0.702px",
+      "background": "rgb(253, 248, 245)",
+      "colors": [],
+      "plain": "rgb(0, 0, 0)",
+      "pills": [
+        {
+          "box": [
+            21.13,
+            549.36,
+            156.28,
+            36.02
+          ],
+          "opacity": 1
+        },
+        {
+          "box": [
+            189.41,
+            552.95,
+            164.47,
+            36.02
+          ],
+          "opacity": 1
+        },
+        {
+          "box": [
+            92.5,
+            600.97,
+            189.98,
+            36.02
+          ],
+          "opacity": 1
+        }
+      ],
+      "words": 0,
+      "spacers": 0,
+      "overflow": false,
+      "lenis": false,
+      "poster": 1280,
+      "aria": null
+    },
+    "short": {
+      "scrollY": 1021,
+      "stage": [
+        0,
+        0.25,
+        829,
+        489.36
+      ],
+      "position": "static",
+      "manifesto": [
+        46.94,
+        144.7,
+        735.11,
+        235.19
+      ],
+      "heading": [
+        21.09,
+        91.53,
+        786.81,
+        19.42
+      ],
+      "font": "56.548px",
+      "leading": "58.8099px",
+      "tracking": "-1.13096px",
+      "background": "rgb(253, 248, 245)",
+      "colors": [],
+      "plain": "rgb(0, 0, 0)",
+      "pills": [
+        {
+          "box": [
+            139.23,
+            405.2,
+            158.13,
+            36.41
+          ],
+          "opacity": 1
+        },
+        {
+          "box": [
+            314.23,
+            405.2,
+            166.41,
+            36.41
+          ],
+          "opacity": 1
+        },
+        {
+          "box": [
+            497.52,
+            405.2,
+            192.23,
+            36.41
+          ],
+          "opacity": 1
+        }
+      ],
+      "words": 0,
+      "spacers": 0,
+      "overflow": false,
+      "lenis": true,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "poster": 1280,
+      "aria": null
+    },
+    "desktopHover": true,
+    "magnetic": true,
+    "routeAway": 0,
+    "routeBack": {
+      "scrollY": 1054,
+      "stage": [
+        0,
+        230.3,
+        1425,
+        900
+      ],
+      "position": "static",
+      "manifesto": [
+        242.97,
+        502.11,
+        939.05,
+        415.55
+      ],
+      "heading": [
+        36,
+        425.33,
+        1353,
+        19.19
+      ],
+      "font": "79.92px",
+      "leading": "83.1168px",
+      "tracking": "-1.5984px",
+      "background": "rgb(253, 248, 245)",
+      "colors": [
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)"
+      ],
+      "plain": "rgb(0, 0, 0)",
+      "pills": [
+        {
+          "box": [
+            1119.39,
+            600.55,
+            131.28,
+            30.25
+          ],
+          "opacity": 0
+        },
+        {
+          "box": [
+            157.39,
+            729.38,
+            138.15,
+            30.25
+          ],
+          "opacity": 0
+        },
+        {
+          "box": [
+            1084.53,
+            858.19,
+            159.59,
+            30.25
+          ],
+          "opacity": 0
+        }
+      ],
+      "words": 17,
+      "spacers": 1,
+      "overflow": false,
+      "lenis": true,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "poster": 1280,
+      "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+    },
+    "routeForward": 0,
+    "dev": {
+      "scrollY": 1847,
+      "stage": [
+        0,
+        0.3,
+        1425,
+        900
+      ],
+      "position": "fixed",
+      "manifesto": [
+        242.97,
+        272.11,
+        939.05,
+        415.55
+      ],
+      "heading": [
+        36,
+        195.33,
+        1353,
+        19.19
+      ],
+      "font": "79.92px",
+      "leading": "83.1168px",
+      "tracking": "-1.5984px",
+      "background": "rgb(253, 248, 245)",
+      "colors": [
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)",
+        "rgb(31, 10, 0)",
+        "rgb(126, 42, 0)",
+        "rgb(222, 73, 0)",
+        "rgb(236, 96, 28)",
+        "rgb(208, 115, 70)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)",
+        "rgb(179, 134, 112)"
+      ],
+      "plain": "rgb(0, 0, 0)",
+      "pills": [
+        {
+          "box": [
+            1106.89,
+            367.67,
+            156.28,
+            36.02
+          ],
+          "opacity": 1
+        },
+        {
+          "box": [
+            157.39,
+            499.38,
+            138.15,
+            30.25
+          ],
+          "opacity": 0
+        },
+        {
+          "box": [
+            1084.53,
+            628.19,
+            159.59,
+            30.25
+          ],
+          "opacity": 0
+        }
+      ],
+      "words": 17,
+      "spacers": 1,
+      "overflow": false,
+      "lenis": true,
+      "video": "http://127.0.0.1:5173/assets/videos/hero/hero-desktop-720p.mp4",
+      "poster": 1280,
+      "aria": "From concept to execution, we bring brands, people and experiences together. Creating moments that make an impact."
+    }
+  },
+  "errors": [],
+  "failures": [],
+  "recordingFrames": 72
+}

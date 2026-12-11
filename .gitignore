@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+tools/media-processing/node_modules/
+tools/font-eval/node_modules/
+
+# Build & caches
+dist/
+dist-ssr/
+.vite/
+.npm-cache/
+*.local
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Temporary media processing outputs & logs
+tools/media-processing/video_results.json
+*.log
+npm-debug.log*
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+
+# Large binary media originals & private client documents (manage via secure storage / LFS)
+source-assets/media-originals/
+source-assets/license-proofs/
+source-assets/*.docx

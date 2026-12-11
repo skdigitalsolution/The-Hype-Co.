@@ -1,0 +1,64 @@
+/* Reference-Aligned Layout Containers, Grids & Section Rhythm */
+@layer components {
+  .hype-section {
+    width: 100%;
+    padding-block: var(--space-section-md);
+  }
+
+  .hype-section-compact {
+    width: 100%;
+    padding-block: var(--space-section-sm);
+  }
+
+  .hype-section-tall {
+    width: 100%;
+    padding-block: var(--space-section-lg);
+  }
+
+  .hype-container {
+    width: 100%;
+    margin-inline: auto;
+    padding-inline: var(--space-gutter);
+    max-width: 120rem;
+  }
+
+  .hype-container-wide {
+    width: 100%;
+    margin-inline: auto;
+    padding-inline: clamp(0.75rem, 1.5vw, 1.75rem);
+    max-width: 120rem;
+  }
+
+  .hype-container-narrow {
+    width: 100%;
+    margin-inline: auto;
+    padding-inline: var(--space-gutter);
+    max-width: min(92vw, 68rem);
+  }
+
+  .hype-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-grid-gap);
+  }
+
+  /* Matches reference 3-col desktop (>=992px) -> 2-col tablet (768-991px) -> 1-col mobile (<=767px) */
+  .hype-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-grid-gap);
+  }
+
+  @media screen and (max-width: 991px) {
+    .hype-grid-3 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media screen and (max-width: 767px) {
+    .hype-grid-2,
+    .hype-grid-3 {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+}

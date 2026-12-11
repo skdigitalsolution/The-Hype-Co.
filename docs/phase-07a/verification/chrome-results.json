@@ -1,0 +1,1066 @@
+{
+  "rows": [
+    {
+      "viewport": "1920x1080",
+      "hero": [
+        0,
+        0,
+        1905,
+        1229.2
+      ],
+      "heading": [
+        40,
+        120.5,
+        1825,
+        249.6
+      ],
+      "header": [
+        0,
+        0,
+        1905,
+        99.2
+      ],
+      "ink": [
+        [
+          158.9,
+          98.5,
+          749.9,
+          167
+        ],
+        [
+          934.5,
+          98.5,
+          811.6,
+          167
+        ],
+        [
+          521,
+          223.3,
+          863,
+          167
+        ]
+      ],
+      "font": "138.667px",
+      "leading": "124.8px",
+      "tracking": "-2.08px",
+      "color": "rgb(224, 74, 0)",
+      "background": "rgb(249, 226, 225)",
+      "media": [
+        165.3,
+        433.5,
+        1574.4,
+        699.7
+      ],
+      "radius": "4px",
+      "pills": [
+        [
+          226.4,
+          319.4,
+          124.4,
+          57.9
+        ],
+        [
+          844.6,
+          354.1,
+          163.1,
+          54.6
+        ],
+        [
+          1502.1,
+          326.1,
+          175.9,
+          58.5
+        ]
+      ],
+      "overflow": false,
+      "wrappers": 8,
+      "poster": 1280,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "playing": true,
+      "videoSize": [
+        1280,
+        720
+      ],
+      "requests": [
+        {
+          "url": "http://127.0.0.1:4173/",
+          "bytes": 876,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+          "bytes": 22784,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+          "bytes": 14520,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/index-Bofr5SVr.js",
+          "bytes": 10709,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/rolldown-runtime-Dl_DZoUm.js",
+          "bytes": 911,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-gsap-DUMqESBb.js",
+          "bytes": 63051,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-react-Dm0VNC3S.js",
+          "bytes": 95826,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-lenis-B5Dkc5Zd.js",
+          "bytes": 6569,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/index-BSanwbOr.css",
+          "bytes": 8192,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+          "bytes": 14624,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/posters/hero-desktop-poster.webp",
+          "bytes": 157578,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "bytes": 10886,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "bytes": 2314725,
+          "status": 206
+        }
+      ]
+    },
+    {
+      "viewport": "1440x900",
+      "hero": [
+        0,
+        0,
+        1425,
+        921.9
+      ],
+      "heading": [
+        36,
+        90.4,
+        1353,
+        187.2
+      ],
+      "header": [
+        0,
+        0,
+        1425,
+        74.4
+      ],
+      "ink": [
+        [
+          117.3,
+          74.4,
+          562.5,
+          125
+        ],
+        [
+          699,
+          74.4,
+          608.7,
+          125
+        ],
+        [
+          388.8,
+          168,
+          647.3,
+          125
+        ]
+      ],
+      "font": "104px",
+      "leading": "93.6px",
+      "tracking": "-1.56px",
+      "color": "rgb(224, 74, 0)",
+      "background": "rgb(249, 226, 225)",
+      "media": [
+        122.1,
+        325.1,
+        1180.8,
+        524.8
+      ],
+      "radius": "4px",
+      "pills": [
+        [
+          169.3,
+          239,
+          93.8,
+          44
+        ],
+        [
+          631.3,
+          265.4,
+          122.9,
+          41.5
+        ],
+        [
+          1122.7,
+          244.1,
+          132.5,
+          44.4
+        ]
+      ],
+      "overflow": false,
+      "wrappers": 8,
+      "poster": 1280,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "playing": true,
+      "videoSize": [
+        1280,
+        720
+      ],
+      "requests": [
+        {
+          "url": "http://127.0.0.1:4173/",
+          "bytes": 876,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+          "bytes": 22784,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+          "bytes": 14520,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/index-Bofr5SVr.js",
+          "bytes": 10709,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/rolldown-runtime-Dl_DZoUm.js",
+          "bytes": 911,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-gsap-DUMqESBb.js",
+          "bytes": 63051,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-react-Dm0VNC3S.js",
+          "bytes": 95826,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-lenis-B5Dkc5Zd.js",
+          "bytes": 6569,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/index-BSanwbOr.css",
+          "bytes": 8192,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+          "bytes": 14624,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/posters/hero-desktop-poster.webp",
+          "bytes": 157578,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "bytes": 10886,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "bytes": 2314725,
+          "status": 206
+        }
+      ]
+    },
+    {
+      "viewport": "1024x768",
+      "hero": [
+        0,
+        0,
+        1024,
+        685.5
+      ],
+      "heading": [
+        25.6,
+        88,
+        972.8,
+        133.1
+      ],
+      "header": [
+        0,
+        0,
+        1024,
+        72
+      ],
+      "ink": [
+        [
+          88.7,
+          76,
+          400,
+          89
+        ],
+        [
+          502.4,
+          76,
+          432.9,
+          89
+        ],
+        [
+          281.8,
+          142.5,
+          460.3,
+          89
+        ]
+      ],
+      "font": "73.9556px",
+      "leading": "66.56px",
+      "tracking": "-1.10933px",
+      "color": "rgb(224, 74, 0)",
+      "background": "rgb(249, 226, 225)",
+      "media": [
+        92.2,
+        261.1,
+        839.7,
+        373.2
+      ],
+      "radius": "4px",
+      "pills": [
+        [
+          121.4,
+          187.9,
+          78,
+          37.6
+        ],
+        [
+          441.4,
+          210.6,
+          104.7,
+          35.8
+        ],
+        [
+          788.6,
+          192.2,
+          113.6,
+          38.3
+        ]
+      ],
+      "overflow": false,
+      "wrappers": 8,
+      "poster": 1280,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "playing": true,
+      "videoSize": [
+        1280,
+        720
+      ],
+      "requests": [
+        {
+          "url": "http://127.0.0.1:4173/",
+          "bytes": 876,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+          "bytes": 22784,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+          "bytes": 14520,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/index-Bofr5SVr.js",
+          "bytes": 10709,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/rolldown-runtime-Dl_DZoUm.js",
+          "bytes": 911,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-gsap-DUMqESBb.js",
+          "bytes": 63051,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-react-Dm0VNC3S.js",
+          "bytes": 95826,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-lenis-B5Dkc5Zd.js",
+          "bytes": 6569,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/index-BSanwbOr.css",
+          "bytes": 8192,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+          "bytes": 14624,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/posters/hero-desktop-poster.webp",
+          "bytes": 157578,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "bytes": 10886,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "bytes": 2314725,
+          "status": 206
+        }
+      ]
+    },
+    {
+      "viewport": "768x1024",
+      "hero": [
+        0,
+        0,
+        768,
+        723.4
+      ],
+      "heading": [
+        19.2,
+        88,
+        729.6,
+        241.3
+      ],
+      "header": [
+        0,
+        0,
+        768,
+        72
+      ],
+      "ink": [
+        [
+          125,
+          70,
+          517.9,
+          115
+        ],
+        [
+          103.8,
+          150.4,
+          560.5,
+          115
+        ],
+        [
+          86,
+          230.9,
+          596,
+          115
+        ]
+      ],
+      "font": "95.7698px",
+      "leading": "80.4466px",
+      "tracking": "-1.43655px",
+      "color": "rgb(224, 74, 0)",
+      "background": "rgb(249, 226, 225)",
+      "media": [
+        69.1,
+        405.1,
+        629.8,
+        279.9
+      ],
+      "radius": "4px",
+      "pills": [
+        [
+          231.6,
+          338.1,
+          70.9,
+          36.8
+        ],
+        [
+          316.9,
+          344,
+          97.6,
+          35.3
+        ],
+        [
+          429.5,
+          347.9,
+          106.5,
+          37.7
+        ]
+      ],
+      "overflow": false,
+      "wrappers": 8,
+      "poster": 1280,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+      "playing": true,
+      "videoSize": [
+        1280,
+        720
+      ],
+      "requests": [
+        {
+          "url": "http://127.0.0.1:4173/",
+          "bytes": 876,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+          "bytes": 22784,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+          "bytes": 14520,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/index-Bofr5SVr.js",
+          "bytes": 10709,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/rolldown-runtime-Dl_DZoUm.js",
+          "bytes": 911,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-gsap-DUMqESBb.js",
+          "bytes": 63051,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-react-Dm0VNC3S.js",
+          "bytes": 95826,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-lenis-B5Dkc5Zd.js",
+          "bytes": 6569,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/index-BSanwbOr.css",
+          "bytes": 8192,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+          "bytes": 14624,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/posters/hero-desktop-poster.webp",
+          "bytes": 157578,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "bytes": 10886,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "bytes": 2314725,
+          "status": 206
+        }
+      ]
+    },
+    {
+      "viewport": "390x844",
+      "hero": [
+        0,
+        0,
+        390,
+        628.4
+      ],
+      "heading": [
+        16,
+        90.4,
+        358,
+        141.5
+      ],
+      "header": [
+        0,
+        0,
+        390,
+        74.4
+      ],
+      "ink": [
+        [
+          43.1,
+          80.4,
+          303.8,
+          67
+        ],
+        [
+          30.6,
+          127.5,
+          328.7,
+          67
+        ],
+        [
+          20.2,
+          174.7,
+          349.6,
+          67
+        ]
+      ],
+      "font": "56.16px",
+      "leading": "47.1744px",
+      "tracking": "-0.8424px",
+      "color": "rgb(224, 74, 0)",
+      "background": "rgb(249, 226, 225)",
+      "media": [
+        16,
+        310,
+        358,
+        286.4
+      ],
+      "radius": "4px",
+      "pills": [
+        [
+          44.9,
+          240.5,
+          73.1,
+          38.4
+        ],
+        [
+          124.1,
+          246.8,
+          102.2,
+          37.1
+        ],
+        [
+          232.8,
+          251.1,
+          111.8,
+          39.6
+        ]
+      ],
+      "overflow": false,
+      "wrappers": 8,
+      "poster": 720,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+      "playing": true,
+      "videoSize": [
+        720,
+        1280
+      ],
+      "requests": [
+        {
+          "url": "http://127.0.0.1:4173/",
+          "bytes": 876,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+          "bytes": 22784,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+          "bytes": 14520,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/index-Bofr5SVr.js",
+          "bytes": 10709,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/rolldown-runtime-Dl_DZoUm.js",
+          "bytes": 911,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-gsap-DUMqESBb.js",
+          "bytes": 63051,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-react-Dm0VNC3S.js",
+          "bytes": 95826,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-lenis-B5Dkc5Zd.js",
+          "bytes": 6569,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/index-BSanwbOr.css",
+          "bytes": 8192,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+          "bytes": 14624,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/posters/hero-mobile-poster.webp",
+          "bytes": 128528,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "bytes": 10886,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "bytes": 2307129,
+          "status": 206
+        }
+      ]
+    },
+    {
+      "viewport": "375x812",
+      "hero": [
+        0,
+        0,
+        375,
+        607.5
+      ],
+      "heading": [
+        16,
+        88,
+        343,
+        136.1
+      ],
+      "header": [
+        0,
+        0,
+        375,
+        72
+      ],
+      "ink": [
+        [
+          41.5,
+          78,
+          292.1,
+          65
+        ],
+        [
+          29.5,
+          123.4,
+          316.1,
+          65
+        ],
+        [
+          19.4,
+          168.7,
+          336.1,
+          65
+        ]
+      ],
+      "font": "54px",
+      "leading": "45.36px",
+      "tracking": "-0.81px",
+      "color": "rgb(224, 74, 0)",
+      "background": "rgb(249, 226, 225)",
+      "media": [
+        16,
+        301.1,
+        343,
+        274.4
+      ],
+      "radius": "4px",
+      "pills": [
+        [
+          41.9,
+          232.8,
+          71.2,
+          37.5
+        ],
+        [
+          118.9,
+          238.9,
+          99.1,
+          36.2
+        ],
+        [
+          224.3,
+          243.1,
+          108.4,
+          38.6
+        ]
+      ],
+      "overflow": false,
+      "wrappers": 8,
+      "poster": 720,
+      "video": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+      "playing": true,
+      "videoSize": [
+        720,
+        1280
+      ],
+      "requests": [
+        {
+          "url": "http://127.0.0.1:4173/",
+          "bytes": 876,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+          "bytes": 22784,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+          "bytes": 14520,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/index-Bofr5SVr.js",
+          "bytes": 10709,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/rolldown-runtime-Dl_DZoUm.js",
+          "bytes": 911,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-gsap-DUMqESBb.js",
+          "bytes": 63051,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-react-Dm0VNC3S.js",
+          "bytes": 95826,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/vendor-lenis-B5Dkc5Zd.js",
+          "bytes": 6569,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/index-BSanwbOr.css",
+          "bytes": 8192,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+          "bytes": 14624,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/posters/hero-mobile-poster.webp",
+          "bytes": 128528,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "bytes": 10886,
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:4173/assets/videos/hero/hero-mobile-720p.mp4",
+          "bytes": 2307129,
+          "status": 206
+        }
+      ]
+    }
+  ],
+  "quality": [
+    {
+      "w": 1920,
+      "resolution": 720,
+      "file": "docs\\phase-07a\\verification\\desktop\\video-1920-720p.png",
+      "result": [
+        1280,
+        720,
+        2.5,
+        "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4"
+      ],
+      "requests": [
+        {
+          "url": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "bytes": 2314725,
+          "status": 206
+        }
+      ]
+    },
+    {
+      "w": 1920,
+      "resolution": 1080,
+      "file": "docs\\phase-07a\\verification\\desktop\\video-1920-1080p.png",
+      "result": [
+        1920,
+        1080,
+        2.5,
+        "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-1080p.mp4"
+      ],
+      "requests": [
+        {
+          "url": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-1080p.mp4",
+          "bytes": 4170739,
+          "status": 206
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "resolution": 720,
+      "file": "docs\\phase-07a\\verification\\desktop\\video-1440-720p.png",
+      "result": [
+        1280,
+        720,
+        2.5,
+        "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4"
+      ],
+      "requests": [
+        {
+          "url": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-720p.mp4",
+          "bytes": 2314725,
+          "status": 206
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "resolution": 1080,
+      "file": "docs\\phase-07a\\verification\\desktop\\video-1440-1080p.png",
+      "result": [
+        1920,
+        1080,
+        2.5,
+        "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-1080p.mp4"
+      ],
+      "requests": [
+        {
+          "url": "http://127.0.0.1:4173/assets/videos/hero/hero-desktop-1080p.mp4",
+          "bytes": 4170739,
+          "status": 206
+        }
+      ]
+    }
+  ],
+  "tests": {
+    "resize": true,
+    "refresh": true,
+    "reduced": {
+      "hero": [
+        0,
+        0,
+        1024,
+        685.5
+      ],
+      "heading": [
+        25.6,
+        88,
+        972.8,
+        133.1
+      ],
+      "header": [
+        0,
+        0,
+        1024,
+        72
+      ],
+      "ink": [
+        [
+          88.8,
+          76,
+          399.9,
+          89
+        ],
+        [
+          502.4,
+          76,
+          432.8,
+          89
+        ],
+        [
+          281.9,
+          142.5,
+          460.3,
+          89
+        ]
+      ],
+      "font": "73.9556px",
+      "leading": "66.56px",
+      "tracking": "-1.10933px",
+      "color": "rgb(224, 74, 0)",
+      "background": "rgb(249, 226, 225)",
+      "media": [
+        92.2,
+        261.1,
+        839.7,
+        373.2
+      ],
+      "radius": "4px",
+      "pills": [
+        [
+          125.5,
+          189.9,
+          69.9,
+          33.7
+        ],
+        [
+          449.8,
+          213.5,
+          88,
+          30.1
+        ],
+        [
+          797.6,
+          195.2,
+          95.4,
+          32.2
+        ]
+      ],
+      "overflow": false,
+      "wrappers": 0,
+      "poster": 1280,
+      "playing": null,
+      "videoSize": null
+    },
+    "interruption": true,
+    "mobileMenu": true,
+    "routeBack": {
+      "beforeMenuScroll": 22,
+      "restoredY": 22,
+      "wrappers": 8
+    },
+    "denial": true,
+    "denialRecovery": true,
+    "videoError": true
+  },
+  "frames": 145,
+  "unexpectedErrors": [],
+  "injectedFailureErrors": []
+}

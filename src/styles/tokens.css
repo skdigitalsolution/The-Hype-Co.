@@ -1,0 +1,102 @@
+/**
+ * Canonical Design Tokens — Phase 05 Reference Design System
+ * Single source of truth for palette, semantic surfaces, fluid scaling, spacing, and icons.
+ */
+
+/* ------------------------- 1. Proportional Fluid Root Scaling ------------------------- */
+:root {
+  --size-unit: 16;
+  --size-container-ideal: 1440;
+  --size-container-min: 992px;
+  --size-container-max: 1920px;
+  --size-container: clamp(var(--size-container-min), 100vw, var(--size-container-max));
+  --size-font: calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)));
+}
+
+/* Tablet (768px - 991px) */
+@media screen and (max-width: 991px) {
+  :root {
+    --size-container-ideal: 834;
+    --size-container-min: 768px;
+    --size-container-max: 991px;
+  }
+}
+
+/* Mobile Landscape (480px - 767px) */
+@media screen and (max-width: 767px) {
+  :root {
+    --size-container-ideal: 550;
+    --size-container-min: 480px;
+    --size-container-max: 767px;
+  }
+}
+
+/* Mobile Portrait (320px - 479px) */
+@media screen and (max-width: 479px) {
+  :root {
+    --size-container-ideal: 390;
+    --size-container-min: 320px;
+    --size-container-max: 479px;
+  }
+}
+
+/* ------------------------- 2. Reference Palette & Semantic Tokens ------------------------- */
+:root {
+  /* Core Reference Brand Colors */
+  --color-brand-primary: #ff5400;
+  --color-brand-cream: #fdf8f5;
+  --color-brand-black: #000000;
+  --color-brand-blush: #f9e2e1;
+  --color-brand-cream-secondary: #f3e6de;
+  --color-brand-peach: #f8b89b;
+  --color-brand-path-inactive: #f9c8b3;
+
+  /* Semantic Surfaces & Ink */
+  --color-bg-primary: var(--color-brand-cream);
+  --color-bg-hero: var(--color-brand-blush);
+  --color-bg-subtle: var(--color-brand-cream-secondary);
+  --color-bg-inverse: var(--color-brand-black);
+  --color-bg-accent: var(--color-brand-primary);
+
+  --color-text-primary: var(--color-brand-black);
+  --color-text-muted: #403b38;
+  --color-text-inverse: var(--color-brand-cream);
+  --color-text-accent: var(--color-brand-primary);
+  --color-text-reveal-inactive: var(--color-brand-peach);
+
+  /* Interactive, Borders & Paths */
+  --color-interactive-primary: var(--color-brand-primary);
+  --color-interactive-primary-hover: #e04a00;
+  --color-interactive-dark: var(--color-brand-black);
+  --color-border-subtle: rgba(0, 0, 0, 0.14);
+  --color-border-accent: var(--color-brand-primary);
+  --color-border-muted: rgba(0, 0, 0, 0.08);
+  --color-service-path-inactive: var(--color-brand-path-inactive);
+  --color-focus-ring: var(--color-brand-primary);
+
+  /* Original Hype Co. Logo-Only Colors (isolated — do not override website palette) */
+  --color-logo-emblem-orange: #ff5000;
+  --color-logo-crest-orange: #ff6f03;
+  --color-logo-wordmark-white: #ffffff;
+  --color-logo-tagline-orange: #fe6c37;
+  --color-logo-canvas-black: #000000;
+
+  /* Typography Families */
+  --font-display: 'Barlow Condensed', Arial, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  /* Fluid Spacing Scale */
+  --space-gutter: clamp(1rem, 2.5vw, 2.5rem);
+  --space-section-sm: clamp(3rem, 5em, 6.5rem);
+  --space-section-md: clamp(4.5rem, 7.5em, 10rem);
+  --space-section-lg: clamp(6rem, 10em, 13rem);
+  --space-grid-gap: clamp(1rem, 1.5em, 2rem);
+
+  /* Radii & Stroke Tokens */
+  --radius-pill: 9999px;
+  --radius-card: 1rem;
+  --radius-stage: 1.5rem;
+  --radius-bubble: 1.25rem;
+  --icon-stroke-width: 1.75;
+  --focus-ring-offset: 2px;
+}

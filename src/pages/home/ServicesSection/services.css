@@ -1,0 +1,290 @@
+/* Homepage Animated Services Path Section — Scroll-Triggered SVG Reveal */
+@layer components {
+  .home-services {
+    position: relative;
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    max-width: 100%;
+    min-width: 0;
+    padding-top: clamp(3.5rem, 8svh, 6.5rem);
+    padding-bottom: clamp(5rem, 12svh, 9rem);
+    overflow-x: clip;
+  }
+
+  /* ---- Header Lockup (Asymmetric Eyebrow + Centered Display Heading) ---- */
+  .home-services-header {
+    padding-inline: clamp(1rem, 2.25em, 2.75rem);
+    margin-bottom: clamp(-1rem, -2vw, -2.5rem);
+    position: relative;
+    z-index: 3;
+    pointer-events: none;
+  }
+
+  .home-services-header-grid {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: start;
+    gap: 1rem;
+    width: 100%;
+  }
+
+  .home-services-eyebrow {
+    font-family: var(--font-body);
+    font-size: max(0.8125rem, 1.05em);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--color-text-primary);
+    padding-top: 0.35rem;
+  }
+
+  .home-services-title {
+    grid-column: 2;
+    text-align: center;
+    font-family: var(--font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 0.85;
+    letter-spacing: -0.015em;
+    font-size: clamp(3.6rem, 6.6em, 7.25rem);
+    color: var(--color-text-primary);
+  }
+
+  .home-services-title-line {
+    display: block;
+  }
+
+  /* ---- Proportional S-Curve Path Stage ---- */
+  .home-services-stage {
+    position: relative;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .home-services-stage--desktop {
+    aspect-ratio: 1600 / 2450;
+  }
+
+  .home-services-stage--mobile {
+    aspect-ratio: 400 / 1760;
+    margin-top: clamp(2.5rem, 7vw, 3.5rem);
+  }
+
+  .home-services-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    overflow: visible;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  /* ---- Service Nodes Overlay ---- */
+  .home-services-nodes {
+    position: absolute;
+    inset: 0;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .home-services-node {
+    position: absolute;
+    left: var(--node-x);
+    top: var(--node-y);
+    transform: translate(-50%, -50%);
+    pointer-events: auto;
+  }
+
+  .home-services-node-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .home-services-node-heading {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--color-brand-primary);
+    line-height: 0.88;
+    letter-spacing: -0.015em;
+    font-size: clamp(2rem, 3.55em, 3.9rem);
+    white-space: nowrap;
+  }
+
+  /* Desktop 3-column grid keeps emblem center locked directly on (--node-x, --node-y) */
+  .home-services-lockup {
+    display: inline-grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    column-gap: 0.28em;
+  }
+
+  .home-services-line-top {
+    display: contents;
+  }
+
+  .home-services-word-before {
+    justify-self: end;
+    text-align: right;
+  }
+
+  .home-services-word-after {
+    justify-self: start;
+    text-align: left;
+  }
+
+  .home-services-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: clamp(2.5rem, 1.18em, 4.75rem);
+    height: clamp(2.5rem, 1.18em, 4.75rem);
+    border-radius: 50%;
+    transform-origin: center center;
+    will-change: transform, opacity;
+  }
+
+  .home-services-emblem {
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: transform 0.32s var(--ease-expo-out, cubic-bezier(0.16, 1, 0.3, 1));
+  }
+
+  /* ---- Tilted Scope Capsule ---- */
+  .home-services-capsule-tilt {
+    position: relative;
+    margin-top: 0.45rem;
+    transform: rotate(var(--capsule-tilt, -5deg));
+    z-index: 3;
+  }
+
+  .home-services-capsule {
+    margin: 0;
+    padding: 0.32rem 0.85rem;
+    border-radius: 9999px;
+    background-color: var(--color-brand-cream);
+    border: 1px solid var(--color-brand-primary);
+    color: var(--color-brand-black);
+    font-family: var(--font-body);
+    font-size: max(0.75rem, 0.82em);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    transform-origin: center center;
+    will-change: transform, opacity;
+    transition:
+      background-color 0.28s ease,
+      color 0.28s ease;
+  }
+
+  /* ---- Desktop / Fine Pointer Subtle Hover Response ---- */
+  @media (hover: hover) and (pointer: fine) {
+    .home-services-node-card:hover .home-services-emblem {
+      transform: scale(1.1) rotate(-6deg);
+    }
+
+    .home-services-node-card:hover .home-services-capsule {
+      background-color: var(--color-brand-primary);
+      color: var(--color-brand-cream);
+    }
+  }
+
+  /* ---- Tablet (768px - 1024px) Width Safety & Minimum Readable Capsule Floor ---- */
+  @media screen and (max-width: 1024px) {
+    .home-services-node-heading {
+      font-size: clamp(1.35rem, 2.35em, 2.25rem);
+    }
+
+    .home-services-badge {
+      width: clamp(2rem, 1.12em, 2.9rem);
+      height: clamp(2rem, 1.12em, 2.9rem);
+    }
+
+    .home-services-capsule {
+      font-size: max(0.75rem, 0.78em);
+      padding: 0.25rem 0.65rem;
+    }
+  }
+
+  /* ---- Mobile Layout (<= 767px) — Centered 2-Line Stacked Badges Over Simple S-Curve ---- */
+  @media screen and (max-width: 767px) {
+    .home-services-header {
+      margin-bottom: 0;
+    }
+
+    .home-services-header-grid {
+      grid-template-columns: 1fr;
+      justify-items: center;
+      gap: 0.75rem;
+    }
+
+    .home-services-title {
+      grid-column: 1;
+      font-size: clamp(3rem, 14vw, 4.6rem);
+    }
+
+    .home-services-node {
+      max-width: calc(100vw - 1.5rem);
+    }
+
+    .home-services-node-heading {
+      font-size: clamp(1.85rem, 9.2vw, 2.9rem);
+      white-space: normal;
+      text-align: center;
+    }
+
+    .home-services-lockup {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.08em;
+    }
+
+    .home-services-line-top {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.24em;
+    }
+
+    .home-services-word-before,
+    .home-services-word-after {
+      justify-self: auto;
+      text-align: center;
+    }
+
+    .home-services-badge {
+      width: clamp(2.15rem, 11vw, 3rem);
+      height: clamp(2.15rem, 11vw, 3rem);
+    }
+
+    .home-services-capsule-tilt {
+      margin-top: 0.35rem;
+    }
+
+    .home-services-capsule {
+      font-size: 0.75rem;
+      padding: 0.24rem 0.65rem;
+      white-space: normal;
+      text-align: center;
+      max-width: min(84vw, 17rem);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .home-services-emblem,
+    .home-services-capsule {
+      transition: none;
+    }
+  }
+}
