@@ -1,0 +1,213 @@
+{
+  "4173": {
+    "sizes": [
+      {
+        "width": 390,
+        "height": 844,
+        "body": 390,
+        "client": 390,
+        "card": [
+          293,
+          385
+        ],
+        "stage": [
+          366,
+          820
+        ],
+        "font": "46.8px",
+        "adjacent": "home-execution"
+      }
+    ],
+    "cycle": [
+      {
+        "width": 390,
+        "height": 844,
+        "consecutive": 20,
+        "rapid": 12,
+        "keyboard": true,
+        "reducedInterruption": true,
+        "cycleStart": 3885.3999999910593,
+        "cycleEnd": 20140.89999999106,
+        "activationMs": [
+          842.1815000000006,
+          810.4105,
+          849.9147000000003,
+          786.9938999999995,
+          796.7689999999993,
+          784.7859999999982,
+          784.3531999999996,
+          788.0095999999994,
+          821.9964,
+          835.8611000000001,
+          814.8924999999999,
+          786.8938999999991,
+          786.9708999999984,
+          854.5709000000006,
+          824.8923000000013,
+          800.5537000000004,
+          818.6390000000029,
+          814.1666000000005,
+          817.0966999999982,
+          832.0923000000003
+        ]
+      }
+    ],
+    "requestCount": 21,
+    "performance": {
+      "long": [
+        {
+          "start": 80,
+          "duration": 67
+        }
+      ],
+      "shifts": [
+        {
+          "start": 193.19999998807907,
+          "duration": 0,
+          "value": 0.0001778902017216665,
+          "hadRecentInput": true
+        },
+        {
+          "start": 288.5,
+          "duration": 0,
+          "value": 0.00024826227208249175,
+          "hadRecentInput": true
+        },
+        {
+          "start": 4731.5999999940395,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 5521,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 6339,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 7178.699999988079,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 7970.899999991059,
+          "duration": 0,
+          "value": 0.0000031100275928559213,
+          "hadRecentInput": false
+        },
+        {
+          "start": 8760.199999988079,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 9544.59999999404,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 10332.79999999702,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 11138,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 11954.29999999702,
+          "duration": 0,
+          "value": 0.0000031100275928559213,
+          "hadRecentInput": false
+        },
+        {
+          "start": 12787.199999988079,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 13592.29999999702,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 14379.29999999702,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 15204.29999999702,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 16037.39999999106,
+          "duration": 0,
+          "value": 0.0000031100275928559213,
+          "hadRecentInput": false
+        },
+        {
+          "start": 16853.89999999106,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 17671.09999999404,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 18471.89999999106,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 19304.29999999702,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 20121,
+          "duration": 0,
+          "value": 0.0000031100275928559213,
+          "hadRecentInput": false
+        },
+        {
+          "start": 20903.79999999702,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": true
+        },
+        {
+          "start": 21670.5,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        }
+      ]
+    },
+    "networkErrors": [],
+    "console": []
+  }
+}

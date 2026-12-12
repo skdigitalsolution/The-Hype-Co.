@@ -1,0 +1,4 @@
+# Staging & pre-release default: disallow public indexing until client launch approval is confirmed.
+# Replace this policy and add Sitemap: <https://confirmed-domain/sitemap.xml> only upon production domain release.
+User-agent: *
+Disallow: /

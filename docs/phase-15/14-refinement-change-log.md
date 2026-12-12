@@ -1,0 +1,13 @@
+# 14 — Phase 15 Refinement Change Log
+
+All modifications applied during Phase 15 were strictly additive/targeted cross-section integration improvements; zero existing visual sections were redesigned.
+
+| File | Change Made | Verification Impact |
+| :--- | :--- | :--- |
+| [src/hooks/useDocumentVisible.ts](file:///C:/Users/Home/Desktop/the-hype-co/src/hooks/useDocumentVisible.ts) | Created shared `document.visibilitychange` hook (`useDocumentVisible`) | Eliminated duplicate global visibility listeners across media/marquee components |
+| [src/pages/home/HeroMedia.tsx](file:///C:/Users/Home/Desktop/the-hype-co/src/pages/home/HeroMedia.tsx) | Added `IntersectionObserver` offscreen pause, `useDocumentVisible`, overlay pause gating (`isMobileMenuOpen \|\| isContactOpen`), and explicit `userPaused` separation | Hero video now deterministically pauses offscreen & behind `ContactModal` without resetting manual user pause |
+| [src/pages/home/MarqueeSection.tsx](file:///C:/Users/Home/Desktop/the-hype-co/src/pages/home/MarqueeSection.tsx) | Consumed shared `useDocumentVisible` & overlay pause (`isMobileMenuOpen \|\| isContactOpen`), added `aria-pressed={paused}` on toggle button, added `aria-hidden="true"` directly to `.home-marquee-svg` | Marquee pauses cleanly under overlays, exposes consistent toggle ARIA state, and achieved `0` decorative SVG audit omissions |
+| [src/pages/home/ShowcaseSection/ShowcaseMarquee.tsx](file:///C:/Users/Home/Desktop/the-hype-co/src/pages/home/ShowcaseSection/ShowcaseMarquee.tsx) | Consumed shared `useDocumentVisible` and added `overlayOpen` gating to ticker activity & reel videos while preserving user `isPaused` | Prevents background showcase ticker/video decoding while ContactModal or Mobile Drawer is active |
+| [src/pages/home/ShowcaseSection/ShowcaseCard.tsx](file:///C:/Users/Home/Desktop/the-hype-co/src/pages/home/ShowcaseSection/ShowcaseCard.tsx) | Added `docVisible && !overlayOpen` to Showcase card video playback policy alongside `IntersectionObserver` | Ensures background Showcase card video pauses cleanly on hidden tabs or modal overlays |
+| [src/pages/home/ExecutionSection/ExecutionSection.tsx](file:///C:/Users/Home/Desktop/the-hype-co/src/pages/home/ExecutionSection/ExecutionSection.tsx) | Added effect clearing custom pointer cursor (`dataset.visible = 'false'`) whenever `overlayOpen \|\| reducedMotion` activates | Prevents floating custom cursor artifact from remaining visible during modal/drawer transitions |
+| [docs/phase-15/](file:///C:/Users/Home/Desktop/the-hype-co/docs/phase-15/) | Created full pre/post verification baselines, comparison boards, Edge & Chrome checks, and Phase 15 docs (`01`–`15`) | Objective before-and-after verification metrics archived cleanly |

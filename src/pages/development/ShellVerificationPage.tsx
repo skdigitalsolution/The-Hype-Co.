@@ -59,7 +59,7 @@ export function ShellVerificationPage() {
               label="Test Magnetic CTA"
               size="lg"
               onClick={triggerContactAction}
-              ariaLabel={`Email ${COMPANY_CONFIG.contact.email}`}
+              dialogId="global-contact"
             />
             <Button
               variant="outline"

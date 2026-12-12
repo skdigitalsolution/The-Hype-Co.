@@ -1,0 +1,121 @@
+{
+  "preloader": {
+    "first": true,
+    "sessionReload": false
+  },
+  "navigation": {
+    "hoverChanged": true,
+    "magneticChanged": true
+  },
+  "hero": {
+    "words": 8,
+    "pills": 3,
+    "playing": true,
+    "source": "/assets/videos/hero/hero-desktop-720p.mp4",
+    "poster": 1280
+  },
+  "media fallback": {
+    "hero": 1280,
+    "showcase": 720
+  },
+  "marquee": {
+    "moving": true,
+    "paused": true
+  },
+  "About": {
+    "pin": true,
+    "progress": [
+      0,
+      0.5004444444444445,
+      1,
+      0.2,
+      0
+    ]
+  },
+  "Showcase": {
+    "moving": true,
+    "scales": [
+      "scale(1)",
+      "scale(0.9674)",
+      "scale(0.9715)",
+      "scale(1)",
+      "scale(1)",
+      "scale(1)"
+    ],
+    "brush": true,
+    "perspective": "matrix3d(1.0008, -0.000129258, 0.000515284, -6.44105e-07, 0.000128843, 1.0008, 0.00080524, -1.00655e-06, -0.000514976, -0.00080453, 1, -0.00125, 0, 0, 0, 1)",
+    "playing": true,
+    "offscreenPaused": true
+  },
+  "Services": {
+    "desktop": [
+      9819.1328125,
+      9819.1328125
+    ],
+    "mobile": [
+      3091.508056640625,
+      3091.508056640625
+    ],
+    "end": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "reverse": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "labels": [
+      "home-about-reveal",
+      "home-showcase-marquee-velocity",
+      "home-showcase-card-0",
+      "home-showcase-card-1",
+      "home-showcase-card-2",
+      "home-showcase-card-3",
+      "home-showcase-card-4",
+      "home-showcase-card-5",
+      "home-services-path"
+    ],
+    "unique": 9
+  },
+  "Execution and FAQ": {
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      0
+    ],
+    "faq": [
+      "faq-question-custom-experiences"
+    ]
+  },
+  "Mobile overlay scrolling and reduced motion": {
+    "before": 10996,
+    "after": 10996,
+    "inside": 0,
+    "reduced": {
+      "modal": true,
+      "lock": true,
+      "heroVideo": false,
+      "marqueeControl": false
+    }
+  },
+  "Route lifecycle": {
+    "away": 0,
+    "back": 9,
+    "unique": 9
+  }
+}

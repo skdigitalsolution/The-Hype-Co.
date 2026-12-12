@@ -1,0 +1,222 @@
+{
+  "preloader": {
+    "first": true,
+    "sameSessionShowsPreloader": false,
+    "fallbackMs": 5333.5
+  },
+  "desktop navigation": {
+    "before": "0px, 999999px",
+    "after": "217.991px, 0.1px",
+    "hoverChanged": true,
+    "magnetic": [
+      {
+        "label": "Let's Talk — Email connectjavedkshaikh@gmail.com",
+        "class": "group relative inline-flex cursor-pointer items-center justify-center rounded-full bg-transparent p-0.5 focus-visible:outline-none"
+      }
+    ],
+    "magneticMotion": true,
+    "sharedContact": true,
+    "hasWork": true
+  },
+  "hero": {
+    "before": [
+      {
+        "src": "/assets/videos/hero/hero-desktop-720p.mp4",
+        "ready": 4,
+        "paused": false,
+        "time": 3.8669,
+        "poster": true
+      }
+    ],
+    "metadata": {
+      "words": 8,
+      "pills": 3,
+      "poster": 1280
+    },
+    "offscreen": [
+      {
+        "src": "/assets/videos/hero/hero-desktop-720p.mp4",
+        "ready": 4,
+        "paused": true,
+        "time": 3.9107,
+        "poster": true
+      }
+    ]
+  },
+  "curved marquee": {
+    "moving": true,
+    "paused": true,
+    "resized": true
+  },
+  "About pin and reveal": {
+    "pin": true,
+    "values": [
+      0,
+      0.5004444444444445,
+      1,
+      0.2,
+      0
+    ],
+    "annotations": 3
+  },
+  "Showcase": {
+    "movement": true,
+    "tiles": [
+      "scale(0.9895)",
+      "scale(0.9502)",
+      "scale(0.9891)",
+      "scale(1)",
+      "scale(1)"
+    ],
+    "transform": "matrix3d(1.03956, -0.00643205, 0.02573, -3.21625e-05, 0.00543465, 1.03911, 0.0401847, -5.02308e-05, -0.0249629, -0.0385009, 0.998947, -0.00124868, 0, 0, 0, 1)",
+    "brushBefore": "0px, 999999px",
+    "brushAfter": "991.101px, 1414.16px",
+    "beforeVideos": [
+      {
+        "src": "/assets/videos/concerts/cultural-night-event-720p.mp4",
+        "ready": 4,
+        "paused": false,
+        "time": 1.0342,
+        "poster": true
+      }
+    ],
+    "visible": [
+      {
+        "src": "/assets/videos/concerts/cultural-night-event-720p.mp4",
+        "ready": 4,
+        "paused": false,
+        "time": 1.8021,
+        "poster": true
+      }
+    ],
+    "offscreen": [
+      {
+        "src": "/assets/videos/concerts/cultural-night-event-720p.mp4",
+        "ready": 4,
+        "paused": true,
+        "time": 1.8123,
+        "poster": true
+      }
+    ],
+    "posters": 1
+  },
+  "Services and triggers": {
+    "triggers": [
+      "home-about-reveal",
+      "home-showcase-marquee-velocity",
+      "home-showcase-card-0",
+      "home-showcase-card-1",
+      "home-showcase-card-2",
+      "home-showcase-card-3",
+      "home-showcase-card-4",
+      "home-showcase-card-5",
+      "home-services-path"
+    ],
+    "unique": 9,
+    "desktop": [
+      9819.1328125,
+      9819.1328125
+    ],
+    "mobile": [
+      3091.508056640625,
+      3091.508056640625
+    ],
+    "active": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "reverse": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "progress": 1
+  },
+  "Mobile drawer with FAQ": {
+    "opened": {
+      "scroll": 9856,
+      "body": "hidden",
+      "html": "hidden",
+      "expanded": "faq-question-services"
+    },
+    "closed": {
+      "scroll": 9856,
+      "focus": true,
+      "expanded": "faq-question-services"
+    }
+  },
+  "Execution Principles touch and keyboard": {
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      0
+    ],
+    "keyboard": 1,
+    "rapid": 2,
+    "reduced": 3,
+    "matrices": [
+      "matrix(0.99, 0, 0, 0.99, 0, 2.23688)",
+      "matrix(0.98, 0, 0, 0.98, 0, 0)",
+      "matrix(0.97, 0, 0, 0.97, 0, 0)",
+      "matrix(1, 0, 0, 1, 0, 0)",
+      "matrix(1, 0, 0, 1, 0, 0)"
+    ]
+  },
+  "Reduced-motion fallback and enlarged text": {
+    "reduced": {
+      "preloaderSeen": true,
+      "preloader": false,
+      "heroVideo": false,
+      "heroPoster": 1280,
+      "staticMarquee": true,
+      "aboutPin": false
+    },
+    "enlarged": {
+      "page": [
+        320,
+        320
+      ],
+      "question": [
+        228,
+        228
+      ],
+      "answer": [
+        574,
+        574
+      ],
+      "panel": [
+        583,
+        583
+      ],
+      "contact": 2
+    }
+  },
+  "FAQ route transition": [
+    {
+      "away": 0,
+      "back": 9,
+      "unique": 9,
+      "initial": "faq-question-services"
+    },
+    {
+      "away": 0,
+      "back": 9,
+      "unique": 9,
+      "initial": "faq-question-services"
+    }
+  ]
+}

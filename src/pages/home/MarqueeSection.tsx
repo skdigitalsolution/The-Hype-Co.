@@ -1,7 +1,9 @@
-﻿import { useEffect, useId, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import { gsap, useGSAP } from '@/animations/core/gsap';
 import { MOTION_DURATION, MOTION_EASE } from '@/animations/presets/motionTokens';
 import { COMPANY_CONFIG } from '@/config/company';
+import { useDocumentVisible } from '@/hooks/useDocumentVisible';
+import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import './marquee.css';
 
@@ -40,9 +42,11 @@ export function MarqueeSection({ ready }: { ready: boolean }) {
   const tween = useRef<gsap.core.Tween>(null);
   const phase = useRef(0);
   const reducedMotion = useReducedMotion();
+  const pageVisible = useDocumentVisible();
+  const { isMobileMenuOpen, isContactOpen } = useInteraction();
+  const overlayOpen = isMobileMenuOpen || isContactOpen;
   const [geometry, setGeometry] = useState<ReturnType<typeof ribbonGeometry>>();
   const [visible, setVisible] = useState(false);
-  const [pageVisible, setPageVisible] = useState(!document.hidden);
   const [paused, setPaused] = useState(false);
 
   useEffect(() => {
@@ -69,18 +73,15 @@ export function MarqueeSection({ ready }: { ready: boolean }) {
 
     const resize = new ResizeObserver(measure);
     const intersection = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting));
-    const onVisibility = () => setPageVisible(!document.hidden);
     resize.observe(box);
     intersection.observe(box);
     document.fonts.addEventListener('loadingdone', measure);
-    document.addEventListener('visibilitychange', onVisibility);
     measure();
 
     return () => {
       resize.disconnect();
       intersection.disconnect();
       document.fonts.removeEventListener('loadingdone', measure);
-      document.removeEventListener('visibilitychange', onVisibility);
     };
   }, []);
 
@@ -113,8 +114,8 @@ export function MarqueeSection({ ready }: { ready: boolean }) {
   );
 
   useEffect(() => {
-    tween.current?.paused(paused || !visible || !pageVisible);
-  }, [canAnimate, geometry, paused, visible, pageVisible]);
+    tween.current?.paused(paused || !visible || !pageVisible || overlayOpen);
+  }, [canAnimate, geometry, overlayOpen, paused, visible, pageVisible]);
 
   return (
     <section className="home-marquee" aria-label="The Hype Co. services">
@@ -123,6 +124,7 @@ export function MarqueeSection({ ready }: { ready: boolean }) {
         <svg
           viewBox={geometry && `0 0 ${geometry.width} ${geometry.height}`}
           className="home-marquee-svg"
+          aria-hidden="true"
           focusable="false"
         >
           <text ref={sample} visibility="hidden">
@@ -160,6 +162,7 @@ export function MarqueeSection({ ready }: { ready: boolean }) {
           <button
             className="home-marquee-toggle type-pill"
             type="button"
+            aria-pressed={paused}
             onClick={() => setPaused((value) => !value)}
           >
             {paused ? 'Resume marquee' : 'Pause marquee'}

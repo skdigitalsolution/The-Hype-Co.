@@ -1,0 +1,5 @@
+﻿# Submission adapter and data handling
+
+The repository provides a frontend without a verified enquiry endpoint. The email adapter uses the confirmed recipient, an encoded subject and a percent-encoded body with CRLF line breaks. The body includes name, reply email, optional phone, the resolved service label and the brief. Prepare email enquiry displays an Open email app link to review and send the draft manually. Copy enquiry is an explicit clipboard action with success or failure feedback. Direct contact links provide an alternative.
+
+Input values, errors and prepared draft live in the mounted form and component memory. Closing, reopening and client-side route changes retain the unsent work. Editing invalidates the previously prepared draft. Refresh discards the session form. The frontend makes no submission request and records no form content in browser storage or analytics. Delivery depends on the user's email client. A production endpoint and approved privacy information remain future client decisions.

@@ -7,9 +7,12 @@ import {
   MOTION_STAGGER,
 } from '@/animations/presets/motionTokens';
 import { Pill } from '@/components/ui/Pill';
+import { Footer } from '@/components/layout/Footer/Footer';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { AboutSection } from './AboutSection';
+import { ExecutionSection } from './ExecutionSection/ExecutionSection';
+import { FAQSection } from './FAQSection/FAQSection';
 import { HeroMedia } from './HeroMedia';
 import { MarqueeSection } from './MarqueeSection';
 import { ServicesSection } from './ServicesSection/ServicesSection';
@@ -124,6 +127,9 @@ export function HomePage() {
       <AboutSection ready={hasCompletedPreloader} />
       <ShowcaseSection ready={hasCompletedPreloader} />
       <ServicesSection ready={hasCompletedPreloader} />
+      <ExecutionSection />
+      <FAQSection />
+      <Footer />
     </>
   );
 }

@@ -7,8 +7,9 @@ import { cn } from '@/utils/cn';
 
 export interface MagneticCTAProps {
   label?: string;
-  onClick?: () => void;
+  onClick?: (event: MouseEvent<HTMLButtonElement>) => void;
   ariaLabel?: string;
+  dialogId?: string;
   arrowDirection?: ArrowDirection;
   size?: 'nav' | 'md' | 'lg';
   className?: string;
@@ -48,6 +49,7 @@ export function MagneticCTA({
   label = "Let's Talk",
   onClick,
   ariaLabel,
+  dialogId,
   arrowDirection = 'up-right',
   size = 'nav',
   className,
@@ -190,6 +192,8 @@ export function MagneticCTA({
       onMouseEnter={handleEnter}
       onMouseLeave={handleLeave}
       aria-label={ariaLabel ?? label}
+      aria-haspopup={dialogId ? 'dialog' : undefined}
+      aria-controls={dialogId}
       className={cn(
         'group relative inline-flex cursor-pointer items-center justify-center rounded-full bg-transparent p-0.5 focus-visible:outline-none',
         className,

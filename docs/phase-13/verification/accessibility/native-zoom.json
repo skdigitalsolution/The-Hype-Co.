@@ -1,0 +1,54 @@
+[
+  {
+    "zoom": 1,
+    "selected": "100%",
+    "dpr": 1,
+    "layoutWidth": 749,
+    "documentWidth": 749,
+    "visualViewportScale": 1,
+    "questionWidth": 580,
+    "questionScrollWidth": 580,
+    "answerHeight": 136,
+    "answerScrollHeight": 136,
+    "answerLinks": 2
+  },
+  {
+    "zoom": 1.25,
+    "selected": "125%",
+    "dpr": 1.25,
+    "layoutWidth": 599,
+    "documentWidth": 599,
+    "visualViewportScale": 1,
+    "questionWidth": 464,
+    "questionScrollWidth": 464,
+    "answerHeight": 136,
+    "answerScrollHeight": 136,
+    "answerLinks": 2
+  },
+  {
+    "zoom": 1.5,
+    "selected": "150%",
+    "dpr": 1.5,
+    "layoutWidth": 499,
+    "documentWidth": 499,
+    "visualViewportScale": 1,
+    "questionWidth": 385,
+    "questionScrollWidth": 385,
+    "answerHeight": 136,
+    "answerScrollHeight": 136,
+    "answerLinks": 2
+  },
+  {
+    "zoom": 2,
+    "selected": "200%",
+    "dpr": 2,
+    "layoutWidth": 374,
+    "documentWidth": 374,
+    "visualViewportScale": 1,
+    "questionWidth": 285,
+    "questionScrollWidth": 285,
+    "answerHeight": 158,
+    "answerScrollHeight": 158,
+    "answerLinks": 2
+  }
+]

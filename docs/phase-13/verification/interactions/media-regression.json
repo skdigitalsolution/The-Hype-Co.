@@ -1,0 +1,13 @@
+{
+  "lazyAtEntry": [
+    {
+      "src": "/assets/videos/concerts/cultural-night-event-720p.mp4",
+      "preload": "none",
+      "ready": 0,
+      "paused": true
+    }
+  ],
+  "heroFallback": 1280,
+  "showcaseFallback": 720,
+  "mobileHero": "/assets/videos/hero/hero-mobile-720p.mp4"
+}

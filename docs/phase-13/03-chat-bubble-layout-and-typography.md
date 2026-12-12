@@ -1,0 +1,5 @@
+﻿# Chat bubble layout and typography
+
+Desktop uses a 40:58 column split with a sticky heading column and inset conversation. Question bubbles span the right column at rest and contract to 56% when active, increasing to 76% on tablet and 80% on phones. A squared lower-left question corner faces the right-aligned reply, whose lower-right corner is square. Replies occupy 68% of the column on desktop, 75% on tablet and 86% on phones. A small orange H. mark accompanies larger layouts. The original four-path conversation artwork sits below the display title on desktop and alongside it on phones.
+
+The section and reply fill use warm cream. Questions use secondary cream, with the established orange for hover, open borders and decoration. Black text and a warm subtle border preserve contrast. The display uses Barlow Condensed 800 with 0.85 line height. Questions use DM Sans 500 with 1.2 line height and replies use DM Sans 400 with 1.35 line height. Both use a 1 rem minimum. Question corner radius is 5 em on larger layouts and 1.2 em on mobile. Reply corners use 1.8 em and 1.2 em respectively.

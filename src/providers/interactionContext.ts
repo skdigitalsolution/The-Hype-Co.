@@ -1,6 +1,14 @@
-import { createContext } from 'react';
+import { createContext, type MouseEvent } from 'react';
 
 export type PreloaderStatus = 'pending' | 'exiting' | 'ready';
+
+export interface ContactOrigin {
+  trigger: HTMLElement | null;
+  scrollX: number;
+  scrollY: number;
+  width: number;
+  height: number;
+}
 
 export interface InteractionContextValue {
   preloaderStatus: PreloaderStatus;
@@ -16,7 +24,10 @@ export interface InteractionContextValue {
   activeScrollLocks: ReadonlyArray<string>;
   lockScroll: (ownerId: string) => void;
   unlockScroll: (ownerId: string) => void;
-  triggerContactAction: () => void;
+  isContactOpen: boolean;
+  closeContact: () => void;
+  getContactOrigin: () => ContactOrigin | null;
+  triggerContactAction: (event?: MouseEvent<HTMLElement>) => void;
   contactActionCount: number;
 }
 
@@ -36,6 +47,9 @@ export const InteractionContext = createContext<InteractionContextValue>({
   activeScrollLocks: [],
   lockScroll: noop,
   unlockScroll: noop,
+  isContactOpen: false,
+  closeContact: noop,
+  getContactOrigin: () => null,
   triggerContactAction: noop,
   contactActionCount: 0,
 });

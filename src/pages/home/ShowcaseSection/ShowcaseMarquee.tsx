@@ -1,6 +1,8 @@
 import { Fragment, useEffect, useRef, useState } from 'react';
 import { gsap, ScrollTrigger, useGSAP } from '@/animations/core/gsap';
 import { IMAGE_REGISTRY, VIDEO_REGISTRY, getImageSrcSet } from '@/data/assets';
+import { useDocumentVisible } from '@/hooks/useDocumentVisible';
+import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { SHOWCASE_MARQUEE_TILES, type ShowcaseMarqueeTile } from '../showcaseContent';
 import { SHOWCASE_MARQUEE_MOTION } from './showcaseMotion';
@@ -110,15 +112,15 @@ function MarqueeMediaTile({ tile, canPlay, ariaHidden }: MarqueeVideoTileProps) 
  */
 export function ShowcaseMarquee({ ready }: { ready: boolean }) {
   const reducedMotion = useReducedMotion();
+  const isDocVisible = useDocumentVisible();
+  const { isMobileMenuOpen, isContactOpen } = useInteraction();
+  const overlayOpen = isMobileMenuOpen || isContactOpen;
   const bandRef = useRef<HTMLDivElement>(null);
   const viewportRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
 
   const [isPaused, setIsPaused] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
-  const [isDocVisible, setIsDocVisible] = useState(
-    typeof document !== 'undefined' ? !document.hidden : true,
-  );
 
   const stateRef = useRef({
     x: 0,
@@ -138,20 +140,17 @@ export function ShowcaseMarquee({ ready }: { ready: boolean }) {
     const intersection = new IntersectionObserver(([entry]) => setIsVisible(entry.isIntersecting), {
       rootMargin: '120px 0px',
     });
-    const onVisibility = () => setIsDocVisible(!document.hidden);
 
     intersection.observe(band);
-    document.addEventListener('visibilitychange', onVisibility);
     return () => {
       intersection.disconnect();
-      document.removeEventListener('visibilitychange', onVisibility);
     };
   }, []);
 
   useEffect(() => {
     stateRef.current.activeMotion =
-      ready && !reducedMotion && !isPaused && isVisible && isDocVisible;
-  }, [ready, reducedMotion, isPaused, isVisible, isDocVisible]);
+      ready && !reducedMotion && !isPaused && isVisible && isDocVisible && !overlayOpen;
+  }, [ready, reducedMotion, isPaused, isVisible, isDocVisible, overlayOpen]);
 
   useGSAP(
     () => {
@@ -256,7 +255,8 @@ export function ShowcaseMarquee({ ready }: { ready: boolean }) {
     { scope: bandRef, dependencies: [reducedMotion], revertOnUpdate: true },
   );
 
-  const canPlayVideos = ready && !reducedMotion && !isPaused && isVisible && isDocVisible;
+  const canPlayVideos =
+    ready && !reducedMotion && !isPaused && isVisible && isDocVisible && !overlayOpen;
   const sets = reducedMotion ? [0] : [0, 1, 2];
 
   return (

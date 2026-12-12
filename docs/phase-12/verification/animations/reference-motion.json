@@ -1,0 +1,3282 @@
+[
+  {
+    "width": 1440,
+    "first": [
+      {
+        "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+        "t": "matrix(1, 0, 0, 1, 0, 0)",
+        "origin": "416px 228.258px",
+        "opacity": "1",
+        "z": "5"
+      },
+      {
+        "title": "Bogdan and Diana truly brought HeyGluco to life",
+        "t": "matrix(0.992966, 0.118404, -0.118404, 0.992966, 0, 0)",
+        "origin": "416px 260.891px",
+        "opacity": "1",
+        "z": "4"
+      },
+      {
+        "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+        "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+        "origin": "416px 228.258px",
+        "opacity": "1",
+        "z": "3"
+      },
+      {
+        "title": "Four projects and counting",
+        "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+        "origin": "416px 182.352px",
+        "opacity": "1",
+        "z": "2"
+      },
+      {
+        "title": "Better than we imagined",
+        "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+        "origin": "416px 209.141px",
+        "opacity": "1",
+        "z": "1"
+      }
+    ],
+    "second": [
+      {
+        "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+        "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+        "origin": "416px 228.258px",
+        "opacity": "1",
+        "z": "1"
+      },
+      {
+        "title": "Bogdan and Diana truly brought HeyGluco to life",
+        "t": "matrix(1, 0, 0, 1, 0, 0)",
+        "origin": "416px 260.891px",
+        "opacity": "1",
+        "z": "5"
+      },
+      {
+        "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+        "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+        "origin": "416px 228.258px",
+        "opacity": "1",
+        "z": "4"
+      },
+      {
+        "title": "Four projects and counting",
+        "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+        "origin": "416px 182.352px",
+        "opacity": "1",
+        "z": "3"
+      },
+      {
+        "title": "Better than we imagined",
+        "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+        "origin": "416px 209.141px",
+        "opacity": "1",
+        "z": "2"
+      }
+    ],
+    "samples": [
+      [
+        0,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.992966, 0.118404, -0.118404, 0.992966, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        9,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(1, 6.98132e-06, -6.98132e-06, 1, 0, -0.190824)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.994686, 0.102956, -0.102956, 0.994686, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        26,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(1, 7.50492e-05, -7.50492e-05, 1, 0, -1.83108)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.996188, 0.0872357, -0.0872357, 0.996188, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        59,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999999, 0.00101404, -0.00101404, 0.999999, 0, -24.76)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.998549, 0.0538557, -0.0538557, 0.998549, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        125,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999987, 0.00501606, -0.00501606, 0.999987, 0, -122.442)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.999652, 0.0263724, -0.0263724, 0.999652, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        192,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999887, 0.0150494, -0.0150494, 0.999887, 0, -367.409)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.999956, 0.00934261, -0.00934261, 0.999956, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        225,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999767, 0.0215863, -0.0215863, 0.999767, 0, -527.021)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.999995, 0.00311366, -0.00311366, 0.999995, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        292,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999682, 0.0251999, -0.0251999, 0.999682, 0, -615.268)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0.000345575, -0.000345575, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        326,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.99966, 0.026081, -0.026081, 0.99966, 0, -636.762)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 1.74533e-06, -1.74533e-06, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        392,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999657, 0.0261769, -0.0261769, 0.999657, 0, -639.122)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        459,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.99896, -0.0456019, 0.0456019, 0.99896, 0, -346.991)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        509,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.996475, -0.08389, 0.08389, 0.996475, 0, -190.868)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        559,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.994286, -0.106748, 0.106748, 0.994286, 0, -97.4364)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        575,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.994028, -0.109127, 0.109127, 0.994028, 0, -87.7003)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        642,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.992339, -0.123541, 0.123541, 0.992339, 0, -28.6573)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        692,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991621, -0.12918, 0.12918, 0.991621, 0, -5.52749)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        759,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991447, -0.130509, 0.130509, 0.991447, 0, -0.0680208)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        825,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        892,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        959,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        1009,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "416px 260.891px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "416px 228.258px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "416px 182.352px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "416px 209.141px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ]
+    ],
+    "frames": 18
+  },
+  {
+    "width": 390,
+    "first": [
+      {
+        "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+        "t": "matrix(1, 0, 0, 1, 0, 0)",
+        "origin": "149.594px 198.906px",
+        "opacity": "1",
+        "z": "5"
+      },
+      {
+        "title": "Bogdan and Diana truly brought HeyGluco to life",
+        "t": "matrix(0.992966, 0.118404, -0.118404, 0.992966, 0, 0)",
+        "origin": "149.594px 204.406px",
+        "opacity": "1",
+        "z": "4"
+      },
+      {
+        "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+        "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+        "origin": "149.594px 169.969px",
+        "opacity": "1",
+        "z": "3"
+      },
+      {
+        "title": "Four projects and counting",
+        "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+        "origin": "149.594px 143.781px",
+        "opacity": "1",
+        "z": "2"
+      },
+      {
+        "title": "Better than we imagined",
+        "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+        "origin": "149.594px 175.469px",
+        "opacity": "1",
+        "z": "1"
+      }
+    ],
+    "second": [
+      {
+        "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+        "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+        "origin": "149.594px 198.906px",
+        "opacity": "1",
+        "z": "1"
+      },
+      {
+        "title": "Bogdan and Diana truly brought HeyGluco to life",
+        "t": "matrix(1, 0, 0, 1, 0, 0)",
+        "origin": "149.594px 204.406px",
+        "opacity": "1",
+        "z": "5"
+      },
+      {
+        "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+        "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+        "origin": "149.594px 169.969px",
+        "opacity": "1",
+        "z": "4"
+      },
+      {
+        "title": "Four projects and counting",
+        "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+        "origin": "149.594px 143.781px",
+        "opacity": "1",
+        "z": "3"
+      },
+      {
+        "title": "Better than we imagined",
+        "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+        "origin": "149.594px 175.469px",
+        "opacity": "1",
+        "z": "2"
+      }
+    ],
+    "samples": [
+      [
+        0,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.992966, 0.118404, -0.118404, 0.992966, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        10,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.992966, 0.118404, -0.118404, 0.992966, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        27,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.992966, 0.118404, -0.118404, 0.992966, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        44,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.992966, 0.118404, -0.118404, 0.992966, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        60,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.992966, 0.118404, -0.118404, 0.992966, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        77,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(1, 8.72665e-06, -8.72665e-06, 1, 0, -0.199304)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.994781, 0.102037, -0.102037, 0.994781, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        94,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(1, 6.80678e-05, -6.80678e-05, 1, 0, -1.45918)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.996115, 0.0880633, -0.0880633, 0.996115, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        110,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(1, 0.000225147, -0.000225147, 1, 0, -4.77653)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.997152, 0.0754173, -0.0754173, 0.997152, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        127,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(1, 0.000626573, -0.000626573, 1, 0, -13.3371)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.998114, 0.0613795, -0.0613795, 0.998114, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        144,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999999, 0.00139103, -0.00139103, 0.999999, 0, -29.5969)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.998817, 0.0486336, -0.0486336, 0.998817, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        177,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999996, 0.00297927, -0.00297927, 0.999996, 0, -63.3707)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.999371, 0.0354594, -0.0354594, 0.999371, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        194,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999984, 0.00569847, -0.00569847, 0.999984, 0, -121.228)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.999707, 0.0241966, -0.0241966, 0.999707, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        227,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999954, 0.00954332, -0.00954332, 0.999954, 0, -203.004)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.999874, 0.0158748, -0.0158748, 0.999874, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        260,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999892, 0.0146742, -0.0146742, 0.999892, 0, -312.183)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.999953, 0.00972133, -0.00972133, 0.999953, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        277,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999829, 0.0185082, -0.0185082, 0.999829, 0, -393.742)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.999982, 0.00594281, -0.00594281, 0.999982, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        294,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999788, 0.0205987, -0.0205987, 0.999788, 0, -438.217)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.999992, 0.0039933, -0.0039933, 0.999992, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        310,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999748, 0.02245, -0.02245, 0.999748, 0, -477.642)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.999997, 0.00237365, -0.00237365, 0.999997, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        327,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999716, 0.0238389, -0.0238389, 0.999716, 0, -507.202)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(0.999999, 0.00126362, -0.00126362, 0.999999, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        344,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999688, 0.0249643, -0.0249643, 0.999688, 0, -531.114)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0.000486947, -0.000486947, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        360,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999674, 0.0255506, -0.0255506, 0.999674, 0, -543.6)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0.000164061, -0.000164061, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        377,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999665, 0.0258926, -0.0258926, 0.999665, 0, -550.893)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 3.31613e-05, -3.31613e-05, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        394,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999659, 0.0261019, -0.0261019, 0.999659, 0, -555.342)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        410,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999658, 0.0261682, -0.0261682, 0.999658, 0, -556.738)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        427,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999657, 0.0261769, -0.0261769, 0.999657, 0, -556.936)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "2"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "1"
+          }
+        ]
+      ],
+      [
+        444,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999657, 0.0261769, -0.0261769, 0.999657, 0, -556.938)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        460,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999961, -0.00883823, 0.00883823, 0.999961, 0, -432.777)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        477,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999638, -0.0269219, 0.0269219, 0.999638, 0, -368.65)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        494,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.999105, -0.0423099, 0.0423099, 0.999105, 0, -314.056)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        510,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.998664, -0.0516701, 0.0516701, 0.998664, 0, -280.833)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        527,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.998093, -0.0617227, 0.0617227, 0.998093, 0, -245.136)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        544,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.997352, -0.0727282, 0.0727282, 0.997352, 0, -206.025)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        560,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.996637, -0.0819472, 0.0819472, 0.996637, 0, -173.238)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        577,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.995844, -0.0910793, 0.0910793, 0.995844, 0, -140.737)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        594,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.99517, -0.0981648, 0.0981648, 0.99517, 0, -115.502)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        610,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.994504, -0.104702, 0.104702, 0.994504, 0, -92.2054)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        627,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.993933, -0.109988, 0.109988, 0.993933, 0, -73.3566)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        644,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.993394, -0.114753, 0.114753, 0.993394, 0, -56.3509)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        660,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.992928, -0.118718, 0.118718, 0.992928, 0, -42.2)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        677,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.992578, -0.121608, 0.121608, 0.992578, 0, -31.8759)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        694,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.992249, -0.124263, 0.124263, 0.992249, 0, -22.3873)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        710,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991975, -0.126436, 0.126436, 0.991975, 0, -14.6228)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        727,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991741, -0.128254, 0.128254, 0.991741, 0, -8.12254)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        744,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991577, -0.129517, 0.129517, 0.991577, 0, -3.60657)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        760,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991505, -0.130066, 0.130066, 0.991505, 0, -1.64814)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        777,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991463, -0.130389, 0.130389, 0.991463, 0, -0.488514)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        794,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991448, -0.1305, 0.1305, 0.991448, 0, -0.0946794)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        827,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        844,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        877,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        894,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        910,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        927,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        944,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        960,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        977,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        994,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ],
+      [
+        1010,
+        [
+          {
+            "title": "Working with Bogdan and Diana has been one of the smoothest collaborations I've had",
+            "t": "matrix(0.991445, -0.130526, 0.130526, 0.991445, 0, 0)",
+            "origin": "149.594px 198.906px",
+            "opacity": "1",
+            "z": "1"
+          },
+          {
+            "title": "Bogdan and Diana truly brought HeyGluco to life",
+            "t": "matrix(1, 0, 0, 1, 0, 0)",
+            "origin": "149.594px 204.406px",
+            "opacity": "1",
+            "z": "5"
+          },
+          {
+            "title": "Working with Two26 is a bit like brainstorming ideas with your best friends",
+            "t": "matrix(0.995396, -0.0958458, 0.0958458, 0.995396, 0, 0)",
+            "origin": "149.594px 169.969px",
+            "opacity": "1",
+            "z": "4"
+          },
+          {
+            "title": "Four projects and counting",
+            "t": "matrix(0.989776, 0.142629, -0.142629, 0.989776, 0, 0)",
+            "origin": "149.594px 143.781px",
+            "opacity": "1",
+            "z": "3"
+          },
+          {
+            "title": "Better than we imagined",
+            "t": "matrix(0.989016, -0.147809, 0.147809, 0.989016, 0, 0)",
+            "origin": "149.594px 175.469px",
+            "opacity": "1",
+            "z": "2"
+          }
+        ]
+      ]
+    ],
+    "frames": 43
+  }
+]

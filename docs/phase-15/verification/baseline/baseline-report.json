@@ -1,0 +1,540 @@
+{
+  "capturedAt": "2026-12-12T09:15:54.415Z",
+  "baseUrl": "http://127.0.0.1:4177/",
+  "sectionMetrics": {
+    "scrollHeight": 11841,
+    "clientWidth": 1425,
+    "scrollWidth": 1425,
+    "sections": [
+      {
+        "id": "header",
+        "top": 0,
+        "height": 74,
+        "width": 1425
+      },
+      {
+        "id": "hero",
+        "top": 0,
+        "height": 912,
+        "width": 1425
+      },
+      {
+        "id": "marquee",
+        "top": 876,
+        "height": 395,
+        "width": 1425
+      },
+      {
+        "id": "about_spacer_or_sec",
+        "top": 1271,
+        "height": 2133,
+        "width": 1425
+      },
+      {
+        "id": "showcase",
+        "top": 3404,
+        "height": 2590,
+        "width": 1425
+      },
+      {
+        "id": "services",
+        "top": 5994,
+        "height": 2524,
+        "width": 1425
+      },
+      {
+        "id": "execution",
+        "top": 8518,
+        "height": 1348,
+        "width": 1425
+      },
+      {
+        "id": "faq",
+        "top": 9866,
+        "height": 1041,
+        "width": 1425
+      },
+      {
+        "id": "footer",
+        "top": 10907,
+        "height": 900,
+        "width": 1425
+      }
+    ]
+  },
+  "viewportMetrics": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "scrollHeight": 15003
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "scrollHeight": 11841
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "clientWidth": 1265,
+      "scrollWidth": 1265,
+      "scrollHeight": 10547
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "scrollHeight": 11142
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 11924
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "scrollHeight": 11545
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "scrollHeight": 9732
+    }
+  ],
+  "videoAudit": {
+    ".home-hero": [
+      {
+        "src": "hero-desktop-720p.mp4",
+        "paused": false,
+        "readyState": 4
+      },
+      {
+        "src": "cultural-night-event-720p.mp4",
+        "paused": true,
+        "readyState": 0
+      }
+    ],
+    ".home-marquee": [
+      {
+        "src": "hero-desktop-720p.mp4",
+        "paused": false,
+        "readyState": 4
+      },
+      {
+        "src": "cultural-night-event-720p.mp4",
+        "paused": true,
+        "readyState": 0
+      }
+    ],
+    ".home-about": [
+      {
+        "src": "hero-desktop-720p.mp4",
+        "paused": true,
+        "readyState": 4
+      },
+      {
+        "src": "cultural-night-event-720p.mp4",
+        "paused": true,
+        "readyState": 0
+      }
+    ],
+    "#home-showcase": [
+      {
+        "src": "hero-desktop-720p.mp4",
+        "paused": true,
+        "readyState": 4
+      },
+      {
+        "src": "dj-stage-720p.mp4",
+        "paused": false,
+        "readyState": 4
+      },
+      {
+        "src": "festival-audience-720p.mp4",
+        "paused": false,
+        "readyState": 4
+      },
+      {
+        "src": "cultural-night-event-720p.mp4",
+        "paused": true,
+        "readyState": 0
+      }
+    ],
+    ".home-showcase-grid-wrap": [
+      {
+        "src": "hero-desktop-720p.mp4",
+        "paused": true,
+        "readyState": 4
+      },
+      {
+        "src": "cultural-night-event-720p.mp4",
+        "paused": false,
+        "readyState": 4
+      }
+    ],
+    "#home-services": [
+      {
+        "src": "hero-desktop-720p.mp4",
+        "paused": true,
+        "readyState": 4
+      },
+      {
+        "src": "cultural-night-event-720p.mp4",
+        "paused": true,
+        "readyState": 4
+      }
+    ],
+    "#home-execution": [
+      {
+        "src": "hero-desktop-720p.mp4",
+        "paused": true,
+        "readyState": 4
+      },
+      {
+        "src": "cultural-night-event-720p.mp4",
+        "paused": true,
+        "readyState": 4
+      }
+    ],
+    "#home-faq": [
+      {
+        "src": "hero-desktop-720p.mp4",
+        "paused": true,
+        "readyState": 4
+      },
+      {
+        "src": "cultural-night-event-720p.mp4",
+        "paused": true,
+        "readyState": 4
+      }
+    ],
+    ".site-footer": [
+      {
+        "src": "hero-desktop-720p.mp4",
+        "paused": true,
+        "readyState": 4
+      },
+      {
+        "src": "cultural-night-event-720p.mp4",
+        "paused": true,
+        "readyState": 4
+      }
+    ],
+    "whileContactModalOpen": [
+      {
+        "src": "hero-desktop-720p.mp4",
+        "paused": false
+      },
+      {
+        "src": "cultural-night-event-720p.mp4",
+        "paused": true
+      }
+    ]
+  },
+  "initialRequestsCount": 16,
+  "initialEncodedBytes": 2810029,
+  "initialByType": {
+    "Document": 1,
+    "Font": 4,
+    "Script": 5,
+    "Stylesheet": 1,
+    "Image": 3,
+    "Other": 1,
+    "Media": 1
+  },
+  "loadedAssets": [
+    {
+      "url": "/",
+      "type": "Document",
+      "status": 200,
+      "bytes": 878
+    },
+    {
+      "url": "/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+      "type": "Font",
+      "status": 200,
+      "bytes": 22784
+    },
+    {
+      "url": "/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+      "type": "Font",
+      "status": 200,
+      "bytes": 14520
+    },
+    {
+      "url": "/assets/index-D4wWuns3.js",
+      "type": "Script",
+      "status": 200,
+      "bytes": 28092
+    },
+    {
+      "url": "/assets/rolldown-runtime-Dl_DZoUm.js",
+      "type": "Script",
+      "status": 200,
+      "bytes": 911
+    },
+    {
+      "url": "/assets/vendor-gsap-DUMqESBb.js",
+      "type": "Script",
+      "status": 200,
+      "bytes": 63051
+    },
+    {
+      "url": "/assets/vendor-react-Dm0VNC3S.js",
+      "type": "Script",
+      "status": 200,
+      "bytes": 95826
+    },
+    {
+      "url": "/assets/vendor-lenis-B5Dkc5Zd.js",
+      "type": "Script",
+      "status": 200,
+      "bytes": 6569
+    },
+    {
+      "url": "/assets/index-D_SO3OPj.css",
+      "type": "Stylesheet",
+      "status": 200,
+      "bytes": 14416
+    },
+    {
+      "url": "/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+      "type": "Font",
+      "status": 200,
+      "bytes": 14624
+    },
+    {
+      "url": "/assets/fonts/display/barlow-condensed-latin-700-normal.woff2",
+      "type": "Font",
+      "status": 200,
+      "bytes": 22764
+    },
+    {
+      "url": "/assets/brand/optimized/the-hype-co-logo-400w.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 10886
+    },
+    {
+      "url": "/assets/posters/hero-desktop-poster.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 157578
+    },
+    {
+      "url": "/assets/brand/optimized/the-hype-co-logo-400w.webp",
+      "type": "Other",
+      "status": 200,
+      "bytes": 127
+    },
+    {
+      "url": "/assets/posters/cultural-night-event-poster.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 42278
+    },
+    {
+      "url": "/assets/videos/hero/hero-desktop-720p.mp4",
+      "type": "Media",
+      "status": 206,
+      "bytes": 2314725
+    },
+    {
+      "url": "/assets/posters/dj-stage-poster.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 50368
+    },
+    {
+      "url": "/assets/images/events/corporate-event-auditorium-768w.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 70094
+    },
+    {
+      "url": "/assets/images/weddings/indian-wedding-stage-768w.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 85004
+    },
+    {
+      "url": "/assets/images/events/corporate-event-auditorium-480w.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 34870
+    },
+    {
+      "url": "/assets/images/weddings/indian-wedding-stage-480w.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 38036
+    },
+    {
+      "url": "/assets/images/exhibitions/indian-event-booth-480w.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 40916
+    },
+    {
+      "url": "/assets/images/sports-entertainment/hyderabad-cricket-stadium-480w.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 45334
+    },
+    {
+      "url": "/assets/images/pr-media/media-press-coverage-480w.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 44584
+    },
+    {
+      "url": "/assets/posters/festival-audience-poster.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 69668
+    },
+    {
+      "url": "/assets/videos/events/dj-stage-720p.mp4",
+      "type": "Media",
+      "status": 206,
+      "bytes": 2757883
+    },
+    {
+      "url": "/assets/videos/festivals/festival-audience-720p.mp4",
+      "type": "Media",
+      "status": 206,
+      "bytes": 1640703
+    },
+    {
+      "url": "/assets/videos/concerts/cultural-night-event-720p.mp4",
+      "type": "Media",
+      "status": 206,
+      "bytes": 2669364
+    },
+    {
+      "url": "/assets/images/pr-media/media-press-coverage-768w.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 92588
+    },
+    {
+      "url": "/assets/images/exhibitions/indian-event-booth-768w.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 81206
+    },
+    {
+      "url": "/assets/images/sports-entertainment/hyderabad-cricket-stadium-768w.webp",
+      "type": "Image",
+      "status": 200,
+      "bytes": 103636
+    },
+    {
+      "url": "/assets/videos/events/dj-stage-720p.mp4",
+      "type": "Media",
+      "status": 206,
+      "bytes": 127
+    },
+    {
+      "url": "/assets/videos/festivals/festival-audience-720p.mp4",
+      "type": "Media",
+      "status": 206,
+      "bytes": 127
+    },
+    {
+      "url": "/assets/videos/concerts/cultural-night-event-720p.mp4",
+      "type": "Media",
+      "status": 206,
+      "bytes": 127
+    },
+    {
+      "url": "/assets/videos/festivals/festival-audience-720p.mp4",
+      "type": "Media",
+      "status": 206,
+      "bytes": 127
+    },
+    {
+      "url": "/assets/videos/events/dj-stage-720p.mp4",
+      "type": "Media",
+      "status": 206,
+      "bytes": 127
+    },
+    {
+      "url": "/assets/videos/hero/hero-desktop-720p.mp4",
+      "type": "Media",
+      "status": 206,
+      "bytes": 127
+    },
+    {
+      "url": "/assets/videos/festivals/festival-audience-720p.mp4",
+      "type": "Media",
+      "status": 206,
+      "bytes": 127
+    }
+  ],
+  "perfTelemetry": {
+    "fcp": 744,
+    "lcp": 796,
+    "cls": 0.0004064225783016727,
+    "longTasks": [
+      {
+        "start": 447,
+        "duration": 58
+      },
+      {
+        "start": 508,
+        "duration": 197
+      },
+      {
+        "start": 2888,
+        "duration": 106
+      },
+      {
+        "start": 15633,
+        "duration": 50
+      },
+      {
+        "start": 16723,
+        "duration": 68
+      },
+      {
+        "start": 20337,
+        "duration": 64
+      },
+      {
+        "start": 22964,
+        "duration": 53
+      },
+      {
+        "start": 25254,
+        "duration": 59
+      },
+      {
+        "start": 26083,
+        "duration": 60
+      },
+      {
+        "start": 32255,
+        "duration": 65
+      },
+      {
+        "start": 59394,
+        "duration": 100
+      }
+    ]
+  },
+  "consoleLogs": [],
+  "failedReqs": []
+}

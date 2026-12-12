@@ -1,0 +1,47 @@
+{
+  "initialTriggers": [
+    "home-about-reveal",
+    "home-showcase-marquee-velocity",
+    "home-showcase-card-0",
+    "home-showcase-card-1",
+    "home-showcase-card-2",
+    "home-showcase-card-3",
+    "home-showcase-card-4",
+    "home-showcase-card-5",
+    "home-services-path"
+  ],
+  "previousFeatures": {
+    "marqueePause": true,
+    "servicesProgress": [
+      1,
+      0
+    ],
+    "heroMedia": [
+      {
+        "ready": 4,
+        "paused": false,
+        "currentTime": 3.8893,
+        "hasPoster": true
+      }
+    ],
+    "aboutPin": true,
+    "showcaseCards": 6
+  },
+  "routeUnmount": [
+    [],
+    []
+  ],
+  "mobileMenu": true,
+  "mobilePathLengths": [
+    3091.508056640625,
+    3091.508056640625
+  ],
+  "enlarged": {
+    "body": 320,
+    "viewport": 320,
+    "card": 749,
+    "cardScroll": 749
+  },
+  "reload": true,
+  "keyboardSpace": true
+}

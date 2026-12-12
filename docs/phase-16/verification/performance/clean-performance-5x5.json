@@ -1,0 +1,226 @@
+{
+  "environment": {
+    "url": "http://127.0.0.1:4179/",
+    "cacheDisabled": true,
+    "cpuThrottling": "none (local host)",
+    "networkThrottling": "none (localhost preview)",
+    "note": "Isolated sequential runs with zero concurrent verification captures."
+  },
+  "desktopRuns": [
+    {
+      "label": "desktop_1",
+      "ttfb": 11,
+      "dcl": 660,
+      "load": 661,
+      "fcp": 1100,
+      "lcp": 1100,
+      "lcpElement": "img.home-hero-media-image",
+      "cls": 0.000037,
+      "longTasks": [
+        68,
+        387,
+        77
+      ],
+      "tbtProxyMs": 382,
+      "requests": 16,
+      "bytes": 2812452,
+      "failedReqs": 0,
+      "consoleErrors": 0
+    },
+    {
+      "label": "desktop_2",
+      "ttfb": 4,
+      "dcl": 614,
+      "load": 614,
+      "fcp": 828,
+      "lcp": 828,
+      "lcpElement": "img.home-hero-media-image",
+      "cls": 0.000037,
+      "longTasks": [
+        166,
+        80
+      ],
+      "tbtProxyMs": 146,
+      "requests": 16,
+      "bytes": 2812452,
+      "failedReqs": 0,
+      "consoleErrors": 0
+    },
+    {
+      "label": "desktop_3",
+      "ttfb": 5,
+      "dcl": 810,
+      "load": 811,
+      "fcp": 1068,
+      "lcp": 1068,
+      "lcpElement": "img.home-hero-media-image",
+      "cls": 0.000037,
+      "longTasks": [
+        55,
+        195,
+        76
+      ],
+      "tbtProxyMs": 176,
+      "requests": 16,
+      "bytes": 2812452,
+      "failedReqs": 0,
+      "consoleErrors": 0
+    },
+    {
+      "label": "desktop_4",
+      "ttfb": 3,
+      "dcl": 613,
+      "load": 613,
+      "fcp": 840,
+      "lcp": 840,
+      "lcpElement": "img.home-hero-media-image",
+      "cls": 0.000037,
+      "longTasks": [
+        62,
+        179,
+        141
+      ],
+      "tbtProxyMs": 232,
+      "requests": 16,
+      "bytes": 2812452,
+      "failedReqs": 0,
+      "consoleErrors": 0
+    },
+    {
+      "label": "desktop_5",
+      "ttfb": 5,
+      "dcl": 827,
+      "load": 828,
+      "fcp": 1072,
+      "lcp": 1072,
+      "lcpElement": "img.home-hero-media-image",
+      "cls": 0.000037,
+      "longTasks": [
+        57,
+        189,
+        75
+      ],
+      "tbtProxyMs": 171,
+      "requests": 16,
+      "bytes": 2812452,
+      "failedReqs": 0,
+      "consoleErrors": 0
+    }
+  ],
+  "desktopMedians": {
+    "lcpMs": 1068,
+    "fcpMs": 1068,
+    "cls": 0.000037,
+    "ttfbMs": 5,
+    "tbtProxyMs": 176
+  },
+  "mobileRuns": [
+    {
+      "label": "mobile_1",
+      "ttfb": 3,
+      "dcl": 453,
+      "load": 454,
+      "fcp": 712,
+      "lcp": 712,
+      "lcpElement": "img.home-hero-media-image",
+      "cls": 0.000248,
+      "longTasks": [
+        57,
+        193,
+        66
+      ],
+      "tbtProxyMs": 166,
+      "requests": 18,
+      "bytes": 2861044,
+      "failedReqs": 0,
+      "consoleErrors": 0
+    },
+    {
+      "label": "mobile_2",
+      "ttfb": 3,
+      "dcl": 400,
+      "load": 401,
+      "fcp": 632,
+      "lcp": 632,
+      "lcpElement": "img.home-hero-media-image",
+      "cls": 0.000248,
+      "longTasks": [
+        53,
+        178,
+        74
+      ],
+      "tbtProxyMs": 155,
+      "requests": 18,
+      "bytes": 2861044,
+      "failedReqs": 0,
+      "consoleErrors": 0
+    },
+    {
+      "label": "mobile_3",
+      "ttfb": 3,
+      "dcl": 476,
+      "load": 476,
+      "fcp": 700,
+      "lcp": 700,
+      "lcpElement": "img.home-hero-media-image",
+      "cls": 0,
+      "longTasks": [
+        55,
+        175,
+        64
+      ],
+      "tbtProxyMs": 144,
+      "requests": 18,
+      "bytes": 553915,
+      "failedReqs": 0,
+      "consoleErrors": 0
+    },
+    {
+      "label": "mobile_4",
+      "ttfb": 6,
+      "dcl": 617,
+      "load": 618,
+      "fcp": 844,
+      "lcp": 844,
+      "lcpElement": "img.home-hero-media-image",
+      "cls": 0.000248,
+      "longTasks": [
+        60,
+        161,
+        136
+      ],
+      "tbtProxyMs": 207,
+      "requests": 18,
+      "bytes": 2861044,
+      "failedReqs": 0,
+      "consoleErrors": 0
+    },
+    {
+      "label": "mobile_5",
+      "ttfb": 3,
+      "dcl": 492,
+      "load": 493,
+      "fcp": 712,
+      "lcp": 712,
+      "lcpElement": "img.home-hero-media-image",
+      "cls": 0.000248,
+      "longTasks": [
+        63,
+        159,
+        76
+      ],
+      "tbtProxyMs": 148,
+      "requests": 18,
+      "bytes": 2861044,
+      "failedReqs": 0,
+      "consoleErrors": 0
+    }
+  ],
+  "mobileMedians": {
+    "lcpMs": 712,
+    "fcpMs": 712,
+    "cls": 0.000248,
+    "ttfbMs": 3,
+    "tbtProxyMs": 155
+  }
+}

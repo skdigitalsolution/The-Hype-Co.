@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { COMPANY_CONFIG } from '@/config/company';
+import type { MouseEvent } from 'react';
 import { useSmoothScroll } from '@/hooks/useSmoothScroll';
 import {
   InteractionContext,
+  type ContactOrigin,
   type InteractionContextValue,
   type PreloaderStatus,
 } from './interactionContext';
@@ -29,13 +30,15 @@ interface InteractionProviderProps {
  * ref-counted Scroll Locks (synced with Lenis & DOM overflow), and the global CTA trigger.
  */
 export function InteractionProvider({ children }: InteractionProviderProps) {
-  const { stop, start } = useSmoothScroll();
+  const { stop, start, isEnabled } = useSmoothScroll();
   const [preloaderStatus, setPreloaderStatus] = useState<PreloaderStatus>(
     readInitialPreloaderStatus,
   );
   const [isMobileMenuOpen, setMobileMenuOpenState] = useState(false);
   const [activeScrollLocks, setActiveScrollLocks] = useState<ReadonlyArray<string>>([]);
   const [contactActionCount, setContactActionCount] = useState(0);
+  const [isContactOpen, setContactOpen] = useState(false);
+  const contactOrigin = useRef<ContactOrigin | null>(null);
   const locksRef = useRef<Set<string>>(new Set());
 
   const syncScrollLockState = useCallback(() => {
@@ -94,7 +97,7 @@ export function InteractionProvider({ children }: InteractionProviderProps) {
     } else {
       start();
     }
-  }, [activeScrollLocks, start, stop]);
+  }, [activeScrollLocks, isEnabled, start, stop]);
 
   const markPreloaderExiting = useCallback(() => {
     setPreloaderStatus((prev) => (prev === 'pending' ? 'exiting' : prev));
@@ -129,17 +132,34 @@ export function InteractionProvider({ children }: InteractionProviderProps) {
     setMobileMenuOpenState((prev) => !prev);
   }, []);
 
-  /**
-   * Temporary functional CTA destination during Phase 06 until the approved
-   * full-screen orange contact modal is built in its dedicated phase.
-   */
-  const triggerContactAction = useCallback(() => {
-    setContactActionCount((count) => count + 1);
-    if (typeof window !== 'undefined') {
-      const subject = encodeURIComponent(`Project Inquiry — ${COMPANY_CONFIG.brandName}`);
-      window.location.href = `${COMPANY_CONFIG.contact.emailHref}?subject=${subject}`;
-    }
-  }, []);
+  const closeContact = useCallback(() => setContactOpen(false), []);
+  const getContactOrigin = useCallback(() => contactOrigin.current, []);
+
+  const triggerContactAction = useCallback(
+    (event?: MouseEvent<HTMLElement>) => {
+      if (preloaderStatus !== 'ready') return;
+
+      // Keep the original focus target when the overlay reverses its exit.
+      if (!locksRef.current.has('contact-modal')) {
+        const focused = document.activeElement;
+        contactOrigin.current = {
+          trigger: isMobileMenuOpen
+            ? document.querySelector<HTMLElement>('.hype-mobile-toggle')
+            : (event?.currentTarget ?? (focused instanceof HTMLElement ? focused : null)),
+          scrollX: window.scrollX,
+          scrollY: window.scrollY,
+          width: window.innerWidth,
+          height: window.innerHeight,
+        };
+      }
+
+      lockScroll('contact-modal');
+      setMobileMenuOpenState(false);
+      setContactOpen(true);
+      setContactActionCount((count) => count + 1);
+    },
+    [isMobileMenuOpen, lockScroll, preloaderStatus],
+  );
 
   const value = useMemo<InteractionContextValue>(
     () => ({
@@ -156,6 +176,9 @@ export function InteractionProvider({ children }: InteractionProviderProps) {
       activeScrollLocks,
       lockScroll,
       unlockScroll,
+      isContactOpen,
+      closeContact,
+      getContactOrigin,
       triggerContactAction,
       contactActionCount,
     }),
@@ -163,6 +186,9 @@ export function InteractionProvider({ children }: InteractionProviderProps) {
       activeScrollLocks,
       completePreloader,
       contactActionCount,
+      closeContact,
+      getContactOrigin,
+      isContactOpen,
       isMobileMenuOpen,
       lockScroll,
       markPreloaderExiting,

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, type ReactNode } from 'react';
+﻿import { useCallback, useEffect, useMemo, useRef, type ReactNode } from 'react';
 import { createLenisController, type SmoothScrollController } from '@/animations/core/lenis';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { SmoothScrollContext, type SmoothScrollContextValue } from './smoothScrollContext';
@@ -24,6 +24,7 @@ export function SmoothScrollProvider({ children, enabled = true }: SmoothScrollP
 
     const controller = createLenisController();
     controllerRef.current = controller;
+    if (document.documentElement.classList.contains('hype-scroll-locked')) controller.lenis.stop();
 
     return () => {
       controller.destroy();
@@ -31,30 +32,24 @@ export function SmoothScrollProvider({ children, enabled = true }: SmoothScrollP
     };
   }, [active]);
 
+  const scrollTo = useCallback<SmoothScrollContextValue['scrollTo']>((target) => {
+    if (controllerRef.current) {
+      controllerRef.current.lenis.scrollTo(target);
+      return;
+    }
+    if (typeof target === 'number') {
+      window.scrollTo({ top: target });
+    } else if (typeof target === 'string') {
+      document.querySelector(target)?.scrollIntoView();
+    } else {
+      target.scrollIntoView();
+    }
+  }, []);
+  const stop = useCallback(() => controllerRef.current?.lenis.stop(), []);
+  const start = useCallback(() => controllerRef.current?.lenis.start(), []);
   const value = useMemo<SmoothScrollContextValue>(
-    () => ({
-      isEnabled: active,
-      scrollTo: (target) => {
-        if (controllerRef.current) {
-          controllerRef.current.lenis.scrollTo(target);
-          return;
-        }
-        if (typeof target === 'number') {
-          window.scrollTo({ top: target });
-        } else if (typeof target === 'string') {
-          document.querySelector(target)?.scrollIntoView();
-        } else {
-          target.scrollIntoView();
-        }
-      },
-      stop: () => {
-        controllerRef.current?.lenis.stop();
-      },
-      start: () => {
-        controllerRef.current?.lenis.start();
-      },
-    }),
-    [active],
+    () => ({ isEnabled: active, scrollTo, stop, start }),
+    [active, scrollTo, start, stop],
   );
 
   return <SmoothScrollContext.Provider value={value}>{children}</SmoothScrollContext.Provider>;

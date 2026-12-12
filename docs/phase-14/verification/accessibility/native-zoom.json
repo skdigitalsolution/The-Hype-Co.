@@ -1,0 +1,100 @@
+[
+  {
+    "zoom": 1,
+    "selected": "100%",
+    "foot": {
+      "doc": 749,
+      "width": 749,
+      "footer": 749
+    },
+    "dpr": 1,
+    "visualViewport": 1,
+    "modal": [
+      734,
+      734
+    ],
+    "scroll": [
+      485,
+      965,
+      480
+    ],
+    "actionVisible": true,
+    "closeVisible": true
+  },
+  {
+    "zoom": 1.25,
+    "selected": "125%",
+    "foot": {
+      "doc": 599,
+      "width": 599,
+      "footer": 599
+    },
+    "dpr": 1.25,
+    "visualViewport": 1,
+    "modal": [
+      587,
+      587
+    ],
+    "scroll": [
+      388,
+      821,
+      432.79998779296875
+    ],
+    "actionVisible": true,
+    "closeVisible": true
+  },
+  {
+    "zoom": 1.5,
+    "selected": "150%",
+    "foot": {
+      "doc": 499,
+      "width": 499,
+      "footer": 499
+    },
+    "dpr": 1.5,
+    "visualViewport": 1,
+    "modal": [
+      489,
+      489
+    ],
+    "scroll": [
+      323,
+      980,
+      656.6666870117188
+    ],
+    "actionVisible": true,
+    "closeVisible": true
+  },
+  {
+    "zoom": 2,
+    "selected": "200%",
+    "foot": {
+      "doc": 374,
+      "width": 374,
+      "footer": 375
+    },
+    "dpr": 2,
+    "visualViewport": 1,
+    "modal": [
+      367,
+      367
+    ],
+    "scroll": [
+      243,
+      983,
+      740
+    ],
+    "actionVisible": true,
+    "closeVisible": true
+  },
+  {
+    "enlarged": {
+      "enabled": true,
+      "modal": [
+        320,
+        320
+      ],
+      "actionVisible": true
+    }
+  }
+]

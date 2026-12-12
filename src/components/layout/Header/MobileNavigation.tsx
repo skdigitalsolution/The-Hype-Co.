@@ -22,8 +22,14 @@ interface MobileNavigationProps {
 export function MobileNavigation({ triggerRef }: MobileNavigationProps) {
   const { pathname } = useLocation();
   const prefersReducedMotion = useReducedMotion();
-  const { isMobileMenuOpen, setMobileMenuOpen, lockScroll, unlockScroll, triggerContactAction } =
-    useInteraction();
+  const {
+    isMobileMenuOpen,
+    isContactOpen,
+    setMobileMenuOpen,
+    lockScroll,
+    unlockScroll,
+    triggerContactAction,
+  } = useInteraction();
 
   const drawerRef = useRef<HTMLDivElement>(null);
   const firstLinkRef = useRef<HTMLAnchorElement>(null);
@@ -62,7 +68,7 @@ export function MobileNavigation({ triggerRef }: MobileNavigationProps) {
   // Keyboard handling (Escape close, Tab wrap) & focus management
   useEffect(() => {
     if (!isMobileMenuOpen) {
-      if (hasOpenedOnceRef.current) {
+      if (hasOpenedOnceRef.current && !isContactOpen) {
         triggerRef.current?.focus();
       }
       return;
@@ -110,7 +116,7 @@ export function MobileNavigation({ triggerRef }: MobileNavigationProps) {
       window.cancelAnimationFrame(rafId);
       window.removeEventListener('keydown', handleKeyDown);
     };
-  }, [isMobileMenuOpen, setMobileMenuOpen, triggerRef]);
+  }, [isMobileMenuOpen, isContactOpen, setMobileMenuOpen, triggerRef]);
 
   // Entrance / Exit GSAP choreography
   useGSAP(
@@ -224,11 +230,8 @@ export function MobileNavigation({ triggerRef }: MobileNavigationProps) {
             <MagneticCTA
               label={HEADER_META_TEXT.ctaLabel}
               size="lg"
-              ariaLabel={`${HEADER_META_TEXT.ctaLabel} — Email ${COMPANY_CONFIG.contact.email}`}
-              onClick={() => {
-                setMobileMenuOpen(false);
-                triggerContactAction();
-              }}
+              dialogId="global-contact"
+              onClick={triggerContactAction}
             />
           </div>
         </nav>

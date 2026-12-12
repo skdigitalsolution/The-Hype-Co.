@@ -15,8 +15,9 @@ dist-ssr/
 .env.*
 !.env.example
 
-# Temporary media processing outputs & logs
+# Temporary media processing outputs, logs & local browser profiles
 tools/media-processing/video_results.json
+tools/.phase14-chrome/
 *.log
 npm-debug.log*
 

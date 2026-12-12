@@ -1,20 +1,24 @@
 import { useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router';
+import { ContactModal } from '@/components/contact/ContactModal';
 import { Header } from '@/components/layout/Header/Header';
 import { Preloader } from '@/components/layout/Preloader/Preloader';
+import { useRouteSeo } from '@/config/seo';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useSmoothScroll } from '@/hooks/useSmoothScroll';
 
 /**
  * Reusable global application shell (Phase 06):
  * - Coordinates persistent Header, Preloader curtain, skip navigation, and Lenis reset
- * - Leaves future Footer and Contact Modal slots ready without mounting page-specific chrome prematurely
+ * - Mounts the shared contact overlay beside page content
  * - Sets background inertness appropriately while Preloader or Mobile Drawer is active
  */
 export function RootLayout() {
   const { pathname, hash } = useLocation();
   const { isPreloaderActive, isMobileMenuOpen } = useInteraction();
   const { scrollTo } = useSmoothScroll();
+
+  useRouteSeo(pathname);
 
   useEffect(() => {
     if (hash) {
@@ -41,11 +45,13 @@ export function RootLayout() {
 
       <main
         id="main-content"
+        tabIndex={-1}
         inert={isPreloaderActive || isMobileMenuOpen || undefined}
         className="min-w-0 flex-1 overflow-x-clip"
       >
         <Outlet />
       </main>
+      <ContactModal />
     </div>
   );
 }

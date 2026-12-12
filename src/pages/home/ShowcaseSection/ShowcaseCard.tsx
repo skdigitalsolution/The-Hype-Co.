@@ -2,6 +2,8 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { DrawSVGPlugin, gsap, useGSAP } from '@/animations/core/gsap';
 import { ArrowIcon } from '@/components/ui/ArrowIcon';
 import { IMAGE_REGISTRY, VIDEO_REGISTRY, getImageSrcSet } from '@/data/assets';
+import { useDocumentVisible } from '@/hooks/useDocumentVisible';
+import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import type { ShowcaseCardItem } from '../showcaseContent';
 import { SHOWCASE_CARD_HOVER } from './showcaseMotion';
@@ -21,6 +23,9 @@ interface ShowcaseCardProps {
 export function ShowcaseCard({ card, ready }: ShowcaseCardProps) {
   const maskId = useId();
   const prefersReducedMotion = useReducedMotion();
+  const docVisible = useDocumentVisible();
+  const { isMobileMenuOpen, isContactOpen } = useInteraction();
+  const overlayOpen = isMobileMenuOpen || isContactOpen;
 
   const cardRef = useRef<HTMLElement>(null);
   const maskBrushRef = useRef<SVGPathElement>(null);
@@ -60,7 +65,8 @@ export function ShowcaseCard({ card, ready }: ShowcaseCardProps) {
     const el = videoRef.current;
     if (!el || card.primaryKind !== 'video') return;
 
-    const allowPlay = ready && inView && !prefersReducedMotion && !videoFailed;
+    const allowPlay =
+      ready && inView && docVisible && !overlayOpen && !prefersReducedMotion && !videoFailed;
     if (allowPlay) {
       void el.play().catch(() => {
         // Poster image remains visible if autoplay is blocked
@@ -68,7 +74,7 @@ export function ShowcaseCard({ card, ready }: ShowcaseCardProps) {
     } else if (!el.paused) {
       el.pause();
     }
-  }, [card.primaryKind, inView, prefersReducedMotion, ready, videoFailed]);
+  }, [card.primaryKind, docVisible, inView, overlayOpen, prefersReducedMotion, ready, videoFailed]);
 
   const hoverBrushEnabled = finePointer && !prefersReducedMotion;
 
@@ -219,7 +225,7 @@ export function ShowcaseCard({ card, ready }: ShowcaseCardProps) {
               <h3 className="type-body-sm truncate font-medium uppercase tracking-wide text-[var(--color-brand-black)]">
                 {card.serviceCategory}
               </h3>
-              <p className="type-caption truncate font-medium uppercase tracking-wider text-[var(--color-brand-primary)]">
+              <p className="type-caption truncate font-medium uppercase tracking-wider text-[var(--color-text-accent-aa)]">
                 {card.atmosphereTitle}
               </p>
             </div>

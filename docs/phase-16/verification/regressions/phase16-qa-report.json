@@ -1,0 +1,201 @@
+{
+  "seoAudit": {
+    "builtHtmlTitle": "The Hype Co. | Events, Exhibitions &amp; Experiences",
+    "hasNoindexDefault": true,
+    "hasCanonicalInNoDomainMode": false,
+    "hasJsonLdInNoDomainMode": false,
+    "hasOgTitle": true,
+    "hasTwitterCard": true,
+    "robotsTxtDisallowAll": true,
+    "assetHttpChecks": {
+      "/favicon.ico": {
+        "status": 200,
+        "contentType": "image/x-icon"
+      },
+      "/assets/brand/fav/favicon-32x32.png": {
+        "status": 200,
+        "contentType": "image/png"
+      },
+      "/assets/brand/fav/favicon-16x16.png": {
+        "status": 200,
+        "contentType": "image/png"
+      },
+      "/assets/brand/fav/apple-touch-icon.png": {
+        "status": 200,
+        "contentType": "image/png"
+      },
+      "/assets/brand/the-hype-co-og.png": {
+        "status": 200,
+        "contentType": "image/png"
+      },
+      "/robots.txt": {
+        "status": 200,
+        "contentType": "text/plain"
+      }
+    },
+    "placeholderRoute": {
+      "title": "Scheduled Future Page | The Hype Co.",
+      "robots": "noindex, nofollow",
+      "returnText": "Return to Homepage"
+    }
+  },
+  "viewports": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "scrollHeight": 14999
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "scrollHeight": 11838
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "clientWidth": 1265,
+      "scrollWidth": 1265,
+      "scrollHeight": 10545
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "scrollHeight": 9271
+    },
+    {
+      "width": 992,
+      "height": 800,
+      "clientWidth": 977,
+      "scrollWidth": 977,
+      "scrollHeight": 9318
+    },
+    {
+      "width": 991,
+      "height": 800,
+      "clientWidth": 976,
+      "scrollWidth": 976,
+      "scrollHeight": 11481
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "scrollHeight": 11055
+    },
+    {
+      "width": 767,
+      "height": 844,
+      "clientWidth": 767,
+      "scrollWidth": 767,
+      "scrollHeight": 14371
+    },
+    {
+      "width": 480,
+      "height": 844,
+      "clientWidth": 480,
+      "scrollWidth": 480,
+      "scrollHeight": 11794
+    },
+    {
+      "width": 479,
+      "height": 844,
+      "clientWidth": 479,
+      "scrollWidth": 479,
+      "scrollHeight": 12690
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "clientWidth": 430,
+      "scrollWidth": 430,
+      "scrollHeight": 12659
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 11862
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "scrollHeight": 11461
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "scrollHeight": 9687
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "clientWidth": 568,
+      "scrollWidth": 568,
+      "scrollHeight": 11595
+    }
+  ],
+  "interactions": {
+    "contactForm": {
+      "emptyErrors": 4,
+      "draftCheck": {
+        "hrefStartsMailto": true,
+        "hasEncodedSubject": true,
+        "hasCopyButton": true
+      },
+      "draftRetained": "Aarav Deshmukh"
+    },
+    "executionCounterAfter5": "Creativity, principle 1 / 5",
+    "faqQ4Expanded": "true"
+  },
+  "contrastSamples": {
+    "showcaseCaptionColor": "rgb(192, 63, 0)",
+    "heroH1Color": "rgb(224, 74, 0)",
+    "footerSubColor": "rgb(0, 0, 0)"
+  },
+  "accessibility": {
+    "dom": {
+      "h1Count": 1,
+      "decorativeMissingHidden": 0,
+      "clonedMarqueeHidden": 12,
+      "marqueeAriaPressedPresent": true,
+      "skipLinkTargetExists": true,
+      "showcaseDisclaimer": "Keynotes & Stage Productions"
+    }
+  },
+  "devParity": {
+    "title": "The Hype Co. | Events, Exhibitions & Experiences",
+    "scrollWidth": 1425,
+    "clientWidth": 1425,
+    "scrollHeight1440": 11841
+  },
+  "consoleLogs": [],
+  "failedReqs": [],
+  "edgeFinal": {
+    "desk": {
+      "scrollWidth": 1425,
+      "clientWidth": 1425,
+      "servicesLen": 9819.1328125,
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1
+    },
+    "mob": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "servicesLen": 3091.508056640625
+    },
+    "consoleErrors": 0,
+    "failedReqs": 0
+  }
+}

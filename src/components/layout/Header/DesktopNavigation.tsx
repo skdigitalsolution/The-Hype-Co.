@@ -55,7 +55,7 @@ export function DesktopNavigation() {
         <MagneticCTA
           label={HEADER_META_TEXT.ctaLabel}
           onClick={triggerContactAction}
-          ariaLabel={`${HEADER_META_TEXT.ctaLabel} — Email ${COMPANY_CONFIG.contact.email}`}
+          dialogId="global-contact"
           size="nav"
         />
       </div>

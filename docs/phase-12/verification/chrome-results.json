@@ -1,0 +1,889 @@
+{
+  "4173": {
+    "sizes": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "body": 1905,
+        "client": 1905,
+        "card": [
+          1101,
+          598
+        ],
+        "stage": [
+          1853,
+          1028
+        ],
+        "font": "134.4px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "body": 1425,
+        "client": 1425,
+        "card": [
+          823,
+          447
+        ],
+        "stage": [
+          1386,
+          861
+        ],
+        "font": "100.8px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 1280,
+        "height": 800,
+        "body": 1265,
+        "client": 1265,
+        "card": [
+          731,
+          397
+        ],
+        "stage": [
+          1230,
+          765
+        ],
+        "font": "89.6px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "body": 1009,
+        "client": 1009,
+        "card": [
+          583,
+          317
+        ],
+        "stage": [
+          981,
+          740
+        ],
+        "font": "71.68px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 992,
+        "height": 800,
+        "body": 977,
+        "client": 977,
+        "card": [
+          564,
+          307
+        ],
+        "stage": [
+          950,
+          773
+        ],
+        "font": "69.44px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "body": 753,
+        "client": 753,
+        "card": [
+          561,
+          305
+        ],
+        "stage": [
+          729,
+          1000
+        ],
+        "font": "53.76px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 767,
+        "height": 844,
+        "body": 767,
+        "client": 767,
+        "card": [
+          464,
+          611
+        ],
+        "stage": [
+          743,
+          820
+        ],
+        "font": "64px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 430,
+        "height": 932,
+        "body": 430,
+        "client": 430,
+        "card": [
+          325,
+          427
+        ],
+        "stage": [
+          406,
+          908
+        ],
+        "font": "51.6px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "body": 390,
+        "client": 390,
+        "card": [
+          293,
+          385
+        ],
+        "stage": [
+          366,
+          820
+        ],
+        "font": "46.8px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 375,
+        "height": 812,
+        "body": 375,
+        "client": 375,
+        "card": [
+          281,
+          369
+        ],
+        "stage": [
+          351,
+          788
+        ],
+        "font": "45px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "body": 320,
+        "client": 320,
+        "card": [
+          237,
+          312
+        ],
+        "stage": [
+          296,
+          544
+        ],
+        "font": "38.4px",
+        "adjacent": "home-execution"
+      }
+    ],
+    "cycle": [
+      {
+        "width": 1440,
+        "height": 900,
+        "consecutive": 20,
+        "rapid": 12,
+        "keyboard": true,
+        "reducedInterruption": true,
+        "cycleStart": 11142.59999999404,
+        "cycleEnd": 27079.20000000298,
+        "activationMs": [
+          785.635199999997,
+          781.4951000000001,
+          782.893799999998,
+          788.9524999999994,
+          794.3070999999982,
+          812.5631999999969,
+          797.8464000000095,
+          787.6573000000062,
+          814.7822000000015,
+          771.317200000005,
+          789.6532000000007,
+          810.2428000000073,
+          786.0564000000013,
+          788.6970000000001,
+          794.4847999999911,
+          832.0596000000078,
+          799.8690999999963,
+          838.4532000000036,
+          788.369200000001,
+          790.1077000000078
+        ]
+      }
+    ],
+    "requestCount": 20
+  },
+  "5173": {
+    "sizes": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "body": 1905,
+        "client": 1905,
+        "card": [
+          1101,
+          598
+        ],
+        "stage": [
+          1853,
+          1028
+        ],
+        "font": "134.4px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "body": 1425,
+        "client": 1425,
+        "card": [
+          823,
+          447
+        ],
+        "stage": [
+          1386,
+          861
+        ],
+        "font": "100.8px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 1280,
+        "height": 800,
+        "body": 1265,
+        "client": 1265,
+        "card": [
+          731,
+          397
+        ],
+        "stage": [
+          1230,
+          765
+        ],
+        "font": "89.6px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "body": 1009,
+        "client": 1009,
+        "card": [
+          583,
+          317
+        ],
+        "stage": [
+          981,
+          740
+        ],
+        "font": "71.68px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 992,
+        "height": 800,
+        "body": 977,
+        "client": 977,
+        "card": [
+          564,
+          307
+        ],
+        "stage": [
+          950,
+          773
+        ],
+        "font": "69.44px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "body": 753,
+        "client": 753,
+        "card": [
+          561,
+          305
+        ],
+        "stage": [
+          729,
+          1000
+        ],
+        "font": "53.76px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 767,
+        "height": 844,
+        "body": 767,
+        "client": 767,
+        "card": [
+          464,
+          611
+        ],
+        "stage": [
+          743,
+          820
+        ],
+        "font": "64px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 430,
+        "height": 932,
+        "body": 430,
+        "client": 430,
+        "card": [
+          325,
+          427
+        ],
+        "stage": [
+          406,
+          908
+        ],
+        "font": "51.6px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "body": 390,
+        "client": 390,
+        "card": [
+          293,
+          385
+        ],
+        "stage": [
+          366,
+          820
+        ],
+        "font": "46.8px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 375,
+        "height": 812,
+        "body": 375,
+        "client": 375,
+        "card": [
+          281,
+          369
+        ],
+        "stage": [
+          351,
+          788
+        ],
+        "font": "45px",
+        "adjacent": "home-execution"
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "body": 320,
+        "client": 320,
+        "card": [
+          237,
+          312
+        ],
+        "stage": [
+          296,
+          544
+        ],
+        "font": "38.4px",
+        "adjacent": "home-execution"
+      }
+    ],
+    "cycle": [
+      {
+        "width": 1440,
+        "height": 900,
+        "consecutive": 20,
+        "rapid": 12,
+        "keyboard": true,
+        "reducedInterruption": true,
+        "cycleStart": 12389.29999999702,
+        "cycleEnd": 28345.69999998808,
+        "activationMs": [
+          822.826500000001,
+          775.0985000000001,
+          826.9966999999997,
+          779.3105999999989,
+          803.8805999999986,
+          798.692500000001,
+          775.4246999999996,
+          799.3258999999998,
+          782.7078999999976,
+          833.3683999999994,
+          808.0167000000001,
+          801.3231000000014,
+          803.2830999999969,
+          830.0092000000004,
+          774.8296999999984,
+          786.3125,
+          805.6621999999988,
+          765.275700000002,
+          793.981200000002,
+          788.8230999999978
+        ]
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "consecutive": 20,
+        "rapid": 12,
+        "keyboard": true,
+        "reducedInterruption": true,
+        "cycleStart": 31396.79999999702,
+        "cycleEnd": 47493.19999998808,
+        "activationMs": [
+          829.9364999999998,
+          795.0915999999997,
+          798.3919000000024,
+          786.7128999999986,
+          840.3926999999967,
+          796.1273999999976,
+          796.4809000000023,
+          799.7203000000009,
+          799.6649999999936,
+          797.7511000000013,
+          789.4980999999971,
+          793.5175999999992,
+          799.4216000000015,
+          802.6852999999974,
+          806.7424000000028,
+          821.7011999999959,
+          802.312699999995,
+          815.671199999997,
+          831.8945000000022,
+          791.5972000000038
+        ]
+      }
+    ],
+    "requestCount": 101,
+    "servicesPath": [
+      9819.1328125,
+      9819.1328125
+    ],
+    "triggers": [
+      "home-about-reveal",
+      "home-showcase-marquee-velocity",
+      "home-showcase-card-0",
+      "home-showcase-card-1",
+      "home-showcase-card-2",
+      "home-showcase-card-3",
+      "home-showcase-card-4",
+      "home-showcase-card-5",
+      "home-services-path"
+    ],
+    "performance": {
+      "long": [
+        {
+          "start": 4045.5,
+          "duration": 137
+        },
+        {
+          "start": 4230.699999988079,
+          "duration": 57
+        },
+        {
+          "start": 6407.199999988079,
+          "duration": 82
+        },
+        {
+          "start": 9614.09999999404,
+          "duration": 78
+        },
+        {
+          "start": 29916,
+          "duration": 91
+        },
+        {
+          "start": 30007.89999999106,
+          "duration": 221
+        },
+        {
+          "start": 30518.89999999106,
+          "duration": 247
+        },
+        {
+          "start": 49030.89999999106,
+          "duration": 151
+        }
+      ],
+      "shifts": [
+        {
+          "start": 4228.199999988079,
+          "duration": 0,
+          "value": 0.005932816870418595,
+          "hadRecentInput": false
+        },
+        {
+          "start": 4334.5999999940395,
+          "duration": 0,
+          "value": 0.00005407365948084451,
+          "hadRecentInput": false
+        },
+        {
+          "start": 6405.5,
+          "duration": 0,
+          "value": 0.006026813905479662,
+          "hadRecentInput": false
+        },
+        {
+          "start": 6968.5,
+          "duration": 0,
+          "value": 0.0000019851760382533113,
+          "hadRecentInput": false
+        },
+        {
+          "start": 7511.29999999702,
+          "duration": 0,
+          "value": 0.31448296450189805,
+          "hadRecentInput": true
+        },
+        {
+          "start": 7925.699999988079,
+          "duration": 0,
+          "value": 0.10679163530714429,
+          "hadRecentInput": true
+        },
+        {
+          "start": 8332.59999999404,
+          "duration": 0,
+          "value": 0.2356186044553877,
+          "hadRecentInput": true
+        },
+        {
+          "start": 8758.79999999702,
+          "duration": 0,
+          "value": 0.026456926559951292,
+          "hadRecentInput": true
+        },
+        {
+          "start": 9177.199999988079,
+          "duration": 0,
+          "value": 0.41516124705473584,
+          "hadRecentInput": true
+        },
+        {
+          "start": 9680.09999999404,
+          "duration": 0,
+          "value": 0.23244937240862149,
+          "hadRecentInput": true
+        },
+        {
+          "start": 10122.699999988079,
+          "duration": 0,
+          "value": 0.32857264330818653,
+          "hadRecentInput": true
+        },
+        {
+          "start": 10539.699999988079,
+          "duration": 0,
+          "value": 0.07241373877051467,
+          "hadRecentInput": true
+        },
+        {
+          "start": 10964.199999988079,
+          "duration": 0,
+          "value": 0.02562926901587032,
+          "hadRecentInput": true
+        },
+        {
+          "start": 11355.39999999106,
+          "duration": 0,
+          "value": 0.09538520339272652,
+          "hadRecentInput": true
+        },
+        {
+          "start": 11827.699999988079,
+          "duration": 0,
+          "value": 0.5996757475804521,
+          "hadRecentInput": true
+        },
+        {
+          "start": 13184.699999988079,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 13983.5,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 14785.79999999702,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 15600.09999999404,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 16385.29999999702,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 17167.5,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 17967.09999999404,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 18767.39999999106,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 19550.19999998808,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 20351.39999999106,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 21168.79999999702,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 21985.19999998808,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 22784.5,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 23585.69999998808,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 24399.69999998808,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 25199,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 25983.39999999106,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 26765.89999999106,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 27551.89999999106,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 28334.29999999702,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 29148.39999999106,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": true
+        },
+        {
+          "start": 29901.5,
+          "duration": 0,
+          "value": 4.4991621353578875e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 30004.09999999404,
+          "duration": 0,
+          "value": 0.010526315789473684,
+          "hadRecentInput": false
+        },
+        {
+          "start": 30521,
+          "duration": 0,
+          "value": 0.8481407218374043,
+          "hadRecentInput": true
+        },
+        {
+          "start": 32233.09999999404,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 33018.19999998808,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 33817.29999999702,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 34615.89999999106,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 35401.5,
+          "duration": 0,
+          "value": 0.0000031100275928559213,
+          "hadRecentInput": false
+        },
+        {
+          "start": 36248.19999998808,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 37049.59999999404,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 37834.09999999404,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 38633.09999999404,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 39433,
+          "duration": 0,
+          "value": 0.0000031100275928559213,
+          "hadRecentInput": false
+        },
+        {
+          "start": 40232.39999999106,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 41016.09999999404,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 41820.09999999404,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 42618.39999999106,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 43431.89999999106,
+          "duration": 0,
+          "value": 0.0000031100275928559213,
+          "hadRecentInput": false
+        },
+        {
+          "start": 44216.5,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 45049,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 45865.89999999106,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 46682.59999999404,
+          "duration": 0,
+          "value": 8.063034499996834e-7,
+          "hadRecentInput": false
+        },
+        {
+          "start": 47497.39999999106,
+          "duration": 0,
+          "value": 0.0000031100275928559213,
+          "hadRecentInput": false
+        },
+        {
+          "start": 48249,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": true
+        },
+        {
+          "start": 49016.5,
+          "duration": 0,
+          "value": 8.638965535710892e-7,
+          "hadRecentInput": false
+        }
+      ]
+    },
+    "mobileServicesPath": [
+      3091.508056640625,
+      3091.508056640625
+    ],
+    "networkErrors": [],
+    "console": []
+  }
+}
