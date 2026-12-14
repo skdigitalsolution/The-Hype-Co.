@@ -157,7 +157,19 @@
     width: 100%;
     height: 100%;
     display: block;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 2.5px solid var(--color-brand-primary);
+    background: var(--color-brand-blush);
+    box-shadow: 0 4px 12px rgb(0 0 0 / 0.12);
     transition: transform 0.32s var(--ease-expo-out, cubic-bezier(0.16, 1, 0.3, 1));
+  }
+
+  .home-services-emblem img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
   }
 
   /* ---- Tilted Scope Capsule ---- */

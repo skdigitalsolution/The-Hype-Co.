@@ -1,95 +1,47 @@
 import type { JSX } from 'react';
+import { RENDER_3D_REGISTRY, getRender3DSrcSet } from '@/data/assets';
 
 /**
- * Conceptual pentagonal activation ecosystem diagram rendered inside Dark Capabilities Band.
- * Uses `.sdetail-cap-ray` classes picked up cleanly by shared `setupServiceDetailMotion` DrawSVGPlugin.
+ * Photorealistic 3D Pentagonal Monolith sculpture layered with subtle `.sdetail-cap-ray` DrawSVG
+ * framing markers inside the Experiential Capabilities band.
  */
 export function ActivationCapabilityArt(): JSX.Element {
+  const asset = RENDER_3D_REGISTRY['3D-EXP-CAPS'];
+
   return (
-    <div className="sdetail-cap-art" aria-hidden="true">
-      <svg viewBox="0 0 360 440" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="180" cy="220" r="144" stroke="#2c2725" strokeWidth="1.2" />
-        <circle cx="180" cy="220" r="96" stroke="#3d3531" strokeWidth="1.2" strokeDasharray="4 6" />
-
-        {/* Pentagon linking activation disciplines */}
-        <polygon
-          className="sdetail-cap-ray"
-          points="180,68 308,162 260,316 100,316 52,162"
-          stroke="#FF5400"
-          strokeWidth="2.4"
-          fill="#1b1513"
-        />
-
-        {/* Intersecting internal brand links */}
-        <line
-          className="sdetail-cap-ray"
-          x1="180"
-          y1="68"
-          x2="100"
-          y2="316"
-          stroke="#F8B89B"
-          strokeWidth="1.4"
-        />
-        <line
-          className="sdetail-cap-ray"
-          x1="180"
-          y1="68"
-          x2="260"
-          y2="316"
-          stroke="#F8B89B"
-          strokeWidth="1.4"
-        />
-        <line
-          className="sdetail-cap-ray"
-          x1="52"
-          y1="162"
-          x2="308"
-          y2="162"
-          stroke="#FDF8F5"
-          strokeWidth="1.6"
-        />
-        <line
-          className="sdetail-cap-ray"
-          x1="52"
-          y1="162"
-          x2="260"
-          y2="316"
-          stroke="#FDF8F5"
-          strokeWidth="1.4"
-        />
-        <line
-          className="sdetail-cap-ray"
-          x1="308"
-          y1="162"
-          x2="100"
-          y2="316"
-          stroke="#FDF8F5"
-          strokeWidth="1.4"
-        />
-
-        {/* Central experience anchor */}
-        <circle
-          className="sdetail-cap-ray"
-          cx="180"
-          cy="214"
-          r="32"
-          fill="#FF5400"
-          stroke="#FDF8F5"
-          strokeWidth="2.4"
-        />
-        <circle cx="180" cy="214" r="10" fill="#000000" />
-
-        {/* Perimeter node anchors */}
-        <circle cx="180" cy="68" r="7" fill="#FDF8F5" />
-        <circle cx="308" cy="162" r="7" fill="#FF5400" />
-        <circle cx="260" cy="316" r="7" fill="#FDF8F5" />
-        <circle cx="100" cy="316" r="7" fill="#FF5400" />
-        <circle cx="52" cy="162" r="7" fill="#FDF8F5" />
-
-        {/* Lower base arc anchor */}
+    <div
+      className="sdetail-cap-art"
+      style={{ position: 'relative', overflow: 'hidden', borderRadius: '1.25rem' }}
+      aria-hidden="true"
+    >
+      <img
+        src={asset.variants[1280].url}
+        srcSet={getRender3DSrcSet('3D-EXP-CAPS')}
+        sizes="(max-width: 767px) 92vw, 36vw"
+        width={asset.variants[1280].width}
+        height={asset.variants[1280].height}
+        alt=""
+        loading="lazy"
+        decoding="async"
+        style={{ width: '100%', height: 'auto', display: 'block', borderRadius: '1.25rem' }}
+      />
+      <svg
+        viewBox="0 0 360 480"
+        fill="none"
+        aria-hidden="true"
+        focusable="false"
+        style={{
+          position: 'absolute',
+          inset: 0,
+          width: '100%',
+          height: '100%',
+          pointerEvents: 'none',
+          opacity: 0.55,
+        }}
+      >
         <path
           className="sdetail-cap-ray"
-          d="M78 368 Q180 412 282 368"
+          d="M78 412 Q180 448 282 412"
           stroke="#FF5400"
           strokeWidth="2.4"
           strokeLinecap="round"

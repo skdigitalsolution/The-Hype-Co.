@@ -1,89 +1,68 @@
+import { RENDER_3D_REGISTRY, getRender3DSrcSet } from '@/data/assets';
+
 /**
- * Original Stage & Lighting Production Rig Diagram for SRV-01 (Events & Live Experiences).
- * Uses established brand palette (#F9E2E1, #FF5400, #000000) without implying owned rigging inventory.
+ * Photorealistic 3D Stage & Lighting Production Rig visualization for SRV-01 (Events & Live Experiences)
+ * layered cleanly with preserved `.sdetail-cap-ray` DrawSVG light beam vectors.
  */
 export function EventsProductionArt() {
+  const asset = RENDER_3D_REGISTRY['3D-EVENTS-RIG'];
+
   return (
-    <svg viewBox="0 0 460 320" fill="none" aria-hidden="true" focusable="false">
-      <rect
-        x="12"
-        y="14"
-        width="436"
-        height="292"
-        rx="24"
-        fill="var(--color-brand-cream-secondary)"
-        stroke="#000000"
-        strokeWidth="2.4"
+    <div
+      className="sdetail-cap-art"
+      style={{ position: 'relative', overflow: 'hidden', borderRadius: '1.25rem' }}
+      aria-hidden="true"
+    >
+      <img
+        src={asset.variants[1280].url}
+        srcSet={getRender3DSrcSet('3D-EVENTS-RIG')}
+        sizes="(max-width: 767px) 92vw, 38vw"
+        width={asset.variants[1280].width}
+        height={asset.variants[1280].height}
+        alt=""
+        loading="lazy"
+        decoding="async"
+        style={{ width: '100%', height: 'auto', display: 'block', borderRadius: '1.25rem' }}
       />
-      {/* Overhead Lighting Truss */}
-      <rect x="62" y="52" width="336" height="24" rx="12" fill="#000000" />
-      {/* Light Fixture Heads */}
-      <circle cx="122" cy="76" r="10" fill="#FF5400" stroke="#000000" strokeWidth="2.2" />
-      <circle cx="230" cy="76" r="12" fill="#FF5400" stroke="#000000" strokeWidth="2.2" />
-      <circle cx="338" cy="76" r="10" fill="#FF5400" stroke="#000000" strokeWidth="2.2" />
-
-      {/* Animated Beam Sightline Paths via GSAP DrawSVG */}
-      <path
-        className="sdetail-cap-ray"
-        d="M122 86 L68 232"
-        stroke="#FF5400"
-        strokeWidth="3.5"
-        strokeLinecap="round"
-      />
-      <path
-        className="sdetail-cap-ray"
-        d="M230 88 L230 220"
-        stroke="#FF5400"
-        strokeWidth="4"
-        strokeLinecap="round"
-      />
-      <path
-        className="sdetail-cap-ray"
-        d="M338 86 L392 232"
-        stroke="#FF5400"
-        strokeWidth="3.5"
-        strokeLinecap="round"
-      />
-
-      {/* Main Stage Backdrop & Platform */}
-      <rect
-        x="98"
-        y="148"
-        width="264"
-        height="86"
-        rx="14"
-        fill="#FDF8F5"
-        stroke="#000000"
-        strokeWidth="2.4"
-      />
-      <rect
-        x="128"
-        y="170"
-        width="204"
-        height="42"
-        rx="8"
-        fill="#F9E2E1"
-        stroke="#FF5400"
-        strokeWidth="2"
-      />
-      <rect
-        x="64"
-        y="234"
-        width="332"
-        height="22"
-        rx="10"
-        fill="#FF5400"
-        stroke="#000000"
-        strokeWidth="2.4"
-      />
-      {/* Audience Sightline Arcs */}
-      <path
-        d="M96 278 Q 230 260, 364 278"
-        stroke="#000000"
-        strokeWidth="2.4"
-        strokeDasharray="6 6"
-        strokeLinecap="round"
-      />
-    </svg>
+      <svg
+        viewBox="0 0 460 345"
+        fill="none"
+        aria-hidden="true"
+        focusable="false"
+        style={{
+          position: 'absolute',
+          inset: 0,
+          width: '100%',
+          height: '100%',
+          pointerEvents: 'none',
+          opacity: 0.72,
+        }}
+      >
+        <path
+          className="sdetail-cap-ray"
+          d="M116 92 L78 232"
+          stroke="#FF5400"
+          strokeWidth="2.2"
+          strokeDasharray="4 6"
+          strokeLinecap="round"
+        />
+        <path
+          className="sdetail-cap-ray"
+          d="M230 90 L230 232"
+          stroke="#FF5400"
+          strokeWidth="2.4"
+          strokeDasharray="4 6"
+          strokeLinecap="round"
+        />
+        <path
+          className="sdetail-cap-ray"
+          d="M344 92 L382 232"
+          stroke="#FF5400"
+          strokeWidth="2.2"
+          strokeDasharray="4 6"
+          strokeLinecap="round"
+        />
+      </svg>
+    </div>
   );
 }

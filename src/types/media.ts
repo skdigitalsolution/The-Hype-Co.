@@ -22,6 +22,45 @@ export interface BrandAsset {
 
 export type CanonicalImageId = 'IMG-01' | 'IMG-02' | 'IMG-03' | 'IMG-04' | 'IMG-05';
 
+export type UpgradedPhotoId =
+  | 'PHOTO-CONF-HALL'
+  | 'PHOTO-STAGE-RIG'
+  | 'PHOTO-BANQUET'
+  | 'PHOTO-PRESS'
+  | 'PHOTO-PODIUM'
+  | 'PHOTO-CLEAN-BOOTH'
+  | 'PHOTO-NETWORKING'
+  | 'PHOTO-SEMINAR';
+
+export type Render3DId =
+  | '3D-ABOUT-PORTAL'
+  | '3D-SERVICES-ORBIT'
+  | '3D-EVENTS-RIG'
+  | '3D-EXHIB-HERO'
+  | '3D-EXHIB-STAGE-01'
+  | '3D-EXHIB-STAGE-03'
+  | '3D-EXHIB-STAGE-04'
+  | '3D-EXHIB-STAGE-05'
+  | '3D-EXHIB-EXPLODED'
+  | '3D-EXP-HERO'
+  | '3D-EXP-CAPS';
+
+export interface ResponsiveMediaAsset {
+  id: string;
+  title: string;
+  alt: string;
+  aspectRatio: string;
+  naturalWidth: number;
+  naturalHeight: number;
+  variants: Partial<Record<ImageWidth, ImageVariant>> & {
+    480: ImageVariant;
+    768: ImageVariant;
+    1280: ImageVariant;
+  };
+  category: 'stock-photo' | 'conceptual-3d-render';
+  sourceNote: string;
+}
+
 export interface CanonicalImageAsset {
   id: CanonicalImageId;
   title: string;

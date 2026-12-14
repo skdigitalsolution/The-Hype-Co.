@@ -1,6 +1,6 @@
 import { SERVICE_CATEGORIES } from '@/data/services';
 import type { ServiceIllustrationKind } from '@/pages/home/servicesContent';
-import type { CanonicalImageId, VideoAssetId } from '@/types/media';
+import type { CanonicalImageId, UpgradedPhotoId, VideoAssetId } from '@/types/media';
 import type { ServiceCategory, ServiceId, ServiceSlug } from '@/types/service';
 
 export type ServiceMediaKind = 'photo-video' | 'photo' | 'vector-exhibition' | 'video-poster';
@@ -9,6 +9,7 @@ export interface ServiceMediaPlan {
   kind: ServiceMediaKind;
   assetLabel: string;
   imageId?: CanonicalImageId;
+  upgradedPhotoId?: UpgradedPhotoId;
   videoId?: VideoAssetId;
   secondaryPosterVideoId?: VideoAssetId;
   aspect: 'landscape' | 'portrait' | 'wide';
@@ -83,12 +84,12 @@ const SERVICE_FEATURE_DETAILS: Record<
     ],
     media: {
       kind: 'vector-exhibition',
-      assetLabel: 'Original Pavilion Architectural Vector Graphic',
+      assetLabel: 'Original 3D Architectural Pavilion Visualization',
       aspect: 'landscape',
-      alt: 'Architectural elevation diagram of an exhibition pavilion, display counter and overhead fascia signage',
+      alt: 'Three-quarter architectural 3D render of a modern exhibition pavilion with pale oak floor, blush acoustic walls and reception desk',
       hasThirdPartySignage: false,
       visualBasisNote:
-        'Original vector illustration used intentionally instead of mislabeling public street booth imagery as a fabricated trade-show stall.',
+        'Upgraded Phase 21.1 photorealistic 3D architectural model intentionally avoiding street kiosk proxy imagery.',
     },
     layoutVariant: 'media-right',
   },
@@ -108,14 +109,14 @@ const SERVICE_FEATURE_DETAILS: Record<
     ],
     media: {
       kind: 'photo',
-      assetLabel: 'IMG-02 (Public booth activation atmosphere)',
-      imageId: 'IMG-02',
-      aspect: 'portrait',
-      objectPosition: 'center 42%',
-      alt: 'Evening crowd engaging around an illuminated outdoor brand booth setup in India',
-      hasThirdPartySignage: true,
+      assetLabel: 'PHOTO-NETWORKING (Indoor hall activation & overhead truss audience)',
+      upgradedPhotoId: 'PHOTO-NETWORKING',
+      aspect: 'landscape',
+      objectPosition: 'center center',
+      alt: 'Crowd participating inside a large illuminated event hall with overhead production truss and presentation screen',
+      hasThirdPartySignage: false,
       visualBasisNote:
-        'Stock outdoor activation proxy showing visible storefront signage; illustrative public engagement mood only.',
+        'Upgraded Phase 21.1 licensed indoor crowd activation photograph replacing flagged outdoor kiosk proxy (IMG-02).',
     },
     layoutVariant: 'media-left',
   },
@@ -234,13 +235,13 @@ const SERVICE_FEATURE_DETAILS: Record<
     ],
     media: {
       kind: 'photo',
-      assetLabel: 'IMG-05 (Press camera crew coverage scene)',
-      imageId: 'IMG-05',
+      assetLabel: 'PHOTO-PRESS (Unbranded press briefing microphone setup)',
+      upgradedPhotoId: 'PHOTO-PRESS',
       aspect: 'landscape',
-      alt: 'Press journalists and camera operators gathered to cover an Indian launch event',
-      hasThirdPartySignage: true,
+      alt: 'Clean stage microphone mounted on a press briefing stand inside an event hall',
+      hasThirdPartySignage: false,
       visualBasisNote:
-        'Contains visible third-party news microphone logos for context only; does not imply outlet partnerships or guaranteed coverage.',
+        'Upgraded Phase 21.1 unbranded press briefing photograph avoiding third-party TV news microphone flags.',
     },
     layoutVariant: 'media-right',
   },

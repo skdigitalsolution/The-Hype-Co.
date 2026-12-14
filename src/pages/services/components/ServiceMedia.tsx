@@ -1,5 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
-import { IMAGE_REGISTRY, VIDEO_REGISTRY, getImageSrcSet } from '@/data/assets';
+import {
+  IMAGE_REGISTRY,
+  UPGRADED_PHOTO_REGISTRY,
+  VIDEO_REGISTRY,
+  getImageSrcSet,
+  getUpgradedPhotoSrcSet,
+} from '@/data/assets';
 import { useDocumentVisible } from '@/hooks/useDocumentVisible';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
@@ -45,6 +51,9 @@ export function ServiceMedia({
   const [isPlaying, setIsPlaying] = useState(false);
 
   const imageAsset = media.imageId ? IMAGE_REGISTRY[media.imageId] : undefined;
+  const upgradedPhoto = media.upgradedPhotoId
+    ? UPGRADED_PHOTO_REGISTRY[media.upgradedPhotoId]
+    : undefined;
   const videoAsset = media.videoId ? VIDEO_REGISTRY[media.videoId] : undefined;
 
   useEffect(() => {
@@ -114,18 +123,28 @@ export function ServiceMedia({
     }
   };
 
-  const posterSrc = imageAsset
-    ? imageAsset.variants[1280].url
-    : videoAsset
-      ? videoAsset.posterUrl
-      : '';
-  const posterSrcSet = imageAsset ? getImageSrcSet(imageAsset.id) : undefined;
-  const posterWidth = imageAsset
-    ? imageAsset.variants[1280].width
-    : (videoAsset?.posterWidth ?? 1280);
-  const posterHeight = imageAsset
-    ? imageAsset.variants[1280].height
-    : (videoAsset?.posterHeight ?? 720);
+  const posterSrc = upgradedPhoto
+    ? upgradedPhoto.variants[1280].url
+    : imageAsset
+      ? imageAsset.variants[1280].url
+      : videoAsset
+        ? videoAsset.posterUrl
+        : '';
+  const posterSrcSet = upgradedPhoto
+    ? getUpgradedPhotoSrcSet(media.upgradedPhotoId!)
+    : imageAsset
+      ? getImageSrcSet(imageAsset.id)
+      : undefined;
+  const posterWidth = upgradedPhoto
+    ? upgradedPhoto.variants[1280].width
+    : imageAsset
+      ? imageAsset.variants[1280].width
+      : (videoAsset?.posterWidth ?? 1280);
+  const posterHeight = upgradedPhoto
+    ? upgradedPhoto.variants[1280].height
+    : imageAsset
+      ? imageAsset.variants[1280].height
+      : (videoAsset?.posterHeight ?? 720);
 
   return (
     <figure className="services-media-figure">

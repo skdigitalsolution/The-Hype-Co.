@@ -1,0 +1,1337 @@
+{
+  "generatedAt": "2026-12-14T12:27:38.040Z",
+  "routeAudits": [
+    {
+      "route": "/",
+      "title": "",
+      "overflow1440": false,
+      "scrollHeight": 900,
+      "h1Count": 0,
+      "footerCount": 0,
+      "svgCount": 0,
+      "imgCount": 0,
+      "brokenImgCount": 0,
+      "overflow390": false
+    },
+    {
+      "route": "/about",
+      "title": "About Us | The Hype Co.",
+      "overflow1440": false,
+      "scrollHeight": 8860,
+      "h1Count": 1,
+      "footerCount": 1,
+      "svgCount": 12,
+      "imgCount": 33,
+      "brokenImgCount": 12,
+      "overflow390": false
+    },
+    {
+      "route": "/services",
+      "title": "Event & Exhibition Services | The Hype Co.",
+      "overflow1440": false,
+      "scrollHeight": 10879,
+      "h1Count": 1,
+      "footerCount": 1,
+      "svgCount": 24,
+      "imgCount": 20,
+      "brokenImgCount": 0,
+      "overflow390": false
+    },
+    {
+      "route": "/services/events-live-experiences",
+      "title": "Events & Live Experiences | The Hype Co.",
+      "overflow1440": false,
+      "scrollHeight": 9944,
+      "h1Count": 1,
+      "footerCount": 1,
+      "svgCount": 13,
+      "imgCount": 9,
+      "brokenImgCount": 0,
+      "overflow390": false
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "title": "Exhibitions, Trade Shows & Conferences | The Hype Co.",
+      "overflow1440": false,
+      "scrollHeight": 8828,
+      "h1Count": 1,
+      "footerCount": 1,
+      "svgCount": 21,
+      "imgCount": 10,
+      "brokenImgCount": 0,
+      "overflow390": false
+    },
+    {
+      "route": "/services/experiential-marketing-brand-activations",
+      "title": "Experiential Marketing & Brand Activations | The Hype Co.",
+      "overflow1440": false,
+      "scrollHeight": 8814,
+      "h1Count": 1,
+      "footerCount": 1,
+      "svgCount": 21,
+      "imgCount": 5,
+      "brokenImgCount": 0,
+      "overflow390": false
+    }
+  ],
+  "imageDecodingAudit": [
+    {
+      "route": "/",
+      "broken": [],
+      "imgs": []
+    },
+    {
+      "route": "/about",
+      "broken": [
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/ornate-event-venue-poster.webp",
+          "complete": false,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/dj-led-stage-poster.webp",
+          "complete": false,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/ornate-event-venue-poster.webp",
+          "complete": false,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/dj-led-stage-poster.webp",
+          "complete": false,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/ornate-event-venue-poster.webp",
+          "complete": false,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "Floral decoration on a celebration stage",
+          "src": "http://127.0.0.1:4179/assets/images/weddings/indian-wedding-stage-768w.webp",
+          "complete": false,
+          "naturalWidth": 768,
+          "naturalHeight": 512
+        },
+        {
+          "alt": "Confetti above a concert audience",
+          "src": "http://127.0.0.1:4179/assets/posters/concert-confetti-poster.webp",
+          "complete": false,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "An illuminated event stage",
+          "src": "http://127.0.0.1:4179/assets/posters/illuminated-event-stage-poster.webp",
+          "complete": false,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/images/weddings/indian-wedding-stage-768w.webp",
+          "complete": false,
+          "naturalWidth": 768,
+          "naturalHeight": 512
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/concert-confetti-poster.webp",
+          "complete": false,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/concert-confetti-poster.webp",
+          "complete": false,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/illuminated-event-stage-poster.webp",
+          "complete": false,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        }
+      ],
+      "imgs": [
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        },
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        },
+        {
+          "alt": "Minimalist matte cream stone portal frame with double matte ",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/about-portal-3d-768w.webp",
+          "complete": true,
+          "naturalWidth": 662,
+          "naturalHeight": 441
+        },
+        {
+          "alt": "Delegates seated in rows facing a dimly lit conference keyno",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-conference-hall-768w.webp",
+          "complete": true,
+          "naturalWidth": 604,
+          "naturalHeight": 403
+        },
+        {
+          "alt": "Stage production lighting towers, folded aluminum deck riser",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-stage-lighting-768w.webp",
+          "complete": true,
+          "naturalWidth": 604,
+          "naturalHeight": 403
+        },
+        {
+          "alt": "Close-up view of conference participants taking notes during",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-seminar-notes-480w.webp",
+          "complete": true,
+          "naturalWidth": 446,
+          "naturalHeight": 297
+        },
+        {
+          "alt": "Contemporary minimalist modular exhibition stand with white ",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-clean-booth-480w.webp",
+          "complete": true,
+          "naturalWidth": 446,
+          "naturalHeight": 297
+        },
+        {
+          "alt": "Warmly illuminated evening celebration reception tables with",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-banquet-decor-480w.webp",
+          "complete": true,
+          "naturalWidth": 446,
+          "naturalHeight": 557
+        },
+        {
+          "alt": "A silhouette against a lit production screen",
+          "src": "http://127.0.0.1:4179/assets/posters/dj-led-stage-poster.webp",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "An ornate celebration venue",
+          "src": "http://127.0.0.1:4179/assets/posters/ornate-event-venue-poster.webp",
+          "complete": true,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "Stage lighting across an auditorium",
+          "src": "http://127.0.0.1:4179/assets/images/events/corporate-event-auditorium-768w.webp",
+          "complete": true,
+          "naturalWidth": 768,
+          "naturalHeight": 512
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/dj-led-stage-poster.webp",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/ornate-event-venue-poster.webp",
+          "complete": false,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/images/events/corporate-event-auditorium-768w.webp",
+          "complete": true,
+          "naturalWidth": 768,
+          "naturalHeight": 512
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/dj-led-stage-poster.webp",
+          "complete": false,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/ornate-event-venue-poster.webp",
+          "complete": false,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/images/events/corporate-event-auditorium-768w.webp",
+          "complete": true,
+          "naturalWidth": 768,
+          "naturalHeight": 512
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/dj-led-stage-poster.webp",
+          "complete": false,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/ornate-event-venue-poster.webp",
+          "complete": false,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/images/events/corporate-event-auditorium-768w.webp",
+          "complete": true,
+          "naturalWidth": 768,
+          "naturalHeight": 512
+        },
+        {
+          "alt": "Floral decoration on a celebration stage",
+          "src": "http://127.0.0.1:4179/assets/images/weddings/indian-wedding-stage-768w.webp",
+          "complete": false,
+          "naturalWidth": 768,
+          "naturalHeight": 512
+        },
+        {
+          "alt": "Confetti above a concert audience",
+          "src": "http://127.0.0.1:4179/assets/posters/concert-confetti-poster.webp",
+          "complete": false,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "An illuminated event stage",
+          "src": "http://127.0.0.1:4179/assets/posters/illuminated-event-stage-poster.webp",
+          "complete": false,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/images/weddings/indian-wedding-stage-768w.webp",
+          "complete": false,
+          "naturalWidth": 768,
+          "naturalHeight": 512
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/concert-confetti-poster.webp",
+          "complete": false,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/illuminated-event-stage-poster.webp",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/images/weddings/indian-wedding-stage-768w.webp",
+          "complete": true,
+          "naturalWidth": 768,
+          "naturalHeight": 512
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/concert-confetti-poster.webp",
+          "complete": true,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/illuminated-event-stage-poster.webp",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/images/weddings/indian-wedding-stage-768w.webp",
+          "complete": true,
+          "naturalWidth": 768,
+          "naturalHeight": 512
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/concert-confetti-poster.webp",
+          "complete": false,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/illuminated-event-stage-poster.webp",
+          "complete": false,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        }
+      ]
+    },
+    {
+      "route": "/services",
+      "broken": [],
+      "imgs": [
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        },
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        },
+        {
+          "alt": "Tactile studio scale maquette showing cream and blush circul",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/services-orbit-3d-480w.webp",
+          "complete": true,
+          "naturalWidth": 403,
+          "naturalHeight": 226
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/events-stage-rig-3d-480w.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 360
+        },
+        {
+          "alt": "Corporate auditorium audience beneath stage lighting during ",
+          "src": "http://127.0.0.1:4179/assets/images/events/corporate-event-auditorium-768w.webp",
+          "complete": true,
+          "naturalWidth": 691,
+          "naturalHeight": 460
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/exhibitions-pavilion-hero-3d-480w.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 270
+        },
+        {
+          "alt": "Three-quarter architectural 3D model of a modern trade show ",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/exhibitions-pavilion-hero-3d-768w.webp",
+          "complete": true,
+          "naturalWidth": 662,
+          "naturalHeight": 372
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/experiential-hero-3d-480w.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 270
+        },
+        {
+          "alt": "Crowd participating inside a large illuminated event hall wi",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-networking-hall-768w.webp",
+          "complete": true,
+          "naturalWidth": 691,
+          "naturalHeight": 460
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-conference-hall-480w.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 320
+        },
+        {
+          "alt": "Formal evening corporate dinner and conference venue lightin",
+          "src": "http://127.0.0.1:4179/assets/images/events/corporate-event-auditorium-768w.webp",
+          "complete": true,
+          "naturalWidth": 691,
+          "naturalHeight": 460
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/images/weddings/indian-wedding-stage-480w.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 320
+        },
+        {
+          "alt": "Indian wedding stage decorated with warm lighting, golden co",
+          "src": "http://127.0.0.1:4179/assets/images/weddings/indian-wedding-stage-768w.webp",
+          "complete": true,
+          "naturalWidth": 691,
+          "naturalHeight": 460
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/festival-audience-poster.webp",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "Packed outdoor music and cultural audience watching an illum",
+          "src": "http://127.0.0.1:4179/assets/posters/festival-audience-poster.webp",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/posters/dj-led-stage-poster.webp",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "Multi-panel matrix LED lighting screens behind a live event ",
+          "src": "http://127.0.0.1:4179/assets/posters/dj-led-stage-poster.webp",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-press-briefing-480w.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 321
+        },
+        {
+          "alt": "Clean stage microphone mounted on a press briefing stand ins",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-press-briefing-768w.webp",
+          "complete": true,
+          "naturalWidth": 691,
+          "naturalHeight": 461
+        },
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        }
+      ]
+    },
+    {
+      "route": "/services/events-live-experiences",
+      "broken": [],
+      "imgs": [
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        },
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        },
+        {
+          "alt": "Audience gathered before a brightly lit live concert stage i",
+          "src": "http://127.0.0.1:4179/assets/posters/concert-audience-poster.webp",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "Rows of corporate delegates seated inside an illuminated aud",
+          "src": "http://127.0.0.1:4179/assets/images/events/corporate-event-auditorium-1920w.webp",
+          "complete": true,
+          "naturalWidth": 1324,
+          "naturalHeight": 883
+        },
+        {
+          "alt": "Live audience celebrating beneath shimmering confetti during",
+          "src": "http://127.0.0.1:4179/assets/posters/concert-confetti-poster.webp",
+          "complete": true,
+          "naturalWidth": 720,
+          "naturalHeight": 1280
+        },
+        {
+          "alt": "Wide illuminated indoor event hall showcasing scenic stage l",
+          "src": "http://127.0.0.1:4179/assets/posters/illuminated-event-stage-poster.webp",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "Evening gala banquet tables illuminated under ambient warm e",
+          "src": "http://127.0.0.1:4179/assets/posters/gala-party-poster.webp",
+          "complete": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 720
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/events-stage-rig-3d-768w.webp",
+          "complete": true,
+          "naturalWidth": 547,
+          "naturalHeight": 410
+        },
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        }
+      ]
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "broken": [],
+      "imgs": [
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        },
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        },
+        {
+          "alt": "Three-quarter architectural 3D model of a modern trade show ",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/exhibitions-pavilion-hero-3d-1280w.webp",
+          "complete": true,
+          "naturalWidth": 1296,
+          "naturalHeight": 729
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/exhibitions-stage-01-1280w.webp",
+          "complete": true,
+          "naturalWidth": 806,
+          "naturalHeight": 453
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/exhibitions-stage-03-1280w.webp",
+          "complete": true,
+          "naturalWidth": 806,
+          "naturalHeight": 453
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/exhibitions-stage-04-1280w.webp",
+          "complete": true,
+          "naturalWidth": 806,
+          "naturalHeight": 453
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/exhibitions-stage-05-1280w.webp",
+          "complete": true,
+          "naturalWidth": 806,
+          "naturalHeight": 453
+        },
+        {
+          "alt": "06 Handover-Ready Exhibition Pavilion",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/exhibitions-pavilion-hero-3d-1280w.webp",
+          "complete": true,
+          "naturalWidth": 806,
+          "naturalHeight": 453
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/exhibitions-exploded-3d-768w.webp",
+          "complete": true,
+          "naturalWidth": 518,
+          "naturalHeight": 691
+        },
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        }
+      ]
+    },
+    {
+      "route": "/services/experiential-marketing-brand-activations",
+      "broken": [],
+      "imgs": [
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        },
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        },
+        {
+          "alt": "Radial architectural 3D installation showing a dark slatted ",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/experiential-hero-3d-1280w.webp",
+          "complete": true,
+          "naturalWidth": 1296,
+          "naturalHeight": 729
+        },
+        {
+          "alt": "",
+          "src": "http://127.0.0.1:4179/assets/visual-upgrade/3d/experiential-caps-3d-768w.webp",
+          "complete": true,
+          "naturalWidth": 518,
+          "naturalHeight": 691
+        },
+        {
+          "alt": "THE HYPE CO.",
+          "src": "http://127.0.0.1:4179/assets/brand/optimized/the-hype-co-logo-400w.webp",
+          "complete": true,
+          "naturalWidth": 400,
+          "naturalHeight": 400
+        }
+      ]
+    }
+  ],
+  "interactions": {
+    "executionCycle": {
+      "before": "Creativity, principle 1 / 5",
+      "after": "Creativity, principle 1 / 5"
+    },
+    "aboutDialog": {
+      "open": true,
+      "title": "Companies",
+      "imgWidth": 380
+    },
+    "exhibStage2": {
+      "selected": "true",
+      "pipsVisible": 2,
+      "wireframeActive": true
+    },
+    "exhibStage6": {
+      "selected": "true",
+      "pipsVisible": 6,
+      "stage6ActiveImg": "/assets/visual-upgrade/3d/exhibitions-pavilion-hero-3d-1280w.webp"
+    },
+    "expStage3": {
+      "selected": "true",
+      "pill": "Stage 03 of 05",
+      "hubImgHref": "/assets/visual-upgrade/3d/experiential-hero-3d-768w.webp"
+    },
+    "expPreselect": {
+      "open": true,
+      "value": "SRV-03"
+    }
+  },
+  "viewports15Exhibitions": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "scrollWidth": 1905,
+      "clientWidth": 1905,
+      "overflow": false
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "scrollWidth": 1425,
+      "clientWidth": 1425,
+      "overflow": false
+    },
+    {
+      "w": 1366,
+      "h": 768,
+      "scrollWidth": 1351,
+      "clientWidth": 1351,
+      "overflow": false
+    },
+    {
+      "w": 1280,
+      "h": 800,
+      "scrollWidth": 1265,
+      "clientWidth": 1265,
+      "overflow": false
+    },
+    {
+      "w": 1024,
+      "h": 768,
+      "scrollWidth": 1009,
+      "clientWidth": 1009,
+      "overflow": false
+    },
+    {
+      "w": 900,
+      "h": 1200,
+      "scrollWidth": 885,
+      "clientWidth": 885,
+      "overflow": false
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false
+    },
+    {
+      "w": 640,
+      "h": 960,
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "overflow": false
+    },
+    {
+      "w": 480,
+      "h": 800,
+      "scrollWidth": 480,
+      "clientWidth": 480,
+      "overflow": false
+    },
+    {
+      "w": 414,
+      "h": 896,
+      "scrollWidth": 414,
+      "clientWidth": 414,
+      "overflow": false
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false
+    },
+    {
+      "w": 375,
+      "h": 812,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflow": false
+    },
+    {
+      "w": 360,
+      "h": 800,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflow": false
+    },
+    {
+      "w": 568,
+      "h": 320,
+      "scrollWidth": 568,
+      "clientWidth": 568,
+      "overflow": false
+    }
+  ],
+  "viewports15Home": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "scrollWidth": 1905,
+      "clientWidth": 1905,
+      "overflow": false
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "scrollWidth": 1425,
+      "clientWidth": 1425,
+      "overflow": false
+    },
+    {
+      "w": 1366,
+      "h": 768,
+      "scrollWidth": 1351,
+      "clientWidth": 1351,
+      "overflow": false
+    },
+    {
+      "w": 1280,
+      "h": 800,
+      "scrollWidth": 1265,
+      "clientWidth": 1265,
+      "overflow": false
+    },
+    {
+      "w": 1024,
+      "h": 768,
+      "scrollWidth": 1009,
+      "clientWidth": 1009,
+      "overflow": false
+    },
+    {
+      "w": 900,
+      "h": 1200,
+      "scrollWidth": 885,
+      "clientWidth": 885,
+      "overflow": false
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false
+    },
+    {
+      "w": 640,
+      "h": 960,
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "overflow": false
+    },
+    {
+      "w": 480,
+      "h": 800,
+      "scrollWidth": 480,
+      "clientWidth": 480,
+      "overflow": false
+    },
+    {
+      "w": 414,
+      "h": 896,
+      "scrollWidth": 414,
+      "clientWidth": 414,
+      "overflow": false
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false
+    },
+    {
+      "w": 375,
+      "h": 812,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflow": false
+    },
+    {
+      "w": 360,
+      "h": 800,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": false
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflow": false
+    },
+    {
+      "w": 568,
+      "h": 320,
+      "scrollWidth": 568,
+      "clientWidth": 568,
+      "overflow": false
+    }
+  ],
+  "lifecycle10Cycles": [
+    {
+      "cycle": 1,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 2,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 3,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 4,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 5,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 6,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 7,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 8,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 9,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 10,
+      "overflow": false,
+      "footerCount": 1
+    }
+  ],
+  "devParity": [
+    {
+      "route": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "overflow": false,
+      "brokenImgs": 37
+    },
+    {
+      "route": "/services",
+      "title": "Event & Exhibition Services | The Hype Co.",
+      "overflow": false,
+      "brokenImgs": 14
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "title": "Exhibitions, Trade Shows & Conferences | The Hype Co.",
+      "overflow": false,
+      "brokenImgs": 5
+    }
+  ],
+  "reducedMotion": [
+    {
+      "route": "/",
+      "overflow": false,
+      "heroOpacity": "1"
+    },
+    {
+      "route": "/about",
+      "overflow": false,
+      "heroOpacity": "1"
+    },
+    {
+      "route": "/services",
+      "overflow": false,
+      "heroOpacity": "1"
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "overflow": false,
+      "heroOpacity": "1"
+    }
+  ],
+  "edgeResults": {
+    "checks": [
+      {
+        "route": "/",
+        "overflow": false,
+        "brokenImgs": 37,
+        "mobOverflow": false
+      },
+      {
+        "route": "/services/exhibitions-trade-shows-conferences",
+        "overflow": false,
+        "brokenImgs": 5,
+        "mobOverflow": false
+      }
+    ],
+    "consoleErrors": 0
+  },
+  "nativeZoomChecks": [
+    {
+      "zoom": "100%",
+      "dpr": 1.0299999713897705,
+      "overflow": false,
+      "clientWidth": 1331
+    },
+    {
+      "zoom": "125%",
+      "dpr": 1.0299999713897705,
+      "overflow": false,
+      "clientWidth": 1331
+    },
+    {
+      "zoom": "150%",
+      "dpr": 1.0299999713897705,
+      "overflow": false,
+      "clientWidth": 1331
+    },
+    {
+      "zoom": "175%",
+      "dpr": 1.0299999713897705,
+      "overflow": false,
+      "clientWidth": 1317
+    },
+    {
+      "zoom": "200%",
+      "dpr": 1.0299999713897705,
+      "overflow": false,
+      "clientWidth": 1317
+    }
+  ],
+  "performance5x5": {
+    "homeDesktop": [
+      {
+        "run": 1,
+        "lcp": 236,
+        "fcp": 236,
+        "cls": 0.000037,
+        "ttfb": 2.6,
+        "tbtProxy": 254,
+        "requests": 15,
+        "transferredBytes": 2814231
+      },
+      {
+        "run": 2,
+        "lcp": 288,
+        "fcp": 288,
+        "cls": 0.000037,
+        "ttfb": 3.2,
+        "tbtProxy": 66,
+        "requests": 15,
+        "transferredBytes": 2814231
+      },
+      {
+        "run": 3,
+        "lcp": 248,
+        "fcp": 248,
+        "cls": 0.000037,
+        "ttfb": 3.1,
+        "tbtProxy": 38,
+        "requests": 15,
+        "transferredBytes": 2814231
+      },
+      {
+        "run": 4,
+        "lcp": 244,
+        "fcp": 244,
+        "cls": 0.000037,
+        "ttfb": 3.1,
+        "tbtProxy": 60,
+        "requests": 15,
+        "transferredBytes": 2814231
+      },
+      {
+        "run": 5,
+        "lcp": 284,
+        "fcp": 284,
+        "cls": 0.000037,
+        "ttfb": 2.6,
+        "tbtProxy": 45,
+        "requests": 15,
+        "transferredBytes": 2814231
+      }
+    ],
+    "homeMobile": [
+      {
+        "run": 1,
+        "lcp": 256,
+        "fcp": 256,
+        "cls": 0,
+        "ttfb": 4.3,
+        "tbtProxy": 64,
+        "requests": 17,
+        "transferredBytes": 2862823
+      },
+      {
+        "run": 2,
+        "lcp": 284,
+        "fcp": 284,
+        "cls": 0,
+        "ttfb": 2.2,
+        "tbtProxy": 26,
+        "requests": 17,
+        "transferredBytes": 2862823
+      },
+      {
+        "run": 3,
+        "lcp": 196,
+        "fcp": 196,
+        "cls": 0,
+        "ttfb": 2.4,
+        "tbtProxy": 32,
+        "requests": 17,
+        "transferredBytes": 2862823
+      },
+      {
+        "run": 4,
+        "lcp": 208,
+        "fcp": 208,
+        "cls": 0,
+        "ttfb": 5.3,
+        "tbtProxy": 22,
+        "requests": 17,
+        "transferredBytes": 2862823
+      },
+      {
+        "run": 5,
+        "lcp": 200,
+        "fcp": 200,
+        "cls": 0,
+        "ttfb": 3.2,
+        "tbtProxy": 23,
+        "requests": 17,
+        "transferredBytes": 2862823
+      }
+    ],
+    "exhibDesktop": [
+      {
+        "run": 1,
+        "lcp": 416,
+        "fcp": 132,
+        "cls": 0,
+        "ttfb": 3.6,
+        "tbtProxy": 144,
+        "requests": 19,
+        "transferredBytes": 576308
+      },
+      {
+        "run": 2,
+        "lcp": 324,
+        "fcp": 108,
+        "cls": 0,
+        "ttfb": 2.8,
+        "tbtProxy": 74,
+        "requests": 18,
+        "transferredBytes": 506214
+      },
+      {
+        "run": 3,
+        "lcp": 716,
+        "fcp": 500,
+        "cls": 0,
+        "ttfb": 3,
+        "tbtProxy": 89,
+        "requests": 18,
+        "transferredBytes": 506214
+      },
+      {
+        "run": 4,
+        "lcp": 312,
+        "fcp": 108,
+        "cls": 0,
+        "ttfb": 2.9,
+        "tbtProxy": 55,
+        "requests": 18,
+        "transferredBytes": 506214
+      },
+      {
+        "run": 5,
+        "lcp": 320,
+        "fcp": 100,
+        "cls": 0,
+        "ttfb": 3.9,
+        "tbtProxy": 81,
+        "requests": 18,
+        "transferredBytes": 506214
+      }
+    ],
+    "exhibMobile": [
+      {
+        "run": 1,
+        "lcp": 368,
+        "fcp": 136,
+        "cls": 0,
+        "ttfb": 3.2,
+        "tbtProxy": 87,
+        "requests": 18,
+        "transferredBytes": 453796
+      },
+      {
+        "run": 2,
+        "lcp": 212,
+        "fcp": 88,
+        "cls": 0,
+        "ttfb": 2.5,
+        "tbtProxy": 27,
+        "requests": 18,
+        "transferredBytes": 453796
+      },
+      {
+        "run": 3,
+        "lcp": 288,
+        "fcp": 144,
+        "cls": 0,
+        "ttfb": 2.6,
+        "tbtProxy": 27,
+        "requests": 18,
+        "transferredBytes": 453796
+      },
+      {
+        "run": 4,
+        "lcp": 232,
+        "fcp": 96,
+        "cls": 0,
+        "ttfb": 6.9,
+        "tbtProxy": 20,
+        "requests": 18,
+        "transferredBytes": 453796
+      },
+      {
+        "run": 5,
+        "lcp": 216,
+        "fcp": 96,
+        "cls": 0,
+        "ttfb": 5,
+        "tbtProxy": 23,
+        "requests": 18,
+        "transferredBytes": 453796
+      }
+    ]
+  },
+  "consoleErrors": [],
+  "failedRequests": []
+}

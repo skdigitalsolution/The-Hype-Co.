@@ -3,6 +3,10 @@ import type {
   CanonicalImageAsset,
   CanonicalImageId,
   CanonicalVideoAsset,
+  ImageWidth,
+  Render3DId,
+  ResponsiveMediaAsset,
+  UpgradedPhotoId,
   VideoAssetId,
 } from '@/types/media';
 import { getPublicAssetUrl } from '@/utils/assetUrl';
@@ -483,5 +487,284 @@ export function getImageSrcSet(id: CanonicalImageId): string {
   const { variants } = IMAGE_REGISTRY[id];
   return [480, 768, 1280, 1920]
     .map((w) => `${variants[w as 480 | 768 | 1280 | 1920].url} ${w}w`)
+    .join(', ');
+}
+
+function makePhotoAsset(
+  id: UpgradedPhotoId,
+  slug: string,
+  title: string,
+  alt: string,
+  dims: {
+    w480: [number, number];
+    w768: [number, number];
+    w1280: [number, number];
+    w1920: [number, number];
+  },
+  aspectRatio: string,
+  sourceNote: string,
+): ResponsiveMediaAsset {
+  return {
+    id,
+    title,
+    alt,
+    aspectRatio,
+    naturalWidth: dims.w1920[0],
+    naturalHeight: dims.w1920[1],
+    variants: {
+      480: {
+        width: dims.w480[0],
+        height: dims.w480[1],
+        url: getPublicAssetUrl(`assets/visual-upgrade/photography/${slug}-480w.webp`),
+      },
+      768: {
+        width: dims.w768[0],
+        height: dims.w768[1],
+        url: getPublicAssetUrl(`assets/visual-upgrade/photography/${slug}-768w.webp`),
+      },
+      1280: {
+        width: dims.w1280[0],
+        height: dims.w1280[1],
+        url: getPublicAssetUrl(`assets/visual-upgrade/photography/${slug}-1280w.webp`),
+      },
+      1920: {
+        width: dims.w1920[0],
+        height: dims.w1920[1],
+        url: getPublicAssetUrl(`assets/visual-upgrade/photography/${slug}-1920w.webp`),
+      },
+    },
+    category: 'stock-photo',
+    sourceNote,
+  };
+}
+
+function makeRender3DAsset(
+  id: Render3DId,
+  slug: string,
+  title: string,
+  alt: string,
+  dims: { w480: [number, number]; w768: [number, number]; w1280: [number, number] },
+  aspectRatio: string,
+  sourceNote: string,
+): ResponsiveMediaAsset {
+  return {
+    id,
+    title,
+    alt,
+    aspectRatio,
+    naturalWidth: dims.w1280[0],
+    naturalHeight: dims.w1280[1],
+    variants: {
+      480: {
+        width: dims.w480[0],
+        height: dims.w480[1],
+        url: getPublicAssetUrl(`assets/visual-upgrade/3d/${slug}-480w.webp`),
+      },
+      768: {
+        width: dims.w768[0],
+        height: dims.w768[1],
+        url: getPublicAssetUrl(`assets/visual-upgrade/3d/${slug}-768w.webp`),
+      },
+      1280: {
+        width: dims.w1280[0],
+        height: dims.w1280[1],
+        url: getPublicAssetUrl(`assets/visual-upgrade/3d/${slug}-1280w.webp`),
+      },
+    },
+    category: 'conceptual-3d-render',
+    sourceNote,
+  };
+}
+
+export const UPGRADED_PHOTO_REGISTRY: Record<UpgradedPhotoId, ResponsiveMediaAsset> = {
+  'PHOTO-CONF-HALL': makePhotoAsset(
+    'PHOTO-CONF-HALL',
+    'photo-conference-hall',
+    'Corporate Conference Audience Session',
+    'Delegates seated in rows facing a dimly lit conference keynote presentation',
+    { w480: [480, 320], w768: [768, 512], w1280: [1280, 853], w1920: [1920, 1280] },
+    '3:2',
+    'Unsplash (Headway, photo ID F2KRf_QfCqw) — Free commercial license, unbranded crowd.',
+  ),
+  'PHOTO-STAGE-RIG': makePhotoAsset(
+    'PHOTO-STAGE-RIG',
+    'photo-stage-lighting',
+    'Backstage Lighting Truss & Production Setup',
+    'Stage production lighting towers, folded aluminum deck risers and road cases prepared prior to showtime',
+    { w480: [480, 320], w768: [768, 512], w1280: [1280, 853], w1920: [1920, 1280] },
+    '3:2',
+    'Unsplash (Ambitious Studio | Rick Barrett, photo ID dadr6UMaAoA) — Free license, unbranded rigging.',
+  ),
+  'PHOTO-BANQUET': makePhotoAsset(
+    'PHOTO-BANQUET',
+    'photo-banquet-decor',
+    'Formal Reception Banquet Table Setting',
+    'Warmly illuminated evening celebration reception tables with glassware, floral accents and ambient string lighting',
+    { w480: [480, 600], w768: [768, 960], w1280: [1280, 1600], w1920: [1920, 2400] },
+    '4:5',
+    'Unsplash (Francesco Liotti, photo ID Srus1IfxzUc) — Free license, hospitality setup.',
+  ),
+  'PHOTO-PRESS': makePhotoAsset(
+    'PHOTO-PRESS',
+    'photo-press-briefing',
+    'Press & Stage Microphone Podium',
+    'Unbranded stage briefing microphone on a sleek dark stand inside an event hall with soft bokeh lighting',
+    { w480: [480, 321], w768: [768, 513], w1280: [1280, 855], w1920: [1920, 1283] },
+    '3:2',
+    'Unsplash (Clint Patterson, photo ID Wce1i00U8eM) — Unbranded press briefing equipment.',
+  ),
+  'PHOTO-PODIUM': makePhotoAsset(
+    'PHOTO-PODIUM',
+    'photo-podium-stage',
+    'Keynote Speaking Podium on Timber Stage',
+    'Acrylic and aluminum presentation lectern lit from above on a warm timber conference stage',
+    { w480: [480, 600], w768: [768, 960], w1280: [1280, 1600], w1920: [1920, 2400] },
+    '4:5',
+    'Unsplash (Wesley Tingey, photo ID bWRX_obQAl8) — Clean keynote podium.',
+  ),
+  'PHOTO-CLEAN-BOOTH': makePhotoAsset(
+    'PHOTO-CLEAN-BOOTH',
+    'photo-clean-booth',
+    'Modern Clean Exhibition Booth & Timber Wall',
+    'Contemporary minimalist modular exhibition stand with white front counter, backlit wall spotlights and fluted timber wall backdrop',
+    { w480: [480, 320], w768: [768, 512], w1280: [1280, 853], w1920: [1920, 1280] },
+    '3:2',
+    'Unsplash (Mockaps, photo ID ZwUi6HyUVlQ) — Clean unbranded exhibition stand.',
+  ),
+  'PHOTO-NETWORKING': makePhotoAsset(
+    'PHOTO-NETWORKING',
+    'photo-networking-hall',
+    'Indoor Hall Audience & Overhead Production Truss',
+    'Attendees gathered beneath an indoor hall production truss system and wide presentation screen',
+    { w480: [480, 320], w768: [768, 512], w1280: [1280, 853], w1920: [1920, 1280] },
+    '3:2',
+    'Unsplash (Jakob Dalbjörn, photo ID cuKJre3nyYc) — Indoor networking & truss setup.',
+  ),
+  'PHOTO-SEMINAR': makePhotoAsset(
+    'PHOTO-SEMINAR',
+    'photo-seminar-notes',
+    'Delegate Note-Taking During Seminar Session',
+    'Close-up view of conference participants taking notes during a corporate learning session',
+    { w480: [480, 320], w768: [768, 512], w1280: [1280, 853], w1920: [1920, 1280] },
+    '3:2',
+    'Unsplash (The Climate Reality Project, photo ID Hb6uWq0i4MI) — Clean delegate focus.',
+  ),
+};
+
+export const RENDER_3D_REGISTRY: Record<Render3DId, ResponsiveMediaAsset> = {
+  '3D-ABOUT-PORTAL': makeRender3DAsset(
+    '3D-ABOUT-PORTAL',
+    'about-portal-3d',
+    'Conceptual Stage Door Portal 3D Render',
+    'Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar revealing warm orange studio light',
+    { w480: [480, 320], w768: [768, 512], w1280: [1248, 832] },
+    '3:2',
+    'Original Nano Banana 3D conceptual studio render (Phase 21.1). Not a completed venue photograph.',
+  ),
+  '3D-SERVICES-ORBIT': makeRender3DAsset(
+    '3D-SERVICES-ORBIT',
+    'services-orbit-3d',
+    'Conceptual Orbital Discipline Model 3D Render',
+    'Tactile studio scale maquette showing cream and blush circular stage plinths aligned along a brushed vermilion track',
+    { w480: [480, 270], w768: [768, 432], w1280: [1280, 720] },
+    '16:9',
+    'Original Nano Banana 3D conceptual studio render (Phase 21.1).',
+  ),
+  '3D-EVENTS-RIG': makeRender3DAsset(
+    '3D-EVENTS-RIG',
+    'events-stage-rig-3d',
+    'Conceptual Live Stage Production Rig 3D Render',
+    'Architectural 3D dark studio visualization of a box-truss spotlight grid, speaker arrays and multi-level concert stage platform',
+    { w480: [480, 360], w768: [768, 576], w1280: [1152, 864] },
+    '4:3',
+    'Original Nano Banana 3D conceptual studio render (Phase 21.1). Not an engineering drawing.',
+  ),
+  '3D-EXHIB-HERO': makeRender3DAsset(
+    '3D-EXHIB-HERO',
+    'exhibitions-pavilion-hero-3d',
+    'Conceptual 3D Exhibition Pavilion',
+    'Three-quarter architectural 3D model of a modern trade show pavilion with pale oak floor deck, blush acoustic slats, backlit niche and reception counter',
+    { w480: [480, 270], w768: [768, 432], w1280: [1280, 720] },
+    '16:9',
+    'Original Nano Banana 3D conceptual studio render (Phase 21.1). Not a completed exhibition booth.',
+  ),
+  '3D-EXHIB-STAGE-01': makeRender3DAsset(
+    '3D-EXHIB-STAGE-01',
+    'exhibitions-stage-01',
+    'Pavilion Assembly Stage 01: Floor Platform',
+    'Raised pale oak exhibition platform with brushed aluminum perimeter trim on a seamless warm studio floor',
+    { w480: [480, 270], w768: [768, 432], w1280: [1280, 720] },
+    '16:9',
+    'Camera-locked 3D progressive render (Stage 01).',
+  ),
+  '3D-EXHIB-STAGE-03': makeRender3DAsset(
+    '3D-EXHIB-STAGE-03',
+    'exhibitions-stage-03',
+    'Pavilion Assembly Stage 03: Display Walls',
+    'Oak floor deck with matte steel canopy frame, blush acoustic walls and recessed central wall bay added',
+    { w480: [480, 270], w768: [768, 432], w1280: [1280, 720] },
+    '16:9',
+    'Camera-locked 3D progressive render (Stage 03).',
+  ),
+  '3D-EXHIB-STAGE-04': makeRender3DAsset(
+    '3D-EXHIB-STAGE-04',
+    'exhibitions-stage-04',
+    'Pavilion Assembly Stage 04: Reception Counter',
+    'Front curved off-white reception desk placed on the front-left aisle alongside completed pavilion wall modules',
+    { w480: [480, 270], w768: [768, 432], w1280: [1280, 720] },
+    '16:9',
+    'Camera-locked 3D progressive render (Stage 04).',
+  ),
+  '3D-EXHIB-STAGE-05': makeRender3DAsset(
+    '3D-EXHIB-STAGE-05',
+    'exhibitions-stage-05',
+    'Pavilion Assembly Stage 05: Branded Surfaces',
+    'Reception desk finished with vermilion orange accent panel and overhead black canopy illuminated with orange trim',
+    { w480: [480, 270], w768: [768, 432], w1280: [1280, 720] },
+    '16:9',
+    'Camera-locked 3D progressive render (Stage 05).',
+  ),
+  '3D-EXHIB-EXPLODED': makeRender3DAsset(
+    '3D-EXHIB-EXPLODED',
+    'exhibitions-exploded-3d',
+    'Exploded Modular Exhibition Display Stack 3D Render',
+    'Four separated architectural exhibition components hovering vertically: overhead black fascia, backlit panel, display desk and oak plinth',
+    { w480: [480, 640], w768: [768, 1024], w1280: [864, 1152] },
+    '3:4',
+    'Original Nano Banana 3D conceptual studio render (Phase 21.1).',
+  ),
+  '3D-EXP-HERO': makeRender3DAsset(
+    '3D-EXP-HERO',
+    'experiential-hero-3d',
+    'Conceptual Brand Activation Hub 3D Render',
+    'Radial architectural 3D installation showing a dark slatted cylindrical experience hub surrounded by blush and vermilion interaction stations',
+    { w480: [480, 270], w768: [768, 432], w1280: [1280, 720] },
+    '16:9',
+    'Original Nano Banana 3D conceptual studio render (Phase 21.1). Not a client activation campaign.',
+  ),
+  '3D-EXP-CAPS': makeRender3DAsset(
+    '3D-EXP-CAPS',
+    'experiential-caps-3d',
+    'Conceptual Pentagonal Experience Monolith 3D Render',
+    'Dark charcoal faceted pentagonal frame housing brushed vermilion aluminum cylinder and frosted vertical diffusers on studio sweep',
+    { w480: [480, 640], w768: [768, 1024], w1280: [864, 1152] },
+    '3:4',
+    'Original Nano Banana 3D conceptual studio render (Phase 21.1).',
+  ),
+};
+
+export function getUpgradedPhotoSrcSet(id: UpgradedPhotoId): string {
+  const { variants } = UPGRADED_PHOTO_REGISTRY[id];
+  return [480, 768, 1280, 1920]
+    .filter((w) => variants[w as ImageWidth])
+    .map((w) => `${variants[w as ImageWidth]!.url} ${w}w`)
+    .join(', ');
+}
+
+export function getRender3DSrcSet(id: Render3DId): string {
+  const { variants } = RENDER_3D_REGISTRY[id];
+  return [480, 768, 1280]
+    .filter((w) => variants[w as ImageWidth])
+    .map((w) => `${variants[w as ImageWidth]!.url} ${w}w`)
     .join(', ');
 }

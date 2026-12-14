@@ -1,6 +1,12 @@
 import { Fragment, useEffect, useRef, useState } from 'react';
 import { gsap, ScrollTrigger, useGSAP } from '@/animations/core/gsap';
-import { IMAGE_REGISTRY, VIDEO_REGISTRY, getImageSrcSet } from '@/data/assets';
+import {
+  IMAGE_REGISTRY,
+  UPGRADED_PHOTO_REGISTRY,
+  VIDEO_REGISTRY,
+  getImageSrcSet,
+  getUpgradedPhotoSrcSet,
+} from '@/data/assets';
 import { useDocumentVisible } from '@/hooks/useDocumentVisible';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
@@ -20,6 +26,9 @@ function MarqueeMediaTile({ tile, canPlay, ariaHidden }: MarqueeVideoTileProps) 
   const [videoFailed, setVideoFailed] = useState(false);
 
   const imageAsset = tile.imageId ? IMAGE_REGISTRY[tile.imageId] : undefined;
+  const upgradedPhoto = tile.upgradedPhotoId
+    ? UPGRADED_PHOTO_REGISTRY[tile.upgradedPhotoId]
+    : undefined;
   const videoAsset = tile.videoId ? VIDEO_REGISTRY[tile.videoId] : undefined;
 
   useEffect(() => {
@@ -49,6 +58,24 @@ function MarqueeMediaTile({ tile, canPlay, ariaHidden }: MarqueeVideoTileProps) 
       el.pause();
     }
   }, [canPlay, inView, tile.mediaKind, videoFailed]);
+
+  if (tile.mediaKind === 'image' && upgradedPhoto) {
+    return (
+      <div ref={tileRef} aria-hidden={ariaHidden || undefined} className="home-showcase-slide">
+        <img
+          src={upgradedPhoto.variants[768].url}
+          srcSet={getUpgradedPhotoSrcSet(tile.upgradedPhotoId!)}
+          sizes="(max-width: 767px) 54vw, 34vw"
+          width={upgradedPhoto.variants[768].width}
+          height={upgradedPhoto.variants[768].height}
+          alt={tile.alt}
+          loading="lazy"
+          decoding="async"
+          className="home-showcase-slide-media"
+        />
+      </div>
+    );
+  }
 
   if (tile.mediaKind === 'image' && imageAsset) {
     return (

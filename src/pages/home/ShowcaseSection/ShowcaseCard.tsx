@@ -1,7 +1,13 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { DrawSVGPlugin, gsap, useGSAP } from '@/animations/core/gsap';
 import { ArrowIcon } from '@/components/ui/ArrowIcon';
-import { IMAGE_REGISTRY, VIDEO_REGISTRY, getImageSrcSet } from '@/data/assets';
+import {
+  IMAGE_REGISTRY,
+  UPGRADED_PHOTO_REGISTRY,
+  VIDEO_REGISTRY,
+  getImageSrcSet,
+  getUpgradedPhotoSrcSet,
+} from '@/data/assets';
 import { useDocumentVisible } from '@/hooks/useDocumentVisible';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
@@ -39,6 +45,9 @@ export function ShowcaseCard({ card, ready }: ShowcaseCardProps) {
   const [videoFailed, setVideoFailed] = useState(false);
 
   const primaryImage = card.primaryImageId ? IMAGE_REGISTRY[card.primaryImageId] : undefined;
+  const upgradedPhoto = card.upgradedPhotoId
+    ? UPGRADED_PHOTO_REGISTRY[card.upgradedPhotoId]
+    : undefined;
   const primaryVideo = card.primaryVideoId ? VIDEO_REGISTRY[card.primaryVideoId] : undefined;
   const hoverPoster = VIDEO_REGISTRY[card.hoverPosterVideoId];
 
@@ -138,7 +147,20 @@ export function ShowcaseCard({ card, ready }: ShowcaseCardProps) {
         className="home-showcase-card"
       >
         <div className="home-showcase-card-media">
-          {card.primaryKind === 'image' && primaryImage ? (
+          {card.primaryKind === 'image' && upgradedPhoto ? (
+            <img
+              src={upgradedPhoto.variants[768].url}
+              srcSet={getUpgradedPhotoSrcSet(card.upgradedPhotoId!)}
+              sizes="(max-width: 767px) 96vw, (max-width: 991px) 48vw, 31vw"
+              width={upgradedPhoto.variants[768].width}
+              height={upgradedPhoto.variants[768].height}
+              alt={card.alt}
+              loading="lazy"
+              decoding="async"
+              style={card.objectPosition ? { objectPosition: card.objectPosition } : undefined}
+              className="home-showcase-card-img"
+            />
+          ) : card.primaryKind === 'image' && primaryImage ? (
             <img
               src={primaryImage.variants[768].url}
               srcSet={getImageSrcSet(primaryImage.id)}

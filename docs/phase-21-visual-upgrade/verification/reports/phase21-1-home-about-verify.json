@@ -1,0 +1,38 @@
+{
+  "executionCycle": {
+    "before": "Creativity, principle 1 / 5",
+    "after": "Quality, principle 2 / 5"
+  },
+  "homeAudit": {
+    "title": "The Hype Co. | Events, Exhibitions & Experiences",
+    "scrollHeight": 11841,
+    "h1Count": 1,
+    "footerCount": 1,
+    "svgCount": 36,
+    "imgCount": 41,
+    "zeroWidthImgs": 3,
+    "incompleteImgs": [
+      "http://127.0.0.1:4179/assets/posters/cultural-night-event-poster.webp",
+      "/assets/visual-upgrade/photography/photo-press-briefing-768w.webp",
+      "http://127.0.0.1:4179/assets/posters/dj-stage-poster.webp",
+      "http://127.0.0.1:4179/assets/images/events/corporate-event-auditorium-768w.webp",
+      "http://127.0.0.1:4179/assets/images/weddings/indian-wedding-stage-768w.webp",
+      "http://127.0.0.1:4179/assets/posters/festival-audience-poster.webp",
+      "http://127.0.0.1:4179/assets/posters/cultural-night-event-poster.webp",
+      "/assets/visual-upgrade/photography/photo-press-briefing-768w.webp",
+      "http://127.0.0.1:4179/assets/posters/dj-stage-poster.webp",
+      "http://127.0.0.1:4179/assets/images/events/corporate-event-auditorium-768w.webp",
+      "http://127.0.0.1:4179/assets/images/weddings/indian-wedding-stage-768w.webp",
+      "http://127.0.0.1:4179/assets/posters/festival-audience-poster.webp",
+      "http://127.0.0.1:4179/assets/posters/cultural-night-event-poster.webp",
+      "/assets/visual-upgrade/photography/photo-press-briefing-768w.webp"
+    ],
+    "overflow1440": false
+  },
+  "aboutImagesAudit": {
+    "total": 33,
+    "zeroWidthImgs": 0,
+    "allLoadedOrDecoded": 33,
+    "stillDecodingLazyOffscreen": 8
+  }
+}

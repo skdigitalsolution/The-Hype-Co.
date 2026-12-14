@@ -1,111 +1,64 @@
 import type { JSX } from 'react';
+import { RENDER_3D_REGISTRY, getRender3DSrcSet } from '@/data/assets';
 
 /**
- * Exploded conceptual exhibition display-system schematic placed inside the Dark Capabilities Band.
- * Uses `.sdetail-cap-ray` paths animated progressively via GSAP DrawSVGPlugin in shared motion orchestrator.
+ * Photorealistic 3D Exploded Modular Display Stack paired cleanly with subtle DrawSVG guide lines
+ * inside the Exhibition Capabilities band.
  */
 export function ExhibitionDisplayArt(): JSX.Element {
+  const asset = RENDER_3D_REGISTRY['3D-EXHIB-EXPLODED'];
+
   return (
-    <div className="sdetail-cap-art" aria-hidden="true">
-      <svg viewBox="0 0 360 440" fill="none" xmlns="http://www.w3.org/2000/svg">
-        {/* Background drafting rings */}
-        <circle cx="180" cy="220" r="144" stroke="#2c2725" strokeWidth="1.2" />
-        <circle cx="180" cy="220" r="98" stroke="#3c3532" strokeWidth="1.2" strokeDasharray="4 6" />
-
-        {/* Exploded overhead fascia header */}
-        <polygon
+    <div
+      className="sdetail-cap-art"
+      style={{ position: 'relative', overflow: 'hidden', borderRadius: '1.25rem' }}
+      aria-hidden="true"
+    >
+      <img
+        src={asset.variants[1280].url}
+        srcSet={getRender3DSrcSet('3D-EXHIB-EXPLODED')}
+        sizes="(max-width: 767px) 92vw, 36vw"
+        width={asset.variants[1280].width}
+        height={asset.variants[1280].height}
+        alt=""
+        loading="lazy"
+        decoding="async"
+        style={{ width: '100%', height: 'auto', display: 'block', borderRadius: '1.25rem' }}
+      />
+      <svg
+        viewBox="0 0 360 480"
+        fill="none"
+        aria-hidden="true"
+        focusable="false"
+        style={{
+          position: 'absolute',
+          inset: 0,
+          width: '100%',
+          height: '100%',
+          pointerEvents: 'none',
+          opacity: 0.55,
+        }}
+      >
+        <line
           className="sdetail-cap-ray"
-          points="70,84 180,46 290,84 180,122"
+          x1="46"
+          y1="88"
+          x2="46"
+          y2="392"
           stroke="#FF5400"
-          strokeWidth="2.4"
-          fill="#1b1817"
-        />
-        <line
-          className="sdetail-cap-ray"
-          x1="180"
-          y1="46"
-          x2="180"
-          y2="18"
-          stroke="#F8B89B"
-          strokeWidth="2"
-        />
-
-        {/* Exploded backlit graphic lightbox plane */}
-        <polygon
-          className="sdetail-cap-ray"
-          points="86,162 180,128 274,162 180,196"
-          stroke="#FDF8F5"
-          strokeWidth="2.2"
-          fill="#261b18"
-        />
-        <line
-          className="sdetail-cap-ray"
-          x1="126"
-          y1="162"
-          x2="234"
-          y2="162"
-          stroke="#FF5400"
-          strokeWidth="3"
-          strokeLinecap="round"
-        />
-
-        {/* Exploded vertical truss & structural frame guides */}
-        <line
-          className="sdetail-cap-ray"
-          x1="86"
-          y1="84"
-          x2="86"
-          y2="338"
-          stroke="#F8B89B"
-          strokeWidth="1.5"
+          strokeWidth="1.6"
           strokeDasharray="5 5"
         />
         <line
           className="sdetail-cap-ray"
-          x1="274"
-          y1="84"
-          x2="274"
-          y2="338"
+          x1="314"
+          y1="88"
+          x2="314"
+          y2="392"
           stroke="#F8B89B"
-          strokeWidth="1.5"
+          strokeWidth="1.6"
           strokeDasharray="5 5"
         />
-
-        {/* Exploded modular display counter */}
-        <polygon
-          className="sdetail-cap-ray"
-          points="108,246 180,218 252,246 180,274"
-          stroke="#FF5400"
-          strokeWidth="2.2"
-          fill="#161413"
-        />
-        <polygon
-          className="sdetail-cap-ray"
-          points="108,246 180,274 180,308 108,280"
-          stroke="#FDF8F5"
-          strokeWidth="2"
-        />
-        <polygon
-          className="sdetail-cap-ray"
-          points="252,246 180,274 180,308 252,280"
-          stroke="#FDF8F5"
-          strokeWidth="2"
-        />
-
-        {/* Exploded base exhibition floor plinth */}
-        <polygon
-          className="sdetail-cap-ray"
-          points="54,344 180,298 306,344 180,390"
-          stroke="#FF5400"
-          strokeWidth="2.6"
-          fill="#1f1411"
-        />
-
-        {/* Index anchors */}
-        <circle cx="180" cy="84" r="5" fill="#FF5400" />
-        <circle cx="180" cy="162" r="5" fill="#FDF8F5" />
-        <circle cx="180" cy="246" r="5" fill="#FF5400" />
-        <circle cx="180" cy="344" r="5" fill="#FF5400" />
       </svg>
     </div>
   );

@@ -128,7 +128,45 @@
   font-size: clamp(1rem, 1.65vw, 1.65rem);
   color: #c03f00;
 }
-.about-story-reverse > .about-art {
+.about-story-media,
+.about-hero-media,
+.about-dialog-media {
+  margin: 0;
+  width: 100%;
+}
+
+.about-story > .about-story-media {
+  width: 84%;
+  justify-self: center;
+  background: var(--color-brand-cream);
+}
+
+.about-art-render,
+.about-art-photo {
+  border-radius: 1.25rem;
+  border: 1px solid var(--color-border-subtle);
+  object-fit: cover;
+}
+
+.about-story-photo,
+.about-audience-picture .about-art-photo {
+  border: 0;
+  border-radius: 0;
+}
+
+.about-audience-picture .about-art-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-caption {
+  margin: 0.55rem 0 0;
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.about-story-reverse > .about-story-media {
   grid-column: 2;
   grid-row: 1;
 }
@@ -176,7 +214,13 @@
   top: 1rem;
   left: 1rem;
   font-family: var(--font-display);
-  font-size: 3rem;
+  font-size: 2rem;
+  line-height: 1;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  border: 1px solid #000;
+  background: #fdf8f5;
+  color: #000;
 }
 .about-card-label {
   display: flex;
@@ -387,14 +431,16 @@
     gap: 0;
     margin: 0 0 5rem;
   }
-  .about-story > .about-art {
-    width: 65%;
-    max-width: 340px;
+  .about-story > .about-art,
+  .about-story > .about-story-media {
+    width: 85%;
+    max-width: 360px;
   }
   .about-story-copy {
     padding: 1.5rem 0.5rem;
   }
   .about-story-reverse > .about-art,
+  .about-story-reverse > .about-story-media,
   .about-story-reverse > .about-story-copy {
     grid-column: auto;
     grid-row: auto;
@@ -422,10 +468,11 @@
   }
   .about-dialog-grid {
     grid-template-columns: 1fr;
-    gap: 0;
+    gap: 1rem;
   }
-  .about-dialog-grid > .about-art {
-    max-width: 230px;
+  .about-dialog-grid > .about-art,
+  .about-dialog-grid > .about-dialog-media {
+    max-width: 320px;
     margin: auto;
   }
   .about-audience-dialog {
@@ -457,8 +504,9 @@
   .about-hero-bottom {
     grid-template-columns: 1fr;
   }
-  .about-hero-bottom > .about-art {
-    width: 85%;
+  .about-hero-bottom > .about-art,
+  .about-hero-bottom > .about-hero-media {
+    width: 92%;
     margin: auto;
   }
   .about-hero-bottom > p {

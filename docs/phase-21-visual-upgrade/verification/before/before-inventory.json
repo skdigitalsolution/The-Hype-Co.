@@ -1,0 +1,44 @@
+[
+  {
+    "route": "/",
+    "scrollHeight": 10682,
+    "svgCount": 50,
+    "imgCount": 29,
+    "videoCount": 0
+  },
+  {
+    "route": "/about",
+    "scrollHeight": 8906,
+    "svgCount": 18,
+    "imgCount": 27,
+    "videoCount": 0
+  },
+  {
+    "route": "/services",
+    "scrollHeight": 11024,
+    "svgCount": 33,
+    "imgCount": 10,
+    "videoCount": 0
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "scrollHeight": 9944,
+    "svgCount": 13,
+    "imgCount": 8,
+    "videoCount": 1
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "scrollHeight": 8738,
+    "svgCount": 21,
+    "imgCount": 3,
+    "videoCount": 0
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "scrollHeight": 8699,
+    "svgCount": 21,
+    "imgCount": 3,
+    "videoCount": 0
+  }
+]

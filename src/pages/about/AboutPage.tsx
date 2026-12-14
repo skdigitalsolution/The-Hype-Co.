@@ -2,13 +2,19 @@ import { useEffect, useRef, useState } from 'react';
 import { gsap, useGSAP, SplitText, ScrollTrigger } from '@/animations/core/gsap';
 import { Footer } from '@/components/layout/Footer/Footer';
 import { MagneticCTA } from '@/components/ui/MagneticCTA';
-import { IMAGE_REGISTRY, VIDEO_REGISTRY } from '@/data/assets';
+import {
+  IMAGE_REGISTRY,
+  RENDER_3D_REGISTRY,
+  UPGRADED_PHOTO_REGISTRY,
+  VIDEO_REGISTRY,
+  getRender3DSrcSet,
+  getUpgradedPhotoSrcSet,
+} from '@/data/assets';
 import { SERVICE_CATEGORIES } from '@/data/services';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { useDocumentVisible } from '@/hooks/useDocumentVisible';
 import { audiences, questions } from './data/aboutContent';
-import { Illustration } from './Illustration';
 import './about.css';
 
 function Gallery() {
@@ -152,7 +158,17 @@ function Audience() {
             }}
           >
             <span className="about-audience-picture">
-              <Illustration kind={a.art} />
+              <img
+                className="about-art about-art-photo"
+                src={UPGRADED_PHOTO_REGISTRY[a.photoId].variants[768].url}
+                srcSet={getUpgradedPhotoSrcSet(a.photoId)}
+                sizes="(max-width: 767px) 92vw, 31vw"
+                width={UPGRADED_PHOTO_REGISTRY[a.photoId].variants[768].width}
+                height={UPGRADED_PHOTO_REGISTRY[a.photoId].variants[768].height}
+                alt={UPGRADED_PHOTO_REGISTRY[a.photoId].alt}
+                loading="lazy"
+                decoding="async"
+              />
               <span className="about-card-index">0{i + 1}</span>
             </span>
             <span className="about-card-label">
@@ -198,7 +214,18 @@ function Audience() {
         </button>
         {selected !== null && (
           <div className="about-dialog-grid">
-            <Illustration kind={audiences[selected].art} />
+            <figure className="about-dialog-media">
+              <img
+                className="about-art about-art-photo"
+                src={UPGRADED_PHOTO_REGISTRY[audiences[selected].photoId].variants[768].url}
+                srcSet={getUpgradedPhotoSrcSet(audiences[selected].photoId)}
+                sizes="(max-width: 767px) 84vw, 380px"
+                width={UPGRADED_PHOTO_REGISTRY[audiences[selected].photoId].variants[768].width}
+                height={UPGRADED_PHOTO_REGISTRY[audiences[selected].photoId].variants[768].height}
+                alt={UPGRADED_PHOTO_REGISTRY[audiences[selected].photoId].alt}
+              />
+              <figcaption className="about-caption">Illustrative licensed photography.</figcaption>
+            </figure>
             <div>
               <p className="about-eyebrow">An audience perspective</p>
               <h2 id="audience-dialog-title">{audiences[selected].name}</h2>
@@ -298,7 +325,23 @@ export function Component() {
         <span className="about-hero-tag">Planning</span>
         <span className="about-hero-tag second">Production</span>
         <div className="about-hero-bottom">
-          <Illustration />
+          <figure className="about-hero-media">
+            <img
+              className="about-art about-art-render"
+              src={RENDER_3D_REGISTRY['3D-ABOUT-PORTAL'].variants[1280].url}
+              srcSet={getRender3DSrcSet('3D-ABOUT-PORTAL')}
+              sizes="(max-width: 767px) 92vw, 46vw"
+              width={RENDER_3D_REGISTRY['3D-ABOUT-PORTAL'].variants[1280].width}
+              height={RENDER_3D_REGISTRY['3D-ABOUT-PORTAL'].variants[1280].height}
+              alt={RENDER_3D_REGISTRY['3D-ABOUT-PORTAL'].alt}
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
+            />
+            <figcaption className="about-caption">
+              Conceptual architectural 3D render illustrating pre-show readiness.
+            </figcaption>
+          </figure>
           <p>
             The Hype Co. plans and produces events, exhibitions and brand activations in
             Maharashtra, with a focus on the Mumbai Metropolitan Region.
@@ -322,7 +365,20 @@ export function Component() {
           />
         </svg>
         <section className="about-story" aria-labelledby="narrative-title">
-          <Illustration kind="pass" />
+          <figure className="about-story-media">
+            <img
+              className="about-art about-art-photo"
+              src={UPGRADED_PHOTO_REGISTRY['PHOTO-CONF-HALL'].variants[1280].url}
+              srcSet={getUpgradedPhotoSrcSet('PHOTO-CONF-HALL')}
+              sizes="(max-width: 767px) 92vw, 42vw"
+              width={UPGRADED_PHOTO_REGISTRY['PHOTO-CONF-HALL'].variants[1280].width}
+              height={UPGRADED_PHOTO_REGISTRY['PHOTO-CONF-HALL'].variants[1280].height}
+              alt={UPGRADED_PHOTO_REGISTRY['PHOTO-CONF-HALL'].alt}
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption className="about-caption">Illustrative conference environment.</figcaption>
+          </figure>
           <div className="about-story-copy">
             <p className="about-eyebrow">Start with the people</p>
             <h2 id="narrative-title" data-about-reveal>
@@ -337,7 +393,20 @@ export function Component() {
           </div>
         </section>
         <section className="about-story about-story-reverse" aria-labelledby="philosophy-title">
-          <Illustration kind="stage" />
+          <figure className="about-story-media">
+            <img
+              className="about-art about-art-photo"
+              src={UPGRADED_PHOTO_REGISTRY['PHOTO-STAGE-RIG'].variants[1280].url}
+              srcSet={getUpgradedPhotoSrcSet('PHOTO-STAGE-RIG')}
+              sizes="(max-width: 767px) 92vw, 42vw"
+              width={UPGRADED_PHOTO_REGISTRY['PHOTO-STAGE-RIG'].variants[1280].width}
+              height={UPGRADED_PHOTO_REGISTRY['PHOTO-STAGE-RIG'].variants[1280].height}
+              alt={UPGRADED_PHOTO_REGISTRY['PHOTO-STAGE-RIG'].alt}
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption className="about-caption">Illustrative stage setup preparation.</figcaption>
+          </figure>
           <div className="about-story-copy">
             <p className="about-eyebrow">Design meets delivery</p>
             <h2 id="philosophy-title" data-about-reveal>

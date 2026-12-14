@@ -1,11 +1,12 @@
-import { IMAGE_REGISTRY, VIDEO_REGISTRY } from '@/data/assets';
-import type { CanonicalImageId, VideoAssetId } from '@/types/media';
+import { IMAGE_REGISTRY, UPGRADED_PHOTO_REGISTRY, VIDEO_REGISTRY } from '@/data/assets';
+import type { CanonicalImageId, UpgradedPhotoId, VideoAssetId } from '@/types/media';
 
 export interface ShowcaseMarqueeTile {
   id: string;
   label: string;
   mediaKind: 'image' | 'poster' | 'video';
   imageId?: CanonicalImageId;
+  upgradedPhotoId?: UpgradedPhotoId;
   videoId?: VideoAssetId;
   alt: string;
   objectPosition?: string;
@@ -18,6 +19,7 @@ export interface ShowcaseCardItem {
   atmosphereTitle: string;
   primaryKind: 'image' | 'video';
   primaryImageId?: CanonicalImageId;
+  upgradedPhotoId?: UpgradedPhotoId;
   primaryVideoId?: VideoAssetId;
   hoverPosterVideoId: VideoAssetId;
   alt: string;
@@ -72,10 +74,10 @@ export const SHOWCASE_MARQUEE_TILES: ReadonlyArray<ShowcaseMarqueeTile> = [
   },
   {
     id: 'mq-06',
-    label: 'Press & Broadcast Coverage',
+    label: 'Press & Stage Briefings',
     mediaKind: 'image',
-    imageId: 'IMG-05',
-    alt: IMAGE_REGISTRY['IMG-05'].altTemplate,
+    upgradedPhotoId: 'PHOTO-PRESS',
+    alt: UPGRADED_PHOTO_REGISTRY['PHOTO-PRESS'].alt,
   },
 ];
 
@@ -120,16 +122,16 @@ export const SHOWCASE_CARDS: ReadonlyArray<ShowcaseCardItem> = [
     id: 'showcase-04',
     code: '04',
     serviceCategory: 'Exhibitions & Activations',
-    atmosphereTitle: 'On-Ground Brand Engagements',
+    atmosphereTitle: 'Stall & Experience Spaces',
     primaryKind: 'image',
-    primaryImageId: 'IMG-02',
+    upgradedPhotoId: 'PHOTO-CLEAN-BOOTH',
     hoverPosterVideoId: 'VID-03',
-    alt: IMAGE_REGISTRY['IMG-02'].altTemplate,
+    alt: UPGRADED_PHOTO_REGISTRY['PHOTO-CLEAN-BOOTH'].alt,
     hoverAlt: 'Evening hospitality table atmosphere at a curated gala event',
-    objectPosition: 'center 25%',
+    objectPosition: 'center center',
     isStockIllustration: true,
     publishingReviewNote:
-      'Uses Indian street kiosk atmosphere proxy (IMG-02) with incidental public stall visuals; illustrative service context only.',
+      'Upgraded Phase 21.1 clean modular booth visual replacing flagged street stall proxy (IMG-02).',
   },
   {
     id: 'showcase-05',
@@ -149,14 +151,14 @@ export const SHOWCASE_CARDS: ReadonlyArray<ShowcaseCardItem> = [
     id: 'showcase-06',
     code: '06',
     serviceCategory: 'PR & Media Engagement',
-    atmosphereTitle: 'Press Briefings & Live Coverage',
+    atmosphereTitle: 'Press Briefings & Keynotes',
     primaryKind: 'image',
-    primaryImageId: 'IMG-05',
+    upgradedPhotoId: 'PHOTO-PODIUM',
     hoverPosterVideoId: 'VID-13',
-    alt: IMAGE_REGISTRY['IMG-05'].altTemplate,
+    alt: UPGRADED_PHOTO_REGISTRY['PHOTO-PODIUM'].alt,
     hoverAlt: 'Illuminated gala stage prepared for VIP & media appearances',
     isStockIllustration: true,
     publishingReviewNote:
-      'Contains visible broadcast microphone logos (IMG-05); editorial capability illustration only, no media endorsement implied.',
+      'Upgraded Phase 21.1 clean conference briefing podium visual avoiding visible TV microphone branding.',
   },
 ];

@@ -1,6 +1,7 @@
 import type { JSX, KeyboardEvent } from 'react';
+import { RENDER_3D_REGISTRY } from '@/data/assets';
 
-export interface JourneyStage {
+interface JourneyStage {
   id: number;
   code: string;
   title: string;
@@ -76,14 +77,15 @@ interface ActivationJourneyProps {
 
 /**
  * Signature interactive conceptual experience journey (`FROM ATTENTION TO INTERACTION.`).
- * Combines 5 accessible keyboard/pointer stage buttons, live editorial readout, and an original
- * connected radial SVG hub synchronized cleanly with GSAP ScrollTrigger without per-frame React churn.
+ * Pairs accessible stage controls, live readout and functional orbital node connectors around
+ * a cropped circular 3D architectural hub centerpiece rendered from `3D-EXP-HERO`.
  */
 export function ActivationJourney({
   activeStage,
   onSelectStage,
 }: ActivationJourneyProps): JSX.Element {
   const current = EXPERIENCE_JOURNEY_STAGES[activeStage - 1] ?? EXPERIENCE_JOURNEY_STAGES[4];
+  const centerHubImg = RENDER_3D_REGISTRY['3D-EXP-HERO'].variants[768].url;
 
   const handleKeyDown = (event: KeyboardEvent<HTMLButtonElement>, currentIndex: number) => {
     const count = EXPERIENCE_JOURNEY_STAGES.length;
@@ -163,6 +165,12 @@ export function ActivationJourney({
                 role="img"
                 aria-label={`Conceptual engagement diagram showing Stage ${current.code}: ${current.title} — ${current.headline}`}
               >
+                <defs>
+                  <clipPath id="expCenter3DClip">
+                    <circle cx="460" cy="272" r={activeStage === 5 ? 74 : 64} />
+                  </clipPath>
+                </defs>
+
                 <rect width="920" height="520" rx="18" fill="#FDF8F5" />
                 <rect
                   x="18"
@@ -176,7 +184,6 @@ export function ActivationJourney({
                   strokeWidth="1.5"
                 />
 
-                {/* Orbital base ring */}
                 <ellipse
                   cx="460"
                   cy="272"
@@ -187,7 +194,6 @@ export function ActivationJourney({
                   strokeDasharray="6 6"
                 />
 
-                {/* Sequential connection segments between 01->02->03->04->05 */}
                 {[
                   [0, 1],
                   [1, 2],
@@ -211,7 +217,6 @@ export function ActivationJourney({
                   );
                 })}
 
-                {/* Spokes from center core to each active touchpoint */}
                 {EXPERIENCE_JOURNEY_STAGES.map((stage) => {
                   const reached = activeStage >= stage.id;
                   const isCurrent = activeStage === stage.id;
@@ -229,29 +234,37 @@ export function ActivationJourney({
                   );
                 })}
 
-                {/* Central Experience Hub reacting cleanly to active stage */}
+                {/* Real 3D sculptural activation pavilion medallion centered inside functional node ring */}
+                <image
+                  href={centerHubImg}
+                  x="335"
+                  y="185"
+                  width="250"
+                  height="174"
+                  preserveAspectRatio="xMidYMid slice"
+                  clipPath="url(#expCenter3DClip)"
+                />
                 <circle
                   cx="460"
                   cy="272"
-                  r={activeStage === 5 ? 68 : 58}
-                  fill="#000000"
+                  r={activeStage === 5 ? 74 : 64}
+                  fill="none"
                   stroke="#FF5400"
-                  strokeWidth="3.5"
+                  strokeWidth="4"
                 />
-                <circle cx="460" cy="272" r="34" fill="#FF5400" />
+                <rect x="432" y="330" width="56" height="24" rx="12" fill="#000000" />
                 <text
                   x="460"
-                  y="278"
+                  y="347"
                   textAnchor="middle"
-                  fill="#000000"
+                  fill="#FDF8F5"
                   fontFamily="Barlow Condensed, sans-serif"
                   fontWeight="800"
-                  fontSize="24"
+                  fontSize="16"
                 >
                   {current.code}
                 </text>
 
-                {/* Five Surround Stage Markers */}
                 {EXPERIENCE_JOURNEY_STAGES.map((stage) => {
                   const isCurrent = stage.id === activeStage;
                   const reached = stage.id <= activeStage;
@@ -316,8 +329,8 @@ export function ActivationJourney({
             </div>
 
             <p className="sdetail-caption">
-              Conceptual audience experience flow illustrated for brief planning. Not a guaranteed
-              behavioral sequence or completed campaign measurement.
+              Conceptual audience experience flow combining a 3D studio centerpiece render with
+              interactive engagement steps. Not a guaranteed outcome or completed campaign.
             </p>
           </div>
         </div>
