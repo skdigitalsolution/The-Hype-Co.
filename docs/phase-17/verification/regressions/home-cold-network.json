@@ -1,0 +1,66 @@
+[
+  {
+    "name": "http://127.0.0.1:4175/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/posters/hero-desktop-poster.webp",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/index-B_BAnSGa.js",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/rolldown-runtime-Dl_DZoUm.js",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/vendor-gsap-DUMqESBb.js",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/vendor-react-Dm0VNC3S.js",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/vendor-lenis-B5Dkc5Zd.js",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/index-CkZbwPNj.css",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/brand/optimized/the-hype-co-logo-400w.webp",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/images/events/corporate-event-auditorium-768w.webp",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/images/weddings/indian-wedding-stage-768w.webp",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/fonts/display/barlow-condensed-latin-700-normal.woff2",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/posters/cultural-night-event-poster.webp",
+    "bytes": 300
+  },
+  {
+    "name": "http://127.0.0.1:4175/assets/videos/hero/hero-desktop-720p.mp4",
+    "bytes": 1782896
+  }
+]

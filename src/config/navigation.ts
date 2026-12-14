@@ -19,7 +19,7 @@ export const PRIMARY_NAV_ITEMS: ReadonlyArray<NavigationItem> = [
   {
     label: 'Services',
     to: APP_ROUTES.SERVICES,
-    implementedInPhase: 'Future Page Phase (Services Overview)',
+    implementedInPhase: 'Phase 18 (Services Overview)',
   },
   {
     label: 'Work',

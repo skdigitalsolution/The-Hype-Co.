@@ -1,0 +1,399 @@
+import { useEffect, useRef, useState } from 'react';
+import { gsap, useGSAP, SplitText, ScrollTrigger } from '@/animations/core/gsap';
+import { Footer } from '@/components/layout/Footer/Footer';
+import { MagneticCTA } from '@/components/ui/MagneticCTA';
+import { IMAGE_REGISTRY, VIDEO_REGISTRY } from '@/data/assets';
+import { SERVICE_CATEGORIES } from '@/data/services';
+import { useInteraction } from '@/hooks/useInteraction';
+import { useReducedMotion } from '@/hooks/useReducedMotion';
+import { useDocumentVisible } from '@/hooks/useDocumentVisible';
+import { audiences, questions } from './data/aboutContent';
+import { Illustration } from './Illustration';
+import './about.css';
+
+function Gallery() {
+  const ref = useRef<HTMLElement>(null);
+  const loops = useRef<gsap.core.Tween[]>([]);
+  const [paused, setPaused] = useState(false);
+  const [inView, setInView] = useState(false);
+  const visible = useDocumentVisible();
+  const reduced = useReducedMotion();
+  const { isScrollLocked } = useInteraction();
+  useEffect(() => {
+    const observer = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting));
+    if (ref.current) observer.observe(ref.current);
+    return () => observer.disconnect();
+  }, []);
+  useGSAP(
+    () => {
+      if (reduced) return;
+      loops.current = gsap.utils
+        .toArray<HTMLElement>('.about-gallery-track', ref.current)
+        .map((el, i) =>
+          gsap.fromTo(
+            el,
+            { xPercent: i ? -50 : 0 },
+            { xPercent: i ? 0 : -50, duration: 36, repeat: -1, ease: 'none', paused: true },
+          ),
+        );
+      return () => {
+        loops.current = [];
+      };
+    },
+    { scope: ref, dependencies: [reduced], revertOnUpdate: true },
+  );
+  useEffect(() => {
+    loops.current.forEach((t) => t.paused(paused || !visible || !inView || isScrollLocked));
+  }, [paused, visible, inView, isScrollLocked, reduced]);
+  const media = [
+    {
+      src: VIDEO_REGISTRY['VID-07'].posterUrl,
+      alt: 'A silhouette against a lit production screen',
+    },
+    { src: VIDEO_REGISTRY['VID-14'].posterUrl, alt: 'An ornate celebration venue' },
+    { src: IMAGE_REGISTRY['IMG-01'].variants[768].url, alt: 'Stage lighting across an auditorium' },
+    {
+      src: IMAGE_REGISTRY['IMG-03'].variants[768].url,
+      alt: 'Floral decoration on a celebration stage',
+    },
+    { src: VIDEO_REGISTRY['VID-11'].posterUrl, alt: 'Confetti above a concert audience' },
+    { src: VIDEO_REGISTRY['VID-13'].posterUrl, alt: 'An illuminated event stage' },
+  ];
+  return (
+    <section className="about-gallery" ref={ref} aria-labelledby="gallery-title">
+      <p className="about-eyebrow">A sense of atmosphere</p>
+      <h2 id="gallery-title" className="about-display about-center">
+        The room
+        <br />
+        in motion
+      </h2>
+      <button
+        type="button"
+        className="about-pause"
+        aria-pressed={paused}
+        onClick={() => setPaused(!paused)}
+      >
+        {paused ? 'Resume motion' : 'Pause motion'}
+      </button>
+      {[media.slice(0, 3), media.slice(3)].map((row, i) => (
+        <div className="about-gallery-window" key={i}>
+          <div className="about-gallery-track">
+            {(reduced ? [0] : [0, 1, 2, 3]).map((copy) => (
+              <div className="about-gallery-group" key={copy} aria-hidden={copy > 0 || undefined}>
+                {row.map((item) => (
+                  <img
+                    key={item.src}
+                    src={item.src}
+                    alt={copy ? '' : item.alt}
+                    width="400"
+                    height="400"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+      <p className="about-disclosure">
+        Illustrative stock imagery. These scenes do not depict The Hype Co. projects.
+      </p>
+    </section>
+  );
+}
+
+function Audience() {
+  const [selected, setSelected] = useState<number | null>(null);
+  const dialog = useRef<HTMLDialogElement>(null);
+  const opener = useRef<HTMLElement | null>(null);
+  const { lockScroll, unlockScroll, isContactOpen, isMobileMenuOpen } = useInteraction();
+  const reduced = useReducedMotion();
+  useEffect(() => {
+    if (selected === null) return;
+    const el = dialog.current!;
+    lockScroll('about-audience');
+    el.showModal();
+    el.querySelector<HTMLButtonElement>('button')?.focus();
+    const tween = reduced
+      ? undefined
+      : gsap.fromTo(
+          el,
+          { y: 32, opacity: 0 },
+          { y: 0, opacity: 1, duration: 0.45, ease: 'power2.out' },
+        );
+    return () => {
+      tween?.kill();
+      el.close();
+      unlockScroll('about-audience');
+      opener.current?.focus({ preventScroll: true });
+    };
+  }, [selected, lockScroll, unlockScroll, reduced]);
+  useEffect(() => {
+    if (isContactOpen || isMobileMenuOpen) dialog.current?.close();
+  }, [isContactOpen, isMobileMenuOpen]);
+  return (
+    <section className="about-audience" aria-labelledby="audience-title">
+      <p className="about-eyebrow">Who we create for</p>
+      <h2 className="about-display about-center" id="audience-title">
+        Three ways to
+        <br />
+        read a room
+      </h2>
+      <div className="about-audience-grid">
+        {audiences.map((a, i) => (
+          <button
+            className="about-audience-card"
+            key={a.name}
+            aria-haspopup="dialog"
+            onClick={(e) => {
+              opener.current = e.currentTarget;
+              setSelected(i);
+            }}
+          >
+            <span className="about-audience-picture">
+              <Illustration kind={a.art} />
+              <span className="about-card-index">0{i + 1}</span>
+            </span>
+            <span className="about-card-label">
+              {a.name}
+              <span aria-hidden="true">↗</span>
+            </span>
+            <span>{a.question}</span>
+          </button>
+        ))}
+      </div>
+      <dialog
+        ref={dialog}
+        className="about-audience-dialog"
+        aria-labelledby="audience-dialog-title"
+        onCancel={(event) => {
+          event.preventDefault();
+          setSelected(null);
+        }}
+        onClose={(event) => {
+          if (!event.currentTarget.open) setSelected(null);
+        }}
+        onKeyDown={(event) => {
+          if (event.key === 'Escape') {
+            event.preventDefault();
+            setSelected(null);
+          }
+        }}
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            const r = e.currentTarget.getBoundingClientRect();
+            if (
+              e.clientX < r.left ||
+              e.clientX > r.right ||
+              e.clientY < r.top ||
+              e.clientY > r.bottom
+            )
+              setSelected(null);
+          }
+        }}
+      >
+        <button className="about-dialog-close" onClick={() => setSelected(null)} autoFocus>
+          Close ×
+        </button>
+        {selected !== null && (
+          <div className="about-dialog-grid">
+            <Illustration kind={audiences[selected].art} />
+            <div>
+              <p className="about-eyebrow">An audience perspective</p>
+              <h2 id="audience-dialog-title">{audiences[selected].name}</h2>
+              <h3>{audiences[selected].question}</h3>
+              <p>{audiences[selected].copy}</p>
+              <p>{audiences[selected].detail}</p>
+            </div>
+          </div>
+        )}
+      </dialog>
+    </section>
+  );
+}
+
+export function Component() {
+  const root = useRef<HTMLDivElement>(null);
+  const reduced = useReducedMotion();
+  const { hasCompletedPreloader, triggerContactAction } = useInteraction();
+  useGSAP(
+    () => {
+      if (!hasCompletedPreloader || reduced) return;
+      const splits: SplitText[] = [];
+      root.current?.querySelectorAll<HTMLElement>('[data-about-reveal]').forEach((el, i) => {
+        const split = SplitText.create(el, {
+          type: 'lines',
+          mask: 'lines',
+          autoSplit: true,
+          onSplit: (self) =>
+            gsap.from(self.lines, {
+              yPercent: 110,
+              duration: 0.85,
+              stagger: 0.08,
+              ease: 'back.out(1.4)',
+              scrollTrigger:
+                i === 0
+                  ? undefined
+                  : { id: 'about-reveal-' + i, trigger: el, start: 'top 88%', once: true },
+            }),
+        });
+        splits.push(split);
+      });
+      gsap.from('.about-hero .about-art', { y: 24, opacity: 0, duration: 0.85, delay: 0.2 });
+      gsap.from('.about-hero-tag', {
+        scale: 0,
+        duration: 0.6,
+        stagger: 0.12,
+        ease: 'back.out(1.7)',
+      });
+      gsap.fromTo(
+        '.about-path-active',
+        { drawSVG: '0%' },
+        {
+          drawSVG: '100%',
+          ease: 'none',
+          scrollTrigger: {
+            id: 'about-narrative-path',
+            trigger: '.about-stories',
+            start: 'top 80%',
+            end: 'bottom 65%',
+            scrub: 0.8,
+          },
+        },
+      );
+      gsap.utils.toArray<HTMLElement>('.about-rule').forEach((el, i) =>
+        gsap.from(el.querySelector('.about-rule-progress'), {
+          scaleX: 0,
+          transformOrigin: 'left',
+          ease: 'none',
+          scrollTrigger: {
+            id: 'about-rule-' + i,
+            trigger: el,
+            start: 'top 90%',
+            end: 'top 25%',
+            scrub: true,
+          },
+        }),
+      );
+      let mounted = true;
+      const refresh = () => {
+        if (mounted) ScrollTrigger.refresh();
+      };
+      document.fonts.ready.then(refresh);
+      return () => {
+        mounted = false;
+        splits.forEach((s) => s.revert());
+      };
+    },
+    { scope: root, dependencies: [hasCompletedPreloader, reduced], revertOnUpdate: true },
+  );
+  return (
+    <div className="about-page" ref={root}>
+      <section className="about-hero" aria-labelledby="about-title">
+        <h1 id="about-title" data-about-reveal>
+          <span className="about-title-line">Before the</span>{' '}
+          <span className="about-title-line about-title-end">doors open</span>
+        </h1>
+        <span className="about-hero-tag">Planning</span>
+        <span className="about-hero-tag second">Production</span>
+        <div className="about-hero-bottom">
+          <Illustration />
+          <p>
+            The Hype Co. plans and produces events, exhibitions and brand activations in
+            Maharashtra, with a focus on the Mumbai Metropolitan Region.
+          </p>
+        </div>
+      </section>
+      <div className="about-stories">
+        <svg
+          className="about-story-path"
+          viewBox="0 0 1440 1800"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path
+            className="about-path-active"
+            d="M1200 -80C1550 240 240 80 330 430S1260 600 1100 1000S200 1100 250 1480S1100 1550 900 1850"
+            fill="none"
+            stroke="#FF5400"
+            strokeWidth="44"
+            strokeLinecap="round"
+          />
+        </svg>
+        <section className="about-story" aria-labelledby="narrative-title">
+          <Illustration kind="pass" />
+          <div className="about-story-copy">
+            <p className="about-eyebrow">Start with the people</p>
+            <h2 id="narrative-title" data-about-reveal>
+              Who’s coming
+              <br />
+              through the door?
+            </h2>
+            <p>
+              A delegate needs to find a session. A visitor needs a reason to stop at a stand. We
+              start with what each person came to do.
+            </p>
+          </div>
+        </section>
+        <section className="about-story about-story-reverse" aria-labelledby="philosophy-title">
+          <Illustration kind="stage" />
+          <div className="about-story-copy">
+            <p className="about-eyebrow">Design meets delivery</p>
+            <h2 id="philosophy-title" data-about-reveal>
+              From drawing
+              <br />
+              to show floor
+            </h2>
+            <p>
+              A stage on paper becomes a place people need to see, hear and move through. That’s
+              where design and on-site coordination meet.
+            </p>
+          </div>
+        </section>
+      </div>
+      <Audience />
+      <Gallery />
+      <section className="about-showtime" aria-labelledby="showtime-title">
+        <p className="about-eyebrow">The details behind the experience</p>
+        <h2 id="showtime-title" className="about-display" data-about-reveal>
+          Questions
+          <br />
+          before showtime
+        </h2>
+        <ol>
+          {questions.map(([heading, copy], i) => (
+            <li
+              key={heading}
+              className="about-rule"
+              style={{ top: 'calc(6rem + ' + i + ' * 2.2rem)' }}
+            >
+              <p className="about-eyebrow">Before showtime / 0{i + 1}</p>
+              <div className="about-rule-body">
+                <h3 data-about-reveal>{heading}</h3>
+                <p>{copy}</p>
+              </div>
+              <span className="about-rule-progress" aria-hidden="true" />
+            </li>
+          ))}
+        </ol>
+      </section>
+      <section className="about-capabilities" aria-labelledby="capabilities-title">
+        <p className="about-eyebrow">Connected disciplines</p>
+        <h2 id="capabilities-title" className="about-display" data-about-reveal>
+          Where it
+          <br />
+          comes together
+        </h2>
+        <p>One brief can bring several disciplines together. Which ones does yours need?</p>
+        <ul>
+          {SERVICE_CATEGORIES.map((service) => (
+            <li key={service.id}>{service.title}</li>
+          ))}
+        </ul>
+        <MagneticCTA size="lg" onClick={triggerContactAction} dialogId="global-contact" />
+      </section>
+      <Footer />
+    </div>
+  );
+}

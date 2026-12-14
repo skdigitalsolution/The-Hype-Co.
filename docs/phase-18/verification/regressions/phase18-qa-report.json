@@ -1,0 +1,550 @@
+{
+  "viewports15": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "scrollHeight": 12833,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "217.17px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "scrollHeight": 11037,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "162.45px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "clientWidth": 1265,
+      "scrollWidth": 1265,
+      "scrollHeight": 10266,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "144.21px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "scrollHeight": 9576,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "115.026px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 992,
+      "height": 800,
+      "clientWidth": 977,
+      "scrollWidth": 977,
+      "scrollHeight": 9488,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "111.378px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 991,
+      "height": 800,
+      "clientWidth": 976,
+      "scrollWidth": 976,
+      "scrollHeight": 13289,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "111.264px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "scrollHeight": 12286,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "85.842px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 767,
+      "height": 844,
+      "clientWidth": 767,
+      "scrollWidth": 767,
+      "scrollHeight": 12817,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "87.438px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 480,
+      "height": 844,
+      "clientWidth": 480,
+      "scrollWidth": 480,
+      "scrollHeight": 12377,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "54.72px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 479,
+      "height": 844,
+      "clientWidth": 479,
+      "scrollWidth": 479,
+      "scrollHeight": 12924,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "69.6px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "clientWidth": 430,
+      "scrollWidth": 430,
+      "scrollHeight": 13124,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "66.65px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 12965,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "60.45px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "scrollHeight": 12876,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "58.125px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "scrollHeight": 13196,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "49.6px",
+      "navStickyHeight": 67
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "clientWidth": 568,
+      "scrollWidth": 568,
+      "scrollHeight": 12315,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "serviceCount": 8,
+      "h1FontSize": "64.752px",
+      "navStickyHeight": 67
+    }
+  ],
+  "interactions": {
+    "initialMountedVideosAtFold": 0,
+    "navigatorAnchorChecks": [
+      {
+        "id": "SRV-01",
+        "pillCurrent": "location",
+        "headingTop": 307,
+        "stickyBottom": 145,
+        "playingVideos": 1
+      },
+      {
+        "id": "SRV-02",
+        "pillCurrent": "location",
+        "headingTop": 306,
+        "stickyBottom": 145,
+        "playingVideos": 0
+      },
+      {
+        "id": "SRV-03",
+        "pillCurrent": "location",
+        "headingTop": 378,
+        "stickyBottom": 145,
+        "playingVideos": 0
+      },
+      {
+        "id": "SRV-04",
+        "pillCurrent": "location",
+        "headingTop": 308,
+        "stickyBottom": 145,
+        "playingVideos": 1
+      },
+      {
+        "id": "SRV-05",
+        "pillCurrent": "location",
+        "headingTop": 322,
+        "stickyBottom": 145,
+        "playingVideos": 1
+      },
+      {
+        "id": "SRV-06",
+        "pillCurrent": "location",
+        "headingTop": 307,
+        "stickyBottom": 145,
+        "playingVideos": 1
+      },
+      {
+        "id": "SRV-07",
+        "pillCurrent": "location",
+        "headingTop": 307,
+        "stickyBottom": 145,
+        "playingVideos": 1
+      },
+      {
+        "id": "SRV-08",
+        "pillCurrent": "location",
+        "headingTop": 375,
+        "stickyBottom": 145,
+        "playingVideos": 0
+      }
+    ],
+    "maxConcurrentPlayingObserved": 1,
+    "preselectFirst": {
+      "modalOpen": true,
+      "selectedService": "SRV-03"
+    },
+    "conflictCheck": {
+      "preservedName": "Meera Joshi",
+      "preservedService": "SRV-03",
+      "hasConflictBanner": true,
+      "bannerText": "Preserve your current service choice or switch to Weddings & Social Celebrations?"
+    },
+    "afterConflictSwitchService": "SRV-05",
+    "mobileDrawerToModalAndEsc": {
+      "drawerOpen": true,
+      "mobileModalOpen": true,
+      "afterEscLock": false
+    }
+  },
+  "accessibility": {
+    "reducedMotion": {
+      "h1Opacity": "1",
+      "visibleFeatures": 8,
+      "videoCount": 0,
+      "h1Count": 1,
+      "decorativeMissingAriaHidden": 0,
+      "skipTargetOk": true,
+      "activeFooterCount": 1
+    }
+  },
+  "seo": {
+    "servicesRoute": {
+      "title": "Event & Exhibition Services | The Hype Co.",
+      "description": "Explore The Hype Co.'s event management, exhibitions, brand activations, corporate experiences, weddings, entertainment and integrated communication services.",
+      "robots": "noindex, nofollow",
+      "canonical": null,
+      "ogTitle": "Event & Exhibition Services | The Hype Co.",
+      "jsonLd": false
+    },
+    "unbuiltDetailRoute": {
+      "pathname": "/services/events-live-experiences",
+      "title": "Scheduled Future Page | The Hype Co.",
+      "robots": "noindex, nofollow",
+      "heading": "Destination Not Yet Published",
+      "returnText": "Return to Homepage"
+    }
+  },
+  "lifecycle10Cycles": [
+    {
+      "cycle": 1,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 2,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 3,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 4,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 5,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 6,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 7,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 8,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 9,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 10,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    }
+  ],
+  "homeAndAboutRegressions": {
+    "homeCheck": {
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "overflow": false,
+      "heroVideo": true,
+      "footerCount": 1
+    },
+    "aboutCheck": {
+      "title": "About Us | The Hype Co.",
+      "overflow": false,
+      "audienceDialogOpens": true,
+      "footerCount": 1
+    }
+  },
+  "devParity": {
+    "title": "Event & Exhibition Services | The Hype Co.",
+    "overflow": false,
+    "servicesCount": 8,
+    "scrollHeight": 11037
+  },
+  "edgeResults": {
+    "desk": {
+      "title": "Event & Exhibition Services | The Hype Co.",
+      "overflow": false,
+      "servicesCount": 8,
+      "h1Count": 1,
+      "footerCount": 1
+    },
+    "mob": {
+      "overflow": false,
+      "clientWidth": 390,
+      "scrollWidth": 390
+    },
+    "consoleErrors": 0
+  },
+  "performance5x5": {
+    "desktop": [
+      {
+        "run": 1,
+        "lcp": 288,
+        "lcpEl": "span.services-hero-line.services-hero-line-end",
+        "fcp": 100,
+        "cls": 0,
+        "ttfb": 5.3,
+        "tbtProxy": 41,
+        "requests": 16,
+        "transferredBytes": 536649
+      },
+      {
+        "run": 2,
+        "lcp": 248,
+        "lcpEl": "span.services-hero-line.services-hero-line-end",
+        "fcp": 84,
+        "cls": 0,
+        "ttfb": 3.6,
+        "tbtProxy": 28,
+        "requests": 16,
+        "transferredBytes": 536649
+      },
+      {
+        "run": 3,
+        "lcp": 260,
+        "lcpEl": "span.services-hero-line.services-hero-line-end",
+        "fcp": 92,
+        "cls": 0,
+        "ttfb": 4.5,
+        "tbtProxy": 26,
+        "requests": 16,
+        "transferredBytes": 536649
+      },
+      {
+        "run": 4,
+        "lcp": 248,
+        "lcpEl": "span.services-hero-line",
+        "fcp": 88,
+        "cls": 0,
+        "ttfb": 5.2,
+        "tbtProxy": 22,
+        "requests": 16,
+        "transferredBytes": 536649
+      },
+      {
+        "run": 5,
+        "lcp": 268,
+        "lcpEl": "span.services-hero-line.services-hero-line-end",
+        "fcp": 88,
+        "cls": 0,
+        "ttfb": 4.6,
+        "tbtProxy": 29,
+        "requests": 16,
+        "transferredBytes": 536649
+      }
+    ],
+    "mobile": [
+      {
+        "run": 1,
+        "lcp": 196,
+        "lcpEl": "p.services-hero-intro",
+        "fcp": 72,
+        "cls": 0,
+        "ttfb": 2.9,
+        "tbtProxy": 33,
+        "requests": 16,
+        "transferredBytes": 472375
+      },
+      {
+        "run": 2,
+        "lcp": 204,
+        "lcpEl": "p.services-hero-intro",
+        "fcp": 84,
+        "cls": 0,
+        "ttfb": 5.1,
+        "tbtProxy": 27,
+        "requests": 16,
+        "transferredBytes": 472375
+      },
+      {
+        "run": 3,
+        "lcp": 208,
+        "lcpEl": "p.services-hero-intro",
+        "fcp": 92,
+        "cls": 0,
+        "ttfb": 13.2,
+        "tbtProxy": 25,
+        "requests": 16,
+        "transferredBytes": 472375
+      },
+      {
+        "run": 4,
+        "lcp": 200,
+        "lcpEl": "p.services-hero-intro",
+        "fcp": 80,
+        "cls": 0,
+        "ttfb": 4.7,
+        "tbtProxy": 21,
+        "requests": 16,
+        "transferredBytes": 472375
+      },
+      {
+        "run": 5,
+        "lcp": 188,
+        "lcpEl": "p.services-hero-intro",
+        "fcp": 84,
+        "cls": 0,
+        "ttfb": 4.8,
+        "tbtProxy": 23,
+        "requests": 16,
+        "transferredBytes": 472375
+      }
+    ]
+  },
+  "consoleErrors": [],
+  "failedRequests": []
+}

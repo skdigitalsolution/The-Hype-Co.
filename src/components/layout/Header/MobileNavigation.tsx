@@ -209,7 +209,10 @@ export function MobileNavigation({ triggerRef }: MobileNavigationProps) {
       <div className="flex min-h-full flex-col justify-between gap-10">
         <nav aria-label="Mobile links" className="flex flex-col items-end gap-3.5 pt-2">
           {PRIMARY_NAV_ITEMS.map((item, idx) => {
-            const isActive = pathname === item.to;
+            const isActive =
+              item.to === '/'
+                ? pathname === '/'
+                : pathname === item.to || pathname.startsWith(`${item.to}/`);
             return (
               <Link
                 key={item.to}

@@ -1,0 +1,88 @@
+{
+  "pages": {
+    "heygluco_1920x1080": {
+      "title": "Work — Two26 Creative Studio",
+      "h1Text": "HEYGLUCO",
+      "h1FontSize": "216px",
+      "h1LineHeight": "172.8px",
+      "bodyFontSize": "21.3333px",
+      "bodyBg": "rgb(248, 238, 232)",
+      "mediaRect": {
+        "w": 1905,
+        "h": 1080
+      }
+    },
+    "heygluco_1440x900": {
+      "title": "Work — Two26 Creative Studio",
+      "h1Text": "HEYGLUCO",
+      "h1FontSize": "162px",
+      "h1LineHeight": "129.6px",
+      "bodyFontSize": "16px",
+      "bodyBg": "rgb(248, 238, 232)",
+      "mediaRect": {
+        "w": 1425,
+        "h": 900
+      }
+    },
+    "heygluco_768x1024": {
+      "title": "Work — Two26 Creative Studio",
+      "h1Text": "HEYGLUCO",
+      "h1FontSize": "149.18px",
+      "h1LineHeight": "119.344px",
+      "bodyFontSize": "14.7338px",
+      "bodyBg": "rgb(248, 238, 232)",
+      "mediaRect": {
+        "w": 753,
+        "h": 1024
+      }
+    },
+    "heygluco_390x844": {
+      "title": "Work — Two26 Creative Studio",
+      "h1Text": "HEYGLUCO",
+      "h1FontSize": "64px",
+      "h1LineHeight": "51.2px",
+      "bodyFontSize": "16px",
+      "bodyBg": "rgb(248, 238, 232)",
+      "mediaRect": {
+        "w": 390,
+        "h": 506
+      }
+    },
+    "heygluco_320x568": {
+      "title": "Work — Two26 Creative Studio",
+      "h1Text": "HEYGLUCO",
+      "h1FontSize": "52.5128px",
+      "h1LineHeight": "42.0103px",
+      "bodyFontSize": "13.1282px",
+      "bodyBg": "rgb(248, 238, 232)",
+      "mediaRect": {
+        "w": 320,
+        "h": 341
+      }
+    },
+    "tanti_1440x900": {
+      "title": "Work — Two26 Creative Studio",
+      "h1Text": "TANTI MARIA",
+      "h1FontSize": "162px",
+      "h1LineHeight": "129.6px",
+      "bodyFontSize": "16px",
+      "bodyBg": "rgb(248, 238, 232)",
+      "mediaRect": {
+        "w": 1425,
+        "h": 900
+      }
+    },
+    "bagel_1440x900": {
+      "title": "Work — Two26 Creative Studio",
+      "h1Text": "THE BAGEL BAR",
+      "h1FontSize": "162px",
+      "h1LineHeight": "129.6px",
+      "bodyFontSize": "16px",
+      "bodyBg": "rgb(248, 238, 232)",
+      "mediaRect": {
+        "w": 1425,
+        "h": 900
+      }
+    }
+  }
+}

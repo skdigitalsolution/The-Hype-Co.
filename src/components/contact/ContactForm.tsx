@@ -1,5 +1,7 @@
-﻿import { useLayoutEffect, useRef, useState, type FormEvent } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type FormEvent } from 'react';
 import { SERVICE_CATEGORIES } from '@/data/services';
+import { useInteraction } from '@/hooks/useInteraction';
+import type { ServiceId } from '@/types/service';
 import { prepareEmailDraft } from './contactSubmission';
 import {
   CONTACT_LIMITS,
@@ -17,10 +19,47 @@ const INPUTS = [
 ] as const;
 
 export function ContactForm() {
+  const { servicePreselection, clearServicePreselection } = useInteraction();
   const [errors, setErrors] = useState<ContactErrors>({});
   const [draft, setDraft] = useState<ReturnType<typeof prepareEmailDraft> | null>(null);
   const [copyMessage, setCopyMessage] = useState('');
+  const [conflictServiceId, setConflictServiceId] = useState<ServiceId | null>(null);
   const firstInvalid = useRef<HTMLElement | null>(null);
+  const selectRef = useRef<HTMLSelectElement | null>(null);
+  const handledNonceRef = useRef<number>(0);
+
+  useEffect(() => {
+    if (!servicePreselection || servicePreselection.nonce === handledNonceRef.current) return;
+    handledNonceRef.current = servicePreselection.nonce;
+
+    const selectEl = selectRef.current;
+    const requestedId = servicePreselection.serviceId;
+    if (!selectEl) return;
+
+    if (!selectEl.value || selectEl.value === requestedId) {
+      selectEl.value = requestedId;
+      setConflictServiceId(null);
+      setErrors((prev) => ({ ...prev, service: undefined }));
+      clearServicePreselection();
+    } else {
+      setConflictServiceId(requestedId);
+    }
+  }, [clearServicePreselection, servicePreselection]);
+
+  function applyConflictSwitch() {
+    if (!conflictServiceId || !selectRef.current) return;
+    selectRef.current.value = conflictServiceId;
+    setConflictServiceId(null);
+    setDraft(null);
+    setCopyMessage('');
+    setErrors((prev) => ({ ...prev, service: undefined }));
+    clearServicePreselection();
+  }
+
+  function keepExistingSelection() {
+    setConflictServiceId(null);
+    clearServicePreselection();
+  }
 
   useLayoutEffect(() => {
     firstInvalid.current?.focus();
@@ -98,7 +137,7 @@ export function ContactForm() {
       ))}
       <div className="contact-field">
         <label htmlFor="contact-service">Interested service</label>
-        <select {...describeField('service')} required defaultValue="">
+        <select ref={selectRef} {...describeField('service')} required defaultValue="">
           <option value="" disabled>
             Choose a service
           </option>
@@ -109,6 +148,26 @@ export function ContactForm() {
           ))}
           <option value={OTHER_SERVICE}>Other / Not Sure</option>
         </select>
+        {conflictServiceId ? (
+          <div className="contact-preselect-banner" role="status">
+            <p>
+              Preserve your current service choice or switch to{' '}
+              <strong>
+                {SERVICE_CATEGORIES.find((item) => item.id === conflictServiceId)?.title ??
+                  conflictServiceId}
+              </strong>
+              ?
+            </p>
+            <div className="contact-preselect-actions">
+              <button type="button" onClick={applyConflictSwitch}>
+                Switch service
+              </button>
+              <button type="button" onClick={keepExistingSelection}>
+                Keep current
+              </button>
+            </div>
+          </div>
+        ) : null}
         {fieldError('service')}
       </div>
       <div className="contact-field contact-field-wide">

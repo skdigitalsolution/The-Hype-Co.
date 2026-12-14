@@ -1,0 +1,116 @@
+{
+  "desktop": [
+    {
+      "run": 1,
+      "lcp": 288,
+      "lcpEl": "span.services-hero-line.services-hero-line-end",
+      "fcp": 100,
+      "cls": 0,
+      "ttfb": 5.3,
+      "tbtProxy": 41,
+      "requests": 16,
+      "transferredBytes": 536649
+    },
+    {
+      "run": 2,
+      "lcp": 248,
+      "lcpEl": "span.services-hero-line.services-hero-line-end",
+      "fcp": 84,
+      "cls": 0,
+      "ttfb": 3.6,
+      "tbtProxy": 28,
+      "requests": 16,
+      "transferredBytes": 536649
+    },
+    {
+      "run": 3,
+      "lcp": 260,
+      "lcpEl": "span.services-hero-line.services-hero-line-end",
+      "fcp": 92,
+      "cls": 0,
+      "ttfb": 4.5,
+      "tbtProxy": 26,
+      "requests": 16,
+      "transferredBytes": 536649
+    },
+    {
+      "run": 4,
+      "lcp": 248,
+      "lcpEl": "span.services-hero-line",
+      "fcp": 88,
+      "cls": 0,
+      "ttfb": 5.2,
+      "tbtProxy": 22,
+      "requests": 16,
+      "transferredBytes": 536649
+    },
+    {
+      "run": 5,
+      "lcp": 268,
+      "lcpEl": "span.services-hero-line.services-hero-line-end",
+      "fcp": 88,
+      "cls": 0,
+      "ttfb": 4.6,
+      "tbtProxy": 29,
+      "requests": 16,
+      "transferredBytes": 536649
+    }
+  ],
+  "mobile": [
+    {
+      "run": 1,
+      "lcp": 196,
+      "lcpEl": "p.services-hero-intro",
+      "fcp": 72,
+      "cls": 0,
+      "ttfb": 2.9,
+      "tbtProxy": 33,
+      "requests": 16,
+      "transferredBytes": 472375
+    },
+    {
+      "run": 2,
+      "lcp": 204,
+      "lcpEl": "p.services-hero-intro",
+      "fcp": 84,
+      "cls": 0,
+      "ttfb": 5.1,
+      "tbtProxy": 27,
+      "requests": 16,
+      "transferredBytes": 472375
+    },
+    {
+      "run": 3,
+      "lcp": 208,
+      "lcpEl": "p.services-hero-intro",
+      "fcp": 92,
+      "cls": 0,
+      "ttfb": 13.2,
+      "tbtProxy": 25,
+      "requests": 16,
+      "transferredBytes": 472375
+    },
+    {
+      "run": 4,
+      "lcp": 200,
+      "lcpEl": "p.services-hero-intro",
+      "fcp": 80,
+      "cls": 0,
+      "ttfb": 4.7,
+      "tbtProxy": 21,
+      "requests": 16,
+      "transferredBytes": 472375
+    },
+    {
+      "run": 5,
+      "lcp": 188,
+      "lcpEl": "p.services-hero-intro",
+      "fcp": 84,
+      "cls": 0,
+      "ttfb": 4.8,
+      "tbtProxy": 23,
+      "requests": 16,
+      "transferredBytes": 472375
+    }
+  ]
+}

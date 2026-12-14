@@ -3,9 +3,11 @@ import type { MouseEvent } from 'react';
 import { useSmoothScroll } from '@/hooks/useSmoothScroll';
 import {
   InteractionContext,
+  type ContactActionOptions,
   type ContactOrigin,
   type InteractionContextValue,
   type PreloaderStatus,
+  type ServicePreselectionRequest,
 } from './interactionContext';
 
 export const PRELOADER_SESSION_KEY = 'the-hype-co-preloader-seen';
@@ -38,8 +40,12 @@ export function InteractionProvider({ children }: InteractionProviderProps) {
   const [activeScrollLocks, setActiveScrollLocks] = useState<ReadonlyArray<string>>([]);
   const [contactActionCount, setContactActionCount] = useState(0);
   const [isContactOpen, setContactOpen] = useState(false);
+  const [servicePreselection, setServicePreselection] = useState<ServicePreselectionRequest | null>(
+    null,
+  );
   const contactOrigin = useRef<ContactOrigin | null>(null);
   const locksRef = useRef<Set<string>>(new Set());
+  const preselectNonceRef = useRef(0);
 
   const syncScrollLockState = useCallback(() => {
     const owners = Array.from(locksRef.current);
@@ -133,11 +139,21 @@ export function InteractionProvider({ children }: InteractionProviderProps) {
   }, []);
 
   const closeContact = useCallback(() => setContactOpen(false), []);
+  const clearServicePreselection = useCallback(() => setServicePreselection(null), []);
   const getContactOrigin = useCallback(() => contactOrigin.current, []);
 
   const triggerContactAction = useCallback(
-    (event?: MouseEvent<HTMLElement>) => {
+    (event?: MouseEvent<HTMLElement>, options?: ContactActionOptions) => {
       if (preloaderStatus !== 'ready') return;
+
+      if (options?.serviceId) {
+        const nextId = options.serviceId;
+        preselectNonceRef.current += 1;
+        setServicePreselection({
+          serviceId: nextId,
+          nonce: preselectNonceRef.current,
+        });
+      }
 
       // Keep the original focus target when the overlay reverses its exit.
       if (!locksRef.current.has('contact-modal')) {
@@ -180,10 +196,13 @@ export function InteractionProvider({ children }: InteractionProviderProps) {
       closeContact,
       getContactOrigin,
       triggerContactAction,
+      servicePreselection,
+      clearServicePreselection,
       contactActionCount,
     }),
     [
       activeScrollLocks,
+      clearServicePreselection,
       completePreloader,
       contactActionCount,
       closeContact,
@@ -194,6 +213,7 @@ export function InteractionProvider({ children }: InteractionProviderProps) {
       markPreloaderExiting,
       preloaderStatus,
       replayPreloader,
+      servicePreselection,
       setMobileMenuOpen,
       toggleMobileMenu,
       triggerContactAction,

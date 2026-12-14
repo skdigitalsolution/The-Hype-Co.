@@ -1,0 +1,55 @@
+[
+  {
+    "dialog": true,
+    "focus": "about-dialog-close",
+    "locked": true
+  },
+  {
+    "closed": true,
+    "focus": "about-audience-card",
+    "locked": false
+  },
+  {
+    "dialog": true,
+    "focus": "about-dialog-close",
+    "locked": true
+  },
+  {
+    "closed": true,
+    "focus": "about-audience-card",
+    "locked": false
+  },
+  {
+    "dialog": true,
+    "focus": "about-dialog-close",
+    "locked": true
+  },
+  {
+    "closed": true,
+    "focus": "about-audience-card",
+    "locked": false
+  },
+  {
+    "contact": true
+  },
+  {
+    "pause": "true"
+  },
+  {
+    "reduced": true,
+    "sticky": "relative"
+  },
+  {
+    "cycles": 10,
+    "h1": 1,
+    "footer": 1,
+    "dialogs": 0,
+    "locked": false
+  },
+  {
+    "back": "/"
+  },
+  {
+    "forward": "/about"
+  }
+]

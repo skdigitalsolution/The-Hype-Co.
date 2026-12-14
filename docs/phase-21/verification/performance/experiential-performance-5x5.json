@@ -1,0 +1,116 @@
+{
+  "desktop": [
+    {
+      "run": 1,
+      "lcp": 264,
+      "lcpEl": "span.sdetail-hero-line",
+      "fcp": 92,
+      "cls": 0,
+      "ttfb": 2.8,
+      "tbtProxy": 43,
+      "requests": 17,
+      "transferredBytes": 473218
+    },
+    {
+      "run": 2,
+      "lcp": 252,
+      "lcpEl": "span.sdetail-hero-line",
+      "fcp": 88,
+      "cls": 0,
+      "ttfb": 3.9,
+      "tbtProxy": 26,
+      "requests": 17,
+      "transferredBytes": 473218
+    },
+    {
+      "run": 3,
+      "lcp": 276,
+      "lcpEl": "span.sdetail-hero-line",
+      "fcp": 108,
+      "cls": 0,
+      "ttfb": 4.8,
+      "tbtProxy": 31,
+      "requests": 17,
+      "transferredBytes": 473218
+    },
+    {
+      "run": 4,
+      "lcp": 248,
+      "lcpEl": "span.sdetail-hero-line",
+      "fcp": 76,
+      "cls": 0,
+      "ttfb": 2.9,
+      "tbtProxy": 32,
+      "requests": 17,
+      "transferredBytes": 473218
+    },
+    {
+      "run": 5,
+      "lcp": 248,
+      "lcpEl": "span.sdetail-hero-line",
+      "fcp": 84,
+      "cls": 0,
+      "ttfb": 2.6,
+      "tbtProxy": 34,
+      "requests": 17,
+      "transferredBytes": 473218
+    }
+  ],
+  "mobile": [
+    {
+      "run": 1,
+      "lcp": 220,
+      "lcpEl": "p.sdetail-hero-supporting",
+      "fcp": 80,
+      "cls": 0,
+      "ttfb": 3.1,
+      "tbtProxy": 44,
+      "requests": 17,
+      "transferredBytes": 444168
+    },
+    {
+      "run": 2,
+      "lcp": 204,
+      "lcpEl": "p.sdetail-hero-supporting",
+      "fcp": 92,
+      "cls": 0,
+      "ttfb": 4.6,
+      "tbtProxy": 21,
+      "requests": 17,
+      "transferredBytes": 444168
+    },
+    {
+      "run": 3,
+      "lcp": 216,
+      "lcpEl": "p.sdetail-hero-supporting",
+      "fcp": 88,
+      "cls": 0,
+      "ttfb": 4.5,
+      "tbtProxy": 24,
+      "requests": 17,
+      "transferredBytes": 444168
+    },
+    {
+      "run": 4,
+      "lcp": 200,
+      "lcpEl": "p.sdetail-hero-supporting",
+      "fcp": 88,
+      "cls": 0,
+      "ttfb": 3.3,
+      "tbtProxy": 23,
+      "requests": 17,
+      "transferredBytes": 444168
+    },
+    {
+      "run": 5,
+      "lcp": 216,
+      "lcpEl": "p.sdetail-hero-supporting",
+      "fcp": 104,
+      "cls": 0,
+      "ttfb": 4.7,
+      "tbtProxy": 25,
+      "requests": 17,
+      "transferredBytes": 444168
+    }
+  ]
+}

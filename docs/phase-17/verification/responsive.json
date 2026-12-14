@@ -1,0 +1,737 @@
+[
+  {
+    "id": "1920x1080",
+    "height": 10940,
+    "width": 1905,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 1084
+      },
+      {
+        "name": "about-story",
+        "y": 1332,
+        "height": 914
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 2246,
+        "height": 914
+      },
+      {
+        "name": "about-audience",
+        "y": 3313,
+        "height": 1326
+      },
+      {
+        "name": "about-gallery",
+        "y": 4639,
+        "height": 1735
+      },
+      {
+        "name": "about-showtime",
+        "y": 6374,
+        "height": 2332
+      },
+      {
+        "name": "about-capabilities",
+        "y": 8706,
+        "height": 1019
+      },
+      {
+        "name": "site-footer",
+        "y": 9724,
+        "height": 1216
+      }
+    ]
+  },
+  {
+    "id": "1440x900",
+    "height": 8906,
+    "width": 1425,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 866
+      },
+      {
+        "name": "about-story",
+        "y": 1051,
+        "height": 684
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 1735,
+        "height": 684
+      },
+      {
+        "name": "about-audience",
+        "y": 2533,
+        "height": 1024
+      },
+      {
+        "name": "about-gallery",
+        "y": 3557,
+        "height": 1351
+      },
+      {
+        "name": "about-showtime",
+        "y": 4908,
+        "height": 2210
+      },
+      {
+        "name": "about-capabilities",
+        "y": 7119,
+        "height": 859
+      },
+      {
+        "name": "site-footer",
+        "y": 7978,
+        "height": 928
+      }
+    ]
+  },
+  {
+    "id": "1280x800",
+    "height": 8224,
+    "width": 1265,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 783
+      },
+      {
+        "name": "about-story",
+        "y": 947,
+        "height": 607
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 1554,
+        "height": 607
+      },
+      {
+        "name": "about-audience",
+        "y": 2263,
+        "height": 924
+      },
+      {
+        "name": "about-gallery",
+        "y": 3186,
+        "height": 1224
+      },
+      {
+        "name": "about-showtime",
+        "y": 4411,
+        "height": 2170
+      },
+      {
+        "name": "about-capabilities",
+        "y": 6580,
+        "height": 802
+      },
+      {
+        "name": "site-footer",
+        "y": 7383,
+        "height": 841
+      }
+    ]
+  },
+  {
+    "id": "1024x768",
+    "height": 7282,
+    "width": 1009,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 654
+      },
+      {
+        "name": "about-story",
+        "y": 785,
+        "height": 484
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 1269,
+        "height": 484
+      },
+      {
+        "name": "about-audience",
+        "y": 1834,
+        "height": 768
+      },
+      {
+        "name": "about-gallery",
+        "y": 2602,
+        "height": 1024
+      },
+      {
+        "name": "about-showtime",
+        "y": 3626,
+        "height": 2105
+      },
+      {
+        "name": "about-capabilities",
+        "y": 5731,
+        "height": 783
+      },
+      {
+        "name": "site-footer",
+        "y": 6514,
+        "height": 768
+      }
+    ]
+  },
+  {
+    "id": "992x800",
+    "height": 7222,
+    "width": 977,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 637
+      },
+      {
+        "name": "about-story",
+        "y": 764,
+        "height": 469
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 1233,
+        "height": 469
+      },
+      {
+        "name": "about-audience",
+        "y": 1780,
+        "height": 772
+      },
+      {
+        "name": "about-gallery",
+        "y": 2553,
+        "height": 999
+      },
+      {
+        "name": "about-showtime",
+        "y": 3552,
+        "height": 2097
+      },
+      {
+        "name": "about-capabilities",
+        "y": 5648,
+        "height": 774
+      },
+      {
+        "name": "site-footer",
+        "y": 6422,
+        "height": 800
+      }
+    ]
+  },
+  {
+    "id": "991x800",
+    "height": 7247,
+    "width": 976,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 637
+      },
+      {
+        "name": "about-story",
+        "y": 764,
+        "height": 468
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 1232,
+        "height": 468
+      },
+      {
+        "name": "about-audience",
+        "y": 1779,
+        "height": 772
+      },
+      {
+        "name": "about-gallery",
+        "y": 2550,
+        "height": 1004
+      },
+      {
+        "name": "about-showtime",
+        "y": 3554,
+        "height": 2096
+      },
+      {
+        "name": "about-capabilities",
+        "y": 5651,
+        "height": 796
+      },
+      {
+        "name": "site-footer",
+        "y": 6447,
+        "height": 800
+      }
+    ]
+  },
+  {
+    "id": "768x1024",
+    "height": 6656,
+    "width": 753,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 524
+      },
+      {
+        "name": "about-story",
+        "y": 622,
+        "height": 361
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 984,
+        "height": 361
+      },
+      {
+        "name": "about-audience",
+        "y": 1405,
+        "height": 638
+      },
+      {
+        "name": "about-gallery",
+        "y": 2043,
+        "height": 824
+      },
+      {
+        "name": "about-showtime",
+        "y": 2867,
+        "height": 2040
+      },
+      {
+        "name": "about-capabilities",
+        "y": 4907,
+        "height": 726
+      },
+      {
+        "name": "site-footer",
+        "y": 5632,
+        "height": 1024
+      }
+    ]
+  },
+  {
+    "id": "767x844",
+    "height": 7303,
+    "width": 767,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 651
+      },
+      {
+        "name": "about-story",
+        "y": 731,
+        "height": 515
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 1325,
+        "height": 515
+      },
+      {
+        "name": "about-audience",
+        "y": 1968,
+        "height": 651
+      },
+      {
+        "name": "about-gallery",
+        "y": 2619,
+        "height": 863
+      },
+      {
+        "name": "about-showtime",
+        "y": 3482,
+        "height": 2072
+      },
+      {
+        "name": "about-capabilities",
+        "y": 5554,
+        "height": 772
+      },
+      {
+        "name": "site-footer",
+        "y": 6326,
+        "height": 977
+      }
+    ]
+  },
+  {
+    "id": "480x844",
+    "height": 7019,
+    "width": 480,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 457
+      },
+      {
+        "name": "about-story",
+        "y": 537,
+        "height": 499
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 1116,
+        "height": 499
+      },
+      {
+        "name": "about-audience",
+        "y": 1742,
+        "height": 577
+      },
+      {
+        "name": "about-gallery",
+        "y": 2320,
+        "height": 802
+      },
+      {
+        "name": "about-showtime",
+        "y": 3121,
+        "height": 2062
+      },
+      {
+        "name": "about-capabilities",
+        "y": 5183,
+        "height": 992
+      },
+      {
+        "name": "site-footer",
+        "y": 6175,
+        "height": 844
+      }
+    ]
+  },
+  {
+    "id": "479x844",
+    "height": 8462,
+    "width": 479,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 697
+      },
+      {
+        "name": "about-story",
+        "y": 777,
+        "height": 498
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 1355,
+        "height": 498
+      },
+      {
+        "name": "about-audience",
+        "y": 1981,
+        "height": 1758
+      },
+      {
+        "name": "about-gallery",
+        "y": 3739,
+        "height": 809
+      },
+      {
+        "name": "about-showtime",
+        "y": 4548,
+        "height": 2062
+      },
+      {
+        "name": "about-capabilities",
+        "y": 6609,
+        "height": 1008
+      },
+      {
+        "name": "site-footer",
+        "y": 7618,
+        "height": 844
+      }
+    ]
+  },
+  {
+    "id": "430x932",
+    "height": 8441,
+    "width": 430,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 650
+      },
+      {
+        "name": "about-story",
+        "y": 730,
+        "height": 473
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 1282,
+        "height": 473
+      },
+      {
+        "name": "about-audience",
+        "y": 1883,
+        "height": 1758
+      },
+      {
+        "name": "about-gallery",
+        "y": 3641,
+        "height": 804
+      },
+      {
+        "name": "about-showtime",
+        "y": 4445,
+        "height": 2062
+      },
+      {
+        "name": "about-capabilities",
+        "y": 6507,
+        "height": 1003
+      },
+      {
+        "name": "site-footer",
+        "y": 7509,
+        "height": 932
+      }
+    ]
+  },
+  {
+    "id": "390x844",
+    "height": 8288,
+    "width": 390,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 612
+      },
+      {
+        "name": "about-story",
+        "y": 692,
+        "height": 452
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 1223,
+        "height": 452
+      },
+      {
+        "name": "about-audience",
+        "y": 1803,
+        "height": 1758
+      },
+      {
+        "name": "about-gallery",
+        "y": 3561,
+        "height": 800
+      },
+      {
+        "name": "about-showtime",
+        "y": 4361,
+        "height": 2062
+      },
+      {
+        "name": "about-capabilities",
+        "y": 6423,
+        "height": 1021
+      },
+      {
+        "name": "site-footer",
+        "y": 7444,
+        "height": 844
+      }
+    ]
+  },
+  {
+    "id": "375x812",
+    "height": 8269,
+    "width": 375,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 597
+      },
+      {
+        "name": "about-story",
+        "y": 677,
+        "height": 444
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 1201,
+        "height": 467
+      },
+      {
+        "name": "about-audience",
+        "y": 1797,
+        "height": 1758
+      },
+      {
+        "name": "about-gallery",
+        "y": 3554,
+        "height": 799
+      },
+      {
+        "name": "about-showtime",
+        "y": 4353,
+        "height": 2062
+      },
+      {
+        "name": "about-capabilities",
+        "y": 6415,
+        "height": 1042
+      },
+      {
+        "name": "site-footer",
+        "y": 7457,
+        "height": 812
+      }
+    ]
+  },
+  {
+    "id": "320x568",
+    "height": 7757,
+    "width": 320,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 568
+      },
+      {
+        "name": "about-story",
+        "y": 648,
+        "height": 476
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 1204,
+        "height": 439
+      },
+      {
+        "name": "about-audience",
+        "y": 1771,
+        "height": 1632
+      },
+      {
+        "name": "about-gallery",
+        "y": 3402,
+        "height": 795
+      },
+      {
+        "name": "about-showtime",
+        "y": 4198,
+        "height": 1779
+      },
+      {
+        "name": "about-capabilities",
+        "y": 5976,
+        "height": 1101
+      },
+      {
+        "name": "site-footer",
+        "y": 7078,
+        "height": 679
+      }
+    ]
+  },
+  {
+    "id": "568x320",
+    "height": 6625,
+    "width": 568,
+    "h1": 1,
+    "footer": 1,
+    "boxes": [
+      {
+        "name": "about-hero",
+        "y": 0,
+        "height": 516
+      },
+      {
+        "name": "about-story",
+        "y": 596,
+        "height": 515
+      },
+      {
+        "name": "about-story about-story-reverse",
+        "y": 1191,
+        "height": 515
+      },
+      {
+        "name": "about-audience",
+        "y": 1834,
+        "height": 588
+      },
+      {
+        "name": "about-gallery",
+        "y": 2421,
+        "height": 788
+      },
+      {
+        "name": "about-showtime",
+        "y": 3209,
+        "height": 1713
+      },
+      {
+        "name": "about-capabilities",
+        "y": 4922,
+        "height": 936
+      },
+      {
+        "name": "site-footer",
+        "y": 5858,
+        "height": 767
+      }
+    ]
+  }
+]

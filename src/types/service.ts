@@ -1,5 +1,8 @@
 import type { CanonicalImageId, VideoAssetId } from './media';
 
+export type ServiceId =
+  'SRV-01' | 'SRV-02' | 'SRV-03' | 'SRV-04' | 'SRV-05' | 'SRV-06' | 'SRV-07' | 'SRV-08';
+
 export type ServiceSlug =
   | 'events-live-experiences'
   | 'exhibitions-trade-shows-conferences'
@@ -11,7 +14,7 @@ export type ServiceSlug =
   | 'pr-media-engagement';
 
 export interface ServiceCategory {
-  id: string;
+  id: ServiceId;
   order: number;
   title: string;
   slug: ServiceSlug;

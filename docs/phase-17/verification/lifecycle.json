@@ -1,0 +1,42 @@
+{
+  "about": [
+    "about-narrative-path",
+    "about-rule-0",
+    "about-rule-1",
+    "about-rule-2",
+    "about-rule-3",
+    "about-reveal-1",
+    "about-reveal-2",
+    "about-reveal-3",
+    "about-reveal-4",
+    "about-reveal-5",
+    "about-reveal-6",
+    "about-reveal-7",
+    "about-reveal-8"
+  ],
+  "home": [
+    "home-showcase-marquee-velocity",
+    "home-showcase-card-0",
+    "home-showcase-card-1",
+    "home-showcase-card-2",
+    "home-showcase-card-3",
+    "home-showcase-card-4",
+    "home-showcase-card-5",
+    "home-services-path"
+  ],
+  "return": [
+    "about-narrative-path",
+    "about-reveal-1",
+    "about-reveal-2",
+    "about-reveal-3",
+    "about-rule-0",
+    "about-reveal-4",
+    "about-rule-1",
+    "about-reveal-5",
+    "about-rule-2",
+    "about-reveal-6",
+    "about-rule-3",
+    "about-reveal-7",
+    "about-reveal-8"
+  ]
+}

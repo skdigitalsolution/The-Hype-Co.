@@ -1,0 +1,116 @@
+{
+  "desktop": [
+    {
+      "run": 1,
+      "lcp": 244,
+      "lcpEl": "img.sdetail-hero-poster",
+      "fcp": 100,
+      "cls": 0,
+      "ttfb": 2.7,
+      "tbtProxy": 42,
+      "requests": 17,
+      "transferredBytes": 2436504
+    },
+    {
+      "run": 2,
+      "lcp": 208,
+      "lcpEl": "img.sdetail-hero-poster",
+      "fcp": 88,
+      "cls": 0,
+      "ttfb": 2.5,
+      "tbtProxy": 25,
+      "requests": 17,
+      "transferredBytes": 2436504
+    },
+    {
+      "run": 3,
+      "lcp": 228,
+      "lcpEl": "img.sdetail-hero-poster",
+      "fcp": 104,
+      "cls": 0,
+      "ttfb": 4.7,
+      "tbtProxy": 24,
+      "requests": 17,
+      "transferredBytes": 2436504
+    },
+    {
+      "run": 4,
+      "lcp": 232,
+      "lcpEl": "img.sdetail-hero-poster",
+      "fcp": 100,
+      "cls": 0,
+      "ttfb": 3.5,
+      "tbtProxy": 27,
+      "requests": 17,
+      "transferredBytes": 2436504
+    },
+    {
+      "run": 5,
+      "lcp": 228,
+      "lcpEl": "img.sdetail-hero-poster",
+      "fcp": 92,
+      "cls": 0,
+      "ttfb": 3.1,
+      "tbtProxy": 22,
+      "requests": 17,
+      "transferredBytes": 2436504
+    }
+  ],
+  "mobile": [
+    {
+      "run": 1,
+      "lcp": 196,
+      "lcpEl": "img.sdetail-hero-poster",
+      "fcp": 84,
+      "cls": 0,
+      "ttfb": 3,
+      "tbtProxy": 19,
+      "requests": 17,
+      "transferredBytes": 2407454
+    },
+    {
+      "run": 2,
+      "lcp": 188,
+      "lcpEl": "img.sdetail-hero-poster",
+      "fcp": 76,
+      "cls": 0,
+      "ttfb": 3.3,
+      "tbtProxy": 17,
+      "requests": 17,
+      "transferredBytes": 2407454
+    },
+    {
+      "run": 3,
+      "lcp": 200,
+      "lcpEl": "img.sdetail-hero-poster",
+      "fcp": 104,
+      "cls": 0,
+      "ttfb": 4.9,
+      "tbtProxy": 16,
+      "requests": 17,
+      "transferredBytes": 2407454
+    },
+    {
+      "run": 4,
+      "lcp": 200,
+      "lcpEl": "img.sdetail-hero-poster",
+      "fcp": 96,
+      "cls": 0,
+      "ttfb": 4.7,
+      "tbtProxy": 17,
+      "requests": 17,
+      "transferredBytes": 2407454
+    },
+    {
+      "run": 5,
+      "lcp": 200,
+      "lcpEl": "img.sdetail-hero-poster",
+      "fcp": 92,
+      "cls": 0,
+      "ttfb": 3,
+      "tbtProxy": 16,
+      "requests": 17,
+      "transferredBytes": 2407454
+    }
+  ]
+}

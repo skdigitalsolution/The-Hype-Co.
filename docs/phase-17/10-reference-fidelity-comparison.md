@@ -1,0 +1,5 @@
+# reference fidelity comparison
+
+verification/comparisons contains six hero and 42 section side-by-side JPGs. Reference is left, implementation right. Views are aligned by section, with differing content heights and animation progress. Full implementation captures at 1440 and 390 accompany the archived full scroll composites. Some reference tiles include adjacent content, because the source evidence uses overlapping scroll captures.
+
+Matched traits include opposed large title lines, black labels, drawings on cream, curved scroll drawing, orange three-card band, profile-style detail, opposing square rails, sticky editorial questions, outline labels and shared orange close. Differences include condensed licensed typography, geometric event drawings, audience copy replacing staff bios, shorter scope list, image selection, larger mobile body copy and contrast-safe accents. These are substantial adaptations and no pixel-perfect fidelity is claimed. Actual Edge motion footage at verification/animations records stepped down-and-up travel at both sizes, encoded at 8 fps. Capture timing does not measure natural scroll inertia.

@@ -23,7 +23,8 @@ export function NavigationLink({ item, className }: NavigationLinkProps) {
   const strokeRef = useRef<SVGPathElement>(null);
   const timelineRef = useRef<gsap.core.Timeline | null>(null);
 
-  const isActive = pathname === item.to;
+  const isActive =
+    item.to === '/' ? pathname === '/' : pathname === item.to || pathname.startsWith(`${item.to}/`);
 
   useGSAP(
     () => {

@@ -1,0 +1,244 @@
+[
+  {
+    "label": "desktop",
+    "run": 0,
+    "lcp": [
+      {
+        "time": 272,
+        "element": "<div role=\"status\" class=\"min-h-screen bg-brand-cream p-8\">Loading The Hype Co.</div>"
+      },
+      {
+        "time": 504,
+        "element": "<span class=\"about-title-line\">Before the</span>"
+      },
+      {
+        "time": 688,
+        "element": "<span class=\"about-title-line about-title-end\">doors open</span>"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "long": [
+      129,
+      84
+    ],
+    "fcp": 272,
+    "ttfb": 29.30000001192093,
+    "bytes": 462690,
+    "requests": 15,
+    "media": 0
+  },
+  {
+    "label": "desktop",
+    "run": 1,
+    "lcp": [
+      {
+        "time": 356,
+        "element": "<span class=\"about-title-line\">Before the</span>"
+      },
+      {
+        "time": 508,
+        "element": "<span class=\"about-title-line about-title-end\">doors open</span>"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "long": [
+      129,
+      52
+    ],
+    "fcp": 172,
+    "ttfb": 9.400000005960464,
+    "bytes": 462690,
+    "requests": 15,
+    "media": 0
+  },
+  {
+    "label": "desktop",
+    "run": 2,
+    "lcp": [
+      {
+        "time": 304,
+        "element": "<div role=\"status\" class=\"min-h-screen bg-brand-cream p-8\">Loading The Hype Co.</div>"
+      },
+      {
+        "time": 556,
+        "element": "<p>The Hype Co. plans and produces events, exhibitions and brand activations in Maharashtra, with a focus on the Mumbai Metropolitan Region.</p>"
+      },
+      {
+        "time": 656,
+        "element": "<span class=\"about-title-line\">Before the</span>"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "long": [
+      121,
+      61
+    ],
+    "fcp": 304,
+    "ttfb": 7.4000000059604645,
+    "bytes": 462690,
+    "requests": 15,
+    "media": 0
+  },
+  {
+    "label": "desktop",
+    "run": 3,
+    "lcp": [
+      {
+        "time": 388,
+        "element": "<p>The Hype Co. plans and produces events, exhibitions and brand activations in Maharashtra, with a focus on the Mumbai Metropolitan Region.</p>"
+      },
+      {
+        "time": 488,
+        "element": "<span class=\"about-title-line\">Before the</span>"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "long": [
+      111,
+      60
+    ],
+    "fcp": 204,
+    "ttfb": 8.199999988079071,
+    "bytes": 462690,
+    "requests": 15,
+    "media": 0
+  },
+  {
+    "label": "desktop",
+    "run": 4,
+    "lcp": [
+      {
+        "time": 136,
+        "element": "<div role=\"status\" class=\"min-h-screen bg-brand-cream p-8\">Loading The Hype Co.</div>"
+      },
+      {
+        "time": 336,
+        "element": "<p>The Hype Co. plans and produces events, exhibitions and brand activations in Maharashtra, with a focus on the Mumbai Metropolitan Region.</p>"
+      },
+      {
+        "time": 400,
+        "element": "<span class=\"about-title-line\">Before the</span>"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "long": [
+      106,
+      72
+    ],
+    "fcp": 136,
+    "ttfb": 8.099999994039536,
+    "bytes": 462690,
+    "requests": 15,
+    "media": 0
+  },
+  {
+    "label": "mobile",
+    "run": 0,
+    "lcp": [
+      {
+        "time": 172,
+        "element": "<div role=\"status\" class=\"min-h-screen bg-brand-cream p-8\">Loading The Hype Co.</div>"
+      },
+      {
+        "time": 388,
+        "element": "<p>The Hype Co. plans and produces events, exhibitions and brand activations in Maharashtra, with a focus on the Mumbai Metropolitan Region.</p>"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      119,
+      79
+    ],
+    "fcp": 172,
+    "ttfb": 7.5,
+    "bytes": 433640,
+    "requests": 15,
+    "media": 0
+  },
+  {
+    "label": "mobile",
+    "run": 1,
+    "lcp": [
+      {
+        "time": 384,
+        "element": "<p>The Hype Co. plans and produces events, exhibitions and brand activations in Maharashtra, with a focus on the Mumbai Metropolitan Region.</p>"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      90
+    ],
+    "fcp": 248,
+    "ttfb": 7,
+    "bytes": 433640,
+    "requests": 15,
+    "media": 0
+  },
+  {
+    "label": "mobile",
+    "run": 2,
+    "lcp": [
+      {
+        "time": 356,
+        "element": "<p>The Hype Co. plans and produces events, exhibitions and brand activations in Maharashtra, with a focus on the Mumbai Metropolitan Region.</p>"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      131,
+      64
+    ],
+    "fcp": 140,
+    "ttfb": 5.5,
+    "bytes": 433640,
+    "requests": 15,
+    "media": 0
+  },
+  {
+    "label": "mobile",
+    "run": 3,
+    "lcp": [
+      {
+        "time": 336,
+        "element": "<div role=\"status\" class=\"min-h-screen bg-brand-cream p-8\">Loading The Hype Co.</div>"
+      },
+      {
+        "time": 688,
+        "element": "<p>The Hype Co. plans and produces events, exhibitions and brand activations in Maharashtra, with a focus on the Mumbai Metropolitan Region.</p>"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      109
+    ],
+    "fcp": 336,
+    "ttfb": 7.200000017881393,
+    "bytes": 433640,
+    "requests": 15,
+    "media": 0
+  },
+  {
+    "label": "mobile",
+    "run": 4,
+    "lcp": [
+      {
+        "time": 172,
+        "element": "<div role=\"status\" class=\"min-h-screen bg-brand-cream p-8\">Loading The Hype Co.</div>"
+      },
+      {
+        "time": 356,
+        "element": "<p>The Hype Co. plans and produces events, exhibitions and brand activations in Maharashtra, with a focus on the Mumbai Metropolitan Region.</p>"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      101,
+      51
+    ],
+    "fcp": 172,
+    "ttfb": 6.0999999940395355,
+    "bytes": 433640,
+    "requests": 15,
+    "media": 0
+  }
+]

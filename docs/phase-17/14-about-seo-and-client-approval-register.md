@@ -1,0 +1,5 @@
+# about seo and client approval register
+
+About title is About Us | The Hype Co. Description uses confirmed events, exhibitions, activations and production scope. Robots remains noindex, nofollow on About. The release gate is unchanged. Metadata hook updates description, robots, OG title/description and canonical/OG URL only for implemented routes with an accepted origin. No localhost, reference origin or made-up domain is emitted.
+
+The shared static index.html still carries Home metadata before hydration. Route-aware prerendered metadata should be added before public launch if non-JavaScript sharing crawlers need About-specific HTML. About is excluded from a public sitemap. Existing robots disallow is retained. Client approval remains pending for all new marketing prose, audience interpretation, SVG artwork and stock publication. Real staff profiles, biographies and portfolio rights were not supplied. Optional commercial-font purchase is unnecessary for the implemented licensed substitutes.

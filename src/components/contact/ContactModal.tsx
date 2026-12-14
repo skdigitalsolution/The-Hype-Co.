@@ -1,4 +1,4 @@
-﻿import { useLayoutEffect, useRef, type KeyboardEvent } from 'react';
+import { useLayoutEffect, useRef, type KeyboardEvent } from 'react';
 import { useLocation } from 'react-router';
 import { gsap } from '@/animations/core/gsap';
 import { MOTION_DURATION, MOTION_EASE } from '@/animations/presets/motionTokens';
@@ -97,6 +97,11 @@ export function ContactModal() {
   }, [unlockScroll]);
 
   function containTab(event: KeyboardEvent<HTMLDialogElement>) {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      closeContact();
+      return;
+    }
     if (event.key !== 'Tab') return;
     const focusable = Array.from(
       event.currentTarget.querySelectorAll<HTMLElement>(

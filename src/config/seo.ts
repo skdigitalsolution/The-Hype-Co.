@@ -64,6 +64,49 @@ export function getRouteSeoMeta(pathname: string): RouteSeoMeta {
     };
   }
 
+  if (pathname === APP_ROUTES.ABOUT) {
+    return {
+      title: 'About Us | The Hype Co.',
+      description:
+        'Learn about The Hype Co. and its approach to event management, exhibitions, brand activations and end-to-end production services.',
+      robots: 'noindex, nofollow',
+    };
+  }
+
+  if (pathname === APP_ROUTES.SERVICES) {
+    return {
+      title: 'Event & Exhibition Services | The Hype Co.',
+      description:
+        "Explore The Hype Co.'s event management, exhibitions, brand activations, corporate experiences, weddings, entertainment and integrated communication services.",
+      robots: 'noindex, nofollow',
+    };
+  }
+
+  if (pathname === '/services/events-live-experiences') {
+    return {
+      title: 'Events & Live Experiences | The Hype Co.',
+      description:
+        'Explore event management services from The Hype Co., including corporate events, product launches, conferences, award functions and live experiences.',
+      robots: 'noindex, nofollow',
+    };
+  }
+
+  if (pathname === '/services/exhibitions-trade-shows-conferences') {
+    return {
+      title: 'Exhibitions, Trade Shows & Conferences | The Hype Co.',
+      description:
+        'Explore exhibition stall design, fabrication, modular displays, trade show coordination, branding and on-site management services from The Hype Co.',
+      robots: 'noindex, nofollow',
+    };
+  }
+  if (pathname === '/services/experiential-marketing-brand-activations') {
+    return {
+      title: 'Experiential Marketing & Brand Activations | The Hype Co.',
+      description:
+        'Explore experiential marketing, brand activations, promotional experiences and on-ground audience engagement services from The Hype Co.',
+      robots: 'noindex, nofollow',
+    };
+  }
   return {
     title: `Scheduled Future Page | ${COMPANY_CONFIG.legalTitle}`,
     description: SEO_DEFAULTS.description,
@@ -92,5 +135,40 @@ export function useRouteSeo(pathname: string): void {
     document.title = meta.title;
     upsertMetaTag('description', meta.description);
     upsertMetaTag('robots', meta.robots);
+    const siteUrl = resolveConfirmedSiteUrl(import.meta.env.VITE_SITE_URL);
+    const implemented =
+      pathname === APP_ROUTES.HOME ||
+      pathname === APP_ROUTES.ABOUT ||
+      pathname === APP_ROUTES.SERVICES ||
+      pathname === '/services/events-live-experiences' ||
+      pathname === '/services/exhibitions-trade-shows-conferences' ||
+      pathname === '/services/experiential-marketing-brand-activations';
+    const canonical = siteUrl && implemented ? siteUrl + (pathname === '/' ? '/' : pathname) : null;
+    let link = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (canonical) {
+      if (!link) {
+        link = document.createElement('link');
+        link.rel = 'canonical';
+        document.head.appendChild(link);
+      }
+      link.href = canonical;
+    } else link?.remove();
+    for (const property of ['og:title', 'og:description', 'og:url']) {
+      const value =
+        property === 'og:title'
+          ? meta.title
+          : property === 'og:description'
+            ? meta.description
+            : canonical;
+      let tag = document.head.querySelector<HTMLMetaElement>('meta[property="' + property + '"]');
+      if (value) {
+        if (!tag) {
+          tag = document.createElement('meta');
+          tag.setAttribute('property', property);
+          document.head.appendChild(tag);
+        }
+        tag.content = value;
+      } else tag?.remove();
+    }
   }, [pathname]);
 }

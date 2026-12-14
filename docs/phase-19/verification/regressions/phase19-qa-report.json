@@ -1,0 +1,484 @@
+{
+  "viewports15": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "scrollHeight": 10999,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "217.17px",
+      "parentNavActive": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "scrollHeight": 9944,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "162.45px",
+      "parentNavActive": true
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "clientWidth": 1265,
+      "scrollWidth": 1265,
+      "scrollHeight": 9248,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "144.21px",
+      "parentNavActive": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "scrollHeight": 8535,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "115.026px",
+      "parentNavActive": true
+    },
+    {
+      "width": 992,
+      "height": 800,
+      "clientWidth": 977,
+      "scrollWidth": 977,
+      "scrollHeight": 8510,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "111.378px",
+      "parentNavActive": true
+    },
+    {
+      "width": 991,
+      "height": 800,
+      "clientWidth": 976,
+      "scrollWidth": 976,
+      "scrollHeight": 9040,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "111.264px",
+      "parentNavActive": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "scrollHeight": 8675,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "85.842px",
+      "parentNavActive": true
+    },
+    {
+      "width": 767,
+      "height": 844,
+      "clientWidth": 767,
+      "scrollWidth": 767,
+      "scrollHeight": 10565,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "87.438px",
+      "parentNavActive": true
+    },
+    {
+      "width": 480,
+      "height": 844,
+      "clientWidth": 480,
+      "scrollWidth": 480,
+      "scrollHeight": 10188,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "54.72px",
+      "parentNavActive": true
+    },
+    {
+      "width": 479,
+      "height": 844,
+      "clientWidth": 479,
+      "scrollWidth": 479,
+      "scrollHeight": 10556,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "69.6px",
+      "parentNavActive": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "clientWidth": 430,
+      "scrollWidth": 430,
+      "scrollHeight": 10682,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "66.65px",
+      "parentNavActive": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 10591,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "60.45px",
+      "parentNavActive": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "scrollHeight": 10583,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "58.125px",
+      "parentNavActive": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "scrollHeight": 11000,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "49.6px",
+      "parentNavActive": true
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "clientWidth": 568,
+      "scrollWidth": 568,
+      "scrollHeight": 10030,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "64.752px",
+      "parentNavActive": true
+    }
+  ],
+  "interactions": {
+    "categoryToggleCheck": {
+      "row2Expanded": "true",
+      "row2PanelHidden": false,
+      "rowCount": 6
+    },
+    "playingAfterGallery": 0,
+    "preselectSrv01": {
+      "open": true,
+      "value": "SRV-01"
+    },
+    "relatedConflict": {
+      "preservedName": "Rohan Kapoor",
+      "preservedService": "SRV-01",
+      "hasBanner": true,
+      "bannerText": "Preserve your current service choice or switch to Exhibitions, Trade Shows & Conferences?"
+    },
+    "switchedTo": "SRV-02",
+    "servicesOverviewCheck": {
+      "path": "/services",
+      "srv01ExploreHref": "/services/events-live-experiences",
+      "srv02ExploreLinksCount": 0,
+      "srv03to08ExploreCount": 0
+    },
+    "mobileEscUnlock": {
+      "mobileServicesPillActive": true,
+      "afterEscLock": false
+    }
+  },
+  "accessibility": {
+    "reducedMotion": {
+      "h1Opacity": "1",
+      "videoCount": 0,
+      "h1Count": 1,
+      "decorativeMissingAriaHidden": 0,
+      "skipTargetOk": true,
+      "footerCount": 1
+    }
+  },
+  "seo": {
+    "eventsRoute": {
+      "title": "Events & Live Experiences | The Hype Co.",
+      "description": "Explore event management services from The Hype Co., including corporate events, product launches, conferences, award functions and live experiences.",
+      "robots": "noindex, nofollow",
+      "canonical": null,
+      "jsonLd": false
+    },
+    "unbuiltSrv02Route": {
+      "title": "Scheduled Future Page | The Hype Co.",
+      "robots": "noindex, nofollow",
+      "heading": "Destination Not Yet Published"
+    }
+  },
+  "lifecycle10Cycles": [
+    {
+      "cycle": 1,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 2,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 3,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 4,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 5,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 6,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 7,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 8,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 9,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 10,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    }
+  ],
+  "existingPageRegressions": {
+    "homeReg": {
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "overflow": false,
+      "footerCount": 1
+    },
+    "aboutReg": {
+      "title": "About Us | The Hype Co.",
+      "overflow": false,
+      "dialogOpens": true
+    },
+    "servicesReg": {
+      "title": "Event & Exhibition Services | The Hype Co.",
+      "overflow": false,
+      "featureCount": 8
+    }
+  },
+  "devParity": {
+    "title": "Events & Live Experiences | The Hype Co.",
+    "overflow": false,
+    "h1Count": 1,
+    "scrollHeight": 9944
+  },
+  "edgeResults": {
+    "desk": {
+      "title": "Events & Live Experiences | The Hype Co.",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1
+    },
+    "mob": {
+      "overflow": false,
+      "clientWidth": 390,
+      "scrollWidth": 390
+    },
+    "consoleErrors": 0
+  },
+  "performance5x5": {
+    "desktop": [
+      {
+        "run": 1,
+        "lcp": 244,
+        "lcpEl": "img.sdetail-hero-poster",
+        "fcp": 100,
+        "cls": 0,
+        "ttfb": 2.7,
+        "tbtProxy": 42,
+        "requests": 17,
+        "transferredBytes": 2436504
+      },
+      {
+        "run": 2,
+        "lcp": 208,
+        "lcpEl": "img.sdetail-hero-poster",
+        "fcp": 88,
+        "cls": 0,
+        "ttfb": 2.5,
+        "tbtProxy": 25,
+        "requests": 17,
+        "transferredBytes": 2436504
+      },
+      {
+        "run": 3,
+        "lcp": 228,
+        "lcpEl": "img.sdetail-hero-poster",
+        "fcp": 104,
+        "cls": 0,
+        "ttfb": 4.7,
+        "tbtProxy": 24,
+        "requests": 17,
+        "transferredBytes": 2436504
+      },
+      {
+        "run": 4,
+        "lcp": 232,
+        "lcpEl": "img.sdetail-hero-poster",
+        "fcp": 100,
+        "cls": 0,
+        "ttfb": 3.5,
+        "tbtProxy": 27,
+        "requests": 17,
+        "transferredBytes": 2436504
+      },
+      {
+        "run": 5,
+        "lcp": 228,
+        "lcpEl": "img.sdetail-hero-poster",
+        "fcp": 92,
+        "cls": 0,
+        "ttfb": 3.1,
+        "tbtProxy": 22,
+        "requests": 17,
+        "transferredBytes": 2436504
+      }
+    ],
+    "mobile": [
+      {
+        "run": 1,
+        "lcp": 196,
+        "lcpEl": "img.sdetail-hero-poster",
+        "fcp": 84,
+        "cls": 0,
+        "ttfb": 3,
+        "tbtProxy": 19,
+        "requests": 17,
+        "transferredBytes": 2407454
+      },
+      {
+        "run": 2,
+        "lcp": 188,
+        "lcpEl": "img.sdetail-hero-poster",
+        "fcp": 76,
+        "cls": 0,
+        "ttfb": 3.3,
+        "tbtProxy": 17,
+        "requests": 17,
+        "transferredBytes": 2407454
+      },
+      {
+        "run": 3,
+        "lcp": 200,
+        "lcpEl": "img.sdetail-hero-poster",
+        "fcp": 104,
+        "cls": 0,
+        "ttfb": 4.9,
+        "tbtProxy": 16,
+        "requests": 17,
+        "transferredBytes": 2407454
+      },
+      {
+        "run": 4,
+        "lcp": 200,
+        "lcpEl": "img.sdetail-hero-poster",
+        "fcp": 96,
+        "cls": 0,
+        "ttfb": 4.7,
+        "tbtProxy": 17,
+        "requests": 17,
+        "transferredBytes": 2407454
+      },
+      {
+        "run": 5,
+        "lcp": 200,
+        "lcpEl": "img.sdetail-hero-poster",
+        "fcp": 92,
+        "cls": 0,
+        "ttfb": 3,
+        "tbtProxy": 16,
+        "requests": 17,
+        "transferredBytes": 2407454
+      }
+    ]
+  },
+  "consoleErrors": [],
+  "failedRequests": []
+}

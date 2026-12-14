@@ -10,6 +10,16 @@ export const APP_ROUTES = {
   CONTACT: '/contact',
 } as const;
 
+export const IMPLEMENTED_SERVICE_SLUGS: ReadonlySet<ServiceSlug> = new Set([
+  'events-live-experiences',
+  'exhibitions-trade-shows-conferences',
+  'experiential-marketing-brand-activations',
+]);
+
+export function isServiceDetailImplemented(slug: ServiceSlug): boolean {
+  return IMPLEMENTED_SERVICE_SLUGS.has(slug);
+}
+
 export function getServiceRoute(slug: ServiceSlug): `/services/${ServiceSlug}` {
   return `/services/${slug}`;
 }

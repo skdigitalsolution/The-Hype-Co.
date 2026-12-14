@@ -1,0 +1,86 @@
+{
+  "servicesHttpStatus": {
+    "url": "https://two26.studio/services",
+    "title": "Not Found",
+    "bodyText": "Page Not Found\nThe page you are looking for doesn't exist or has been moved"
+  },
+  "workMetrics": {
+    "1920x1080": {
+      "title": "Work - Two26 Studio | Boutique Design Studio",
+      "scrollHeight": 1080,
+      "h1Text": "A FEW\nPROJECTS",
+      "h1FontSize": "213.333px",
+      "h1LineHeight": "170.667px",
+      "h1FontFamily": "Mdnichrometest, Arial, sans-serif",
+      "bodyFontSize": "21.3333px",
+      "bodyBg": "rgb(248, 238, 232)",
+      "headerHeight": 99,
+      "cardRect": {
+        "width": 747,
+        "height": 428
+      }
+    },
+    "1440x900": {
+      "title": "Work - Two26 Studio | Boutique Design Studio",
+      "scrollHeight": 900,
+      "h1Text": "A FEW PROJECTS",
+      "h1FontSize": "160px",
+      "h1LineHeight": "128px",
+      "h1FontFamily": "Mdnichrometest, Arial, sans-serif",
+      "bodyFontSize": "16px",
+      "bodyBg": "rgb(248, 238, 232)",
+      "headerHeight": 74,
+      "cardRect": {
+        "width": 560,
+        "height": 321
+      }
+    },
+    "768x1024": {
+      "title": "Work - Two26 Studio | Boutique Design Studio",
+      "scrollHeight": 1024,
+      "h1Text": "A FEW\nPROJECTS",
+      "h1FontSize": "117.871px",
+      "h1LineHeight": "94.2964px",
+      "h1FontFamily": "Mdnichrometest, Arial, sans-serif",
+      "bodyFontSize": "14.7338px",
+      "bodyBg": "rgb(248, 238, 232)",
+      "headerHeight": 68,
+      "cardRect": {
+        "width": 516,
+        "height": 296
+      }
+    },
+    "390x844": {
+      "title": "Work - Two26 Studio | Boutique Design Studio",
+      "scrollHeight": 844,
+      "h1Text": "A FEW\nPROJECTS",
+      "h1FontSize": "64px",
+      "h1LineHeight": "51.2px",
+      "h1FontFamily": "Mdnichrometest, Arial, sans-serif",
+      "bodyFontSize": "16px",
+      "bodyBg": "rgb(248, 238, 232)",
+      "headerHeight": 78,
+      "cardRect": {
+        "width": 192,
+        "height": 110
+      }
+    },
+    "320x568": {
+      "title": "Work - Two26 Studio | Boutique Design Studio",
+      "scrollHeight": 568,
+      "h1Text": "A FEW\nPROJECTS",
+      "h1FontSize": "52.5128px",
+      "h1LineHeight": "42.0103px",
+      "h1FontFamily": "Mdnichrometest, Arial, sans-serif",
+      "bodyFontSize": "13.1282px",
+      "bodyBg": "rgb(248, 238, 232)",
+      "headerHeight": 64,
+      "cardRect": {
+        "width": 158,
+        "height": 90
+      }
+    }
+  },
+  "homeServicesMetrics": {},
+  "aboutCapabilitiesMetrics": {}
+}

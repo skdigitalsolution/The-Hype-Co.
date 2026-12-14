@@ -1,0 +1,533 @@
+{
+  "viewports15": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "scrollHeight": 10052,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "217.17px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "scrollHeight": 8699,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "162.45px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "clientWidth": 1265,
+      "scrollWidth": 1265,
+      "scrollHeight": 8057,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "144.21px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "scrollHeight": 7591,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "115.026px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 992,
+      "height": 800,
+      "clientWidth": 977,
+      "scrollWidth": 977,
+      "scrollHeight": 8004,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "111.378px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 991,
+      "height": 800,
+      "clientWidth": 976,
+      "scrollWidth": 976,
+      "scrollHeight": 8758,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "111.264px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "scrollHeight": 8626,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "85.842px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 767,
+      "height": 844,
+      "clientWidth": 767,
+      "scrollWidth": 767,
+      "scrollHeight": 9986,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "87.438px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 480,
+      "height": 844,
+      "clientWidth": 480,
+      "scrollWidth": 480,
+      "scrollHeight": 10077,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "54.72px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 479,
+      "height": 844,
+      "clientWidth": 479,
+      "scrollWidth": 479,
+      "scrollHeight": 10440,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "69.6px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "clientWidth": 430,
+      "scrollWidth": 430,
+      "scrollHeight": 10724,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "66.65px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 10869,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "60.45px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "scrollHeight": 10875,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "58.125px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "scrollHeight": 11307,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "49.6px",
+      "parentNavActive": true,
+      "videoCount": 0
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "clientWidth": 568,
+      "scrollWidth": 568,
+      "scrollHeight": 9683,
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "h1FontSize": "64.752px",
+      "parentNavActive": true,
+      "videoCount": 0
+    }
+  ],
+  "interactions": {
+    "categoryToggleCheck": {
+      "row2Expanded": "true",
+      "row2PanelHidden": false,
+      "rowCount": 6,
+      "emblemCount": 12
+    },
+    "journeyScrollTopState": "Stage 03 of 05",
+    "journeyScrollMidState": "Stage 05 of 05",
+    "journeyScrollRevState": "Stage 03 of 05",
+    "stage3ManualState": {
+      "selectedBtn": "true",
+      "pillText": "Stage 03 of 05",
+      "reachedNodes": 2,
+      "currentNodes": 1
+    },
+    "keyboardArrowUpStage": "Stage 02 of 05",
+    "zeroVideosOnExperiential": true,
+    "preselectSrv03": {
+      "open": true,
+      "value": "SRV-03"
+    },
+    "relatedConflict": {
+      "preservedName": "Meera Deshmukh",
+      "preservedService": "SRV-03",
+      "hasBanner": true,
+      "bannerText": "Preserve your current service choice or switch to Digital & Integrated Communication?"
+    },
+    "switchedTo": "SRV-07",
+    "relatedLinksCheck": {
+      "srv01Href": "/services/events-live-experiences",
+      "srv02Href": "/services/exhibitions-trade-shows-conferences"
+    },
+    "servicesOverviewCheck": {
+      "path": "/services",
+      "srv01ExploreHref": "/services/events-live-experiences",
+      "srv02ExploreHref": "/services/exhibitions-trade-shows-conferences",
+      "srv03ExploreHref": "/services/experiential-marketing-brand-activations",
+      "srv04to08ExploreCount": 0
+    },
+    "eventsDetailRelatedSrv03Href": "/services/experiential-marketing-brand-activations",
+    "exhibitionsDetailRelatedSrv03Href": "/services/experiential-marketing-brand-activations",
+    "mobileEscUnlock": {
+      "mobileServicesPillActive": true,
+      "afterEscLock": false
+    }
+  },
+  "accessibility": {
+    "reducedMotion": {
+      "h1Opacity": "1",
+      "videoCount": 0,
+      "h1Count": 1,
+      "nonDecorativeNonImgSvgCount": 1,
+      "skipTargetOk": true,
+      "footerCount": 1,
+      "defaultStagePill": "Stage 05 of 05",
+      "stageButtonsCount": 5
+    }
+  },
+  "seo": {
+    "experientialRoute": {
+      "title": "Experiential Marketing & Brand Activations | The Hype Co.",
+      "description": "Explore experiential marketing, brand activations, promotional experiences and on-ground audience engagement services from The Hype Co.",
+      "robots": "noindex, nofollow",
+      "canonical": null,
+      "jsonLd": false,
+      "hasHeroDiagramDisclosure": true
+    },
+    "unbuiltSrv04Route": {
+      "title": "Scheduled Future Page | The Hype Co.",
+      "robots": "noindex, nofollow",
+      "heading": "Destination Not Yet Published"
+    }
+  },
+  "lifecycle10Cycles": [
+    {
+      "cycle": 1,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 2,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 3,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 4,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 5,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 6,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 7,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 8,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 9,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    },
+    {
+      "cycle": 10,
+      "path": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialogs": 0
+    }
+  ],
+  "existingPageRegressions": {
+    "homeReg": {
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "overflow": false,
+      "footerCount": 1
+    },
+    "aboutReg": {
+      "title": "About Us | The Hype Co.",
+      "overflow": false,
+      "dialogOpens": true
+    },
+    "servicesReg": {
+      "title": "Event & Exhibition Services | The Hype Co.",
+      "overflow": false,
+      "featureCount": 8
+    },
+    "eventsReg": {
+      "title": "Events & Live Experiences | The Hype Co.",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1
+    },
+    "exhibitionsReg": {
+      "title": "Exhibitions, Trade Shows & Conferences | The Hype Co.",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "stage3Pill": "Stage 03 of 06"
+    }
+  },
+  "devParity": {
+    "title": "Experiential Marketing & Brand Activations | The Hype Co.",
+    "overflow": false,
+    "h1Count": 1,
+    "scrollHeight": 8699
+  },
+  "edgeResults": {
+    "desk": {
+      "title": "Experiential Marketing & Brand Activations | The Hype Co.",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1
+    },
+    "mob": {
+      "overflow": false,
+      "clientWidth": 390,
+      "scrollWidth": 390
+    },
+    "consoleErrors": 0
+  },
+  "performance5x5": {
+    "desktop": [
+      {
+        "run": 1,
+        "lcp": 264,
+        "lcpEl": "span.sdetail-hero-line",
+        "fcp": 92,
+        "cls": 0,
+        "ttfb": 2.8,
+        "tbtProxy": 43,
+        "requests": 17,
+        "transferredBytes": 473218
+      },
+      {
+        "run": 2,
+        "lcp": 252,
+        "lcpEl": "span.sdetail-hero-line",
+        "fcp": 88,
+        "cls": 0,
+        "ttfb": 3.9,
+        "tbtProxy": 26,
+        "requests": 17,
+        "transferredBytes": 473218
+      },
+      {
+        "run": 3,
+        "lcp": 276,
+        "lcpEl": "span.sdetail-hero-line",
+        "fcp": 108,
+        "cls": 0,
+        "ttfb": 4.8,
+        "tbtProxy": 31,
+        "requests": 17,
+        "transferredBytes": 473218
+      },
+      {
+        "run": 4,
+        "lcp": 248,
+        "lcpEl": "span.sdetail-hero-line",
+        "fcp": 76,
+        "cls": 0,
+        "ttfb": 2.9,
+        "tbtProxy": 32,
+        "requests": 17,
+        "transferredBytes": 473218
+      },
+      {
+        "run": 5,
+        "lcp": 248,
+        "lcpEl": "span.sdetail-hero-line",
+        "fcp": 84,
+        "cls": 0,
+        "ttfb": 2.6,
+        "tbtProxy": 34,
+        "requests": 17,
+        "transferredBytes": 473218
+      }
+    ],
+    "mobile": [
+      {
+        "run": 1,
+        "lcp": 220,
+        "lcpEl": "p.sdetail-hero-supporting",
+        "fcp": 80,
+        "cls": 0,
+        "ttfb": 3.1,
+        "tbtProxy": 44,
+        "requests": 17,
+        "transferredBytes": 444168
+      },
+      {
+        "run": 2,
+        "lcp": 204,
+        "lcpEl": "p.sdetail-hero-supporting",
+        "fcp": 92,
+        "cls": 0,
+        "ttfb": 4.6,
+        "tbtProxy": 21,
+        "requests": 17,
+        "transferredBytes": 444168
+      },
+      {
+        "run": 3,
+        "lcp": 216,
+        "lcpEl": "p.sdetail-hero-supporting",
+        "fcp": 88,
+        "cls": 0,
+        "ttfb": 4.5,
+        "tbtProxy": 24,
+        "requests": 17,
+        "transferredBytes": 444168
+      },
+      {
+        "run": 4,
+        "lcp": 200,
+        "lcpEl": "p.sdetail-hero-supporting",
+        "fcp": 88,
+        "cls": 0,
+        "ttfb": 3.3,
+        "tbtProxy": 23,
+        "requests": 17,
+        "transferredBytes": 444168
+      },
+      {
+        "run": 5,
+        "lcp": 216,
+        "lcpEl": "p.sdetail-hero-supporting",
+        "fcp": 104,
+        "cls": 0,
+        "ttfb": 4.7,
+        "tbtProxy": 25,
+        "requests": 17,
+        "transferredBytes": 444168
+      }
+    ]
+  },
+  "consoleErrors": [],
+  "failedRequests": []
+}

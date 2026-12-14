@@ -1,4 +1,4 @@
-﻿.contact-modal {
+.contact-modal {
   position: fixed;
   inset: 0;
   width: 100%;
@@ -181,6 +181,42 @@ html:has(.contact-modal[data-phase='open']) {
 .contact-error {
   font-size: 0.9em;
   font-weight: 600;
+}
+
+.contact-preselect-banner {
+  display: grid;
+  gap: 0.45rem;
+  margin-top: 0.35rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--color-brand-black);
+  border-radius: 0.75rem;
+  background: var(--color-brand-blush);
+  color: var(--color-brand-black);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.contact-preselect-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.contact-preselect-actions button {
+  min-height: 36px;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--color-brand-black);
+  border-radius: var(--radius-pill);
+  background: var(--color-brand-cream);
+  color: var(--color-brand-black);
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.contact-preselect-actions button:first-child {
+  background: var(--color-brand-black);
+  color: var(--color-brand-cream);
 }
 
 .contact-form-actions {

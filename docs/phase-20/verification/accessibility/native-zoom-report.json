@@ -1,0 +1,245 @@
+{
+  "method": "Chrome chrome://settings/appearance #zoomLevel (100%-200%) + 320px 32px enlarged font check across /, /about, /services, /services/events-live-experiences, /services/exhibitions-trade-shows-conferences",
+  "nativeZoomChecks": [
+    {
+      "route": "/",
+      "targetZoom": 1,
+      "selectedLabel": "100%",
+      "dpr": 1.03,
+      "visualViewportScale": 1,
+      "innerWidth": 1331,
+      "clientWidth": 1317,
+      "scrollWidth": 1317,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "targetZoom": 1.25,
+      "selectedLabel": "125%",
+      "dpr": 1.29,
+      "visualViewportScale": 1,
+      "innerWidth": 1065,
+      "clientWidth": 1053,
+      "scrollWidth": 1053,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "targetZoom": 1.5,
+      "selectedLabel": "150%",
+      "dpr": 1.54,
+      "visualViewportScale": 1,
+      "innerWidth": 887,
+      "clientWidth": 878,
+      "scrollWidth": 878,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "targetZoom": 2,
+      "selectedLabel": "200%",
+      "dpr": 2.06,
+      "visualViewportScale": 1,
+      "innerWidth": 665,
+      "clientWidth": 658,
+      "scrollWidth": 658,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "targetZoom": 1,
+      "selectedLabel": "100%",
+      "dpr": 1.03,
+      "visualViewportScale": 1,
+      "innerWidth": 1331,
+      "clientWidth": 1317,
+      "scrollWidth": 1317,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "targetZoom": 1.25,
+      "selectedLabel": "125%",
+      "dpr": 1.29,
+      "visualViewportScale": 1,
+      "innerWidth": 1065,
+      "clientWidth": 1053,
+      "scrollWidth": 1053,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "targetZoom": 1.5,
+      "selectedLabel": "150%",
+      "dpr": 1.54,
+      "visualViewportScale": 1,
+      "innerWidth": 887,
+      "clientWidth": 878,
+      "scrollWidth": 878,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "targetZoom": 2,
+      "selectedLabel": "200%",
+      "dpr": 2.06,
+      "visualViewportScale": 1,
+      "innerWidth": 665,
+      "clientWidth": 658,
+      "scrollWidth": 658,
+      "overflow": false
+    },
+    {
+      "route": "/services",
+      "targetZoom": 1,
+      "selectedLabel": "100%",
+      "dpr": 1.03,
+      "visualViewportScale": 1,
+      "innerWidth": 1331,
+      "clientWidth": 1317,
+      "scrollWidth": 1317,
+      "overflow": false
+    },
+    {
+      "route": "/services",
+      "targetZoom": 1.25,
+      "selectedLabel": "125%",
+      "dpr": 1.29,
+      "visualViewportScale": 1,
+      "innerWidth": 1065,
+      "clientWidth": 1053,
+      "scrollWidth": 1053,
+      "overflow": false
+    },
+    {
+      "route": "/services",
+      "targetZoom": 1.5,
+      "selectedLabel": "150%",
+      "dpr": 1.54,
+      "visualViewportScale": 1,
+      "innerWidth": 887,
+      "clientWidth": 878,
+      "scrollWidth": 878,
+      "overflow": false
+    },
+    {
+      "route": "/services",
+      "targetZoom": 2,
+      "selectedLabel": "200%",
+      "dpr": 2.06,
+      "visualViewportScale": 1,
+      "innerWidth": 665,
+      "clientWidth": 658,
+      "scrollWidth": 658,
+      "overflow": false
+    },
+    {
+      "route": "/services/events-live-experiences",
+      "targetZoom": 1,
+      "selectedLabel": "100%",
+      "dpr": 1.03,
+      "visualViewportScale": 1,
+      "innerWidth": 1331,
+      "clientWidth": 1317,
+      "scrollWidth": 1317,
+      "overflow": false
+    },
+    {
+      "route": "/services/events-live-experiences",
+      "targetZoom": 1.25,
+      "selectedLabel": "125%",
+      "dpr": 1.29,
+      "visualViewportScale": 1,
+      "innerWidth": 1065,
+      "clientWidth": 1053,
+      "scrollWidth": 1053,
+      "overflow": false
+    },
+    {
+      "route": "/services/events-live-experiences",
+      "targetZoom": 1.5,
+      "selectedLabel": "150%",
+      "dpr": 1.54,
+      "visualViewportScale": 1,
+      "innerWidth": 887,
+      "clientWidth": 878,
+      "scrollWidth": 878,
+      "overflow": false
+    },
+    {
+      "route": "/services/events-live-experiences",
+      "targetZoom": 2,
+      "selectedLabel": "200%",
+      "dpr": 2.06,
+      "visualViewportScale": 1,
+      "innerWidth": 665,
+      "clientWidth": 658,
+      "scrollWidth": 658,
+      "overflow": false
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "targetZoom": 1,
+      "selectedLabel": "100%",
+      "dpr": 1.03,
+      "visualViewportScale": 1,
+      "innerWidth": 1331,
+      "clientWidth": 1317,
+      "scrollWidth": 1317,
+      "overflow": false
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "targetZoom": 1.25,
+      "selectedLabel": "125%",
+      "dpr": 1.29,
+      "visualViewportScale": 1,
+      "innerWidth": 1065,
+      "clientWidth": 1053,
+      "scrollWidth": 1053,
+      "overflow": false
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "targetZoom": 1.5,
+      "selectedLabel": "150%",
+      "dpr": 1.54,
+      "visualViewportScale": 1,
+      "innerWidth": 887,
+      "clientWidth": 878,
+      "scrollWidth": 878,
+      "overflow": false
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "targetZoom": 2,
+      "selectedLabel": "200%",
+      "dpr": 2.06,
+      "visualViewportScale": 1,
+      "innerWidth": 665,
+      "clientWidth": 658,
+      "scrollWidth": 658,
+      "overflow": false
+    }
+  ],
+  "enlargedFontChecks": [
+    {
+      "route": "/services",
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "route": "/services/events-live-experiences",
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    }
+  ]
+}
