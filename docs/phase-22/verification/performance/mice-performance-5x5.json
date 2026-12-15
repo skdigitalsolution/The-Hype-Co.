@@ -1,0 +1,116 @@
+{
+  "desktop": [
+    {
+      "run": 1,
+      "lcp": 268,
+      "lcpEl": "img.mice-hero-render-img",
+      "fcp": 112,
+      "cls": 0,
+      "ttfb": 8.6,
+      "tbtProxy": 22,
+      "requests": 23,
+      "transferredBytes": 646273
+    },
+    {
+      "run": 2,
+      "lcp": 244,
+      "lcpEl": "img.mice-hero-render-img",
+      "fcp": 100,
+      "cls": 0,
+      "ttfb": 4.8,
+      "tbtProxy": 20,
+      "requests": 23,
+      "transferredBytes": 646273
+    },
+    {
+      "run": 3,
+      "lcp": 292,
+      "lcpEl": "img.mice-hero-render-img",
+      "fcp": 100,
+      "cls": 0,
+      "ttfb": 4.2,
+      "tbtProxy": 82,
+      "requests": 23,
+      "transferredBytes": 646273
+    },
+    {
+      "run": 4,
+      "lcp": 272,
+      "lcpEl": "img.mice-hero-render-img",
+      "fcp": 88,
+      "cls": 0,
+      "ttfb": 2.5,
+      "tbtProxy": 61,
+      "requests": 23,
+      "transferredBytes": 646273
+    },
+    {
+      "run": 5,
+      "lcp": 240,
+      "lcpEl": "img.mice-hero-render-img",
+      "fcp": 108,
+      "cls": 0,
+      "ttfb": 5,
+      "tbtProxy": 23,
+      "requests": 23,
+      "transferredBytes": 646273
+    }
+  ],
+  "mobile": [
+    {
+      "run": 1,
+      "lcp": 340,
+      "lcpEl": "img.mice-hero-render-img",
+      "fcp": 220,
+      "cls": 0,
+      "ttfb": 2.3,
+      "tbtProxy": 16,
+      "requests": 23,
+      "transferredBytes": 546833
+    },
+    {
+      "run": 2,
+      "lcp": 208,
+      "lcpEl": "img.mice-hero-render-img",
+      "fcp": 92,
+      "cls": 0,
+      "ttfb": 2.8,
+      "tbtProxy": 19,
+      "requests": 23,
+      "transferredBytes": 546833
+    },
+    {
+      "run": 3,
+      "lcp": 204,
+      "lcpEl": "img.mice-hero-render-img",
+      "fcp": 84,
+      "cls": 0,
+      "ttfb": 5.6,
+      "tbtProxy": 16,
+      "requests": 23,
+      "transferredBytes": 546833
+    },
+    {
+      "run": 4,
+      "lcp": 236,
+      "lcpEl": "img.mice-hero-render-img",
+      "fcp": 84,
+      "cls": 0,
+      "ttfb": 3.2,
+      "tbtProxy": 40,
+      "requests": 23,
+      "transferredBytes": 546833
+    },
+    {
+      "run": 5,
+      "lcp": 232,
+      "lcpEl": "img.mice-hero-render-img",
+      "fcp": 96,
+      "cls": 0,
+      "ttfb": 4.6,
+      "tbtProxy": 21,
+      "requests": 23,
+      "transferredBytes": 546833
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "phase": "before",
+    "path": "/",
+    "w": 1440,
+    "lcp": 284,
+    "fcp": 284,
+    "cls": 0.00008511420447744606,
+    "longExcess": 48,
+    "requests": 15,
+    "bytes": 2814008,
+    "media": 1,
+    "playing": 1,
+    "lcpElements": [
+      "IMG.home-hero-media-image"
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/",
+    "w": 390,
+    "lcp": 224,
+    "fcp": 224,
+    "cls": 0,
+    "longExcess": 43,
+    "requests": 17,
+    "bytes": 2862664,
+    "media": 1,
+    "playing": 1,
+    "lcpElements": [
+      "IMG.home-hero-media-image"
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/about",
+    "w": 1440,
+    "lcp": 340,
+    "fcp": 96,
+    "cls": 0.00001039088950446291,
+    "longExcess": 49,
+    "requests": 18,
+    "bytes": 528230,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG.about-art about-art-render"
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/about",
+    "w": 390,
+    "lcp": 328,
+    "fcp": 84,
+    "cls": 0,
+    "longExcess": 21,
+    "requests": 18,
+    "bytes": 467990,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG.about-art about-art-render"
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/services",
+    "w": 1440,
+    "lcp": 216,
+    "fcp": 96,
+    "cls": 0.0006958492527615335,
+    "longExcess": 33,
+    "requests": 18,
+    "bytes": 560920,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG."
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/services",
+    "w": 390,
+    "lcp": 268,
+    "fcp": 92,
+    "cls": 0,
+    "longExcess": 35,
+    "requests": 18,
+    "bytes": 496646,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG."
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/services/events-live-experiences",
+    "w": 1440,
+    "lcp": 224,
+    "fcp": 92,
+    "cls": 0.0014484807034643137,
+    "longExcess": 33,
+    "requests": 18,
+    "bytes": 2439305,
+    "media": 1,
+    "playing": 1,
+    "lcpElements": [
+      "IMG.sdetail-hero-poster"
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/services/events-live-experiences",
+    "w": 390,
+    "lcp": 216,
+    "fcp": 100,
+    "cls": 0,
+    "longExcess": 33,
+    "requests": 18,
+    "bytes": 2410255,
+    "media": 1,
+    "playing": 1,
+    "lcpElements": [
+      "IMG.sdetail-hero-poster"
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "lcp": 232,
+    "fcp": 92,
+    "cls": 0.004574650754852989,
+    "longExcess": 42,
+    "requests": 18,
+    "bytes": 505764,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG.exhib-hero-render-img"
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "lcp": 216,
+    "fcp": 100,
+    "cls": 0,
+    "longExcess": 25,
+    "requests": 18,
+    "bytes": 453348,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG.exhib-hero-render-img"
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "lcp": 264,
+    "fcp": 100,
+    "cls": 0.0046112852973858405,
+    "longExcess": 63,
+    "requests": 19,
+    "bytes": 522630,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG.exp-hero-render-img"
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "lcp": 232,
+    "fcp": 96,
+    "cls": 0,
+    "longExcess": 32,
+    "requests": 19,
+    "bytes": 469950,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG.exp-hero-render-img"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 1440,
+    "lcp": 372,
+    "fcp": 372,
+    "cls": 0.0000474122978010328,
+    "longExcess": 88,
+    "requests": 15,
+    "bytes": 2815371,
+    "media": 1,
+    "playing": 1,
+    "lcpElements": [
+      "IMG.home-hero-media-image"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 390,
+    "lcp": 296,
+    "fcp": 296,
+    "cls": 0,
+    "longExcess": 75,
+    "requests": 17,
+    "bytes": 2864027,
+    "media": 1,
+    "playing": 1,
+    "lcpElements": [
+      "IMG.home-hero-media-image"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/about",
+    "w": 1440,
+    "lcp": 364,
+    "fcp": 112,
+    "cls": 0.00001039088950446291,
+    "longExcess": 117,
+    "requests": 18,
+    "bytes": 529849,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG.about-art about-art-render"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/about",
+    "w": 390,
+    "lcp": 344,
+    "fcp": 96,
+    "cls": 0,
+    "longExcess": 27,
+    "requests": 18,
+    "bytes": 469609,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG.about-art about-art-render"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/services",
+    "w": 1440,
+    "lcp": 228,
+    "fcp": 108,
+    "cls": 0.0006958492527615335,
+    "longExcess": 28,
+    "requests": 18,
+    "bytes": 562315,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG."
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/services",
+    "w": 390,
+    "lcp": 216,
+    "fcp": 100,
+    "cls": 0,
+    "longExcess": 32,
+    "requests": 18,
+    "bytes": 498041,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG."
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/services/events-live-experiences",
+    "w": 1440,
+    "lcp": 288,
+    "fcp": 100,
+    "cls": 0.0014528403782360384,
+    "longExcess": 50,
+    "requests": 18,
+    "bytes": 2440714,
+    "media": 1,
+    "playing": 1,
+    "lcpElements": [
+      "IMG.sdetail-hero-poster"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/services/events-live-experiences",
+    "w": 390,
+    "lcp": 232,
+    "fcp": 112,
+    "cls": 0,
+    "longExcess": 33,
+    "requests": 18,
+    "bytes": 2411664,
+    "media": 1,
+    "playing": 1,
+    "lcpElements": [
+      "IMG.sdetail-hero-poster"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "lcp": 280,
+    "fcp": 120,
+    "cls": 0.004522571856644993,
+    "longExcess": 28,
+    "requests": 18,
+    "bytes": 507169,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG.exhib-hero-render-img"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "lcp": 236,
+    "fcp": 128,
+    "cls": 0,
+    "longExcess": 22,
+    "requests": 18,
+    "bytes": 454753,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG.exhib-hero-render-img"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "lcp": 244,
+    "fcp": 108,
+    "cls": 0.00446058343552824,
+    "longExcess": 77,
+    "requests": 19,
+    "bytes": 524032,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG.exp-hero-render-img"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "lcp": 220,
+    "fcp": 112,
+    "cls": 0,
+    "longExcess": 31,
+    "requests": 19,
+    "bytes": 471352,
+    "media": 0,
+    "playing": 0,
+    "lcpElements": [
+      "IMG.exp-hero-render-img"
+    ]
+  }
+]

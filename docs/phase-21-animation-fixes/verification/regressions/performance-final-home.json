@@ -1,0 +1,147 @@
+[
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 360,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0.0000474122978010328,
+    "long": [
+      133,
+      119,
+      80
+    ],
+    "fcp": 360,
+    "requests": 15,
+    "bytes": 2815380,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/hero/hero-desktop-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 280,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0.0000474122978010328,
+    "long": [
+      106,
+      79
+    ],
+    "fcp": 280,
+    "requests": 15,
+    "bytes": 2815380,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/hero/hero-desktop-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 300,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0.0000474122978010328,
+    "long": [
+      119,
+      85
+    ],
+    "fcp": 300,
+    "requests": 15,
+    "bytes": 2815380,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/hero/hero-desktop-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 240,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      94,
+      57
+    ],
+    "fcp": 240,
+    "requests": 17,
+    "bytes": 2864036,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/hero/hero-mobile-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 244,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      114,
+      60
+    ],
+    "fcp": 244,
+    "requests": 17,
+    "bytes": 2864036,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/hero/hero-mobile-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 216,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      90,
+      76
+    ],
+    "fcp": 216,
+    "requests": 17,
+    "bytes": 2864036,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/hero/hero-mobile-720p.mp4"
+    ],
+    "playing": 1
+  }
+]

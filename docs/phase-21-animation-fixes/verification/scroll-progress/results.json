@@ -1,0 +1,5284 @@
+[
+  {
+    "route": "/services",
+    "width": 1440,
+    "id": "services-intro-words",
+    "requested": 0,
+    "start": 201,
+    "end": 795,
+    "scrollY": 201,
+    "progress": 0,
+    "timeline": 0,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services",
+    "width": 1440,
+    "id": "services-intro-words",
+    "requested": 0.25,
+    "start": 201,
+    "end": 795,
+    "scrollY": 350,
+    "progress": 0.25084175084175087,
+    "timeline": 0.250842,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(92, 69, 58)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(117, 87, 73)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(142, 105, 89)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(167, 124, 104)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(192, 142, 120)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(216, 161, 135)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(241, 179, 151)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services",
+    "width": 1440,
+    "id": "services-intro-words",
+    "requested": 0.5,
+    "start": 201,
+    "end": 795,
+    "scrollY": 498,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(12, 9, 8)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(37, 28, 23)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(62, 46, 39)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(87, 64, 54)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(112, 83, 70)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(136, 101, 85)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(161, 120, 101)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(186, 138, 116)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(211, 156, 132)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(236, 175, 147)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services",
+    "width": 1440,
+    "id": "services-intro-words",
+    "requested": 0.75,
+    "start": 201,
+    "end": 795,
+    "scrollY": 647,
+    "progress": 0.7508417508417509,
+    "timeline": 0.750842,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(6, 4, 4)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(30, 23, 19)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(55, 41, 35)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(80, 59, 50)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(105, 78, 66)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(130, 96, 81)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(154, 115, 97)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services",
+    "width": 1440,
+    "id": "services-intro-words",
+    "requested": 1,
+    "start": 201,
+    "end": 795,
+    "scrollY": 795,
+    "progress": 1,
+    "timeline": 1,
+    "active": false,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services",
+    "width": 1440,
+    "id": "services-intro-words",
+    "requested": 0.5,
+    "start": 201,
+    "end": 795,
+    "scrollY": 498,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(12, 9, 8)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(37, 28, 23)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(62, 46, 39)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(87, 64, 54)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(112, 83, 70)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(136, 101, 85)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(161, 120, 101)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(186, 138, 116)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(211, 156, 132)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(236, 175, 147)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services",
+    "width": 1440,
+    "id": "services-intro-words",
+    "requested": 0,
+    "start": 201,
+    "end": 795,
+    "scrollY": 201,
+    "progress": 0,
+    "timeline": 0,
+    "active": false,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 1440,
+    "id": "events-detail-intro-prose",
+    "requested": 0,
+    "start": 1025,
+    "end": 1419,
+    "scrollY": 1025,
+    "progress": 0,
+    "timeline": 0,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 1440,
+    "id": "events-detail-intro-prose",
+    "requested": 0.25,
+    "start": 1025,
+    "end": 1419,
+    "scrollY": 1124,
+    "progress": 0.2512690355329949,
+    "timeline": 0.251269,
+    "active": true,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(72, 63, 59)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(104, 91, 85)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 1440,
+    "id": "events-detail-intro-prose",
+    "requested": 0.5,
+    "start": 1025,
+    "end": 1419,
+    "scrollY": 1222,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(37, 33, 30)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(70, 61, 57)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 1440,
+    "id": "events-detail-intro-prose",
+    "requested": 0.75,
+    "start": 1025,
+    "end": 1419,
+    "scrollY": 1321,
+    "progress": 0.751269035532995,
+    "timeline": 0.751269,
+    "active": true,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(2, 2, 2)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(35, 30, 28)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 1440,
+    "id": "events-detail-intro-prose",
+    "requested": 1,
+    "start": 1025,
+    "end": 1419,
+    "scrollY": 1419,
+    "progress": 1,
+    "timeline": 1,
+    "active": false,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 1440,
+    "id": "events-detail-intro-prose",
+    "requested": 0.5,
+    "start": 1025,
+    "end": 1419,
+    "scrollY": 1222,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(37, 33, 30)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(70, 61, 57)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 1440,
+    "id": "events-detail-intro-prose",
+    "requested": 0,
+    "start": 1025,
+    "end": 1419,
+    "scrollY": 1025,
+    "progress": 0,
+    "timeline": 0,
+    "active": false,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 1440,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 0,
+    "start": 1109,
+    "end": 1563,
+    "scrollY": 1109,
+    "progress": 0,
+    "timeline": 0,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 1440,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 0.25,
+    "start": 1109,
+    "end": 1563,
+    "scrollY": 1223,
+    "progress": 0.2511013215859031,
+    "timeline": 0.251101,
+    "active": true,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(72, 63, 59)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(104, 92, 85)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 1440,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 0.5,
+    "start": 1109,
+    "end": 1563,
+    "scrollY": 1336,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(37, 33, 30)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(70, 61, 57)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 1440,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 0.75,
+    "start": 1109,
+    "end": 1563,
+    "scrollY": 1450,
+    "progress": 0.751101321585903,
+    "timeline": 0.751101,
+    "active": true,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(3, 2, 2)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(35, 30, 28)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 1440,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 1,
+    "start": 1109,
+    "end": 1563,
+    "scrollY": 1563,
+    "progress": 1,
+    "timeline": 1,
+    "active": false,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 1440,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 0.5,
+    "start": 1109,
+    "end": 1563,
+    "scrollY": 1336,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(37, 33, 30)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(70, 61, 57)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 1440,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 0,
+    "start": 1109,
+    "end": 1563,
+    "scrollY": 1109,
+    "progress": 0,
+    "timeline": 0,
+    "active": false,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 1440,
+    "id": "experiential-detail-intro-prose",
+    "requested": 0,
+    "start": 1109,
+    "end": 1504,
+    "scrollY": 1109,
+    "progress": 0,
+    "timeline": 0,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 1440,
+    "id": "experiential-detail-intro-prose",
+    "requested": 0.25,
+    "start": 1109,
+    "end": 1504,
+    "scrollY": 1208,
+    "progress": 0.25063291139240507,
+    "timeline": 0.250633,
+    "active": true,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(72, 63, 59)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(104, 92, 85)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 1440,
+    "id": "experiential-detail-intro-prose",
+    "requested": 0.5,
+    "start": 1109,
+    "end": 1504,
+    "scrollY": 1307,
+    "progress": 0.5012658227848101,
+    "timeline": 0.501266,
+    "active": true,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(37, 33, 30)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(69, 61, 56)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 1440,
+    "id": "experiential-detail-intro-prose",
+    "requested": 0.75,
+    "start": 1109,
+    "end": 1504,
+    "scrollY": 1405,
+    "progress": 0.7493670886075949,
+    "timeline": 0.749367,
+    "active": true,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(3, 2, 2)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(35, 31, 28)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 1440,
+    "id": "experiential-detail-intro-prose",
+    "requested": 1,
+    "start": 1109,
+    "end": 1504,
+    "scrollY": 1504,
+    "progress": 1,
+    "timeline": 1,
+    "active": false,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 1440,
+    "id": "experiential-detail-intro-prose",
+    "requested": 0.5,
+    "start": 1109,
+    "end": 1504,
+    "scrollY": 1307,
+    "progress": 0.5012658227848101,
+    "timeline": 0.501266,
+    "active": true,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(37, 33, 30)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(69, 61, 56)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 1440,
+    "id": "experiential-detail-intro-prose",
+    "requested": 0,
+    "start": 1109,
+    "end": 1504,
+    "scrollY": 1109,
+    "progress": 0,
+    "timeline": 0,
+    "active": false,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services",
+    "width": 390,
+    "id": "services-intro-words",
+    "requested": 0,
+    "start": 93,
+    "end": 505,
+    "scrollY": 93,
+    "progress": 0,
+    "timeline": 0,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services",
+    "width": 390,
+    "id": "services-intro-words",
+    "requested": 0.25,
+    "start": 93,
+    "end": 505,
+    "scrollY": 196,
+    "progress": 0.25,
+    "timeline": 0.25,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(93, 69, 58)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(118, 87, 74)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(143, 106, 89)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(167, 124, 105)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(192, 143, 120)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(217, 161, 136)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(242, 179, 151)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services",
+    "width": 390,
+    "id": "services-intro-words",
+    "requested": 0.5,
+    "start": 93,
+    "end": 505,
+    "scrollY": 299,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(12, 9, 8)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(37, 28, 23)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(62, 46, 39)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(87, 64, 54)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(112, 83, 70)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(136, 101, 85)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(161, 120, 101)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(186, 138, 116)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(211, 156, 132)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(236, 175, 147)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services",
+    "width": 390,
+    "id": "services-intro-words",
+    "requested": 0.75,
+    "start": 93,
+    "end": 505,
+    "scrollY": 402,
+    "progress": 0.75,
+    "timeline": 0.75,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(6, 5, 4)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(31, 23, 19)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(56, 41, 35)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(81, 60, 50)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(105, 78, 66)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(130, 97, 81)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(155, 115, 97)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services",
+    "width": 390,
+    "id": "services-intro-words",
+    "requested": 1,
+    "start": 93,
+    "end": 505,
+    "scrollY": 505,
+    "progress": 1,
+    "timeline": 1,
+    "active": false,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services",
+    "width": 390,
+    "id": "services-intro-words",
+    "requested": 0.5,
+    "start": 93,
+    "end": 505,
+    "scrollY": 299,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(12, 9, 8)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(37, 28, 23)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(62, 46, 39)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(87, 64, 54)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(112, 83, 70)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(136, 101, 85)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(161, 120, 101)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(186, 138, 116)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(211, 156, 132)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(236, 175, 147)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services",
+    "width": 390,
+    "id": "services-intro-words",
+    "requested": 0,
+    "start": 93,
+    "end": 505,
+    "scrollY": 93,
+    "progress": 0,
+    "timeline": 0,
+    "active": false,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "first",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "idea",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "the",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "final",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experience,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "planning,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "creativity,",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "production",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(248, 184, 155)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 390,
+    "id": "events-detail-intro-prose",
+    "requested": 0,
+    "start": 485,
+    "end": 899,
+    "scrollY": 485,
+    "progress": 0,
+    "timeline": 0,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 390,
+    "id": "events-detail-intro-prose",
+    "requested": 0.25,
+    "start": 485,
+    "end": 899,
+    "scrollY": 589,
+    "progress": 0.25120772946859904,
+    "timeline": 0.251208,
+    "active": true,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(72, 63, 59)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(104, 92, 85)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 390,
+    "id": "events-detail-intro-prose",
+    "requested": 0.5,
+    "start": 485,
+    "end": 899,
+    "scrollY": 692,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(37, 33, 30)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(70, 61, 57)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 390,
+    "id": "events-detail-intro-prose",
+    "requested": 0.75,
+    "start": 485,
+    "end": 899,
+    "scrollY": 796,
+    "progress": 0.751207729468599,
+    "timeline": 0.751208,
+    "active": true,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(3, 2, 2)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(35, 30, 28)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 390,
+    "id": "events-detail-intro-prose",
+    "requested": 1,
+    "start": 485,
+    "end": 899,
+    "scrollY": 899,
+    "progress": 1,
+    "timeline": 1,
+    "active": false,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 390,
+    "id": "events-detail-intro-prose",
+    "requested": 0.5,
+    "start": 485,
+    "end": 899,
+    "scrollY": 692,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(37, 33, 30)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(70, 61, 57)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "width": 390,
+    "id": "events-detail-intro-prose",
+    "requested": 0,
+    "start": 485,
+    "end": 899,
+    "scrollY": 485,
+    "progress": 0,
+    "timeline": 0,
+    "active": false,
+    "targets": [
+      {
+        "text": "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 390,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 0,
+    "start": 777,
+    "end": 1270,
+    "scrollY": 777,
+    "progress": 0,
+    "timeline": 0,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 390,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 0.25,
+    "start": 777,
+    "end": 1270,
+    "scrollY": 900,
+    "progress": 0.24949290060851928,
+    "timeline": 0.249493,
+    "active": true,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(72, 64, 59)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(104, 92, 85)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 390,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 0.5,
+    "start": 777,
+    "end": 1270,
+    "scrollY": 1024,
+    "progress": 0.5010141987829615,
+    "timeline": 0.501014,
+    "active": true,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(37, 33, 30)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(69, 61, 56)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 390,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 0.75,
+    "start": 777,
+    "end": 1270,
+    "scrollY": 1147,
+    "progress": 0.7505070993914807,
+    "timeline": 0.750507,
+    "active": true,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(3, 2, 2)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(35, 30, 28)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 390,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 1,
+    "start": 777,
+    "end": 1270,
+    "scrollY": 1270,
+    "progress": 1,
+    "timeline": 1,
+    "active": false,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 390,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 0.5,
+    "start": 777,
+    "end": 1270,
+    "scrollY": 1024,
+    "progress": 0.5010141987829615,
+    "timeline": 0.501014,
+    "active": true,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(37, 33, 30)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(69, 61, 56)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "width": 390,
+    "id": "exhibitions-detail-intro-prose",
+    "requested": 0,
+    "start": 777,
+    "end": 1270,
+    "scrollY": 777,
+    "progress": 0,
+    "timeline": 0,
+    "active": false,
+    "targets": [
+      {
+        "text": "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 390,
+    "id": "experiential-detail-intro-prose",
+    "requested": 0,
+    "start": 811,
+    "end": 1225,
+    "scrollY": 811,
+    "progress": 0,
+    "timeline": 0,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 390,
+    "id": "experiential-detail-intro-prose",
+    "requested": 0.25,
+    "start": 811,
+    "end": 1225,
+    "scrollY": 915,
+    "progress": 0.25120772946859904,
+    "timeline": 0.251208,
+    "active": true,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(72, 63, 59)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(104, 92, 85)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 390,
+    "id": "experiential-detail-intro-prose",
+    "requested": 0.5,
+    "start": 811,
+    "end": 1225,
+    "scrollY": 1018,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(37, 33, 30)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(70, 61, 57)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 390,
+    "id": "experiential-detail-intro-prose",
+    "requested": 0.75,
+    "start": 811,
+    "end": 1225,
+    "scrollY": 1122,
+    "progress": 0.751207729468599,
+    "timeline": 0.751208,
+    "active": true,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(3, 2, 2)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(35, 30, 28)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 390,
+    "id": "experiential-detail-intro-prose",
+    "requested": 1,
+    "start": 811,
+    "end": 1225,
+    "scrollY": 1225,
+    "progress": 1,
+    "timeline": 1,
+    "active": false,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 390,
+    "id": "experiential-detail-intro-prose",
+    "requested": 0.5,
+    "start": 811,
+    "end": 1225,
+    "scrollY": 1018,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(37, 33, 30)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(70, 61, 57)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "width": 390,
+    "id": "experiential-detail-intro-prose",
+    "requested": 0,
+    "start": 811,
+    "end": 1225,
+    "scrollY": 811,
+    "progress": 0,
+    "timeline": 0,
+    "active": false,
+    "targets": [
+      {
+        "text": "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation.",
+        "color": "rgb(107, 94, 87)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "id": "home-about-reveal",
+    "requested": 0,
+    "start": 1271,
+    "end": 2396,
+    "scrollY": 1271,
+    "progress": 0,
+    "timeline": 0,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "0",
+      "0",
+      "0"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "copy": {
+      "x": 35.625,
+      "y": 176.015625,
+      "width": 1353.75,
+      "height": 530.421875,
+      "top": 176.015625,
+      "right": 1389.375,
+      "bottom": 706.4375,
+      "left": 35.625
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "id": "home-about-reveal",
+    "requested": 0.25,
+    "start": 1271,
+    "end": 2396,
+    "scrollY": 1552,
+    "progress": 0.24977777777777777,
+    "timeline": 0.24977777777777777,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(32, 11, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(128, 42, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(224, 74, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(236, 97, 28)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(207, 115, 70)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "0",
+      "0",
+      "0"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "copy": {
+      "x": 35.625,
+      "y": 176.015625,
+      "width": 1353.75,
+      "height": 530.421875,
+      "top": 176.015625,
+      "right": 1389.375,
+      "bottom": 706.4375,
+      "left": 35.625
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "id": "home-about-reveal",
+    "requested": 0.5,
+    "start": 1271,
+    "end": 2396,
+    "scrollY": 1834,
+    "progress": 0.5004444444444445,
+    "timeline": 0.5004444444444444,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(31, 10, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(126, 42, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(222, 73, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(236, 96, 28)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(208, 115, 70)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "1",
+      "0",
+      "0"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "copy": {
+      "x": 35.625,
+      "y": 176.015625,
+      "width": 1353.75,
+      "height": 530.421875,
+      "top": 176.015625,
+      "right": 1389.375,
+      "bottom": 706.4375,
+      "left": 35.625
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "id": "home-about-reveal",
+    "requested": 0.75,
+    "start": 1271,
+    "end": 2396,
+    "scrollY": 2115,
+    "progress": 0.7502222222222222,
+    "timeline": 0.7502222222222221,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(31, 10, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(127, 42, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(223, 73, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(236, 96, 28)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "1",
+      "1",
+      "0"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "copy": {
+      "x": 35.625,
+      "y": 176.015625,
+      "width": 1353.75,
+      "height": 530.421875,
+      "top": 176.015625,
+      "right": 1389.375,
+      "bottom": 706.4375,
+      "left": 35.625
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "id": "home-about-reveal",
+    "requested": 1,
+    "start": 1271,
+    "end": 2396,
+    "scrollY": 2396,
+    "progress": 1,
+    "timeline": 1,
+    "active": false,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "1",
+      "1",
+      "1"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "copy": {
+      "x": 35.625,
+      "y": 176.015625,
+      "width": 1353.75,
+      "height": 530.421875,
+      "top": 176.015625,
+      "right": 1389.375,
+      "bottom": 706.4375,
+      "left": 35.625
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "id": "home-about-reveal",
+    "requested": 0.5,
+    "start": 1271,
+    "end": 2396,
+    "scrollY": 1834,
+    "progress": 0.5004444444444445,
+    "timeline": 0.5004444444444444,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(31, 10, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(126, 42, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(222, 73, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(236, 96, 28)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(208, 115, 70)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "1",
+      "0",
+      "0"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "copy": {
+      "x": 35.625,
+      "y": 176.015625,
+      "width": 1353.75,
+      "height": 530.421875,
+      "top": 176.015625,
+      "right": 1389.375,
+      "bottom": 706.4375,
+      "left": 35.625
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "id": "home-about-reveal",
+    "requested": 0,
+    "start": 1271,
+    "end": 2396,
+    "scrollY": 1271,
+    "progress": 0,
+    "timeline": 0,
+    "active": false,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "0",
+      "0",
+      "0"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    },
+    "copy": {
+      "x": 35.625,
+      "y": 176.015625,
+      "width": 1353.75,
+      "height": 530.421875,
+      "top": 176.015625,
+      "right": 1389.375,
+      "bottom": 706.4375,
+      "left": 35.625
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "id": "home-about-reveal",
+    "requested": 0,
+    "start": 804,
+    "end": 1564,
+    "scrollY": 804,
+    "progress": 0,
+    "timeline": 0,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "0",
+      "0",
+      "0"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "copy": {
+      "x": 16,
+      "y": 242.078125,
+      "width": 358,
+      "height": 416.5,
+      "top": 242.078125,
+      "right": 374,
+      "bottom": 658.578125,
+      "left": 16
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "id": "home-about-reveal",
+    "requested": 0.25,
+    "start": 804,
+    "end": 1564,
+    "scrollY": 994,
+    "progress": 0.25,
+    "timeline": 0.25,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(32, 10, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(128, 42, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(223, 73, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(236, 97, 28)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(208, 115, 70)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "0",
+      "0",
+      "0"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "copy": {
+      "x": 16,
+      "y": 242.078125,
+      "width": 358,
+      "height": 416.5,
+      "top": 242.078125,
+      "right": 374,
+      "bottom": 658.578125,
+      "left": 16
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "id": "home-about-reveal",
+    "requested": 0.5,
+    "start": 804,
+    "end": 1564,
+    "scrollY": 1184,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(32, 10, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(128, 42, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(223, 73, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(236, 97, 28)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(208, 115, 70)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "1",
+      "0",
+      "0"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "copy": {
+      "x": 16,
+      "y": 242.078125,
+      "width": 358,
+      "height": 416.5,
+      "top": 242.078125,
+      "right": 374,
+      "bottom": 658.578125,
+      "left": 16
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "id": "home-about-reveal",
+    "requested": 0.75,
+    "start": 804,
+    "end": 1564,
+    "scrollY": 1374,
+    "progress": 0.75,
+    "timeline": 0.75,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(32, 10, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(128, 42, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(223, 73, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(236, 97, 28)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "1",
+      "1",
+      "0"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "copy": {
+      "x": 16,
+      "y": 242.078125,
+      "width": 358,
+      "height": 416.5,
+      "top": 242.078125,
+      "right": 374,
+      "bottom": 658.578125,
+      "left": 16
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "id": "home-about-reveal",
+    "requested": 1,
+    "start": 804,
+    "end": 1564,
+    "scrollY": 1564,
+    "progress": 1,
+    "timeline": 1,
+    "active": false,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "1",
+      "1",
+      "1"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "copy": {
+      "x": 16,
+      "y": 242.078125,
+      "width": 358,
+      "height": 416.5,
+      "top": 242.078125,
+      "right": 374,
+      "bottom": 658.578125,
+      "left": 16
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "id": "home-about-reveal",
+    "requested": 0.5,
+    "start": 804,
+    "end": 1564,
+    "scrollY": 1184,
+    "progress": 0.5,
+    "timeline": 0.5,
+    "active": true,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(32, 10, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(128, 42, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(223, 73, 0)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(236, 97, 28)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(208, 115, 70)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "1",
+      "0",
+      "0"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "copy": {
+      "x": 16,
+      "y": 242.078125,
+      "width": 358,
+      "height": 416.5,
+      "top": 242.078125,
+      "right": 374,
+      "bottom": 658.578125,
+      "left": 16
+    },
+    "reduced": false
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "id": "home-about-reveal",
+    "requested": 0,
+    "start": 804,
+    "end": 1564,
+    "scrollY": 804,
+    "progress": 0,
+    "timeline": 0,
+    "active": false,
+    "targets": [
+      {
+        "text": "From",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "concept",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "to",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "execution,",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "we",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "bring",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "brands,",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "people",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "and",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "experiences",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "together.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "Creating",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "moments",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "that",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "make",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "an",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      },
+      {
+        "text": "impact.",
+        "color": "rgb(179, 134, 112)",
+        "opacity": "1",
+        "transform": "none"
+      }
+    ],
+    "labels": [
+      "0",
+      "0",
+      "0"
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    },
+    "copy": {
+      "x": 16,
+      "y": 242.078125,
+      "width": 358,
+      "height": 416.5,
+      "top": 242.078125,
+      "right": 374,
+      "bottom": 658.578125,
+      "left": 16
+    },
+    "reduced": false
+  }
+]

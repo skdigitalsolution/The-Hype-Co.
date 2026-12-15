@@ -1,0 +1,90 @@
+[
+  {
+    "path": "/",
+    "w": 1440,
+    "phase": "before",
+    "lcp": 436,
+    "fcp": 436,
+    "cls": 0.00008511420447744606,
+    "longExcess": 43,
+    "requests": 16,
+    "bytes": 2971616
+  },
+  {
+    "path": "/",
+    "w": 1440,
+    "phase": "after",
+    "lcp": 476,
+    "fcp": 476,
+    "cls": 0.0000474122978010328,
+    "longExcess": 77,
+    "requests": 16,
+    "bytes": 2972745
+  },
+  {
+    "path": "/",
+    "w": 390,
+    "phase": "before",
+    "lcp": 256,
+    "fcp": 256,
+    "cls": 0,
+    "longExcess": 64,
+    "requests": 17,
+    "bytes": 2862664
+  },
+  {
+    "path": "/",
+    "w": 390,
+    "phase": "after",
+    "lcp": 248,
+    "fcp": 248,
+    "cls": 0,
+    "longExcess": 54,
+    "requests": 17,
+    "bytes": 2863793
+  },
+  {
+    "path": "/about",
+    "w": 1440,
+    "phase": "before",
+    "lcp": 360,
+    "fcp": 108,
+    "cls": 0.00001039088950446291,
+    "longExcess": 59,
+    "requests": 18,
+    "bytes": 528230
+  },
+  {
+    "path": "/about",
+    "w": 1440,
+    "phase": "after",
+    "lcp": 336,
+    "fcp": 92,
+    "cls": 0.00001039088950446291,
+    "longExcess": 54,
+    "requests": 18,
+    "bytes": 529615
+  },
+  {
+    "path": "/about",
+    "w": 390,
+    "phase": "before",
+    "lcp": 352,
+    "fcp": 96,
+    "cls": 0,
+    "longExcess": 25,
+    "requests": 18,
+    "bytes": 467990
+  },
+  {
+    "path": "/about",
+    "w": 390,
+    "phase": "after",
+    "lcp": 356,
+    "fcp": 112,
+    "cls": 0,
+    "longExcess": 34,
+    "requests": 18,
+    "bytes": 469375
+  }
+]

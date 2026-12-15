@@ -7,8 +7,11 @@
   display: grid;
   align-items: center;
   min-height: 100svh;
-  padding: calc(max(4.5rem, 4.65em) + 1rem + env(safe-area-inset-top, 0px)) var(--space-gutter)
-    clamp(2rem, 4svh, 4rem);
+  padding: var(
+      --about-header-clearance,
+      calc(max(4.5rem, 4.65em) + 1rem + env(safe-area-inset-top, 0px))
+    )
+    var(--space-gutter) clamp(2rem, 4svh, 4rem);
   background: var(--color-bg-primary);
 }
 
@@ -69,36 +72,19 @@
   }
 }
 
-@media (min-width: 1200px) {
-  .home-about-editorial {
-    width: min(100%, 11.75em);
-  }
-
+@media (min-width: 768px) {
   .home-about-annotations {
     position: absolute;
     inset: 0;
     display: block;
     margin: 0;
     pointer-events: none;
+    z-index: 1;
   }
-
   .home-about-annotation {
     position: absolute;
-  }
-
-  .home-about-annotation:nth-child(1) {
-    top: 23%;
-    left: 92%;
-  }
-
-  .home-about-annotation:nth-child(2) {
-    top: 54%;
-    right: 93%;
-  }
-
-  .home-about-annotation:nth-child(3) {
-    top: 85%;
-    left: 88%;
+    left: var(--floating-x, 0);
+    top: var(--floating-y, 0);
   }
 }
 
@@ -116,4 +102,38 @@
   .home-about-manifesto .home-about-word {
     color: CanvasText !important;
   }
+}
+
+.home-about-editorial > a {
+  font-size: 1rem;
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 1200px) {
+  .home-about-editorial {
+    width: min(100%, 11.75em);
+  }
+}
+.home-about-stage {
+  grid-template-columns: minmax(0, 1fr);
+}
+.home-about-copy,
+.home-about-annotation {
+  min-width: 0;
+  max-width: 100%;
+}
+.home-about-pill {
+  max-width: 100%;
+  white-space: normal;
+}
+@media (min-width: 768px) {
+  .home-about-editorial:not([data-floating-ready]) .home-about-annotation {
+    visibility: hidden;
+  }
+}
+/* A block-level link must not inherit an oversized anonymous line box from the manifesto. */
+.home-about-editorial > a {
+  display: flex;
+  width: fit-content;
+  margin-inline: auto;
 }

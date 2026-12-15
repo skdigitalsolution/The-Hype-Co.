@@ -1,0 +1,23 @@
+﻿import fs from 'node:fs';
+import {browser,wait} from './phase14-browser.mjs';
+const root='docs/phase-21-content-integration/verification/regressions/';
+const b=await browser('http://127.0.0.1:4179/');const {js,send}=b;await send('Runtime.enable');
+await send('Page.navigate',{url:'http://127.0.0.1:4179/'});await b.until('!!document.querySelector("footer") && !document.documentElement.classList.contains("hype-scroll-locked")');await wait(700);
+const vendor=fs.readdirSync('dist/assets').find(x=>x.startsWith('vendor-gsap-'));
+await js(`import('/assets/${vendor}').then(m=>{window.__qaST=Object.values(m).find(v=>typeof v?.getAll==='function'&&typeof v?.refresh==='function');window.__qaToken='same-document-phase212'})`);
+const routes=['/','/about','/services','/services/events-live-experiences','/services/exhibitions-trade-shows-conferences','/services/experiential-marketing-brand-activations'];
+const nav=async p=>{await js(`history.pushState({},'',${JSON.stringify(p)});dispatchEvent(new PopStateEvent('popstate'));true`);await wait(700)};
+const triggers=()=>js(`(()=>{const ids=__qaST.getAll().map(t=>t.vars.id).filter(Boolean);return {path:location.pathname,token:window.__qaToken,ids,duplicateIds:ids.filter((id,i)=>ids.indexOf(id)!==i),detached:__qaST.getAll().filter(t=>t.trigger&&!t.trigger.isConnected).length,dialogs:document.querySelectorAll('dialog[open]').length,locked:document.documentElement.classList.contains('hype-scroll-locked'),videos:[...document.querySelectorAll('video')].filter(v=>!v.paused).length,h1:document.querySelectorAll('h1').length}})()`);
+let lifecycle=[];
+for(let cycle=0;cycle<10;cycle++)for(const p of routes){await nav(p);lifecycle.push({cycle,...await triggers()});}
+fs.writeFileSync(root+'trigger-lifecycle.json',JSON.stringify(lifecycle,null,2));
+let tests=[];const click=async s=>js('document.querySelector('+JSON.stringify(s)+')?.click();true');
+await nav('/');await click('[aria-label="Next principle"]');await wait(1400);tests.push({test:'principle-next',value:await js('document.querySelector(".execution-controls [aria-live]").textContent')});
+await click('.faq-question');await wait(500);tests.push({test:'faq',value:await js('[...document.querySelectorAll(".faq-question")].filter(e=>e.getAttribute("aria-expanded")==="true").length')});
+await click('header [aria-controls="global-contact"]');await wait(600);tests.push({test:'contact-pauses-hero',value:await js('({open:document.querySelector("#global-contact").open,paused:document.querySelector("video").paused})')});
+await click('.contact-close');await wait(600);
+await nav('/services/exhibitions-trade-shows-conferences');await click('.exhib-stage-btn:nth-child(2)');await wait(500);tests.push({test:'exhibition-stage',value:await js('document.querySelector(".exhib-stage-btn[aria-selected=true]")?.textContent')});
+await nav('/services/experiential-marketing-brand-activations');await click('.exp-stage-btn:nth-child(3)');await wait(500);tests.push({test:'activation-stage',value:await js('document.querySelector(".exp-stage-btn[aria-selected=true]")?.textContent')});
+await click('.sdetail-contact button');await wait(600);tests.push({test:'service-preselection',value:await js('({open:document.querySelector("#global-contact").open,service:document.querySelector("#contact-service")?.value})')});await click('.contact-close');await wait(600);
+await b.size(390,844);await nav('/');await click('.hype-mobile-toggle');await wait(600);tests.push({test:'mobile-menu',value:await js('({expanded:document.querySelector(".hype-mobile-toggle").getAttribute("aria-expanded"),paused:document.querySelector("video").paused})')});await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Escape',code:'Escape'});await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Escape',code:'Escape'});await wait(600);tests.push({test:'mobile-menu-escape',value:await js('document.querySelector(".hype-mobile-toggle").getAttribute("aria-expanded")')});
+fs.writeFileSync(root+'additional-interactions.json',JSON.stringify(tests,null,2));b.ws.close();

@@ -1,0 +1,89 @@
+[
+  {
+    "kind": "reduced",
+    "observedAtMs": 441,
+    "locked": false,
+    "inert": false,
+    "h1": 1,
+    "seen": "true",
+    "headerOpacity": [
+      "0"
+    ]
+  },
+  {
+    "kind": "asset-failure",
+    "observedAtMs": 726,
+    "locked": false,
+    "inert": false,
+    "h1": 1,
+    "seen": "true",
+    "headerOpacity": [
+      "1"
+    ]
+  },
+  {
+    "kind": "target-missing",
+    "observedAtMs": 4016,
+    "locked": false,
+    "inert": false,
+    "h1": 1,
+    "seen": "true",
+    "headerOpacity": []
+  },
+  {
+    "kind": "resize-docking-geometry",
+    "actor": {
+      "x": 16.191513061523438,
+      "y": 15.3790283203125,
+      "width": 43.61709213256836,
+      "height": 43.617095947265625,
+      "top": 15.3790283203125,
+      "right": 59.8086051940918,
+      "bottom": 58.996124267578125,
+      "left": 16.191513061523438
+    },
+    "target": {
+      "x": 16.1875,
+      "y": 15.375,
+      "width": 43.625,
+      "height": 43.625,
+      "top": 15.375,
+      "right": 59.8125,
+      "bottom": 59,
+      "left": 16.1875
+    }
+  },
+  {
+    "kind": "resize",
+    "observedAtMs": 7079,
+    "locked": false,
+    "inert": false,
+    "h1": 1,
+    "seen": "true",
+    "headerOpacity": [
+      "1"
+    ]
+  },
+  {
+    "kind": "storage-blocked",
+    "observedAtMs": 4017,
+    "locked": false,
+    "inert": false,
+    "h1": 1,
+    "seen": "blocked",
+    "headerOpacity": [
+      "1"
+    ]
+  },
+  {
+    "kind": "readiness-timeout",
+    "observedAtMs": 4026,
+    "locked": false,
+    "inert": false,
+    "h1": 1,
+    "seen": "true",
+    "headerOpacity": [
+      "1"
+    ]
+  }
+]

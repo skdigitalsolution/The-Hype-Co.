@@ -1,0 +1,9 @@
+# Home manifesto positioning and pinning
+
+The approved manifesto, typography, five-line desktop composition, annotation copy/rotations, scope of the section and About link remain. The original 11.75em desktop measure is retained. Creative Thinking anchors to execution, Seamless Planning to Creating, and On-Ground Execution to impact. On tablet/desktop, labels now bridge the appropriate typography edges; phone keeps the adjacent wrapping fallback. Label positions are independent of color/scale animation and outside text masks.
+
+The stage uses a zero-minimum grid track so large text/pills cannot enlarge its column. Header clearance derives from the actual .hype-header rendered height plus 16px. When copy fits the remaining viewport and height is at least 420px, the original top-top pin and implementation scroll distance remain: 1.25 viewport heights desktop or .9 phone, clamped 420–1440px. These distances were earlier implementation estimates; the exact live reference distance is not asserted.
+
+When pinning cannot fit, the same word/color/pill scrub runs in natural document flow from top 80% to bottom 35%. This preserves normal-motion animation on short/enlarged layouts rather than removing it. Reduced motion remains static, fully readable and unpinned. Resize rebuilding waits 150ms, checks a stable geometry key and reverts only the owned context. It observes stable section/header dimensions rather than refreshing in response to its own split/pin mutations. No empty pinned overflow region or new scroll engine.
+
+Additional verified fit cause: the inline About link inherited an anonymous line box from the 79px manifesto font. Making the existing link block-level removes that unintended line height without changing its text size or specified margin. At 1440?768 the baseline copy was 602px tall with no reveal trigger; the final copy is 530px tall with an active pin/reveal. See verification/regressions/link-fit.json.

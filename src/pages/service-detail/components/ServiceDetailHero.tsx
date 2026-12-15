@@ -150,13 +150,13 @@ export function ServiceDetailHero({
           </h1>
 
           {hero.pills.map((pill, idx) => {
-            const pillVariant =
-              (['sdetail-hero-pill-a', 'sdetail-hero-pill-b', 'sdetail-hero-pill-c'] as const)[
-                idx
-              ] ?? 'sdetail-hero-pill-c';
+            const letter = (['a', 'b', 'c', 'd'] as const)[idx] ?? 'c';
             return (
-              <span key={pill} className={`sdetail-hero-pill ${pillVariant}`}>
-                {pill}
+              <span
+                key={pill}
+                className={`sdetail-hero-pill-anchor sdetail-hero-pill-anchor-${letter}`}
+              >
+                <span className={`sdetail-hero-pill sdetail-hero-pill-${letter}`}>{pill}</span>
               </span>
             );
           })}

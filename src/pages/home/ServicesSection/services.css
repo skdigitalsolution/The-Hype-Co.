@@ -350,3 +350,29 @@
     }
   }
 }
+
+.home-services-explore {
+  text-align: center;
+  padding: 2rem var(--space-gutter);
+}
+.home-services-title {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 767px) {
+  .home-services-node-heading,
+  .home-services-lockup {
+    max-width: 72vw;
+  }
+  .home-services-word-before {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+  .home-services-word-after {
+    max-width: 72vw;
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+}

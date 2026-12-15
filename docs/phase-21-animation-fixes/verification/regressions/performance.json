@@ -1,0 +1,1673 @@
+[
+  {
+    "phase": "before",
+    "path": "/",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 496,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0.00008511420447744606,
+    "long": [
+      107
+    ],
+    "fcp": 496,
+    "requests": 16,
+    "bytes": 2971616,
+    "mediaRequests": [
+      "http://127.0.0.1:4181/assets/videos/hero/hero-desktop-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "before",
+    "path": "/",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 284,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0.00008511420447744606,
+    "long": [
+      91,
+      54
+    ],
+    "fcp": 284,
+    "requests": 15,
+    "bytes": 2814008,
+    "mediaRequests": [
+      "http://127.0.0.1:4181/assets/videos/hero/hero-desktop-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "before",
+    "path": "/",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 252,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0.00008511420447744606,
+    "long": [
+      98
+    ],
+    "fcp": 252,
+    "requests": 15,
+    "bytes": 2814008,
+    "mediaRequests": [
+      "http://127.0.0.1:4181/assets/videos/hero/hero-desktop-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "before",
+    "path": "/",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 224,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      93
+    ],
+    "fcp": 224,
+    "requests": 17,
+    "bytes": 2862664,
+    "mediaRequests": [
+      "http://127.0.0.1:4181/assets/videos/hero/hero-mobile-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "before",
+    "path": "/",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 212,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      87
+    ],
+    "fcp": 212,
+    "requests": 17,
+    "bytes": 2862664,
+    "mediaRequests": [
+      "http://127.0.0.1:4181/assets/videos/hero/hero-mobile-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "before",
+    "path": "/",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 276,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      138
+    ],
+    "fcp": 276,
+    "requests": 17,
+    "bytes": 2862664,
+    "mediaRequests": [
+      "http://127.0.0.1:4181/assets/videos/hero/hero-mobile-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "before",
+    "path": "/about",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 236,
+        "element": "P."
+      },
+      {
+        "time": 284,
+        "element": "SPAN.about-title-line"
+      },
+      {
+        "time": 344,
+        "element": "IMG.about-art about-art-render"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "long": [
+      99
+    ],
+    "fcp": 100,
+    "requests": 18,
+    "bytes": 528230,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/about",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 204,
+        "element": "P."
+      },
+      {
+        "time": 256,
+        "element": "SPAN.about-title-line"
+      },
+      {
+        "time": 320,
+        "element": "IMG.about-art about-art-render"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "long": [
+      82
+    ],
+    "fcp": 92,
+    "requests": 18,
+    "bytes": 528230,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/about",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 256,
+        "element": "P."
+      },
+      {
+        "time": 340,
+        "element": "IMG.about-art about-art-render"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "long": [
+      121,
+      66
+    ],
+    "fcp": 96,
+    "requests": 18,
+    "bytes": 528230,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/about",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 204,
+        "element": "P."
+      },
+      {
+        "time": 236,
+        "element": "IMG.about-art about-art-photo"
+      },
+      {
+        "time": 356,
+        "element": "IMG.about-art about-art-render"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      67
+    ],
+    "fcp": 108,
+    "requests": 18,
+    "bytes": 467990,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/about",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 184,
+        "element": "P."
+      },
+      {
+        "time": 212,
+        "element": "IMG.about-art about-art-photo"
+      },
+      {
+        "time": 316,
+        "element": "IMG.about-art about-art-render"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      75
+    ],
+    "fcp": 84,
+    "requests": 18,
+    "bytes": 467990,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/about",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 188,
+        "element": "P."
+      },
+      {
+        "time": 212,
+        "element": "IMG.about-art about-art-photo"
+      },
+      {
+        "time": 328,
+        "element": "IMG.about-art about-art-render"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      71
+    ],
+    "fcp": 84,
+    "requests": 18,
+    "bytes": 467990,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 280,
+        "element": "IMG."
+      }
+    ],
+    "cls": 0.0006958492527615335,
+    "long": [
+      128
+    ],
+    "fcp": 116,
+    "requests": 18,
+    "bytes": 560920,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 204,
+        "element": "IMG."
+      }
+    ],
+    "cls": 0.0006958492527615335,
+    "long": [
+      79
+    ],
+    "fcp": 84,
+    "requests": 18,
+    "bytes": 560920,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 216,
+        "element": "IMG."
+      }
+    ],
+    "cls": 0.0006958492527615335,
+    "long": [
+      83
+    ],
+    "fcp": 96,
+    "requests": 18,
+    "bytes": 560920,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 772,
+        "element": "IMG."
+      }
+    ],
+    "cls": 0.04124988944823791,
+    "long": [
+      85
+    ],
+    "fcp": 648,
+    "requests": 18,
+    "bytes": 496646,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 268,
+        "element": "IMG."
+      }
+    ],
+    "cls": 0,
+    "long": [
+      134,
+      59
+    ],
+    "fcp": 92,
+    "requests": 18,
+    "bytes": 496646,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 192,
+        "element": "IMG."
+      }
+    ],
+    "cls": 0,
+    "long": [
+      78
+    ],
+    "fcp": 80,
+    "requests": 18,
+    "bytes": 496646,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services/events-live-experiences",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 256,
+        "element": "IMG.sdetail-hero-poster"
+      }
+    ],
+    "cls": 0.0014649580383707809,
+    "long": [
+      105
+    ],
+    "fcp": 100,
+    "requests": 18,
+    "bytes": 2439305,
+    "mediaRequests": [
+      "http://127.0.0.1:4181/assets/videos/events/concert-audience-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "before",
+    "path": "/services/events-live-experiences",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 212,
+        "element": "IMG.sdetail-hero-poster"
+      }
+    ],
+    "cls": 0.001424227497349612,
+    "long": [
+      80
+    ],
+    "fcp": 88,
+    "requests": 18,
+    "bytes": 2439305,
+    "mediaRequests": [
+      "http://127.0.0.1:4181/assets/videos/events/concert-audience-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "before",
+    "path": "/services/events-live-experiences",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 224,
+        "element": "IMG.sdetail-hero-poster"
+      }
+    ],
+    "cls": 0.0014484807034643137,
+    "long": [
+      83
+    ],
+    "fcp": 92,
+    "requests": 18,
+    "bytes": 2439305,
+    "mediaRequests": [
+      "http://127.0.0.1:4181/assets/videos/events/concert-audience-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "before",
+    "path": "/services/events-live-experiences",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 216,
+        "element": "IMG.sdetail-hero-poster"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      83
+    ],
+    "fcp": 100,
+    "requests": 18,
+    "bytes": 2410255,
+    "mediaRequests": [
+      "http://127.0.0.1:4181/assets/videos/events/concert-audience-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "before",
+    "path": "/services/events-live-experiences",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 236,
+        "element": "IMG.sdetail-hero-poster"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      103
+    ],
+    "fcp": 104,
+    "requests": 18,
+    "bytes": 2410255,
+    "mediaRequests": [
+      "http://127.0.0.1:4181/assets/videos/events/concert-audience-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "before",
+    "path": "/services/events-live-experiences",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 216,
+        "element": "IMG.sdetail-hero-poster"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      77
+    ],
+    "fcp": 100,
+    "requests": 18,
+    "bytes": 2410255,
+    "mediaRequests": [
+      "http://127.0.0.1:4181/assets/videos/events/concert-audience-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "before",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 252,
+        "element": "IMG.exhib-hero-render-img"
+      }
+    ],
+    "cls": 0.004726323036895967,
+    "long": [
+      119
+    ],
+    "fcp": 92,
+    "requests": 18,
+    "bytes": 505764,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 84,
+        "element": "undefined.undefined"
+      },
+      {
+        "time": 232,
+        "element": "IMG.exhib-hero-render-img"
+      }
+    ],
+    "cls": 0.004574650754852989,
+    "long": [
+      92
+    ],
+    "fcp": 84,
+    "requests": 18,
+    "bytes": 505764,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 196,
+        "element": "IMG.exhib-hero-render-img"
+      }
+    ],
+    "cls": 0.00454644816520735,
+    "long": [
+      78
+    ],
+    "fcp": 92,
+    "requests": 18,
+    "bytes": 505764,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 268,
+        "element": "IMG.exhib-hero-render-img"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      131
+    ],
+    "fcp": 100,
+    "requests": 18,
+    "bytes": 453348,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 216,
+        "element": "IMG.exhib-hero-render-img"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      68
+    ],
+    "fcp": 112,
+    "requests": 18,
+    "bytes": 453348,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 192,
+        "element": "IMG.exhib-hero-render-img"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      75
+    ],
+    "fcp": 88,
+    "requests": 18,
+    "bytes": 453348,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 304,
+        "element": "IMG.exp-hero-render-img"
+      }
+    ],
+    "cls": 0.004637669838916782,
+    "long": [
+      131
+    ],
+    "fcp": 128,
+    "requests": 19,
+    "bytes": 522630,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 224,
+        "element": "IMG.exp-hero-render-img"
+      }
+    ],
+    "cls": 0.004482420176961502,
+    "long": [
+      88
+    ],
+    "fcp": 92,
+    "requests": 19,
+    "bytes": 522630,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 100,
+        "element": "undefined.undefined"
+      },
+      {
+        "time": 264,
+        "element": "IMG.exp-hero-render-img"
+      }
+    ],
+    "cls": 0.0046112852973858405,
+    "long": [
+      113
+    ],
+    "fcp": 100,
+    "requests": 19,
+    "bytes": 522630,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 688,
+        "element": "IMG.exp-hero-render-img"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      82
+    ],
+    "fcp": 560,
+    "requests": 19,
+    "bytes": 469950,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 188,
+        "element": "IMG.exp-hero-render-img"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      70
+    ],
+    "fcp": 88,
+    "requests": 19,
+    "bytes": 469950,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "before",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 232,
+        "element": "IMG.exp-hero-render-img"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      103
+    ],
+    "fcp": 96,
+    "requests": 19,
+    "bytes": 469950,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 676,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0.0000474122978010328,
+    "long": [
+      100,
+      67
+    ],
+    "fcp": 676,
+    "requests": 16,
+    "bytes": 2658363,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/hero/hero-desktop-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 276,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0.0000474122978010328,
+    "long": [
+      89,
+      104
+    ],
+    "fcp": 276,
+    "requests": 15,
+    "bytes": 2815371,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/hero/hero-desktop-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 372,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0.0000474122978010328,
+    "long": [
+      112,
+      76
+    ],
+    "fcp": 372,
+    "requests": 15,
+    "bytes": 2815371,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/hero/hero-desktop-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 1008,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0.00042615247380415824,
+    "long": [
+      142,
+      57
+    ],
+    "fcp": 1008,
+    "requests": 17,
+    "bytes": 2864027,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/hero/hero-mobile-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 236,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      86,
+      61
+    ],
+    "fcp": 236,
+    "requests": 17,
+    "bytes": 2864027,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/hero/hero-mobile-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 296,
+        "element": "IMG.home-hero-media-image"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      122,
+      53
+    ],
+    "fcp": 296,
+    "requests": 17,
+    "bytes": 2864027,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/hero/hero-mobile-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/about",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 104,
+        "element": "DIV.min-h-screen bg-brand-cream p-8"
+      },
+      {
+        "time": 340,
+        "element": "P."
+      },
+      {
+        "time": 364,
+        "element": "IMG.about-art about-art-render"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "long": [
+      169
+    ],
+    "fcp": 104,
+    "requests": 18,
+    "bytes": 529849,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/about",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 232,
+        "element": "P."
+      },
+      {
+        "time": 288,
+        "element": "SPAN.about-title-line"
+      },
+      {
+        "time": 372,
+        "element": "IMG.about-art about-art-render"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "long": [
+      84
+    ],
+    "fcp": 112,
+    "requests": 18,
+    "bytes": 529849,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/about",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 320,
+        "element": "P."
+      },
+      {
+        "time": 336,
+        "element": "IMG.about-art about-art-render"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "long": [
+      167
+    ],
+    "fcp": 124,
+    "requests": 18,
+    "bytes": 529849,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/about",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 208,
+        "element": "P."
+      },
+      {
+        "time": 356,
+        "element": "IMG.about-art about-art-render"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      76
+    ],
+    "fcp": 96,
+    "requests": 18,
+    "bytes": 469609,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/about",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 220,
+        "element": "P."
+      },
+      {
+        "time": 344,
+        "element": "IMG.about-art about-art-render"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      77
+    ],
+    "fcp": 112,
+    "requests": 18,
+    "bytes": 469609,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/about",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 232,
+        "element": "P."
+      },
+      {
+        "time": 328,
+        "element": "IMG.about-art about-art-render"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      110
+    ],
+    "fcp": 84,
+    "requests": 18,
+    "bytes": 469609,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 276,
+        "element": "IMG."
+      }
+    ],
+    "cls": 0.0006958492527615335,
+    "long": [
+      118
+    ],
+    "fcp": 108,
+    "requests": 18,
+    "bytes": 562315,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 228,
+        "element": "IMG."
+      }
+    ],
+    "cls": 0.0006958492527615335,
+    "long": [
+      78
+    ],
+    "fcp": 112,
+    "requests": 18,
+    "bytes": 562315,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 224,
+        "element": "IMG."
+      }
+    ],
+    "cls": 0.0006958492527615335,
+    "long": [
+      78
+    ],
+    "fcp": 104,
+    "requests": 18,
+    "bytes": 562315,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 216,
+        "element": "IMG."
+      }
+    ],
+    "cls": 0,
+    "long": [
+      77
+    ],
+    "fcp": 100,
+    "requests": 18,
+    "bytes": 498041,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 88,
+        "element": "undefined.undefined"
+      },
+      {
+        "time": 216,
+        "element": "IMG."
+      }
+    ],
+    "cls": 0,
+    "long": [
+      82
+    ],
+    "fcp": 88,
+    "requests": 18,
+    "bytes": 498041,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 124,
+        "element": "DIV.min-h-screen bg-brand-cream p-8"
+      },
+      {
+        "time": 260,
+        "element": "IMG."
+      }
+    ],
+    "cls": 0,
+    "long": [
+      87
+    ],
+    "fcp": 124,
+    "requests": 18,
+    "bytes": 498041,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services/events-live-experiences",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 296,
+        "element": "IMG.sdetail-hero-poster"
+      }
+    ],
+    "cls": 0.0014528403782360384,
+    "long": [
+      100
+    ],
+    "fcp": 148,
+    "requests": 18,
+    "bytes": 2440714,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/services/events-live-experiences",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 288,
+        "element": "IMG.sdetail-hero-poster"
+      }
+    ],
+    "cls": 0.001499513491330666,
+    "long": [
+      139,
+      52
+    ],
+    "fcp": 100,
+    "requests": 18,
+    "bytes": 2440714,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/services/events-live-experiences",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 224,
+        "element": "IMG.sdetail-hero-poster"
+      }
+    ],
+    "cls": 0.0014120919513696522,
+    "long": [
+      77
+    ],
+    "fcp": 100,
+    "requests": 18,
+    "bytes": 2440714,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/services/events-live-experiences",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 232,
+        "element": "IMG.sdetail-hero-poster"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      83
+    ],
+    "fcp": 112,
+    "requests": 18,
+    "bytes": 2411664,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/services/events-live-experiences",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 296,
+        "element": "IMG.sdetail-hero-poster"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      88
+    ],
+    "fcp": 148,
+    "requests": 18,
+    "bytes": 2411664,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/services/events-live-experiences",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 228,
+        "element": "IMG.sdetail-hero-poster"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      80
+    ],
+    "fcp": 108,
+    "requests": 18,
+    "bytes": 2411664,
+    "mediaRequests": [
+      "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4"
+    ],
+    "playing": 1
+  },
+  {
+    "phase": "after",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 280,
+        "element": "IMG.exhib-hero-render-img"
+      }
+    ],
+    "cls": 0.0047262008624849305,
+    "long": [
+      119
+    ],
+    "fcp": 120,
+    "requests": 18,
+    "bytes": 507169,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 484,
+        "element": "IMG.exhib-hero-render-img"
+      }
+    ],
+    "cls": 0.004522571856644993,
+    "long": [
+      78
+    ],
+    "fcp": 360,
+    "requests": 18,
+    "bytes": 507169,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 224,
+        "element": "IMG.exhib-hero-render-img"
+      }
+    ],
+    "cls": 0.0044968601722204585,
+    "long": [
+      76
+    ],
+    "fcp": 104,
+    "requests": 18,
+    "bytes": 507169,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 320,
+        "element": "IMG.exhib-hero-render-img"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      134
+    ],
+    "fcp": 136,
+    "requests": 18,
+    "bytes": 454753,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 236,
+        "element": "IMG.exhib-hero-render-img"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      72
+    ],
+    "fcp": 128,
+    "requests": 18,
+    "bytes": 454753,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 216,
+        "element": "IMG.exhib-hero-render-img"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      69
+    ],
+    "fcp": 108,
+    "requests": 18,
+    "bytes": 454753,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 104,
+        "element": "DIV.min-h-screen bg-brand-cream p-8"
+      },
+      {
+        "time": 284,
+        "element": "IMG.exp-hero-render-img"
+      }
+    ],
+    "cls": 0.004635341255141807,
+    "long": [
+      127
+    ],
+    "fcp": 104,
+    "requests": 19,
+    "bytes": 524032,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 244,
+        "element": "IMG.exp-hero-render-img"
+      }
+    ],
+    "cls": 0.00446058343552824,
+    "long": [
+      84,
+      99
+    ],
+    "fcp": 116,
+    "requests": 19,
+    "bytes": 524032,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 228,
+        "element": "IMG.exp-hero-render-img"
+      }
+    ],
+    "cls": 0.004380711170243888,
+    "long": [
+      79
+    ],
+    "fcp": 108,
+    "requests": 19,
+    "bytes": 524032,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 220,
+        "element": "IMG.exp-hero-render-img"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      81
+    ],
+    "fcp": 108,
+    "requests": 19,
+    "bytes": 471352,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 216,
+        "element": "IMG.exp-hero-render-img"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      68
+    ],
+    "fcp": 112,
+    "requests": 19,
+    "bytes": 471352,
+    "mediaRequests": [],
+    "playing": 0
+  },
+  {
+    "phase": "after",
+    "path": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 124,
+        "element": "DIV.min-h-screen bg-brand-cream p-8"
+      },
+      {
+        "time": 296,
+        "element": "IMG.exp-hero-render-img"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      123
+    ],
+    "fcp": 124,
+    "requests": 19,
+    "bytes": 471352,
+    "mediaRequests": [],
+    "playing": 0
+  }
+]

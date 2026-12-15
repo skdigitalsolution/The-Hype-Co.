@@ -111,6 +111,10 @@
   padding-right: clamp(0rem, 4vw, 5.5rem);
 }
 
+.sdetail-hero-pill-anchor {
+  display: contents;
+}
+
 .sdetail-hero-pill {
   position: absolute;
   z-index: 2;
@@ -293,6 +297,20 @@
   font-size: clamp(1.0625rem, 1.35vw, 1.375rem);
   line-height: 1.55;
   color: var(--color-brand-black);
+}
+
+.sdetail-intro-figure {
+  margin: clamp(1.5rem, 3vw, 2.5rem) 0 0;
+  max-width: 44rem;
+}
+
+.sdetail-intro-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1.1rem;
+  border: 1px solid var(--color-border-subtle);
+  object-fit: cover;
 }
 
 .sdetail-scope-tags {
@@ -840,6 +858,10 @@
     padding-right: 0;
   }
 
+  .sdetail-hero-pill-anchor {
+    display: contents;
+  }
+
   .sdetail-hero-pill {
     position: static;
     transform: none;
@@ -905,4 +927,19 @@
   .sdetail-gallery-video {
     display: none;
   }
+}
+.sdetail-hero-pill-anchor {
+  display: contents;
+}
+
+.sdetail-hero-pill {
+  max-width: 100%;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.sdetail-section-display,
+.sdetail-hero-canonical {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }

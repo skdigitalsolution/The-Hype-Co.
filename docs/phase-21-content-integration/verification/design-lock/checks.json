@@ -1,0 +1,14 @@
+{
+  "format": "passed",
+  "typecheck": "passed",
+  "lint": "passed",
+  "formatCheck": "passed",
+  "build": "passed",
+  "responsiveWidths": [
+    1440,
+    390,
+    320
+  ],
+  "overflow": false,
+  "heroStructure": "Original editorial copy followed by relative-positioned video frame"
+}

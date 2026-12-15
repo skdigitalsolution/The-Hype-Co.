@@ -1,0 +1,31 @@
+[
+  {
+    "test": "execution-keyboard-next",
+    "value": "Safety, principle 3 / 5"
+  },
+  {
+    "test": "execution-touch-next",
+    "value": "Timely Delivery, principle 4 / 5"
+  },
+  {
+    "test": "foreground-video",
+    "value": {
+      "visibility": "visible",
+      "paused": false
+    }
+  },
+  {
+    "test": "hidden-document",
+    "value": {
+      "visibility": "hidden",
+      "paused": true
+    }
+  },
+  {
+    "test": "visible-document-return",
+    "value": {
+      "visibility": "visible",
+      "paused": false
+    }
+  }
+]

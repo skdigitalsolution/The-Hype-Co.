@@ -1,0 +1,241 @@
+[
+  {
+    "path": "/",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 364,
+        "element": "<img class=\"home-hero-media-image\" width=\"1280\" height=\"720\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-desktop-poster.webp\">"
+      }
+    ],
+    "cls": 0.00008511420447744606,
+    "fcp": 364,
+    "requests": 15,
+    "bytes": 2814157,
+    "playing": 1
+  },
+  {
+    "path": "/",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 404,
+        "element": "<img class=\"home-hero-media-image\" width=\"1280\" height=\"720\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-desktop-poster.webp\">"
+      }
+    ],
+    "cls": 0.00008511420447744606,
+    "fcp": 404,
+    "requests": 15,
+    "bytes": 2814157,
+    "playing": 1
+  },
+  {
+    "path": "/",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 428,
+        "element": "<img class=\"home-hero-media-image\" width=\"1280\" height=\"720\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-desktop-poster.webp\">"
+      }
+    ],
+    "cls": 0.00008511420447744606,
+    "fcp": 428,
+    "requests": 15,
+    "bytes": 2814157,
+    "playing": 1
+  },
+  {
+    "path": "/",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 324,
+        "element": "<img class=\"home-hero-media-image\" width=\"720\" height=\"1280\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-mobile-poster.webp\">"
+      }
+    ],
+    "cls": 0,
+    "fcp": 324,
+    "requests": 17,
+    "bytes": 2862813,
+    "playing": 1
+  },
+  {
+    "path": "/",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 424,
+        "element": "<img class=\"home-hero-media-image\" width=\"720\" height=\"1280\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-mobile-poster.webp\">"
+      }
+    ],
+    "cls": 0,
+    "fcp": 424,
+    "requests": 17,
+    "bytes": 2862813,
+    "playing": 1
+  },
+  {
+    "path": "/",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 1328,
+        "element": "<img class=\"home-hero-media-image\" width=\"720\" height=\"1280\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-mobile-poster.webp\">"
+      }
+    ],
+    "cls": 0.00042615247380415824,
+    "fcp": 1328,
+    "requests": 17,
+    "bytes": 2862813,
+    "playing": 1
+  },
+  {
+    "path": "/about",
+    "w": 1440,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 268,
+        "element": "<p>The Hype Co. plans and produces events, exhibitions and brand activations in Maharashtra, with a focus on the Mumbai Metropolitan Region.</p>"
+      },
+      {
+        "time": 316,
+        "element": "<span class=\"about-title-line\">Before the</span>"
+      },
+      {
+        "time": 416,
+        "element": "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "fcp": 176,
+    "requests": 18,
+    "bytes": 526952,
+    "playing": 0
+  },
+  {
+    "path": "/about",
+    "w": 1440,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 272,
+        "element": "<p>The Hype Co. plans and produces events, exhibitions and brand activations in Maharashtra, with a focus on the Mumbai Metropolitan Region.</p>"
+      },
+      {
+        "time": 328,
+        "element": "<span class=\"about-title-line\">Before the</span>"
+      },
+      {
+        "time": 368,
+        "element": "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "fcp": 116,
+    "requests": 18,
+    "bytes": 526952,
+    "playing": 0
+  },
+  {
+    "path": "/about",
+    "w": 1440,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 116
+      },
+      {
+        "time": 284,
+        "element": "<span class=\"about-title-line\">Before the</span>"
+      },
+      {
+        "time": 392,
+        "element": "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re"
+      }
+    ],
+    "cls": 0.00001039088950446291,
+    "fcp": 116,
+    "requests": 18,
+    "bytes": 526952,
+    "playing": 0
+  },
+  {
+    "path": "/about",
+    "w": 390,
+    "run": 0,
+    "lcp": [
+      {
+        "time": 216,
+        "element": "<p>The Hype Co. plans and produces events, exhibitions and brand activations in Maharashtra, with a focus on the Mumbai Metropolitan Region.</p>"
+      },
+      {
+        "time": 252,
+        "element": "<img class=\"about-art about-art-photo\" sizes=\"(max-width: 767px) 92vw, 42vw\" width=\"1280\" height=\"853\" alt=\"Delegates seated in rows facing a dimly lit conference keynote presentation\" loading=\"lazy\" "
+      },
+      {
+        "time": 384,
+        "element": "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re"
+      }
+    ],
+    "cls": 0,
+    "fcp": 124,
+    "requests": 18,
+    "bytes": 466712,
+    "playing": 0
+  },
+  {
+    "path": "/about",
+    "w": 390,
+    "run": 1,
+    "lcp": [
+      {
+        "time": 184,
+        "element": "<p>The Hype Co. plans and produces events, exhibitions and brand activations in Maharashtra, with a focus on the Mumbai Metropolitan Region.</p>"
+      },
+      {
+        "time": 220,
+        "element": "<img class=\"about-art about-art-photo\" sizes=\"(max-width: 767px) 92vw, 42vw\" width=\"1280\" height=\"853\" alt=\"Delegates seated in rows facing a dimly lit conference keynote presentation\" loading=\"lazy\" "
+      },
+      {
+        "time": 352,
+        "element": "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re"
+      }
+    ],
+    "cls": 0,
+    "fcp": 104,
+    "requests": 18,
+    "bytes": 466712,
+    "playing": 0
+  },
+  {
+    "path": "/about",
+    "w": 390,
+    "run": 2,
+    "lcp": [
+      {
+        "time": 180,
+        "element": "<p>The Hype Co. plans and produces events, exhibitions and brand activations in Maharashtra, with a focus on the Mumbai Metropolitan Region.</p>"
+      },
+      {
+        "time": 204,
+        "element": "<img class=\"about-art about-art-photo\" sizes=\"(max-width: 767px) 92vw, 42vw\" width=\"1280\" height=\"853\" alt=\"Delegates seated in rows facing a dimly lit conference keynote presentation\" loading=\"lazy\" "
+      },
+      {
+        "time": 336,
+        "element": "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re"
+      }
+    ],
+    "cls": 0,
+    "fcp": 108,
+    "requests": 18,
+    "bytes": 466712,
+    "playing": 0
+  }
+]

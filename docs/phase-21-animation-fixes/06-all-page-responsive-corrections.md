@@ -1,0 +1,9 @@
+# All-page responsive corrections
+
+All six implemented routes were tested at all fifteen requested sizes, before and after: 1920×1080, 1440×900, 1280×800, 1024×768, 992×800, 991×800, 768×1024, 767×844, 480×844, 479×844, 430×932, 390×844, 375×812, 320×568, 568×320. Each page was sampled at five scroll positions as well as its actual hero capture. No page-level horizontal overflow was measured in the 90 final combinations. This is not treated as proof of label placement by itself; label/parent rectangles and targeted section/progress images supplement it.
+
+Home: anchor placement, fit-aware manifesto, captions, pill wrapping and oversized-word containment. About: heading-bound stickers and process/purpose grid child minimums. Services: wrapping hero/scope pills and long section words; eight features/navigation/path unchanged. Shared service detail CSS: bounded wrapping stickers and canonical/section heading word wrapping; architectural assemblies/journeys/media and route-specific visual differences unchanged. Shared Footer: zero-minimum narrow grid/contact track and wrapping long text.
+
+Enlarged root text at 320px uses 32px root size. Static/reduced-motion checks isolate layout and find no accidental visible heading/pill overflow on any route. Seven Services navigator pills are intentionally outside its horizontally scrollable window. A normal-motion initial check also reports offscreen perspective cards during their intended entrance; their settled geometry is verified separately. Nothing meaningful is hidden. Native zoom remains normal motion and is separately recorded.
+
+Desktop/tablet/mobile folders contain actual before and after route/viewport screenshots. Final changes to geometry-query selection/observer bookkeeping were checked in targeted captures and lifecycle retests; they do not introduce a second responsive design system.

@@ -1,0 +1,17 @@
+﻿import fs from 'node:fs';import {browser,wait} from './phase213-browser.mjs';const root='docs/phase-21-logo-preloader/verification/regressions/';let rows=[];
+for(const kind of ['reduced','asset-failure','target-missing','resize','storage-blocked','readiness-timeout']){
+ const b=await browser('http://127.0.0.1:4179/?phase214-'+kind);const {send,js}=b;await send('Page.bringToFront');await send('Runtime.enable');await send('Network.enable');await b.size(1440,900);await b.until('!!document.querySelector("footer")&&!document.querySelector(".hype-preloader")');
+ let source="sessionStorage.removeItem('the-hype-co-preloader-seen');";
+ if(kind==='storage-blocked')source+="Storage.prototype.getItem=function(){throw Error('QA blocked storage')};Storage.prototype.setItem=function(){throw Error('QA blocked storage')};";
+ if(kind==='target-missing')source+=`new MutationObserver(()=>{document.querySelectorAll('.hype-header [data-brand-dock-target]').forEach(e=>{e.style.width='0px';e.style.height='0px'})}).observe(document,{childList:true,subtree:true});`;
+ if(kind==='readiness-timeout')source+='HTMLImageElement.prototype.decode=function(){return new Promise(()=>{})};';
+ const id=await send('Page.addScriptToEvaluateOnNewDocument',{source});
+ if(kind==='reduced')await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
+ let cursor=b.events.length;let pump;
+ if(kind==='asset-failure'){await send('Network.setCacheDisabled',{cacheDisabled:true});await send('Fetch.enable',{patterns:[{urlPattern:'*transparent/animation/emblem.webp*',requestStage:'Request'}]});pump=setInterval(()=>{for(;cursor<b.events.length;cursor++){const e=b.events[cursor];if(e.method==='Fetch.requestPaused')void send('Fetch.failRequest',{requestId:e.params.requestId,errorReason:'Failed'}).catch(()=>{})}},10);}
+ const start=Date.now();await send('Page.reload');
+ if(kind==='resize'){await b.until('document.querySelector(".hype-preloader")?.dataset.brandStage==="docking"');await b.size(390,844);await b.until('document.querySelector(".hype-preloader")?.dataset.brandStage==="site-reveal"');await wait(150);rows.push({kind:'resize-docking-geometry',...await js('({actor:document.querySelector(".hype-preloader-emblem").getBoundingClientRect().toJSON(),target:[...document.querySelectorAll(".hype-header [data-brand-dock-target]")].find(e=>e.getBoundingClientRect().width>0).getBoundingClientRect().toJSON()})')});}
+ await wait(kind==='reduced'?400:kind==='asset-failure'?700:4000);await b.until('!document.querySelector(".hype-preloader")');rows.push({kind,observedAtMs:Date.now()-start,...await js('({locked:document.documentElement.classList.contains("hype-scroll-locked"),flag:document.documentElement.dataset.brandIntro,inert:document.querySelector("main").inert,h1:document.querySelectorAll("h1").length,seen:(()=>{try{return sessionStorage.getItem("the-hype-co-preloader-seen")}catch{return "blocked"}})(),headerOpacity:[...document.querySelectorAll(".hype-header [data-brand-dock-target]")].filter(e=>e.getBoundingClientRect().width>0).map(e=>getComputedStyle(e).opacity)})')});
+ if(pump)clearInterval(pump);if(kind==='asset-failure')await send('Fetch.disable');await send('Page.removeScriptToEvaluateOnNewDocument',{identifier:id.identifier});await send('Emulation.setEmulatedMedia',{features:[]});b.ws.close();console.log(kind,'passed');
+}
+fs.writeFileSync(root+'fallbacks.json',JSON.stringify(rows,null,2));

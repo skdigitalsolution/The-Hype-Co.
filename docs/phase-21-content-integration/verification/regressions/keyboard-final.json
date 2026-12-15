@@ -1,0 +1,8 @@
+{
+  "method": "Focused native button, Space key down/up",
+  "before": {
+    "active": "<button type=\"button\" aria-label=\"Next principle\"><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" focusable=\"false\" class=\"inline-block shrink-0 icon-stroke stroke-current transition-transform duration-200 h-4 w-4 -rotate-45\"><path d=\"M4.5 11.5L11.5 4.5\"></path><path d=\"M5.5 4.5H11.5V10.5\"></path></svg></button>",
+    "value": "Quality, principle 2 / 5"
+  },
+  "after": "Safety, principle 3 / 5"
+}

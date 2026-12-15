@@ -3,7 +3,7 @@ import { useLocation } from 'react-router';
 import { gsap } from '@/animations/core/gsap';
 import { MOTION_DURATION, MOTION_EASE } from '@/animations/presets/motionTokens';
 import { COMPANY_CONFIG } from '@/config/company';
-import { BRAND_ASSETS } from '@/data/assets';
+import { BRAND_LOGO } from '@/data/assets';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { ContactForm } from './ContactForm';
@@ -137,7 +137,7 @@ export function ContactModal() {
       <div ref={surfaceRef} className="contact-surface">
         <div ref={scrollRef} className="contact-scroll" data-lenis-prevent>
           <header className="contact-toolbar">
-            <img src={BRAND_ASSETS.variants[400].url} alt={brandName} width="52" height="52" />
+            <img src={BRAND_LOGO.emblem.url} alt={brandName} width="52" height="52" />
             <button ref={closeRef} type="button" className="contact-close" onClick={closeContact}>
               <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
                 <path

@@ -1,0 +1,222 @@
+[
+  {
+    "path": "/",
+    "scrollWidth": 320,
+    "width": 320,
+    "overflow": [
+      {
+        "cls": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "text": "Events & Live Experiences",
+        "rect": {
+          "x": 112.90380096435547,
+          "y": 4585.51708984375,
+          "width": 251.84091186523438,
+          "height": 281.52734375,
+          "top": 4585.51708984375,
+          "right": 364.74471282958984,
+          "bottom": 4867.04443359375,
+          "left": 112.90380096435547
+        }
+      },
+      {
+        "cls": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "text": "Weddings & Social Celebrations",
+        "rect": {
+          "x": 114.31278228759766,
+          "y": 5459.03662109375,
+          "width": 226.24093627929688,
+          "height": 266.45947265625,
+          "top": 5459.03662109375,
+          "right": 340.55371856689453,
+          "bottom": 5725.49609375,
+          "left": 114.31278228759766
+        }
+      },
+      {
+        "cls": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "text": "Cultural & Concert Nights",
+        "rect": {
+          "x": 112.90380096435547,
+          "y": 6329.51708984375,
+          "width": 251.84091186523438,
+          "height": 281.52734375,
+          "top": 6329.51708984375,
+          "right": 364.74471282958984,
+          "bottom": 6611.04443359375,
+          "left": 112.90380096435547
+        }
+      },
+      {
+        "cls": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "text": "Exhibitions & Activations",
+        "rect": {
+          "x": 112.95824432373047,
+          "y": 7248.9296875,
+          "width": 233.427490234375,
+          "height": 284.76513671875,
+          "top": 7248.9296875,
+          "right": 346.38573455810547,
+          "bottom": 7533.69482421875,
+          "left": 112.95824432373047
+        }
+      },
+      {
+        "cls": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "text": "Sports & Entertainment",
+        "rect": {
+          "x": 112.90380096435547,
+          "y": 8133.46435546875,
+          "width": 251.84091186523438,
+          "height": 221.58056640625,
+          "top": 8133.46435546875,
+          "right": 364.74471282958984,
+          "bottom": 8355.044921875,
+          "left": 112.90380096435547
+        }
+      },
+      {
+        "cls": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "text": "PR & Media Engagement",
+        "rect": {
+          "x": 112.95824432373047,
+          "y": 8992.9296875,
+          "width": 233.427490234375,
+          "height": 284.7646484375,
+          "top": 8992.9296875,
+          "right": 346.38573455810547,
+          "bottom": 9277.6943359375,
+          "left": 112.95824432373047
+        }
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "scrollWidth": 320,
+    "width": 320,
+    "overflow": []
+  },
+  {
+    "path": "/services",
+    "scrollWidth": 320,
+    "width": 320,
+    "overflow": [
+      {
+        "cls": "services-nav-pill",
+        "text": "02Exhibitions",
+        "rect": {
+          "x": 294.265625,
+          "y": 2959.078125,
+          "width": 252.046875,
+          "height": 71.375,
+          "top": 2959.078125,
+          "right": 546.3125,
+          "bottom": 3030.453125,
+          "left": 294.265625
+        }
+      },
+      {
+        "cls": "services-nav-pill",
+        "text": "03Brand Activations",
+        "rect": {
+          "x": 562.3125,
+          "y": 2959.078125,
+          "width": 341,
+          "height": 71.375,
+          "top": 2959.078125,
+          "right": 903.3125,
+          "bottom": 3030.453125,
+          "left": 562.3125
+        }
+      },
+      {
+        "cls": "services-nav-pill",
+        "text": "04MICE & Travel",
+        "rect": {
+          "x": 919.3125,
+          "y": 2959.078125,
+          "width": 288.578125,
+          "height": 71.375,
+          "top": 2959.078125,
+          "right": 1207.890625,
+          "bottom": 3030.453125,
+          "left": 919.3125
+        }
+      },
+      {
+        "cls": "services-nav-pill",
+        "text": "05Weddings & Social",
+        "rect": {
+          "x": 1223.890625,
+          "y": 2959.078125,
+          "width": 354.15625,
+          "height": 71.375,
+          "top": 2959.078125,
+          "right": 1578.046875,
+          "bottom": 3030.453125,
+          "left": 1223.890625
+        }
+      },
+      {
+        "cls": "services-nav-pill",
+        "text": "06Sports & Concerts",
+        "rect": {
+          "x": 1594.046875,
+          "y": 2959.078125,
+          "width": 353.84375,
+          "height": 71.375,
+          "top": 2959.078125,
+          "right": 1947.890625,
+          "bottom": 3030.453125,
+          "left": 1594.046875
+        }
+      },
+      {
+        "cls": "services-nav-pill",
+        "text": "07Digital & Visual",
+        "rect": {
+          "x": 1963.890625,
+          "y": 2959.078125,
+          "width": 303.578125,
+          "height": 71.375,
+          "top": 2959.078125,
+          "right": 2267.46875,
+          "bottom": 3030.453125,
+          "left": 1963.890625
+        }
+      },
+      {
+        "cls": "services-nav-pill",
+        "text": "08PR & Media",
+        "rect": {
+          "x": 2283.46875,
+          "y": 2959.078125,
+          "width": 257.890625,
+          "height": 71.375,
+          "top": 2959.078125,
+          "right": 2541.359375,
+          "bottom": 3030.453125,
+          "left": 2283.46875
+        }
+      }
+    ]
+  },
+  {
+    "path": "/services/events-live-experiences",
+    "scrollWidth": 320,
+    "width": 320,
+    "overflow": []
+  },
+  {
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "scrollWidth": 320,
+    "width": 320,
+    "overflow": []
+  },
+  {
+    "path": "/services/experiential-marketing-brand-activations",
+    "scrollWidth": 320,
+    "width": 320,
+    "overflow": []
+  }
+]

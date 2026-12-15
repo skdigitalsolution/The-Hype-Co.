@@ -244,10 +244,10 @@ export function ShowcaseCard({ card, ready }: ShowcaseCardProps) {
               {card.code}
             </span>
             <div className="min-w-0">
-              <h3 className="type-body-sm truncate font-medium uppercase tracking-wide text-[var(--color-brand-black)]">
+              <h3 className="type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]">
                 {card.serviceCategory}
               </h3>
-              <p className="type-caption truncate font-medium uppercase tracking-wider text-[var(--color-text-accent-aa)]">
+              <p className="type-caption home-showcase-caption-title font-medium uppercase tracking-wider text-[var(--color-text-accent-aa)]">
                 {card.atmosphereTitle}
               </p>
             </div>

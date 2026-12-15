@@ -1,0 +1,690 @@
+{
+  "generatedAt": "2026-12-15T08:00:54.002Z",
+  "fiveRefreshes": [
+    {
+      "run": "initial",
+      "sawPreloader": true,
+      "elapsedMs": 3411,
+      "stagesSeen": [
+        "formation",
+        "assembly",
+        "brand-name",
+        "identity",
+        "transformation",
+        "website-reveal"
+      ],
+      "doneState": {
+        "href": "http://127.0.0.1:4184/",
+        "preloaderStillPresent": false,
+        "scrollLocked": false,
+        "overflow": false,
+        "brandText": "The Hype Co.",
+        "brandOpacity": "1",
+        "badgeBg": "rgba(0, 0, 0, 0)",
+        "headerHeight": 74,
+        "heroOpacity": "1"
+      }
+    },
+    {
+      "run": "refresh-1",
+      "sawPreloader": true,
+      "elapsedMs": 5852,
+      "stagesSeen": [
+        "formation",
+        "assembly",
+        "website-reveal"
+      ],
+      "doneState": {
+        "href": "http://127.0.0.1:4184/",
+        "preloaderStillPresent": false,
+        "scrollLocked": false,
+        "overflow": false,
+        "brandText": "The Hype Co.",
+        "brandOpacity": "1",
+        "badgeBg": "rgba(0, 0, 0, 0)",
+        "headerHeight": 74,
+        "heroOpacity": "1"
+      }
+    },
+    {
+      "run": "refresh-2",
+      "sawPreloader": true,
+      "elapsedMs": 3094,
+      "stagesSeen": [
+        "formation",
+        "assembly",
+        "brand-name",
+        "identity",
+        "transformation",
+        "website-reveal"
+      ],
+      "doneState": {
+        "href": "http://127.0.0.1:4184/",
+        "preloaderStillPresent": false,
+        "scrollLocked": false,
+        "overflow": false,
+        "brandText": "The Hype Co.",
+        "brandOpacity": "1",
+        "badgeBg": "rgba(0, 0, 0, 0)",
+        "headerHeight": 74,
+        "heroOpacity": "1"
+      }
+    },
+    {
+      "run": "refresh-3",
+      "sawPreloader": true,
+      "elapsedMs": 3258,
+      "stagesSeen": [
+        "formation",
+        "assembly",
+        "brand-name",
+        "identity",
+        "transformation",
+        "website-reveal"
+      ],
+      "doneState": {
+        "href": "http://127.0.0.1:4184/",
+        "preloaderStillPresent": false,
+        "scrollLocked": false,
+        "overflow": false,
+        "brandText": "The Hype Co.",
+        "brandOpacity": "1",
+        "badgeBg": "rgba(0, 0, 0, 0)",
+        "headerHeight": 74,
+        "heroOpacity": "1"
+      }
+    },
+    {
+      "run": "refresh-4",
+      "sawPreloader": true,
+      "elapsedMs": 3186,
+      "stagesSeen": [
+        "formation",
+        "assembly",
+        "brand-name",
+        "identity",
+        "transformation",
+        "website-reveal"
+      ],
+      "doneState": {
+        "href": "http://127.0.0.1:4184/",
+        "preloaderStillPresent": false,
+        "scrollLocked": false,
+        "overflow": false,
+        "brandText": "The Hype Co.",
+        "brandOpacity": "1",
+        "badgeBg": "rgba(0, 0, 0, 0)",
+        "headerHeight": 74,
+        "heroOpacity": "1"
+      }
+    },
+    {
+      "run": "refresh-5",
+      "sawPreloader": true,
+      "elapsedMs": 3183,
+      "stagesSeen": [
+        "formation",
+        "assembly",
+        "brand-name",
+        "identity",
+        "transformation",
+        "website-reveal"
+      ],
+      "doneState": {
+        "href": "http://127.0.0.1:4184/",
+        "preloaderStillPresent": false,
+        "scrollLocked": false,
+        "overflow": false,
+        "brandText": "The Hype Co.",
+        "brandOpacity": "1",
+        "badgeBg": "rgba(0, 0, 0, 0)",
+        "headerHeight": 74,
+        "heroOpacity": "1"
+      }
+    }
+  ],
+  "hardRefresh": {
+    "sawPreloader": true,
+    "elapsedMs": 3270,
+    "stagesSeen": [
+      "formation",
+      "assembly",
+      "brand-name",
+      "identity",
+      "transformation",
+      "website-reveal"
+    ],
+    "doneState": {
+      "href": "http://127.0.0.1:4184/",
+      "preloaderStillPresent": false,
+      "scrollLocked": false,
+      "overflow": false,
+      "brandText": "The Hype Co.",
+      "brandOpacity": "1",
+      "badgeBg": "rgba(0, 0, 0, 0)",
+      "headerHeight": 74,
+      "heroOpacity": "1"
+    }
+  },
+  "directRoutes": [
+    {
+      "route": "/",
+      "sawPreloader": true,
+      "elapsedMs": 3230,
+      "stagesSeen": [
+        "formation",
+        "assembly",
+        "brand-name",
+        "identity",
+        "transformation",
+        "website-reveal"
+      ],
+      "doneState": {
+        "href": "http://127.0.0.1:4184/",
+        "preloaderStillPresent": false,
+        "scrollLocked": false,
+        "overflow": false,
+        "brandText": "The Hype Co.",
+        "brandOpacity": "1",
+        "badgeBg": "rgba(0, 0, 0, 0)",
+        "headerHeight": 74,
+        "heroOpacity": "1"
+      }
+    },
+    {
+      "route": "/about",
+      "sawPreloader": true,
+      "elapsedMs": 3166,
+      "stagesSeen": [
+        "formation",
+        "assembly",
+        "brand-name",
+        "identity",
+        "transformation",
+        "website-reveal"
+      ],
+      "doneState": {
+        "href": "http://127.0.0.1:4184/about",
+        "preloaderStillPresent": false,
+        "scrollLocked": false,
+        "overflow": false,
+        "brandText": "The Hype Co.",
+        "brandOpacity": "1",
+        "badgeBg": "rgba(0, 0, 0, 0)",
+        "headerHeight": 74,
+        "heroOpacity": "1"
+      }
+    },
+    {
+      "route": "/services",
+      "sawPreloader": true,
+      "elapsedMs": 3175,
+      "stagesSeen": [
+        "formation",
+        "assembly",
+        "brand-name",
+        "identity",
+        "transformation",
+        "website-reveal"
+      ],
+      "doneState": {
+        "href": "http://127.0.0.1:4184/services",
+        "preloaderStillPresent": false,
+        "scrollLocked": false,
+        "overflow": false,
+        "brandText": "The Hype Co.",
+        "brandOpacity": "1",
+        "badgeBg": "rgba(0, 0, 0, 0)",
+        "headerHeight": 74,
+        "heroOpacity": "1"
+      }
+    },
+    {
+      "route": "/services/events-live-experiences",
+      "sawPreloader": true,
+      "elapsedMs": 3133,
+      "stagesSeen": [
+        "formation",
+        "assembly",
+        "brand-name",
+        "identity",
+        "transformation",
+        "website-reveal"
+      ],
+      "doneState": {
+        "href": "http://127.0.0.1:4184/services/events-live-experiences",
+        "preloaderStillPresent": false,
+        "scrollLocked": false,
+        "overflow": false,
+        "brandText": "The Hype Co.",
+        "brandOpacity": "1",
+        "badgeBg": "rgba(0, 0, 0, 0)",
+        "headerHeight": 74,
+        "heroOpacity": "1"
+      }
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "sawPreloader": true,
+      "elapsedMs": 3155,
+      "stagesSeen": [
+        "formation",
+        "assembly",
+        "brand-name",
+        "identity",
+        "transformation",
+        "website-reveal"
+      ],
+      "doneState": {
+        "href": "http://127.0.0.1:4184/services/exhibitions-trade-shows-conferences",
+        "preloaderStillPresent": false,
+        "scrollLocked": false,
+        "overflow": false,
+        "brandText": "The Hype Co.",
+        "brandOpacity": "1",
+        "badgeBg": "rgba(0, 0, 0, 0)",
+        "headerHeight": 74,
+        "heroOpacity": "1"
+      }
+    },
+    {
+      "route": "/services/experiential-marketing-brand-activations",
+      "sawPreloader": true,
+      "elapsedMs": 3151,
+      "stagesSeen": [
+        "formation",
+        "assembly",
+        "brand-name",
+        "identity",
+        "transformation",
+        "website-reveal"
+      ],
+      "doneState": {
+        "href": "http://127.0.0.1:4184/services/experiential-marketing-brand-activations",
+        "preloaderStillPresent": false,
+        "scrollLocked": false,
+        "overflow": false,
+        "brandText": "The Hype Co.",
+        "brandOpacity": "1",
+        "badgeBg": "rgba(0, 0, 0, 0)",
+        "headerHeight": 74,
+        "heroOpacity": "1"
+      }
+    }
+  ],
+  "newTabEntry": {
+    "sawPreloader": true,
+    "elapsedMs": 3187,
+    "stagesSeen": [
+      "formation",
+      "assembly",
+      "brand-name",
+      "identity",
+      "transformation",
+      "website-reveal"
+    ],
+    "doneState": {
+      "href": "http://127.0.0.1:4184/services",
+      "preloaderStillPresent": false,
+      "scrollLocked": false,
+      "overflow": false,
+      "brandText": "The Hype Co.",
+      "brandOpacity": "1",
+      "badgeBg": "rgba(0, 0, 0, 0)",
+      "headerHeight": 74,
+      "heroOpacity": "1"
+    }
+  },
+  "spaNavNoReplay": [
+    {
+      "targetHref": "/about",
+      "pathname": "/about",
+      "replayedDuringSpa": false
+    },
+    {
+      "targetHref": "/services",
+      "pathname": "/services",
+      "replayedDuringSpa": false
+    },
+    {
+      "targetHref": "/",
+      "pathname": "/",
+      "replayedDuringSpa": false
+    }
+  ],
+  "strictModeDev": {
+    "sawPreloader": true,
+    "elapsedMs": 3796,
+    "stagesSeen": [
+      "formation",
+      "assembly",
+      "brand-name",
+      "identity",
+      "transformation",
+      "website-reveal"
+    ],
+    "doneState": {
+      "href": "http://127.0.0.1:5179/",
+      "preloaderStillPresent": false,
+      "scrollLocked": false,
+      "overflow": false,
+      "brandText": "The Hype Co.",
+      "brandOpacity": "1",
+      "badgeBg": "rgba(0, 0, 0, 0)",
+      "headerHeight": 74,
+      "heroOpacity": "1"
+    }
+  },
+  "reducedMotion": {
+    "sawPreloader": true,
+    "elapsedMs": 1407,
+    "stagesSeen": [
+      "formation",
+      "identity",
+      "website-reveal"
+    ],
+    "doneState": {
+      "href": "http://127.0.0.1:4184/",
+      "preloaderStillPresent": false,
+      "scrollLocked": false,
+      "overflow": false,
+      "brandText": "The Hype Co.",
+      "brandOpacity": "1",
+      "badgeBg": "rgba(0, 0, 0, 0)",
+      "headerHeight": 74,
+      "heroOpacity": "1"
+    }
+  },
+  "interruptionSafety": {
+    "preloaderClosed": true,
+    "scrollUnlocked": true,
+    "brandVisible": true
+  },
+  "failedLogoAssetFallback": {
+    "sawPreloader": true,
+    "elapsedMs": 3431,
+    "stagesSeen": [
+      "formation",
+      "assembly",
+      "brand-name",
+      "identity",
+      "transformation",
+      "website-reveal"
+    ],
+    "doneState": {
+      "href": "http://127.0.0.1:4184/",
+      "preloaderStillPresent": false,
+      "scrollLocked": false,
+      "overflow": false,
+      "brandText": "The Hype Co.",
+      "brandOpacity": "1",
+      "badgeBg": "rgba(0, 0, 0, 0)",
+      "headerHeight": 74,
+      "heroOpacity": "1"
+    },
+    "fallbackText": "H",
+    "brandNameText": "The Hype Co."
+  },
+  "stageMeasurementsDesk": {
+    "capturedStages": {
+      "formation": {
+        "atMs": 123,
+        "present": true,
+        "stage": "formation",
+        "brandTextInPreloader": "The Hype Co.",
+        "dockRect": {
+          "cx": 712.5,
+          "cy": 428.2890625,
+          "w": 306.3125,
+          "h": 251.90625
+        },
+        "hdrRect": {
+          "cx": 712.4921875,
+          "cy": 36.796875,
+          "w": 60.515625,
+          "h": 49.84375
+        }
+      },
+      "assembly": {
+        "atMs": 320,
+        "present": true,
+        "stage": "assembly",
+        "brandTextInPreloader": "The Hype Co.",
+        "dockRect": {
+          "cx": 712.5,
+          "cy": 428.2890625,
+          "w": 306.3125,
+          "h": 251.90625
+        },
+        "hdrRect": {
+          "cx": 712.4921875,
+          "cy": 36.796875,
+          "w": 60.515625,
+          "h": 49.84375
+        }
+      },
+      "brand-name": {
+        "atMs": 963,
+        "present": true,
+        "stage": "brand-name",
+        "brandTextInPreloader": "The Hype Co.",
+        "dockRect": {
+          "cx": 712.5,
+          "cy": 428.2890625,
+          "w": 306.3125,
+          "h": 251.90625
+        },
+        "hdrRect": {
+          "cx": 712.4921875,
+          "cy": 36.796875,
+          "w": 60.515625,
+          "h": 49.84375
+        }
+      },
+      "identity": {
+        "atMs": 1355,
+        "present": true,
+        "stage": "identity",
+        "brandTextInPreloader": "The Hype Co.",
+        "dockRect": {
+          "cx": 712.5,
+          "cy": 428.2890625,
+          "w": 306.3125,
+          "h": 251.90625
+        },
+        "hdrRect": {
+          "cx": 712.4921875,
+          "cy": 36.796875,
+          "w": 60.515625,
+          "h": 49.84375
+        }
+      },
+      "transformation": {
+        "atMs": 1735,
+        "present": true,
+        "stage": "transformation",
+        "brandTextInPreloader": "The Hype Co.",
+        "dockRect": {
+          "cx": 712.5,
+          "cy": 427.27915954589844,
+          "w": 305.669189453125,
+          "h": 251.37722778320312
+        },
+        "hdrRect": {
+          "cx": 712.4921875,
+          "cy": 36.796875,
+          "w": 60.515625,
+          "h": 49.84375
+        }
+      },
+      "website-reveal": {
+        "atMs": 2218,
+        "present": true,
+        "stage": "website-reveal",
+        "brandTextInPreloader": "The Hype Co.",
+        "dockRect": {
+          "cx": 712.4921875,
+          "cy": 36.74995422363281,
+          "w": 60.588623046875,
+          "h": 49.827056884765625
+        },
+        "hdrRect": {
+          "cx": 712.4921875,
+          "cy": 36.796875,
+          "w": 60.515625,
+          "h": 49.84375
+        }
+      }
+    },
+    "dockDeltaPx": {
+      "dx": 0,
+      "dy": 0.05,
+      "dw": 0.07,
+      "dh": 0.02
+    },
+    "preDockRect": {
+      "cx": 712.4921875,
+      "cy": 36.74995422363281,
+      "w": 60.588623046875,
+      "h": 49.827056884765625
+    },
+    "headerFinalRect": {
+      "cx": 712.4921875,
+      "cy": 36.796875,
+      "w": 60.515625,
+      "h": 49.84375
+    }
+  },
+  "stageMeasurementsMob": {
+    "capturedStages": {
+      "formation": {
+        "atMs": 104,
+        "present": true,
+        "stage": "formation",
+        "brandTextInPreloader": "The Hype Co.",
+        "dockRect": {
+          "cx": 195,
+          "cy": 409.8203125,
+          "w": 183.84375,
+          "h": 151.140625
+        },
+        "hdrRect": {
+          "cx": 51.5703125,
+          "cy": 37.1875,
+          "w": 61.140625,
+          "h": 50.375
+        }
+      },
+      "assembly": {
+        "atMs": 414,
+        "present": true,
+        "stage": "assembly",
+        "brandTextInPreloader": "The Hype Co.",
+        "dockRect": {
+          "cx": 195,
+          "cy": 409.8203125,
+          "w": 183.84375,
+          "h": 151.140625
+        },
+        "hdrRect": {
+          "cx": 51.5703125,
+          "cy": 37.1875,
+          "w": 61.140625,
+          "h": 50.375
+        }
+      },
+      "brand-name": {
+        "atMs": 868,
+        "present": true,
+        "stage": "brand-name",
+        "brandTextInPreloader": "The Hype Co.",
+        "dockRect": {
+          "cx": 195,
+          "cy": 409.8203125,
+          "w": 183.84375,
+          "h": 151.140625
+        },
+        "hdrRect": {
+          "cx": 51.5703125,
+          "cy": 37.1875,
+          "w": 61.140625,
+          "h": 50.375
+        }
+      },
+      "identity": {
+        "atMs": 1336,
+        "present": true,
+        "stage": "identity",
+        "brandTextInPreloader": "The Hype Co.",
+        "dockRect": {
+          "cx": 195,
+          "cy": 409.8203125,
+          "w": 183.84375,
+          "h": 151.140625
+        },
+        "hdrRect": {
+          "cx": 51.5703125,
+          "cy": 37.1875,
+          "w": 61.140625,
+          "h": 50.375
+        }
+      },
+      "transformation": {
+        "atMs": 1750,
+        "present": true,
+        "stage": "transformation",
+        "brandTextInPreloader": "The Hype Co.",
+        "dockRect": {
+          "cx": 194.08279418945312,
+          "cy": 407.44610595703125,
+          "w": 183.07159423828125,
+          "h": 150.505859375
+        },
+        "hdrRect": {
+          "cx": 51.5703125,
+          "cy": 37.1875,
+          "w": 61.140625,
+          "h": 50.375
+        }
+      },
+      "website-reveal": {
+        "atMs": 3261,
+        "present": true,
+        "stage": "website-reveal",
+        "brandTextInPreloader": "The Hype Co.",
+        "dockRect": {
+          "cx": 51.07029724121094,
+          "cy": 37.25779724121094,
+          "w": 61.33027648925781,
+          "h": 50.420501708984375
+        },
+        "hdrRect": {
+          "cx": 51.5703125,
+          "cy": 37.1875,
+          "w": 61.140625,
+          "h": 50.375
+        }
+      }
+    },
+    "dockDeltaPx": {
+      "dx": 0.5,
+      "dy": 0.07,
+      "dw": 0.19,
+      "dh": 0.05
+    },
+    "preDockRect": {
+      "cx": 51.07029724121094,
+      "cy": 37.25779724121094,
+      "w": 61.33027648925781,
+      "h": 50.420501708984375
+    },
+    "headerFinalRect": {
+      "cx": 51.5703125,
+      "cy": 37.1875,
+      "w": 61.140625,
+      "h": 50.375
+    }
+  },
+  "consoleErrors": [],
+  "sessionStorageKeyRemaining": null
+}

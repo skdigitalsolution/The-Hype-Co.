@@ -1,0 +1,176 @@
+{
+  "before": [
+    {
+      "file": "AboutPage-B9TmPQqP.js",
+      "bytes": 17922,
+      "gzip": 5501
+    },
+    {
+      "file": "AboutPage-DC731YWl.css",
+      "bytes": 10000,
+      "gzip": 2634
+    },
+    {
+      "file": "EventsLiveExperiencesPage-Bw_ijOFw.js",
+      "bytes": 10055,
+      "gzip": 4215
+    },
+    {
+      "file": "ExhibitionsTradeShowsPage-9LpLZTzQ.css",
+      "bytes": 6112,
+      "gzip": 1474
+    },
+    {
+      "file": "ExhibitionsTradeShowsPage-BqZ-bs8N.js",
+      "bytes": 20784,
+      "gzip": 7102
+    },
+    {
+      "file": "ExperientialMarketingPage-DBaiwPnw.css",
+      "bytes": 5162,
+      "gzip": 1281
+    },
+    {
+      "file": "ExperientialMarketingPage-DjA34TlA.js",
+      "bytes": 21283,
+      "gzip": 7239
+    },
+    {
+      "file": "index-6TL-sSm6.js",
+      "bytes": 109225,
+      "gzip": 32589
+    },
+    {
+      "file": "index-BAvMKN0l.css",
+      "bytes": 64035,
+      "gzip": 13328
+    },
+    {
+      "file": "rolldown-runtime-Dl_DZoUm.js",
+      "bytes": 590,
+      "gzip": 356
+    },
+    {
+      "file": "ServiceDetailLayout-CElihbCN.js",
+      "bytes": 18578,
+      "gzip": 4619
+    },
+    {
+      "file": "ServiceDetailLayout-CJxBidga.css",
+      "bytes": 15363,
+      "gzip": 2924
+    },
+    {
+      "file": "ServicesPage-BOC5Z2SE.js",
+      "bytes": 25194,
+      "gzip": 8046
+    },
+    {
+      "file": "ServicesPage-CgryMVix.css",
+      "bytes": 13721,
+      "gzip": 2755
+    },
+    {
+      "file": "vendor-gsap-DUMqESBb.js",
+      "bytes": 158470,
+      "gzip": 62643
+    },
+    {
+      "file": "vendor-lenis-B5Dkc5Zd.js",
+      "bytes": 22161,
+      "gzip": 6197
+    },
+    {
+      "file": "vendor-react-Dm0VNC3S.js",
+      "bytes": 306045,
+      "gzip": 95390
+    }
+  ],
+  "after": [
+    {
+      "file": "AboutPage-BQAPtRKz.js",
+      "bytes": 18412,
+      "gzip": 5603
+    },
+    {
+      "file": "AboutPage-COw9-8ff.css",
+      "bytes": 10558,
+      "gzip": 2787
+    },
+    {
+      "file": "EventsLiveExperiencesPage-z6P3y1Bj.js",
+      "bytes": 10055,
+      "gzip": 4221
+    },
+    {
+      "file": "ExhibitionsTradeShowsPage-9LpLZTzQ.css",
+      "bytes": 6112,
+      "gzip": 1474
+    },
+    {
+      "file": "ExhibitionsTradeShowsPage-BQPM1b-A.js",
+      "bytes": 20789,
+      "gzip": 7102
+    },
+    {
+      "file": "ExperientialMarketingPage-DBaiwPnw.css",
+      "bytes": 5162,
+      "gzip": 1281
+    },
+    {
+      "file": "ExperientialMarketingPage-DlEQMlSG.js",
+      "bytes": 21283,
+      "gzip": 7241
+    },
+    {
+      "file": "index-C5vQJAxn.css",
+      "bytes": 67098,
+      "gzip": 13791
+    },
+    {
+      "file": "index-D4dKZcPf.js",
+      "bytes": 111416,
+      "gzip": 33264
+    },
+    {
+      "file": "rolldown-runtime-Dl_DZoUm.js",
+      "bytes": 590,
+      "gzip": 356
+    },
+    {
+      "file": "ServiceDetailLayout-CE477KmT.js",
+      "bytes": 18573,
+      "gzip": 4620
+    },
+    {
+      "file": "ServiceDetailLayout-D1A_5izc.css",
+      "bytes": 15535,
+      "gzip": 2960
+    },
+    {
+      "file": "ServicesPage-CDyy0lm-.js",
+      "bytes": 25189,
+      "gzip": 8042
+    },
+    {
+      "file": "ServicesPage-D7dj79KK.css",
+      "bytes": 13892,
+      "gzip": 2790
+    },
+    {
+      "file": "vendor-gsap-DUMqESBb.js",
+      "bytes": 158470,
+      "gzip": 62643
+    },
+    {
+      "file": "vendor-lenis-B5Dkc5Zd.js",
+      "bytes": 22161,
+      "gzip": 6197
+    },
+    {
+      "file": "vendor-react-Dm0VNC3S.js",
+      "bytes": 306045,
+      "gzip": 95390
+    }
+  ]
+}

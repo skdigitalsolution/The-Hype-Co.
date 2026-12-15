@@ -1,0 +1,138 @@
+[
+  {
+    "phase": "before",
+    "path": "/",
+    "width": 1440,
+    "runs": 3,
+    "lcp": 404,
+    "fcp": 404,
+    "cls": 0.00008511420447744606,
+    "requests": 15,
+    "bytes": 2814157,
+    "playing": 1,
+    "elements": [
+      "<img class=\"home-hero-media-image\" width=\"1280\" height=\"720\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-desktop-poster.webp\">",
+      "<img class=\"home-hero-media-image\" width=\"1280\" height=\"720\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-desktop-poster.webp\">",
+      "<img class=\"home-hero-media-image\" width=\"1280\" height=\"720\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-desktop-poster.webp\">"
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/",
+    "width": 390,
+    "runs": 3,
+    "lcp": 424,
+    "fcp": 424,
+    "cls": 0,
+    "requests": 17,
+    "bytes": 2862813,
+    "playing": 1,
+    "elements": [
+      "<img class=\"home-hero-media-image\" width=\"720\" height=\"1280\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-mobile-poster.webp\">",
+      "<img class=\"home-hero-media-image\" width=\"720\" height=\"1280\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-mobile-poster.webp\">",
+      "<img class=\"home-hero-media-image\" width=\"720\" height=\"1280\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-mobile-poster.webp\">"
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/about",
+    "width": 1440,
+    "runs": 3,
+    "lcp": 392,
+    "fcp": 116,
+    "cls": 0.00001039088950446291,
+    "requests": 18,
+    "bytes": 526952,
+    "playing": 0,
+    "elements": [
+      "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re",
+      "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re",
+      "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re"
+    ]
+  },
+  {
+    "phase": "before",
+    "path": "/about",
+    "width": 390,
+    "runs": 3,
+    "lcp": 352,
+    "fcp": 108,
+    "cls": 0,
+    "requests": 18,
+    "bytes": 466712,
+    "playing": 0,
+    "elements": [
+      "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re",
+      "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re",
+      "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "width": 1440,
+    "runs": 3,
+    "lcp": 324,
+    "fcp": 324,
+    "cls": 0.00008465632320628571,
+    "requests": 15,
+    "bytes": 2814624,
+    "playing": 1,
+    "elements": [
+      "<img class=\"home-hero-media-image\" width=\"1280\" height=\"720\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-desktop-poster.webp\">",
+      "<img class=\"home-hero-media-image\" width=\"1280\" height=\"720\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-desktop-poster.webp\">",
+      "<img class=\"home-hero-media-image\" width=\"1280\" height=\"720\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-desktop-poster.webp\">"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/",
+    "width": 390,
+    "runs": 3,
+    "lcp": 272,
+    "fcp": 272,
+    "cls": 0,
+    "requests": 17,
+    "bytes": 2863280,
+    "playing": 1,
+    "elements": [
+      "<img class=\"home-hero-media-image\" width=\"720\" height=\"1280\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-mobile-poster.webp\">",
+      "<img class=\"home-hero-media-image\" width=\"720\" height=\"1280\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-mobile-poster.webp\">",
+      "<img class=\"home-hero-media-image\" width=\"720\" height=\"1280\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" src=\"/assets/posters/hero-mobile-poster.webp\">"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/about",
+    "width": 1440,
+    "runs": 3,
+    "lcp": 348,
+    "fcp": 104,
+    "cls": 0.00001039088950446291,
+    "requests": 18,
+    "bytes": 528847,
+    "playing": 0,
+    "elements": [
+      "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re",
+      "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re",
+      "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re"
+    ]
+  },
+  {
+    "phase": "after",
+    "path": "/about",
+    "width": 390,
+    "runs": 3,
+    "lcp": 328,
+    "fcp": 96,
+    "cls": 0,
+    "requests": 18,
+    "bytes": 468607,
+    "playing": 0,
+    "elements": [
+      "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re",
+      "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re",
+      "<img class=\"about-art about-art-render\" sizes=\"(max-width: 767px) 92vw, 46vw\" width=\"1248\" height=\"832\" alt=\"Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar re"
+    ]
+  }
+]

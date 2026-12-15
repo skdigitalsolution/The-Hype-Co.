@@ -30,7 +30,9 @@ export type UpgradedPhotoId =
   | 'PHOTO-PODIUM'
   | 'PHOTO-CLEAN-BOOTH'
   | 'PHOTO-NETWORKING'
-  | 'PHOTO-SEMINAR';
+  | 'PHOTO-SEMINAR'
+  | 'PHOTO-MEETING-CIRCLE'
+  | 'PHOTO-CONF-SEATING';
 
 export type Render3DId =
   | '3D-ABOUT-PORTAL'
@@ -43,7 +45,9 @@ export type Render3DId =
   | '3D-EXHIB-STAGE-05'
   | '3D-EXHIB-EXPLODED'
   | '3D-EXP-HERO'
-  | '3D-EXP-CAPS';
+  | '3D-EXP-CAPS'
+  | '3D-MICE-HERO'
+  | '3D-MICE-CAPS';
 
 export interface ResponsiveMediaAsset {
   id: string;

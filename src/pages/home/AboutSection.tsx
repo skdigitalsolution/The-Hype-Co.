@@ -2,7 +2,9 @@
 import { gsap, ScrollTrigger, SplitText, useGSAP } from '@/animations/core/gsap';
 import { MOTION_EASE, MOTION_STAGGER } from '@/animations/presets/motionTokens';
 import { Pill } from '@/components/ui/Pill';
+import { TextLink } from '@/components/ui/TextLink';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
+import { useFloatingLabels } from '@/hooks/useFloatingLabels';
 import { homeContent } from './homeContent';
 import './about.css';
 
@@ -12,6 +14,8 @@ export function AboutSection({ ready }: { ready: boolean }) {
   const content = useRef<HTMLDivElement>(null);
   const manifesto = useRef<HTMLParagraphElement>(null);
   const reducedMotion = useReducedMotion();
+  const editorial = useRef<HTMLDivElement>(null);
+  useFloatingLabels(editorial);
 
   useGSAP(
     () => {
@@ -22,47 +26,55 @@ export function AboutSection({ ready }: { ready: boolean }) {
 
       let active = true;
       let animation: gsap.Context | undefined;
-      const pills = copy.querySelectorAll('.home-about-annotation');
+      let pending: gsap.core.Tween | undefined;
+      let lastGeometry = '';
+      const header = document.querySelector<HTMLElement>('.hype-header');
+      const pills = copy.querySelectorAll('.home-about-pill');
 
-      const reconcile = () => {
+      const build = () => {
         if (!active) return;
-        const styles = getComputedStyle(panel);
-        const availableHeight =
-          window.innerHeight -
-          Number.parseFloat(styles.paddingTop) -
-          Number.parseFloat(styles.paddingBottom);
-
-        if (copy.offsetHeight > availableHeight || window.innerHeight < 420) {
-          animation?.revert();
-          animation = undefined;
-          return;
-        }
-
-        if (animation) {
-          ScrollTrigger.refresh();
-          return;
-        }
-
+        const headerHeight = header?.getBoundingClientRect().height ?? 72;
+        const geometry = [
+          panel.clientWidth,
+          window.innerHeight,
+          headerHeight,
+          getComputedStyle(copy).fontSize,
+        ].join(':');
+        if (geometry === lastGeometry) return;
+        lastGeometry = geometry;
+        animation?.revert();
         animation = gsap.context(() => {
+          gsap.set(panel, { '--about-header-clearance': headerHeight + 16 + 'px' });
           const split = SplitText.create(text, { type: 'words', wordsClass: 'home-about-word' });
+          const styles = getComputedStyle(panel);
+          const availableHeight =
+            window.innerHeight - parseFloat(styles.paddingTop) - parseFloat(styles.paddingBottom);
+          const pin = copy.offsetHeight <= availableHeight && window.innerHeight >= 420;
           const colors = getComputedStyle(text);
           const inactive = colors.getPropertyValue('--about-inactive').trim();
           const orange = colors.getPropertyValue('--color-brand-primary').trim();
           const ink = colors.getPropertyValue('--color-text-primary').trim();
-
           gsap.set(split.words, { color: inactive });
           gsap.set(pills, { opacity: 0, scale: 0.84 });
-
           gsap
             .timeline({
               defaults: { ease: MOTION_EASE.linear },
               scrollTrigger: {
                 id: 'home-about-reveal',
                 trigger: panel,
-                start: 'top top',
-                end: () =>
-                  `+=${Math.round(gsap.utils.clamp(420, 1440, window.innerHeight * (window.innerWidth < 768 ? 0.9 : 1.25)))}`,
-                pin: true,
+                start: pin ? 'top top' : 'top 80%',
+                end: pin
+                  ? () =>
+                      '+=' +
+                      Math.round(
+                        gsap.utils.clamp(
+                          420,
+                          1440,
+                          window.innerHeight * (window.innerWidth < 768 ? 0.9 : 1.25),
+                        ),
+                      )
+                  : 'bottom 35%',
+                pin,
                 pinSpacing: true,
                 scrub: true,
                 invalidateOnRefresh: true,
@@ -86,23 +98,28 @@ export function AboutSection({ ready }: { ready: boolean }) {
               },
               0.38,
             );
-
           return () => split.revert();
         }, panel);
+        ScrollTrigger.refresh();
       };
-
-      const observer = new ResizeObserver(reconcile);
+      const schedule = () => {
+        pending?.kill();
+        pending = gsap.delayedCall(0.15, build);
+      };
+      // Observe stable width/header geometry, not split text or the pin spacer's own mutations.
+      const observer = new ResizeObserver(schedule);
       void document.fonts.ready.then(() => {
         if (!active) return;
-        reconcile();
-        observer.observe(copy);
-        window.addEventListener('resize', reconcile);
+        build();
+        observer.observe(section.current!);
+        if (header) observer.observe(header);
+        window.addEventListener('resize', schedule);
       });
-
       return () => {
         active = false;
+        pending?.kill();
         observer.disconnect();
-        window.removeEventListener('resize', reconcile);
+        window.removeEventListener('resize', schedule);
         animation?.revert();
       };
     },
@@ -116,19 +133,41 @@ export function AboutSection({ ready }: { ready: boolean }) {
           <h2 id="home-about-heading" className="type-label home-about-label">
             {homeContent.about.label}
           </h2>
-          <div className="home-about-editorial">
+          <div ref={editorial} className="home-about-editorial">
             <p ref={manifesto} className="type-manifesto home-about-manifesto">
-              {homeContent.about.manifesto}
+              {homeContent.about.manifesto.split(' ').map((word, i) => {
+                const anchor =
+                  word === 'execution,'
+                    ? 'creative'
+                    : word === 'Creating'
+                      ? 'planning'
+                      : word === 'impact.'
+                        ? 'execution'
+                        : undefined;
+                return (
+                  <span key={i}>
+                    {i > 0 ? ' ' : ''}
+                    <span data-floating-anchor={anchor}>{word}</span>
+                  </span>
+                );
+              })}
             </p>
             <ul className="home-about-annotations" aria-label="Our approach" role="list">
-              {homeContent.about.annotations.map(({ label, tilt }) => (
-                <li key={label} className="home-about-annotation">
+              {homeContent.about.annotations.map(({ label, tilt }, i) => (
+                <li
+                  key={label}
+                  className="home-about-annotation"
+                  data-floating-label={['creative', 'planning', 'execution'][i]}
+                >
                   <Pill variant="orange" tiltDeg={tilt} className="home-about-pill">
                     {label}
                   </Pill>
                 </li>
               ))}
             </ul>
+            <TextLink to="/about" showArrow>
+              More about us
+            </TextLink>
           </div>
         </div>
       </div>

@@ -1,0 +1,7 @@
+# Phase 27 — Work and gallery plan
+
+No Work implementation in Phase 21.2. One /work page will combine portfolio and gallery. Portfolio taxonomy: Corporate events, Exhibitions, Weddings, Brand activations, Concerts. Gallery media: photographs, event videos, behind-the-scenes. Service IDs remain separate from portfolio categories.
+
+Reuse FeaturedProject with stable IDs, approved titles/category/services, brief, scope, solution/deliverables, optional verified venue/date/client/results, descriptive image alternatives, poster/duration/captions where relevant, creator/source/release evidence and explicit publication permission. Request originals and intended crops, genuine Hype Co. involvement, exact client-credit permissions and approval contact. Never manufacture missing results or fill portfolio with stock.
+
+Design editorial project cards and category filters with visible selected state, keyboard operation, count/empty state and stable focus. Media reveals must have reduced-motion fallbacks. Accessible image lightbox must name the dialog, trap/restore focus, support Escape and next/previous controls, hide background and use an owner-keyed scroll lock. Videos need explicit play/pause, captions for meaningful speech, poster-first loading and one coordinated playback owner; pause on overlays/hidden document. Do not autoplay audio. Case-study routes only when sufficient genuine approved content exists. No separate gallery route or navigation item.

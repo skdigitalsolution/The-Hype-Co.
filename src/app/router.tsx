@@ -46,6 +46,11 @@ export const appRouter = createBrowserRouter(
             import('@/pages/service-detail/experiential-marketing-brand-activations/ExperientialMarketingPage'),
         },
         {
+          path: 'services/mice-corporate-travel',
+          lazy: () =>
+            import('@/pages/service-detail/mice-corporate-travel/MiceCorporateTravelPage'),
+        },
+        {
           index: true,
           element: <HomePage />,
         },

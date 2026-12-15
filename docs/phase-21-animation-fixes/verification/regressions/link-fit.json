@@ -1,0 +1,18 @@
+[
+  {
+    "port": 4180,
+    "copyHeight": 602,
+    "linkDisplay": "inline-flex",
+    "linkLineOwnerFont": "79.0875px",
+    "trigger": false,
+    "pin": false
+  },
+  {
+    "port": 4179,
+    "copyHeight": 530,
+    "linkDisplay": "flex",
+    "linkLineOwnerFont": "79.0875px",
+    "trigger": true,
+    "pin": true
+  }
+]

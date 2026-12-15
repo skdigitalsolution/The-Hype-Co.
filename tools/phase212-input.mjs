@@ -1,0 +1,11 @@
+﻿import fs from 'node:fs';
+import {browser,wait} from './phase14-browser.mjs';
+const b=await browser('http://127.0.0.1:4179/?interaction212');const {js,send}=b;await send('Page.bringToFront');await wait(2800);await b.size(1440,900);
+const results=[];
+await js('document.querySelector(".execution").scrollIntoView({block:"center"})');await wait(500);
+await js('document.querySelector(".execution-controls button:last-child").focus()');await send('Input.dispatchKeyEvent',{type:'keyDown',key:' ',code:'Space',windowsVirtualKeyCode:32,text:' '});await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});await wait(1800);
+results.push({test:'execution-keyboard-next',value:await js('document.querySelector(".execution-controls [aria-live]").textContent')});
+await b.size(390,844);await send('Emulation.setTouchEmulationEnabled',{enabled:true});await js('document.querySelector(".execution-controls").scrollIntoView({block:"center"})');await wait(500);await b.tap('document.querySelector(".execution-controls button:last-child")',true);await wait(1800);results.push({test:'execution-touch-next',value:await js('document.querySelector(".execution-controls [aria-live]").textContent')});
+await js('window.scrollTo(0,0)');await wait(500);results.push({test:'foreground-video',value:await js('({visibility:document.visibilityState,paused:document.querySelector("video")?.paused})')});
+const other=await browser('about:blank');await other.send('Page.bringToFront');await wait(500);results.push({test:'hidden-document',value:await js('({visibility:document.visibilityState,paused:document.querySelector("video")?.paused})')});await send('Page.bringToFront');await wait(500);results.push({test:'visible-document-return',value:await js('({visibility:document.visibilityState,paused:document.querySelector("video")?.paused})')});
+fs.writeFileSync('docs/phase-21-content-integration/verification/regressions/keyboard-touch-visibility.json',JSON.stringify(results,null,2));other.ws.close();b.ws.close();console.log(results);

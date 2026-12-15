@@ -35,6 +35,23 @@ export const BRAND_ASSETS: BrandAsset = {
   hasOpaqueBlackBackground: true,
 };
 
+/** Transparent derivatives extracted from the client raster; full originals remain archived. */
+export const BRAND_LOGO = {
+  emblem: {
+    url: getPublicAssetUrl('assets/brand/transparent/the-hype-co-emblem-160w.webp'),
+    width: 160,
+    height: 160,
+  },
+  layers: {
+    circle: getPublicAssetUrl('assets/brand/transparent/animation/circle.webp'),
+    h: getPublicAssetUrl('assets/brand/transparent/animation/h.webp'),
+    emblem: getPublicAssetUrl('assets/brand/transparent/animation/emblem.webp'),
+    // Proposed light-background color adaptation; original white artwork is also preserved.
+    wordmark: getPublicAssetUrl('assets/brand/transparent/animation/wordmark-light.webp'),
+    tagline: getPublicAssetUrl('assets/brand/transparent/animation/tagline.webp'),
+  },
+} as const;
+
 export const IMAGE_REGISTRY: Record<CanonicalImageId, CanonicalImageAsset> = {
   'IMG-01': {
     id: 'IMG-01',
@@ -649,6 +666,24 @@ export const UPGRADED_PHOTO_REGISTRY: Record<UpgradedPhotoId, ResponsiveMediaAss
     '3:2',
     'Unsplash (The Climate Reality Project, photo ID Hb6uWq0i4MI) — Clean delegate focus.',
   ),
+  'PHOTO-MEETING-CIRCLE': makePhotoAsset(
+    'PHOTO-MEETING-CIRCLE',
+    'photo-meeting-circle',
+    'Corporate Workshop & Meeting Hall Setup',
+    'Unbranded conference and workshop hall with timber beam ceiling lighting, projection screen and circular delegate seating prepared prior to a session',
+    { w480: [480, 640], w768: [768, 1023], w1280: [1280, 1705], w1920: [1920, 2558] },
+    '3:4',
+    'Unsplash (Kin Shing Lai, photo ID Bx7nJG0x6xo) — Free commercial license, unbranded meeting space.',
+  ),
+  'PHOTO-CONF-SEATING': makePhotoAsset(
+    'PHOTO-CONF-SEATING',
+    'photo-conference-seating',
+    'Plenary Conference Hall Seating Preparation',
+    'Rows of upholstered woven cream and charcoal seating arranged across a plenary conference hall ahead of delegate arrival',
+    { w480: [480, 720], w768: [768, 1152], w1280: [1280, 1920], w1920: [1920, 2880] },
+    '2:3',
+    'Unsplash (Wesley Tingey, photo ID lOe0QvadnI0) — Free commercial license, unbranded conference hall.',
+  ),
 };
 
 export const RENDER_3D_REGISTRY: Record<Render3DId, ResponsiveMediaAsset> = {
@@ -750,6 +785,24 @@ export const RENDER_3D_REGISTRY: Record<Render3DId, ResponsiveMediaAsset> = {
     { w480: [480, 640], w768: [768, 1024], w1280: [864, 1152] },
     '3:4',
     'Original Nano Banana 3D conceptual studio render (Phase 21.1).',
+  ),
+  '3D-MICE-HERO': makeRender3DAsset(
+    '3D-MICE-HERO',
+    'mice-hero-3d',
+    'Conceptual MICE & Corporate Journey Globe 3D Render',
+    'Matte obsidian metallic wireframe globe encircled by a sculptural burnt-orange orbital ribbon on a warm travertine cream stone plinth alongside an obsidian folio case against soft blush studio background',
+    { w480: [480, 270], w768: [768, 432], w1280: [1280, 720] },
+    '16:9',
+    'Original Nano Banana 3D conceptual studio render (Phase 22). Not a documented client travel itinerary or airline partnership.',
+  ),
+  '3D-MICE-CAPS': makeRender3DAsset(
+    '3D-MICE-CAPS',
+    'mice-caps-3d',
+    'Conceptual Layered Conference Amphitheater Architectural 3D Render',
+    'Three-tier architectural cutaway sculpture in pale oak and cream mineral stone crowned by a matte obsidian executive briefing mezzanine ring with subtle burnt-orange trim lighting',
+    { w480: [480, 640], w768: [768, 1024], w1280: [864, 1152] },
+    '3:4',
+    'Original Nano Banana 3D conceptual studio render (Phase 22). Not an actual venue engineering model.',
   ),
 };
 

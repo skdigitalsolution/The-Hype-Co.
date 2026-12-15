@@ -14,6 +14,7 @@ export const IMPLEMENTED_SERVICE_SLUGS: ReadonlySet<ServiceSlug> = new Set([
   'events-live-experiences',
   'exhibitions-trade-shows-conferences',
   'experiential-marketing-brand-activations',
+  'mice-corporate-travel',
 ]);
 
 export function isServiceDetailImplemented(slug: ServiceSlug): boolean {

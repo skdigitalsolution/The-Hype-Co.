@@ -1,48 +1,105 @@
-/* Full-Screen Blush Preloader Styles */
+/* HYPE — FROM MOTION TO IDENTITY. Transparent emblem + "The Hype Co." lockup docking cleanly to Header. */
 @layer components {
   .hype-preloader {
     position: fixed;
     inset: 0;
     height: 100dvh;
     z-index: 2000;
+    overflow: hidden;
+    color: var(--color-brand-black);
+  }
+
+  .hype-preloader-curtain {
+    position: absolute;
+    inset: 0;
+    background: var(--color-brand-blush);
+  }
+
+  .hype-preloader-lockup {
+    --pl-emblem: clamp(6.75rem, 23vw, 11.25rem);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    background-color: var(--color-brand-blush);
-    color: var(--color-brand-black);
-    padding: 1.5rem;
-    overflow: hidden;
+    pointer-events: none;
   }
 
-  .hype-preloader-stage {
-    position: relative;
-    display: flex;
+  /* Mirrors Header <BrandLockup size="nav" /> 1:1 proportions so transform+scale docks seamlessly. */
+  .hype-preloader-dock-group {
+    display: inline-flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    width: clamp(13rem, 22vw, 15.5rem);
-    height: clamp(13rem, 22vw, 15.5rem);
+    gap: calc(var(--pl-emblem) * 0.0667);
+    text-align: center;
   }
 
-  .hype-preloader-orbital-svg {
+  .hype-preloader-emblem {
+    position: relative;
+    width: var(--pl-emblem);
+    height: var(--pl-emblem);
+    flex: none;
+  }
+
+  .hype-preloader-emblem > img {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
-    pointer-events: none;
+    object-fit: contain;
   }
 
-  .hype-preloader-logo-card {
-    position: relative;
-    z-index: 1;
-    width: 68%;
-    height: 68%;
-    padding: 0.65rem;
-    border-radius: 1.25rem;
-    background-color: var(--color-logo-canvas-black);
-    display: flex;
+  .hype-preloader-emblem-fallback {
+    position: absolute;
+    inset: 0;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    overflow: hidden;
+    border-radius: 9999px;
+    background: var(--color-logo-emblem-orange);
+    color: var(--color-brand-black);
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: calc(var(--pl-emblem) * 0.62);
+    line-height: 1;
+  }
+
+  .hype-preloader-circle,
+  .hype-preloader-h {
+    opacity: 0;
+  }
+
+  .hype-preloader-energy {
+    position: absolute;
+    inset: -18%;
+    width: 136%;
+    height: 136%;
+    max-width: none;
+    stroke: var(--color-brand-primary);
+    stroke-width: 5.5;
+    stroke-linecap: round;
+  }
+
+  .hype-preloader-brand-name {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: calc(var(--pl-emblem) * 0.3467);
+    line-height: 0.96;
+    letter-spacing: 0.02em;
+    color: var(--color-brand-black);
+    white-space: nowrap;
+    text-transform: none;
+  }
+
+  .hype-preloader-tagline {
+    margin-top: calc(var(--pl-emblem) * 0.14);
+    width: min(80vw, 24rem);
+    height: auto;
+    pointer-events: none;
   }
 }

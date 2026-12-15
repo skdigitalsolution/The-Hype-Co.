@@ -10,17 +10,23 @@ import {
   type ServicePreselectionRequest,
 } from './interactionContext';
 
-export const PRELOADER_SESSION_KEY = 'the-hype-co-preloader-seen';
+/**
+ * Document-lifecycle intro ownership flag (freshly initialized per full document load / reload,
+ * unaffected by React StrictMode remounts or internal React Router navigation).
+ */
+let documentIntroCompleted = false;
+const LEGACY_PRELOADER_SESSION_KEY = 'the-hype-co-preloader-seen';
 
 function readInitialPreloaderStatus(): PreloaderStatus {
   if (typeof window === 'undefined') {
     return 'ready';
   }
   try {
-    return window.sessionStorage.getItem(PRELOADER_SESSION_KEY) === 'true' ? 'ready' : 'pending';
+    window.sessionStorage.removeItem(LEGACY_PRELOADER_SESSION_KEY);
   } catch {
-    return 'pending';
+    // Ignore storage quota / privacy mode restrictions
   }
+  return documentIntroCompleted ? 'ready' : 'pending';
 }
 
 interface InteractionProviderProps {
@@ -110,21 +116,13 @@ export function InteractionProvider({ children }: InteractionProviderProps) {
   }, []);
 
   const completePreloader = useCallback(() => {
-    try {
-      window.sessionStorage.setItem(PRELOADER_SESSION_KEY, 'true');
-    } catch {
-      // Ignore storage quota / privacy mode restrictions
-    }
+    documentIntroCompleted = true;
     setPreloaderStatus('ready');
     unlockScroll('preloader');
   }, [unlockScroll]);
 
   const replayPreloader = useCallback(() => {
-    try {
-      window.sessionStorage.removeItem(PRELOADER_SESSION_KEY);
-    } catch {
-      // Ignore storage errors
-    }
+    documentIntroCompleted = false;
     setMobileMenuOpenState(false);
     unlockScroll('mobile-menu');
     setPreloaderStatus('pending');

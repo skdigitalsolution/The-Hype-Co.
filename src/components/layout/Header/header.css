@@ -82,17 +82,88 @@
     }
   }
 
-  /* Compact Original Logo Lockup Badge */
+  /* Compact Transparent Emblem + "The Hype Co." Brand Lockup */
+  .hype-brand-lockup {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    line-height: 1;
+    user-select: none;
+  }
+
+  .hype-brand-lockup--nav {
+    --brand-emblem-size: clamp(2rem, 2.25em, 2.4rem);
+    gap: calc(var(--brand-emblem-size) * 0.0667);
+  }
+
+  .hype-brand-lockup--md {
+    --brand-emblem-size: clamp(2.6rem, 3em, 3.3rem);
+    gap: calc(var(--brand-emblem-size) * 0.0667);
+  }
+
+  .hype-brand-lockup--dark-on-light {
+    color: var(--color-brand-black);
+  }
+
+  .hype-brand-lockup--light-on-dark {
+    color: var(--color-brand-cream);
+  }
+
+  .hype-brand-lockup-emblem {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--brand-emblem-size);
+    height: var(--brand-emblem-size);
+    flex: none;
+  }
+
+  .hype-brand-lockup-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .hype-brand-lockup-fallback {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 9999px;
+    background-color: var(--color-logo-emblem-orange);
+    color: var(--color-brand-black);
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: calc(var(--brand-emblem-size) * 0.62);
+    line-height: 1;
+  }
+
+  .hype-brand-lockup-name {
+    display: block;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: calc(var(--brand-emblem-size) * 0.3467);
+    line-height: 0.96;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    text-transform: none;
+  }
+
   .hype-header-logo-badge {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: clamp(2.85rem, 3.25em, 3.75rem);
-    height: clamp(2.85rem, 3.25em, 3.75rem);
-    padding: 0.2rem;
+    min-width: clamp(3.6rem, 4.3em, 4.9rem);
+    height: clamp(3.35rem, 3.85em, 4.25rem);
+    padding: 0.2rem 0.5rem;
     border-radius: 0.75rem;
-    background-color: var(--color-logo-canvas-black);
-    border: 1px solid rgba(255, 84, 0, 0.35);
+    background-color: transparent;
+    border: 1px solid transparent;
+    text-decoration: none;
     transition:
       transform 0.25s var(--motion-ease-standard),
       border-color 0.25s var(--motion-ease-standard);
@@ -163,4 +234,9 @@
     border-color: var(--color-brand-primary);
     background-color: var(--color-brand-primary);
   }
+}
+
+/* Keep the target measurable while the introductory emblem owns its visual position. */
+html[data-brand-intro] .hype-header [data-brand-dock-target] {
+  opacity: 0;
 }

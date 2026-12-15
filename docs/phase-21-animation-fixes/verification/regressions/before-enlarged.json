@@ -1,0 +1,758 @@
+[
+  {
+    "path": "/",
+    "scrollWidth": 320,
+    "width": 320,
+    "overflow": [
+      {
+        "cls": "type-pill inline-flex items-center justify-center rounded-full px-4 py-1.5 font-medium whitespace-nowrap transition-surface bg-[var(--color-brand-black)] text-[var(--color-brand-cream)] border border-[var(--color-brand-black)] home-hero-pill",
+        "text": "Events",
+        "rect": {
+          "x": -115.6681137084961,
+          "y": 309.9914245605469,
+          "width": 136.05496215820312,
+          "height": 70.82965087890625,
+          "top": 309.9914245605469,
+          "right": 20.38684844970703,
+          "bottom": 380.8210754394531,
+          "left": -115.6681137084961
+        }
+      },
+      {
+        "cls": "home-hero-pill-mask",
+        "text": "Events",
+        "rect": {
+          "x": -93.6823501586914,
+          "y": 323.3448181152344,
+          "width": 92.08345031738281,
+          "height": 44.12286376953125,
+          "top": 323.3448181152344,
+          "right": -1.5988998413085938,
+          "bottom": 367.4676818847656,
+          "left": -93.6823501586914
+        }
+      },
+      {
+        "cls": "home-hero-pill-label",
+        "text": "Events",
+        "rect": {
+          "x": -93.67864990234375,
+          "y": 323.3749084472656,
+          "width": 92.08344268798828,
+          "height": 44.12286376953125,
+          "top": 323.3749084472656,
+          "right": -1.5952072143554688,
+          "bottom": 367.4977722167969,
+          "left": -93.67864990234375
+        }
+      },
+      {
+        "cls": "type-pill inline-flex items-center justify-center rounded-full px-4 py-1.5 font-medium whitespace-nowrap transition-surface bg-[var(--color-brand-black)] text-[var(--color-brand-cream)] border border-[var(--color-brand-black)] home-hero-pill",
+        "text": "Experiences",
+        "rect": {
+          "x": 229.20506286621094,
+          "y": 318.75787353515625,
+          "width": 203.88673400878906,
+          "height": 71.6717529296875,
+          "top": 318.75787353515625,
+          "right": 433.091796875,
+          "bottom": 390.42962646484375,
+          "left": 229.20506286621094
+        }
+      },
+      {
+        "cls": "home-hero-pill-mask",
+        "text": "Experiences",
+        "rect": {
+          "x": 250.5322265625,
+          "y": 331.220458984375,
+          "width": 161.232421875,
+          "height": 46.74658203125,
+          "top": 331.220458984375,
+          "right": 411.7646484375,
+          "bottom": 377.967041015625,
+          "left": 250.5322265625
+        }
+      },
+      {
+        "cls": "home-hero-pill-label",
+        "text": "Experiences",
+        "rect": {
+          "x": 250.75738525390625,
+          "y": 333.7940673828125,
+          "width": 161.232421875,
+          "height": 46.74658203125,
+          "top": 333.7940673828125,
+          "right": 411.98980712890625,
+          "bottom": 380.5406494140625,
+          "left": 250.75738525390625
+        }
+      },
+      {
+        "cls": "type-label home-about-label",
+        "text": "A bit about us",
+        "rect": {
+          "x": 32,
+          "y": 1161.6875,
+          "width": 348.34375,
+          "height": 33.59375,
+          "top": 1161.6875,
+          "right": 380.34375,
+          "bottom": 1195.28125,
+          "left": 32
+        }
+      },
+      {
+        "cls": "home-about-annotation",
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 63.046875,
+          "y": 1969.578125,
+          "width": 286.234375,
+          "height": 64.6875,
+          "top": 1969.578125,
+          "right": 349.28125,
+          "bottom": 2034.265625,
+          "left": 63.046875
+        }
+      },
+      {
+        "cls": "type-pill inline-flex items-center justify-center rounded-full px-4 py-1.5 font-medium whitespace-nowrap transition-surface bg-[var(--color-brand-primary)] text-[var(--color-brand-cream)] border border-[var(--color-brand-primary)] home-about-pill",
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 61.13931655883789,
+          "y": 1959.673583984375,
+          "width": 290.04949951171875,
+          "height": 84.49658203125,
+          "top": 1959.673583984375,
+          "right": 351.18881607055664,
+          "bottom": 2044.170166015625,
+          "left": 61.13931655883789
+        }
+      },
+      {
+        "cls": "home-about-annotation",
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 55.5,
+          "y": 2072.65625,
+          "width": 301.328125,
+          "height": 64.6875,
+          "top": 2072.65625,
+          "right": 356.828125,
+          "bottom": 2137.34375,
+          "left": 55.5
+        }
+      },
+      {
+        "cls": "type-pill inline-flex items-center justify-center rounded-full px-4 py-1.5 font-medium whitespace-nowrap transition-surface bg-[var(--color-brand-primary)] text-[var(--color-brand-cream)] border border-[var(--color-brand-primary)] home-about-pill",
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 53.25437927246094,
+          "y": 2059.648193359375,
+          "width": 305.81939697265625,
+          "height": 90.70361328125,
+          "top": 2059.648193359375,
+          "right": 359.0737762451172,
+          "bottom": 2150.351806640625,
+          "left": 53.25437927246094
+        }
+      },
+      {
+        "cls": "home-about-annotation",
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 32,
+          "y": 2161.34375,
+          "width": 348.34375,
+          "height": 64.6875,
+          "top": 2161.34375,
+          "right": 380.34375,
+          "bottom": 2226.03125,
+          "left": 32
+        }
+      },
+      {
+        "cls": "type-pill inline-flex items-center justify-center rounded-full px-4 py-1.5 font-medium whitespace-nowrap transition-surface bg-[var(--color-brand-primary)] text-[var(--color-brand-cream)] border border-[var(--color-brand-primary)] home-about-pill",
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 29.843833923339844,
+          "y": 2146.286865234375,
+          "width": 352.65606689453125,
+          "height": 94.80126953125,
+          "top": 2146.286865234375,
+          "right": 382.4999008178711,
+          "bottom": 2241.088134765625,
+          "left": 29.843833923339844
+        }
+      },
+      {
+        "cls": "home-showcase-title",
+        "text": "ExperienceThe Hype",
+        "rect": {
+          "x": -28.578125,
+          "y": 3304.4375,
+          "width": 377.171875,
+          "height": 149.59375,
+          "top": 3304.4375,
+          "right": 348.59375,
+          "bottom": 3454.03125,
+          "left": -28.578125
+        }
+      },
+      {
+        "cls": "type-body-sm truncate font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "text": "Events & Live Experiences",
+        "rect": {
+          "x": 107.69373321533203,
+          "y": 4417.4501953125,
+          "width": 278.5838928222656,
+          "height": 129.25634765625,
+          "top": 4417.4501953125,
+          "right": 386.27762603759766,
+          "bottom": 4546.70654296875,
+          "left": 107.69373321533203
+        }
+      },
+      {
+        "cls": "type-body-sm truncate font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "text": "Weddings & Social Celebrations",
+        "rect": {
+          "x": 110.27174377441406,
+          "y": 5272.41650390625,
+          "width": 247.58522033691406,
+          "height": 119.05859375,
+          "top": 5272.41650390625,
+          "right": 357.8569641113281,
+          "bottom": 5391.47509765625,
+          "left": 110.27174377441406
+        }
+      },
+      {
+        "cls": "type-body-sm truncate font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "text": "Cultural & Concert Nights",
+        "rect": {
+          "x": 107.69373321533203,
+          "y": 6161.4501953125,
+          "width": 278.5838928222656,
+          "height": 129.25634765625,
+          "top": 6161.4501953125,
+          "right": 386.27762603759766,
+          "bottom": 6290.70654296875,
+          "left": 107.69373321533203
+        }
+      },
+      {
+        "cls": "type-body-sm truncate font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "text": "Exhibitions & Activations",
+        "rect": {
+          "x": 110.27174377441406,
+          "y": 7016.41650390625,
+          "width": 247.58522033691406,
+          "height": 119.05859375,
+          "top": 7016.41650390625,
+          "right": 357.8569641113281,
+          "bottom": 7135.47509765625,
+          "left": 110.27174377441406
+        }
+      },
+      {
+        "cls": "type-body-sm truncate font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "text": "Sports & Entertainment",
+        "rect": {
+          "x": 107.69373321533203,
+          "y": 7905.4501953125,
+          "width": 278.5838928222656,
+          "height": 129.25634765625,
+          "top": 7905.4501953125,
+          "right": 386.27762603759766,
+          "bottom": 8034.70654296875,
+          "left": 107.69373321533203
+        }
+      },
+      {
+        "cls": "type-body-sm truncate font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "text": "PR & Media Engagement",
+        "rect": {
+          "x": 110.27174377441406,
+          "y": 8760.416015625,
+          "width": 247.58522033691406,
+          "height": 119.0595703125,
+          "top": 8760.416015625,
+          "right": 357.8569641113281,
+          "bottom": 8879.4755859375,
+          "left": 110.27174377441406
+        }
+      },
+      {
+        "cls": "home-services-title",
+        "text": "OurServices",
+        "rect": {
+          "x": 32,
+          "y": 9270.875,
+          "width": 321.984375,
+          "height": 163.1875,
+          "top": 9270.875,
+          "right": 353.984375,
+          "bottom": 9434.0625,
+          "left": 32
+        }
+      },
+      {
+        "cls": "home-services-node-heading",
+        "text": "Exhibitions, Trade Shows & Conferences: Exhibition stall design, fabrication, trade-show management,",
+        "rect": {
+          "x": -52.787506103515625,
+          "y": 9791.662109375,
+          "width": 347.984375,
+          "height": 112.40625,
+          "top": 9791.662109375,
+          "right": 295.1968688964844,
+          "bottom": 9904.068359375,
+          "left": -52.787506103515625
+        }
+      },
+      {
+        "cls": "home-services-node-heading",
+        "text": "Weddings & Social Celebrations: Weddings, sangeet, birthdays, anniversaries, social and festival cel",
+        "rect": {
+          "x": 24.787498474121094,
+          "y": 10295.646484375,
+          "width": 320.890625,
+          "height": 112.40625,
+          "top": 10295.646484375,
+          "right": 345.6781234741211,
+          "bottom": 10408.052734375,
+          "left": 24.787498474121094
+        }
+      },
+      {
+        "cls": "home-services-node-heading",
+        "text": "Sports & Entertainment: Sporting events, live entertainment, concerts, public events, and cultural p",
+        "rect": {
+          "x": -57.006256103515625,
+          "y": 10463.662109375,
+          "width": 352.203125,
+          "height": 112.40625,
+          "top": 10463.662109375,
+          "right": 295.1968688964844,
+          "bottom": 10576.068359375,
+          "left": -57.006256103515625
+        }
+      },
+      {
+        "cls": "home-services-node-heading",
+        "text": "Digital & Integrated Communication: Digital and integrated communication aligned with event and bran",
+        "rect": {
+          "x": 24.787498474121094,
+          "y": 10631.662109375,
+          "width": 345.890625,
+          "height": 112.40625,
+          "top": 10631.662109375,
+          "right": 370.6781234741211,
+          "bottom": 10744.068359375,
+          "left": 24.787498474121094
+        }
+      },
+      {
+        "cls": "",
+        "text": "Contact",
+        "rect": {
+          "x": 201.59375,
+          "y": 17538.328125,
+          "width": 191.46875,
+          "height": 48.703125,
+          "top": 17538.328125,
+          "right": 393.0625,
+          "bottom": 17587.03125,
+          "left": 201.59375
+        }
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "scrollWidth": 320,
+    "width": 320,
+    "overflow": [
+      {
+        "cls": "",
+        "text": "Concept Planning",
+        "rect": {
+          "x": 152.015625,
+          "y": 8557.84375,
+          "width": 226.625,
+          "height": 121.59375,
+          "top": 8557.84375,
+          "right": 378.640625,
+          "bottom": 8679.4375,
+          "left": 152.015625
+        }
+      },
+      {
+        "cls": "",
+        "text": "Designing",
+        "rect": {
+          "x": 167.078125,
+          "y": 9194.296875,
+          "width": 233.859375,
+          "height": 60.796875,
+          "top": 9194.296875,
+          "right": 400.9375,
+          "bottom": 9255.09375,
+          "left": 167.078125
+        }
+      },
+      {
+        "cls": "",
+        "text": "Production",
+        "rect": {
+          "x": 166.609375,
+          "y": 9769.953125,
+          "width": 280.578125,
+          "height": 60.796875,
+          "top": 9769.953125,
+          "right": 447.1875,
+          "bottom": 9830.75,
+          "left": 166.609375
+        }
+      },
+      {
+        "cls": "",
+        "text": "Execution",
+        "rect": {
+          "x": 172.5625,
+          "y": 10326.578125,
+          "width": 247.234375,
+          "height": 60.796875,
+          "top": 10326.578125,
+          "right": 419.796875,
+          "bottom": 10387.375,
+          "left": 172.5625
+        }
+      },
+      {
+        "cls": "",
+        "text": "Final Delivery",
+        "rect": {
+          "x": 166.984375,
+          "y": 10883.203125,
+          "width": 212.34375,
+          "height": 121.59375,
+          "top": 10883.203125,
+          "right": 379.328125,
+          "bottom": 11004.796875,
+          "left": 166.984375
+        }
+      },
+      {
+        "cls": "",
+        "text": "Contact",
+        "rect": {
+          "x": 201.59375,
+          "y": 24835.265625,
+          "width": 191.46875,
+          "height": 48.703125,
+          "top": 24835.265625,
+          "right": 393.0625,
+          "bottom": 24883.96875,
+          "left": 201.59375
+        }
+      }
+    ]
+  },
+  {
+    "path": "/services",
+    "scrollWidth": 320,
+    "width": 320,
+    "overflow": [
+      {
+        "cls": "services-hero-pill services-hero-pill-a",
+        "text": "8 Core Disciplines",
+        "rect": {
+          "x": 32,
+          "y": 596,
+          "width": 294.15625,
+          "height": 64.5625,
+          "top": 596,
+          "right": 326.15625,
+          "bottom": 660.5625,
+          "left": 32
+        }
+      },
+      {
+        "cls": "services-hero-pill services-hero-pill-b",
+        "text": "Concept to Ground",
+        "rect": {
+          "x": 28.3294677734375,
+          "y": 683.8006591796875,
+          "width": 318.403564453125,
+          "height": 66.086181640625,
+          "top": 683.8006591796875,
+          "right": 346.7330322265625,
+          "bottom": 749.8868408203125,
+          "left": 28.3294677734375
+        }
+      },
+      {
+        "cls": "services-nav-pill",
+        "text": "02Exhibitions",
+        "rect": {
+          "x": 294.265625,
+          "y": 2883.703125,
+          "width": 252.046875,
+          "height": 71.375,
+          "top": 2883.703125,
+          "right": 546.3125,
+          "bottom": 2955.078125,
+          "left": 294.265625
+        }
+      },
+      {
+        "cls": "services-nav-pill",
+        "text": "03Brand Activations",
+        "rect": {
+          "x": 562.3125,
+          "y": 2883.703125,
+          "width": 341,
+          "height": 71.375,
+          "top": 2883.703125,
+          "right": 903.3125,
+          "bottom": 2955.078125,
+          "left": 562.3125
+        }
+      },
+      {
+        "cls": "services-nav-pill",
+        "text": "04MICE & Travel",
+        "rect": {
+          "x": 919.3125,
+          "y": 2883.703125,
+          "width": 288.578125,
+          "height": 71.375,
+          "top": 2883.703125,
+          "right": 1207.890625,
+          "bottom": 2955.078125,
+          "left": 919.3125
+        }
+      },
+      {
+        "cls": "services-nav-pill",
+        "text": "05Weddings & Social",
+        "rect": {
+          "x": 1223.890625,
+          "y": 2883.703125,
+          "width": 354.15625,
+          "height": 71.375,
+          "top": 2883.703125,
+          "right": 1578.046875,
+          "bottom": 2955.078125,
+          "left": 1223.890625
+        }
+      },
+      {
+        "cls": "services-nav-pill",
+        "text": "06Sports & Concerts",
+        "rect": {
+          "x": 1594.046875,
+          "y": 2883.703125,
+          "width": 353.84375,
+          "height": 71.375,
+          "top": 2883.703125,
+          "right": 1947.890625,
+          "bottom": 2955.078125,
+          "left": 1594.046875
+        }
+      },
+      {
+        "cls": "services-nav-pill",
+        "text": "07Digital & Visual",
+        "rect": {
+          "x": 1963.890625,
+          "y": 2883.703125,
+          "width": 303.578125,
+          "height": 71.375,
+          "top": 2883.703125,
+          "right": 2267.46875,
+          "bottom": 2955.078125,
+          "left": 1963.890625
+        }
+      },
+      {
+        "cls": "services-nav-pill",
+        "text": "08PR & Media",
+        "rect": {
+          "x": 2283.46875,
+          "y": 2883.703125,
+          "width": 257.890625,
+          "height": 71.375,
+          "top": 2883.703125,
+          "right": 2541.359375,
+          "bottom": 2955.078125,
+          "left": 2283.46875
+        }
+      },
+      {
+        "cls": "services-scope-pill",
+        "text": "Event communication",
+        "rect": {
+          "x": 65,
+          "y": 21063.046875,
+          "width": 263.28125,
+          "height": 97.15625,
+          "top": 21063.046875,
+          "right": 328.28125,
+          "bottom": 21160.203125,
+          "left": 65
+        }
+      },
+      {
+        "cls": "",
+        "text": "Contact",
+        "rect": {
+          "x": 201.59375,
+          "y": 36952.25,
+          "width": 191.46875,
+          "height": 48.703125,
+          "top": 36952.25,
+          "right": 393.0625,
+          "bottom": 37000.953125,
+          "left": 201.59375
+        }
+      }
+    ]
+  },
+  {
+    "path": "/services/events-live-experiences",
+    "scrollWidth": 320,
+    "width": 320,
+    "overflow": [
+      {
+        "cls": "sdetail-hero-pill sdetail-hero-pill-a",
+        "text": "Corporate & Public Events",
+        "rect": {
+          "x": 32,
+          "y": 744,
+          "width": 396.109375,
+          "height": 64.5625,
+          "top": 744,
+          "right": 428.109375,
+          "bottom": 808.5625,
+          "left": 32
+        }
+      },
+      {
+        "cls": "sdetail-hero-pill sdetail-hero-pill-b",
+        "text": "Concept to Ground",
+        "rect": {
+          "x": 24.876678466796875,
+          "y": 831.083984375,
+          "width": 325.30914306640625,
+          "height": 67.51953125,
+          "top": 831.083984375,
+          "right": 350.1858215332031,
+          "bottom": 898.603515625,
+          "left": 24.876678466796875
+        }
+      },
+      {
+        "cls": "",
+        "text": "Contact",
+        "rect": {
+          "x": 201.59375,
+          "y": 31742.515625,
+          "width": 191.46875,
+          "height": 48.703125,
+          "top": 31742.515625,
+          "right": 393.0625,
+          "bottom": 31791.21875,
+          "left": 201.59375
+        }
+      }
+    ]
+  },
+  {
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "scrollWidth": 320,
+    "width": 320,
+    "overflow": [
+      {
+        "cls": "",
+        "text": "Contact",
+        "rect": {
+          "x": 201.59375,
+          "y": 36619.3125,
+          "width": 191.46875,
+          "height": 48.703125,
+          "top": 36619.3125,
+          "right": 393.0625,
+          "bottom": 36668.015625,
+          "left": 201.59375
+        }
+      }
+    ]
+  },
+  {
+    "path": "/services/experiential-marketing-brand-activations",
+    "scrollWidth": 320,
+    "width": 320,
+    "overflow": [
+      {
+        "cls": "sdetail-hero-pill sdetail-hero-pill-a",
+        "text": "Brand Experiences",
+        "rect": {
+          "x": 32,
+          "y": 923.84375,
+          "width": 302.609375,
+          "height": 64.5625,
+          "top": 923.84375,
+          "right": 334.609375,
+          "bottom": 988.40625,
+          "left": 32
+        }
+      },
+      {
+        "cls": "sdetail-hero-pill sdetail-hero-pill-b",
+        "text": "Audience Engagement",
+        "rect": {
+          "x": 32,
+          "y": 1030,
+          "width": 349.640625,
+          "height": 64.5625,
+          "top": 1030,
+          "right": 381.640625,
+          "bottom": 1094.5625,
+          "left": 32
+        }
+      },
+      {
+        "cls": "sdetail-section-display",
+        "text": "FROM ATTENTIONTO INTERACTION.",
+        "rect": {
+          "x": 32,
+          "y": 14195.40625,
+          "width": 363.84375,
+          "height": 258.6875,
+          "top": 14195.40625,
+          "right": 395.84375,
+          "bottom": 14454.09375,
+          "left": 32
+        }
+      },
+      {
+        "cls": "",
+        "text": "Contact",
+        "rect": {
+          "x": 201.59375,
+          "y": 34019.265625,
+          "width": 191.46875,
+          "height": 48.703125,
+          "top": 34019.265625,
+          "right": 393.0625,
+          "bottom": 34067.96875,
+          "left": 201.59375
+        }
+      }
+    ]
+  }
+]

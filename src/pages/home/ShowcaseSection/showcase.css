@@ -258,3 +258,13 @@
     }
   }
 }
+
+.home-showcase-caption-title {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.home-showcase-title {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}

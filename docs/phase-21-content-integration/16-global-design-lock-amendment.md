@@ -1,0 +1,7 @@
+# Global design lock amendment
+
+The client's subsequent Global Design Lock supersedes the earlier Phase 21.2 background-video composition request. Restored the original editorial hero: original headline color, size, spacing, animated pills and separate cinematic frame, including its established responsive dimensions. Kept the single responsive video, poster, playback controls and illustrative-stock disclosure. Home/About content integration remains in place. Header, Footer, routes and providers are unchanged.
+
+Reports 04, 13 and 15 and existing before/after evidence describe the earlier Phase 21.2 implementation and are historical evidence; their background-hero screenshots and measurements do not certify the restored composition. The current design policy is docs/GLOBAL-DESIGN-LOCK.md, referenced by root AGENTS.md for future work. See verification/design-lock for the new production checks and desktop/mobile captures. No additional phase or public deployment.
+
+Verification: format, typecheck, lint, format:check and production build passed. Production captures at 1440?900, 390?844 and 320?568 show one video, one H1 and no horizontal overflow. Hero copy precedes the relatively positioned media frame at every tested size. Current screenshots and the preceding banner captures are in verification/design-lock. Full prior-phase performance/lifecycle suites were not rerun for this targeted restoration.

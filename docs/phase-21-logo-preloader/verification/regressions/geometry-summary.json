@@ -1,0 +1,106 @@
+{
+  "docking": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "maxError": 0.009552001953125,
+      "completeNavigationMs": 2824.9000000059605
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "maxError": 0.0092010498046875,
+      "completeNavigationMs": 2844.1000000089407
+    },
+    {
+      "w": 1280,
+      "h": 800,
+      "maxError": 0.005767822265625,
+      "completeNavigationMs": 2773.4000000059605
+    },
+    {
+      "w": 1024,
+      "h": 768,
+      "maxError": 0.001190185546875,
+      "completeNavigationMs": 2762.9000000059605
+    },
+    {
+      "w": 992,
+      "h": 800,
+      "maxError": 0.001190185546875,
+      "completeNavigationMs": 2800.2000000029802
+    },
+    {
+      "w": 991,
+      "h": 800,
+      "maxError": 0.0095367431640625,
+      "completeNavigationMs": 2765.7000000029802
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "maxError": 0.0068359375,
+      "completeNavigationMs": 2768.7000000029802
+    },
+    {
+      "w": 767,
+      "h": 844,
+      "maxError": 0.0095367431640625,
+      "completeNavigationMs": 2737.4000000059605
+    },
+    {
+      "w": 480,
+      "h": 844,
+      "maxError": 0.0004425048828125,
+      "completeNavigationMs": 2755.2000000029802
+    },
+    {
+      "w": 479,
+      "h": 844,
+      "maxError": 0.0010833740234375,
+      "completeNavigationMs": 2763.7000000029802
+    },
+    {
+      "w": 430,
+      "h": 932,
+      "maxError": 0.0004425048828125,
+      "completeNavigationMs": 2772.7999999970198
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "maxError": 0.007907867431640625,
+      "completeNavigationMs": 2805.5
+    },
+    {
+      "w": 375,
+      "h": 812,
+      "maxError": 0.0064239501953125,
+      "completeNavigationMs": 2843.7000000029802
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "maxError": 0.001041412353515625,
+      "completeNavigationMs": 2850.199999988079
+    },
+    {
+      "w": 568,
+      "h": 320,
+      "maxError": 0.004547119140625,
+      "completeNavigationMs": 2787.699999988079
+    }
+  ],
+  "parity": [
+    {
+      "width": 1440,
+      "headerUnchanged": true,
+      "badgeUnchanged": true
+    },
+    {
+      "width": 390,
+      "headerUnchanged": true,
+      "badgeUnchanged": true
+    }
+  ]
+}

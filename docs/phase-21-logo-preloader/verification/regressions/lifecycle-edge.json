@@ -1,0 +1,544 @@
+[
+  {
+    "test": "session-reload",
+    "preloaders": 0,
+    "seen": "true",
+    "animationRequests": 0
+  },
+  {
+    "cycle": 0,
+    "path": "/",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 0,
+    "path": "/about",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 0,
+    "path": "/services",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 0,
+    "path": "/services/events-live-experiences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 0,
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 0,
+    "path": "/services/experiential-marketing-brand-activations",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 1,
+    "path": "/",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 1,
+    "path": "/about",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 1,
+    "path": "/services",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 1,
+    "path": "/services/events-live-experiences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 1,
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 1,
+    "path": "/services/experiential-marketing-brand-activations",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 2,
+    "path": "/",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 2,
+    "path": "/about",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 2,
+    "path": "/services",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 2,
+    "path": "/services/events-live-experiences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 2,
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 2,
+    "path": "/services/experiential-marketing-brand-activations",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 3,
+    "path": "/",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 3,
+    "path": "/about",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 3,
+    "path": "/services",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 3,
+    "path": "/services/events-live-experiences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 3,
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 3,
+    "path": "/services/experiential-marketing-brand-activations",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 4,
+    "path": "/",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 4,
+    "path": "/about",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 4,
+    "path": "/services",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 4,
+    "path": "/services/events-live-experiences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 4,
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 4,
+    "path": "/services/experiential-marketing-brand-activations",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 5,
+    "path": "/",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 5,
+    "path": "/about",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 5,
+    "path": "/services",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 5,
+    "path": "/services/events-live-experiences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 5,
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 5,
+    "path": "/services/experiential-marketing-brand-activations",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 6,
+    "path": "/",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 6,
+    "path": "/about",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 6,
+    "path": "/services",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 6,
+    "path": "/services/events-live-experiences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 6,
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 6,
+    "path": "/services/experiential-marketing-brand-activations",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 7,
+    "path": "/",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 7,
+    "path": "/about",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 7,
+    "path": "/services",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 7,
+    "path": "/services/events-live-experiences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 7,
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 7,
+    "path": "/services/experiential-marketing-brand-activations",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 8,
+    "path": "/",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 8,
+    "path": "/about",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 8,
+    "path": "/services",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 8,
+    "path": "/services/events-live-experiences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 8,
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 8,
+    "path": "/services/experiential-marketing-brand-activations",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 9,
+    "path": "/",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 9,
+    "path": "/about",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 9,
+    "path": "/services",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 9,
+    "path": "/services/events-live-experiences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 9,
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "cycle": 9,
+    "path": "/services/experiential-marketing-brand-activations",
+    "preloaders": 0,
+    "locked": false,
+    "h1": 1,
+    "footer": 1
+  },
+  {
+    "test": "direct-first-entry",
+    "path": "/",
+    "seen": "true",
+    "locked": false,
+    "overflow": false
+  },
+  {
+    "test": "direct-first-entry",
+    "path": "/about",
+    "seen": "true",
+    "locked": false,
+    "overflow": false
+  },
+  {
+    "test": "direct-first-entry",
+    "path": "/services",
+    "seen": "true",
+    "locked": false,
+    "overflow": false
+  },
+  {
+    "test": "direct-first-entry",
+    "path": "/services/events-live-experiences",
+    "seen": "true",
+    "locked": false,
+    "overflow": false
+  },
+  {
+    "test": "direct-first-entry",
+    "path": "/services/exhibitions-trade-shows-conferences",
+    "seen": "true",
+    "locked": false,
+    "overflow": false
+  },
+  {
+    "test": "direct-first-entry",
+    "path": "/services/experiential-marketing-brand-activations",
+    "seen": "true",
+    "locked": false,
+    "overflow": false
+  },
+  {
+    "test": "contact",
+    "open": true,
+    "logo": "http://127.0.0.1:4179/assets/brand/transparent/the-hype-co-emblem-160w.webp"
+  },
+  {
+    "test": "mobile-menu",
+    "expanded": "true",
+    "locked": true
+  },
+  {
+    "test": "escape-clean",
+    "locked": false
+  }
+]

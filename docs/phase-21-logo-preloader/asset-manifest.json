@@ -1,0 +1,108 @@
+{
+  "source": "source-assets/image.webp",
+  "width": 1600,
+  "height": 1600,
+  "sha256": "8acbf8804819e4149e2056d684720f58d2ea93b4ed55106a63f3cbe91191e170",
+  "method": "Non-generative region-aware raster alpha extraction; preserve opaque enclosed emblem black details, dematte black exterior edges, exact source-pixel H/circle partition. No vector trace or generated geometry.",
+  "emblemCrop": {
+    "left": 445,
+    "top": 295,
+    "width": 720,
+    "height": 720
+  },
+  "lockupCrop": {
+    "left": 150,
+    "top": 290,
+    "width": 1300,
+    "height": 1000
+  },
+  "layers": {
+    "circle": {
+      "width": 400,
+      "height": 400
+    },
+    "h": {
+      "width": 400,
+      "height": 400
+    },
+    "emblem": {
+      "width": 400,
+      "height": 400
+    },
+    "wordmark": {
+      "width": 800,
+      "height": 99
+    },
+    "tagline": {
+      "width": 800,
+      "height": 38
+    },
+    "wordmark-light": {
+      "width": 800,
+      "height": 99
+    }
+  },
+  "opaqueBlack": 53862,
+  "transparent": 2077646,
+  "partial": 64903,
+  "maxBlackCompositeError": 0,
+  "lightWordmarkStatus": "proposed background-specific adaptation; client approval required",
+  "files": [
+    {
+      "file": "the-hype-co-dark-background.webp",
+      "bytes": 218384
+    },
+    {
+      "file": "the-hype-co-emblem-160w.webp",
+      "bytes": 7918
+    },
+    {
+      "file": "the-hype-co-emblem-400w.webp",
+      "bytes": 23008
+    },
+    {
+      "file": "the-hype-co-emblem-800w.webp",
+      "bytes": 51474
+    },
+    {
+      "file": "the-hype-co-emblem.webp",
+      "bytes": 139460
+    },
+    {
+      "file": "the-hype-co-light-background.webp",
+      "bytes": 216800
+    },
+    {
+      "file": "the-hype-co-original.png",
+      "bytes": 358115
+    },
+    {
+      "file": "the-hype-co-original.webp",
+      "bytes": 218384
+    },
+    {
+      "file": "animation\\circle.webp",
+      "bytes": 24630
+    },
+    {
+      "file": "animation\\emblem.webp",
+      "bytes": 23008
+    },
+    {
+      "file": "animation\\h.webp",
+      "bytes": 3576
+    },
+    {
+      "file": "animation\\tagline.webp",
+      "bytes": 23426
+    },
+    {
+      "file": "animation\\wordmark-light.webp",
+      "bytes": 10496
+    },
+    {
+      "file": "animation\\wordmark.webp",
+      "bytes": 11432
+    }
+  ]
+}

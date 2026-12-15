@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { gsap, useGSAP } from '@/animations/core/gsap';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
+import { TextLink } from '@/components/ui/TextLink';
 import { HOMEPAGE_SERVICES } from '../servicesContent';
 import { ServiceNode } from './ServiceNode';
 import { ServicesHeading } from './ServicesHeading';
@@ -166,6 +167,11 @@ export function ServicesSection({ ready }: { ready: boolean }) {
             );
           })}
         </ol>
+      </div>
+      <div className="home-services-explore">
+        <TextLink to="/services" showArrow>
+          Explore all services
+        </TextLink>
       </div>
     </section>
   );

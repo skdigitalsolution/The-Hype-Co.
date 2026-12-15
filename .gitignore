@@ -32,3 +32,8 @@ desktop.ini
 source-assets/media-originals/
 source-assets/license-proofs/
 source-assets/*.docx
+
+tools/.phase212-browser*/
+
+tools/.phase213-baseline/
+tools/.phase213-edge/

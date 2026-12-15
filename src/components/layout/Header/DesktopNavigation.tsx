@@ -1,16 +1,16 @@
 import { Link } from 'react-router';
+import { BrandLockup } from '@/components/ui/BrandLockup';
 import { MagneticCTA } from '@/components/ui/MagneticCTA';
 import { COMPANY_CONFIG } from '@/config/company';
 import { HEADER_META_TEXT, PRIMARY_NAV_ITEMS } from '@/config/navigation';
 import { APP_ROUTES } from '@/config/routes';
-import { BRAND_ASSETS } from '@/data/assets';
 import { useInteraction } from '@/hooks/useInteraction';
 import { NavigationLink } from './NavigationLink';
 
 /**
  * Persistent 3-zone desktop header (>= 768px) faithful to Two26 Studio:
  * - Left: Horizontal cream pill links with DrawSVG hover sweeps
- * - Center: Original square black-background logo inside dark rounded badge
+ * - Center: Original transparent emblem in the existing centered logo hit area
  * - Right: Confirmed regional availability note (>= 992px) + Magnetic Let's Talk CTA
  */
 export function DesktopNavigation() {
@@ -29,17 +29,10 @@ export function DesktopNavigation() {
       <div className="hype-header-zone flex items-center justify-center">
         <Link
           to={APP_ROUTES.HOME}
-          aria-label={`${COMPANY_CONFIG.brandName} — Home`}
-          className="hype-header-logo-badge"
+          aria-label={`${COMPANY_CONFIG.legalTitle} — Home`}
+          className="hype-header-zone hype-header-logo-badge"
         >
-          <img
-            src={BRAND_ASSETS.variants[400].url}
-            width={400}
-            height={400}
-            alt={COMPANY_CONFIG.brandName}
-            decoding="async"
-            className="h-full w-full object-contain"
-          />
+          <BrandLockup size="nav" tone="dark-on-light" dockTarget decorative />
         </Link>
       </div>
 

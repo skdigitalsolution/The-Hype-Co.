@@ -13,8 +13,10 @@ import {
 import { SERVICE_CATEGORIES } from '@/data/services';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
+import { useFloatingLabels } from '@/hooks/useFloatingLabels';
 import { useDocumentVisible } from '@/hooks/useDocumentVisible';
 import { audiences, questions } from './data/aboutContent';
+import { CompanyPurposeAndProcess } from './CompanyPurposeAndProcess';
 import './about.css';
 
 function Gallery() {
@@ -242,6 +244,8 @@ function Audience() {
 
 export function Component() {
   const root = useRef<HTMLDivElement>(null);
+  const heroComposition = useRef<HTMLDivElement>(null);
+  useFloatingLabels(heroComposition);
   const reduced = useReducedMotion();
   const { hasCompletedPreloader, triggerContactAction } = useInteraction();
   useGSAP(
@@ -318,12 +322,22 @@ export function Component() {
   return (
     <div className="about-page" ref={root}>
       <section className="about-hero" aria-labelledby="about-title">
-        <h1 id="about-title" data-about-reveal>
-          <span className="about-title-line">Before the</span>{' '}
-          <span className="about-title-line about-title-end">doors open</span>
-        </h1>
-        <span className="about-hero-tag">Planning</span>
-        <span className="about-hero-tag second">Production</span>
+        <div ref={heroComposition} className="about-hero-heading-wrap">
+          <h1 id="about-title" data-about-reveal>
+            <span className="about-title-line" data-floating-line>
+              <span data-floating-anchor="planning">Before the</span>
+            </span>{' '}
+            <span className="about-title-line about-title-end" data-floating-line>
+              <span data-floating-anchor="production">doors open</span>
+            </span>
+          </h1>
+          <span className="about-hero-tag-anchor" data-floating-label="planning">
+            <span className="about-hero-tag">Planning</span>
+          </span>
+          <span className="about-hero-tag-anchor" data-floating-label="production">
+            <span className="about-hero-tag second">Production</span>
+          </span>
+        </div>
         <div className="about-hero-bottom">
           <figure className="about-hero-media">
             <img
@@ -380,15 +394,16 @@ export function Component() {
             <figcaption className="about-caption">Illustrative conference environment.</figcaption>
           </figure>
           <div className="about-story-copy">
-            <p className="about-eyebrow">Start with the people</p>
+            <p className="about-eyebrow">Our story / start with the people</p>
             <h2 id="narrative-title" data-about-reveal>
-              Who’s coming
+              It starts
               <br />
-              through the door?
+              with an idea.
             </h2>
             <p>
-              A delegate needs to find a session. A visitor needs a reason to stop at a stand. We
-              start with what each person came to do.
+              The Hype Co. brings creative thinking, event planning, production and on-ground
+              coordination together for brands, businesses and individuals. From concept and design
+              to final execution, our purpose is to connect the idea with the experience.
             </p>
           </div>
         </section>
@@ -405,10 +420,13 @@ export function Component() {
               loading="lazy"
               decoding="async"
             />
-            <figcaption className="about-caption">Illustrative stage setup preparation.</figcaption>
+            <figcaption className="about-caption">
+              Production equipment and stage lighting. Illustrative licensed photography, not our
+              own behind-the-scenes record.
+            </figcaption>
           </figure>
           <div className="about-story-copy">
-            <p className="about-eyebrow">Design meets delivery</p>
+            <p className="about-eyebrow">Our approach / design meets delivery</p>
             <h2 id="philosophy-title" data-about-reveal>
               From drawing
               <br />
@@ -421,6 +439,7 @@ export function Component() {
           </div>
         </section>
       </div>
+      <CompanyPurposeAndProcess />
       <Audience />
       <Gallery />
       <section className="about-showtime" aria-labelledby="showtime-title">

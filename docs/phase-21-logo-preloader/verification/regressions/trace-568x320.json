@@ -1,0 +1,3353 @@
+[
+  {
+    "t": 210,
+    "stage": "energy",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 222.9296875,
+        "y": 97.6796875,
+        "width": 124.40625,
+        "height": 124.40625,
+        "top": 97.6796875,
+        "right": 347.3359375,
+        "bottom": 222.0859375,
+        "left": 222.9296875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": false,
+    "inert": true
+  },
+  {
+    "t": 265.5,
+    "stage": "energy",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 222.9296875,
+        "y": 97.6796875,
+        "width": 124.40625,
+        "height": 124.40625,
+        "top": 97.6796875,
+        "right": 347.3359375,
+        "bottom": 222.0859375,
+        "left": 222.9296875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 276.69999998807907,
+    "stage": "energy",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 222.9296875,
+        "y": 97.6796875,
+        "width": 124.40625,
+        "height": 124.40625,
+        "top": 97.6796875,
+        "right": 347.3359375,
+        "bottom": 222.0859375,
+        "left": 222.9296875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 301.5,
+    "stage": "energy",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 222.9296875,
+        "y": 97.6796875,
+        "width": 124.40625,
+        "height": 124.40625,
+        "top": 97.6796875,
+        "right": 347.3359375,
+        "bottom": 222.0859375,
+        "left": 222.9296875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 326.8999999910593,
+    "stage": "energy",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 222.9296875,
+        "y": 97.6796875,
+        "width": 124.40625,
+        "height": 124.40625,
+        "top": 97.6796875,
+        "right": 347.3359375,
+        "bottom": 222.0859375,
+        "left": 222.9296875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 361.59999999403954,
+    "stage": "energy",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 222.9296875,
+        "y": 97.6796875,
+        "width": 124.40625,
+        "height": 124.40625,
+        "top": 97.6796875,
+        "right": 347.3359375,
+        "bottom": 222.0859375,
+        "left": 222.9296875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 375.79999999701977,
+    "stage": "energy",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 222.9296875,
+        "y": 97.6796875,
+        "width": 124.40625,
+        "height": 124.40625,
+        "top": 97.6796875,
+        "right": 347.3359375,
+        "bottom": 222.0859375,
+        "left": 222.9296875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 402.19999998807907,
+    "stage": "energy",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 222.9296875,
+        "y": 97.6796875,
+        "width": 124.40625,
+        "height": 124.40625,
+        "top": 97.6796875,
+        "right": 347.3359375,
+        "bottom": 222.0859375,
+        "left": 222.9296875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 427.29999999701977,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 222.9296875,
+        "y": 97.6796875,
+        "width": 124.40625,
+        "height": 124.40625,
+        "top": 97.6796875,
+        "right": 347.3359375,
+        "bottom": 222.0859375,
+        "left": 222.9296875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 451,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 218.31005859375,
+        "y": 93.06006622314453,
+        "width": 133.6455078125,
+        "height": 133.6455078125,
+        "top": 93.06006622314453,
+        "right": 351.95556640625,
+        "bottom": 226.70557403564453,
+        "left": 218.31005859375
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 476.19999998807907,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 211.4013671875,
+        "y": 86.15137481689453,
+        "width": 147.462890625,
+        "height": 147.462890625,
+        "top": 86.15137481689453,
+        "right": 358.8642578125,
+        "bottom": 233.61426544189453,
+        "left": 211.4013671875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 500.69999998807907,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 208.34927368164062,
+        "y": 83.09927368164062,
+        "width": 153.56707763671875,
+        "height": 153.56707763671875,
+        "top": 83.09927368164062,
+        "right": 361.9163513183594,
+        "bottom": 236.66635131835938,
+        "left": 208.34927368164062
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 527,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 203.47254943847656,
+        "y": 78.22254943847656,
+        "width": 163.32054138183594,
+        "height": 163.32052612304688,
+        "top": 78.22254943847656,
+        "right": 366.7930908203125,
+        "bottom": 241.54307556152344,
+        "left": 203.47254943847656
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 551.6999999880791,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 199.7984161376953,
+        "y": 74.54841613769531,
+        "width": 170.66880798339844,
+        "height": 170.66879272460938,
+        "top": 74.54841613769531,
+        "right": 370.46722412109375,
+        "bottom": 245.2172088623047,
+        "left": 199.7984161376953
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 577.0999999940395,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 198.3055419921875,
+        "y": 73.0555419921875,
+        "width": 173.654541015625,
+        "height": 173.654541015625,
+        "top": 73.0555419921875,
+        "right": 371.9600830078125,
+        "bottom": 246.7100830078125,
+        "left": 198.3055419921875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 601.5999999940395,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 196.04965209960938,
+        "y": 70.79964447021484,
+        "width": 178.16632080078125,
+        "height": 178.16632080078125,
+        "top": 70.79964447021484,
+        "right": 374.2159729003906,
+        "bottom": 248.9659652709961,
+        "left": 196.04965209960938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 626.2999999970198,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 195.16220092773438,
+        "y": 69.9122085571289,
+        "width": 179.94122314453125,
+        "height": 179.94122314453125,
+        "top": 69.9122085571289,
+        "right": 375.1034240722656,
+        "bottom": 249.85343170166016,
+        "left": 195.16220092773438
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 651.1999999880791,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 194.44894409179688,
+        "y": 69.1989517211914,
+        "width": 181.36773681640625,
+        "height": 181.36773681640625,
+        "top": 69.1989517211914,
+        "right": 375.8166809082031,
+        "bottom": 250.56668853759766,
+        "left": 194.44894409179688
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 675.3999999910593,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 193.43710327148438,
+        "y": 68.1871109008789,
+        "width": 183.39141845703125,
+        "height": 183.39141845703125,
+        "top": 68.1871109008789,
+        "right": 376.8285217285156,
+        "bottom": 251.57852935791016,
+        "left": 193.43710327148438
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 702,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 192.8233642578125,
+        "y": 67.57337188720703,
+        "width": 184.618896484375,
+        "height": 184.618896484375,
+        "top": 67.57337188720703,
+        "right": 377.4422607421875,
+        "bottom": 252.19226837158203,
+        "left": 192.8233642578125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 726.2999999970198,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 192.60772705078125,
+        "y": 67.35773468017578,
+        "width": 185.0501708984375,
+        "height": 185.0501708984375,
+        "top": 67.35773468017578,
+        "right": 377.65789794921875,
+        "bottom": 252.40790557861328,
+        "left": 192.60772705078125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 751.2999999970198,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 192.48333740234375,
+        "y": 67.23332977294922,
+        "width": 185.2989501953125,
+        "height": 185.2989501953125,
+        "top": 67.23332977294922,
+        "right": 377.78228759765625,
+        "bottom": 252.53227996826172,
+        "left": 192.48333740234375
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 775.3999999910593,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 192.3174591064453,
+        "y": 67.06745910644531,
+        "width": 185.63072204589844,
+        "height": 185.63070678710938,
+        "top": 67.06745910644531,
+        "right": 377.94818115234375,
+        "bottom": 252.6981658935547,
+        "left": 192.3174591064453
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 801.3999999910593,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 192.27598571777344,
+        "y": 67.02598571777344,
+        "width": 185.71363830566406,
+        "height": 185.71365356445312,
+        "top": 67.02598571777344,
+        "right": 377.9896240234375,
+        "bottom": 252.73963928222656,
+        "left": 192.27598571777344
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 826.8999999910593,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 192.2510986328125,
+        "y": 67.00110626220703,
+        "width": 185.763427734375,
+        "height": 185.763427734375,
+        "top": 67.00110626220703,
+        "right": 378.0145263671875,
+        "bottom": 252.76453399658203,
+        "left": 192.2510986328125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 852.0999999940395,
+    "stage": "assembly",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 192.24281311035156,
+        "y": 66.99281311035156,
+        "width": 185.78001403808594,
+        "height": 185.77999877929688,
+        "top": 66.99281311035156,
+        "right": 378.0228271484375,
+        "bottom": 252.77281188964844,
+        "left": 192.24281311035156
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 876.8999999910593,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 192.24281311035156,
+        "y": 66.99281311035156,
+        "width": 185.78001403808594,
+        "height": 185.77999877929688,
+        "top": 66.99281311035156,
+        "right": 378.0228271484375,
+        "bottom": 252.77281188964844,
+        "left": 192.24281311035156
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 901.5999999940395,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 192.24281311035156,
+        "y": 66.9923095703125,
+        "width": 185.78001403808594,
+        "height": 185.77999877929688,
+        "top": 66.9923095703125,
+        "right": 378.0228271484375,
+        "bottom": 252.77230834960938,
+        "left": 192.24281311035156
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 926.1999999880791,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 192.2593994140625,
+        "y": 66.96849822998047,
+        "width": 185.746826171875,
+        "height": 185.746826171875,
+        "top": 66.96849822998047,
+        "right": 378.0062255859375,
+        "bottom": 252.71532440185547,
+        "left": 192.2593994140625
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 952.5999999940395,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 192.3423309326172,
+        "y": 66.79122924804688,
+        "width": 185.58094787597656,
+        "height": 185.58096313476562,
+        "top": 66.79122924804688,
+        "right": 377.92327880859375,
+        "bottom": 252.3721923828125,
+        "left": 192.3423309326172
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 975.3999999910593,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 192.43356323242188,
+        "y": 66.57877349853516,
+        "width": 185.39849853515625,
+        "height": 185.39849853515625,
+        "top": 66.57877349853516,
+        "right": 377.8320617675781,
+        "bottom": 251.9772720336914,
+        "left": 192.43356323242188
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1001.5999999940395,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 192.8482666015625,
+        "y": 65.70585632324219,
+        "width": 184.569091796875,
+        "height": 184.56910705566406,
+        "top": 65.70585632324219,
+        "right": 377.4173583984375,
+        "bottom": 250.27496337890625,
+        "left": 192.8482666015625
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1025.5,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 193.254638671875,
+        "y": 64.8604507446289,
+        "width": 183.75634765625,
+        "height": 183.75634765625,
+        "top": 64.8604507446289,
+        "right": 377.010986328125,
+        "bottom": 248.6167984008789,
+        "left": 193.254638671875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1051.2999999970198,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 194.424072265625,
+        "y": 62.391265869140625,
+        "width": 181.41748046875,
+        "height": 181.41749572753906,
+        "top": 62.391265869140625,
+        "right": 375.841552734375,
+        "bottom": 243.8087615966797,
+        "left": 194.424072265625
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1077.2999999970198,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 195.35296630859375,
+        "y": 60.42637634277344,
+        "width": 179.5596923828125,
+        "height": 179.55967712402344,
+        "top": 60.42637634277344,
+        "right": 374.91265869140625,
+        "bottom": 239.98605346679688,
+        "left": 195.35296630859375
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1101.2999999970198,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 196.54727172851562,
+        "y": 57.886871337890625,
+        "width": 177.17108154296875,
+        "height": 177.17108154296875,
+        "top": 57.886871337890625,
+        "right": 373.7183532714844,
+        "bottom": 235.05795288085938,
+        "left": 196.54727172851562
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1126.199999988079,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 199.08514404296875,
+        "y": 52.511749267578125,
+        "width": 172.0953369140625,
+        "height": 172.09532165527344,
+        "top": 52.511749267578125,
+        "right": 371.18048095703125,
+        "bottom": 224.60707092285156,
+        "left": 199.08514404296875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1152,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 200.68585205078125,
+        "y": 49.13984680175781,
+        "width": 168.8939208984375,
+        "height": 168.89393615722656,
+        "top": 49.13984680175781,
+        "right": 369.57977294921875,
+        "bottom": 218.03378295898438,
+        "left": 200.68585205078125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1175.3999999910593,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 201.20835876464844,
+        "y": 48.020057678222656,
+        "width": 167.84889221191406,
+        "height": 167.84890747070312,
+        "top": 48.020057678222656,
+        "right": 369.0572509765625,
+        "bottom": 215.86896514892578,
+        "left": 201.20835876464844
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1202.3999999910593,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 201.84698486328125,
+        "y": 46.691978454589844,
+        "width": 166.5716552734375,
+        "height": 166.5716552734375,
+        "top": 46.691978454589844,
+        "right": 368.41864013671875,
+        "bottom": 213.26363372802734,
+        "left": 201.84698486328125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1225.699999988079,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.00454711914062,
+        "y": 46.359352111816406,
+        "width": 166.25653076171875,
+        "height": 166.25653076171875,
+        "top": 46.359352111816406,
+        "right": 368.2610778808594,
+        "bottom": 212.61588287353516,
+        "left": 202.00454711914062
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1251.2999999970198,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.15383911132812,
+        "y": 46.02574920654297,
+        "width": 165.95794677734375,
+        "height": 165.95791625976562,
+        "top": 46.02574920654297,
+        "right": 368.1117858886719,
+        "bottom": 211.9836654663086,
+        "left": 202.15383911132812
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1276.8999999910593,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.18701171875,
+        "y": 45.97191619873047,
+        "width": 165.8916015625,
+        "height": 165.89157104492188,
+        "top": 45.97191619873047,
+        "right": 368.07861328125,
+        "bottom": 211.86348724365234,
+        "left": 202.18701171875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1300.699999988079,
+    "stage": "lockup",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.952510833740234,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.952510833740234,
+        "right": 368.0703125,
+        "bottom": 211.82751083374023,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1326.5999999940395,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1352,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1375.8999999910593,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1403.5,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1426.699999988079,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1450.699999988079,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1475.5999999940395,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1500.699999988079,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1526.0999999940395,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1550.699999988079,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1576.699999988079,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1600.699999988079,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1625.7999999970198,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1650.5,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1676.7999999970198,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1700.7999999970198,
+    "stage": "signature",
+    "status": "pending",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1725.7999999970198,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 202.1953125,
+        "y": 45.9453125,
+        "width": 165.875,
+        "height": 165.875,
+        "top": 45.9453125,
+        "right": 368.0703125,
+        "bottom": 211.8203125,
+        "left": 202.1953125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1751.7999999970198,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 202.147705078125,
+        "y": 45.93830108642578,
+        "width": 165.84182739257812,
+        "height": 165.84182739257812,
+        "top": 45.93830108642578,
+        "right": 367.9895324707031,
+        "bottom": 211.7801284790039,
+        "left": 202.147705078125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1775.7999999970198,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 201.9696502685547,
+        "y": 45.90965270996094,
+        "width": 165.72572326660156,
+        "height": 165.72572326660156,
+        "top": 45.90965270996094,
+        "right": 367.69537353515625,
+        "bottom": 211.6353759765625,
+        "left": 201.9696502685547
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1801.8999999910593,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 200.3919677734375,
+        "y": 45.655364990234375,
+        "width": 164.69729614257812,
+        "height": 164.69729614257812,
+        "top": 45.655364990234375,
+        "right": 365.0892639160156,
+        "bottom": 210.3526611328125,
+        "left": 200.3919677734375
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1826.7999999970198,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 198.568115234375,
+        "y": 45.35792541503906,
+        "width": 163.51959228515625,
+        "height": 163.5195770263672,
+        "top": 45.35792541503906,
+        "right": 362.08770751953125,
+        "bottom": 208.87750244140625,
+        "left": 198.568115234375
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1850.699999988079,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 195.39755249023438,
+        "y": 44.843849182128906,
+        "width": 161.46273803710938,
+        "height": 161.46273803710938,
+        "top": 44.843849182128906,
+        "right": 356.86029052734375,
+        "bottom": 206.30658721923828,
+        "left": 195.39755249023438
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1875.7999999970198,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 183.82542419433594,
+        "y": 42.96422576904297,
+        "width": 153.9651641845703,
+        "height": 153.96517944335938,
+        "top": 42.96422576904297,
+        "right": 337.79058837890625,
+        "bottom": 196.92940521240234,
+        "left": 183.82542419433594
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1900.7999999970198,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 173.29164123535156,
+        "y": 41.25634765625,
+        "width": 147.1311492919922,
+        "height": 147.13113403320312,
+        "top": 41.25634765625,
+        "right": 320.42279052734375,
+        "bottom": 188.38748168945312,
+        "left": 173.29164123535156
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1925.699999988079,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 142.9593505859375,
+        "y": 36.325950622558594,
+        "width": 127.49151611328125,
+        "height": 127.49152374267578,
+        "top": 36.325950622558594,
+        "right": 270.45086669921875,
+        "bottom": 163.81747436523438,
+        "left": 142.9593505859375
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1952,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 95.18307495117188,
+        "y": 28.576175689697266,
+        "width": 96.50607299804688,
+        "height": 96.50607299804688,
+        "top": 28.576175689697266,
+        "right": 191.68914794921875,
+        "bottom": 125.08224868774414,
+        "left": 95.18307495117188
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 1975.3999999910593,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 73.10067749023438,
+        "y": 24.99217987060547,
+        "width": 82.19107055664062,
+        "height": 82.1910629272461,
+        "top": 24.99217987060547,
+        "right": 155.291748046875,
+        "bottom": 107.18324279785156,
+        "left": 73.10067749023438
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2001.5,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 44.40968322753906,
+        "y": 20.32878303527832,
+        "width": 63.613067626953125,
+        "height": 63.613067626953125,
+        "top": 20.32878303527832,
+        "right": 108.02275085449219,
+        "bottom": 83.94185066223145,
+        "left": 44.40968322753906
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2025.8999999910593,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 34.070556640625,
+        "y": 18.65045928955078,
+        "width": 56.911712646484375,
+        "height": 56.911712646484375,
+        "top": 18.65045928955078,
+        "right": 90.98226928710938,
+        "bottom": 75.56217193603516,
+        "left": 34.070556640625
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2051.8999999910593,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 22.761993408203125,
+        "y": 16.820585250854492,
+        "width": 49.563446044921875,
+        "height": 49.563446044921875,
+        "top": 16.820585250854492,
+        "right": 72.325439453125,
+        "bottom": 66.38403129577637,
+        "left": 22.761993408203125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2075.8999999910593,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 19.6728515625,
+        "y": 16.315340042114258,
+        "width": 47.57295227050781,
+        "height": 47.57295227050781,
+        "top": 16.315340042114258,
+        "right": 67.24580383300781,
+        "bottom": 63.88829231262207,
+        "left": 19.6728515625
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2101,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 17.909912109375,
+        "y": 16.029705047607422,
+        "width": 46.42841339111328,
+        "height": 46.42841339111328,
+        "top": 16.029705047607422,
+        "right": 64.33832550048828,
+        "bottom": 62.4581184387207,
+        "left": 17.909912109375
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2125.8999999910593,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.41094970703125,
+        "y": 15.783439636230469,
+        "width": 45.466339111328125,
+        "height": 45.466339111328125,
+        "top": 15.783439636230469,
+        "right": 61.877288818359375,
+        "bottom": 61.249778747558594,
+        "left": 16.41094970703125
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2150.7999999970198,
+    "stage": "docking",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.23388671875,
+        "y": 15.760396957397461,
+        "width": 45.33363342285156,
+        "height": 45.33363342285156,
+        "top": 15.760396957397461,
+        "right": 61.56752014160156,
+        "bottom": 61.09403038024902,
+        "left": 16.23388671875
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2175.8999999910593,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2200.699999988079,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2226.0999999940395,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2251.7999999970198,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2276.0999999940395,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2301,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2326,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2351.0999999940395,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2375.699999988079,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2402.5,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2425.8999999910593,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2451.0999999940395,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2475.7999999970198,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2502,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2526.199999988079,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2550.2999999970198,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2576.199999988079,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2600.2999999970198,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2626.699999988079,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2650.7999999970198,
+    "stage": "site-reveal",
+    "status": "exiting",
+    "actor": {
+      "rect": {
+        "x": 16.185287475585938,
+        "y": 15.747686386108398,
+        "width": 45.317047119140625,
+        "height": 45.317047119140625,
+        "top": 15.747686386108398,
+        "right": 61.50233459472656,
+        "bottom": 61.06473350524902,
+        "left": 16.185287475585938
+      },
+      "opacity": "1"
+    },
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "0"
+    },
+    "flag": "active",
+    "locked": true,
+    "inert": true
+  },
+  {
+    "t": 2787.699999988079,
+    "actor": null,
+    "target": {
+      "rect": {
+        "x": 16.1875,
+        "y": 15.75,
+        "width": 45.3125,
+        "height": 45.3125,
+        "top": 15.75,
+        "right": 61.5,
+        "bottom": 61.0625,
+        "left": 16.1875
+      },
+      "opacity": "1"
+    },
+    "locked": false,
+    "inert": false
+  }
+]

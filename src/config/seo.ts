@@ -107,6 +107,14 @@ export function getRouteSeoMeta(pathname: string): RouteSeoMeta {
       robots: 'noindex, nofollow',
     };
   }
+  if (pathname === '/services/mice-corporate-travel') {
+    return {
+      title: 'MICE & Corporate Travel | The Hype Co.',
+      description:
+        "Explore The Hype Co.'s MICE and corporate travel services, including meetings, incentives, conferences, exhibitions and corporate experience coordination.",
+      robots: 'noindex, nofollow',
+    };
+  }
   return {
     title: `Scheduled Future Page | ${COMPANY_CONFIG.legalTitle}`,
     description: SEO_DEFAULTS.description,

@@ -1,0 +1,1109 @@
+{
+  "generatedAt": "2026-12-15T08:36:40.967Z",
+  "viewports15": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "scrollWidth": 1905,
+      "clientWidth": 1905,
+      "overflow": false,
+      "wrapHeight": 361,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 1610,
+          "right": 1718,
+          "top": 275,
+          "bottom": 321,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 115,
+          "right": 231,
+          "top": 402,
+          "bottom": 446,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 434,
+          "right": 571,
+          "top": 561,
+          "bottom": 609,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 1676,
+          "right": 1806,
+          "top": 562,
+          "bottom": 610,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "scrollWidth": 1425,
+      "clientWidth": 1425,
+      "overflow": false,
+      "wrapHeight": 270,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 1171,
+          "right": 1272,
+          "top": 223,
+          "bottom": 268,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 103,
+          "right": 211,
+          "top": 318,
+          "bottom": 361,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 395,
+          "right": 520,
+          "top": 430,
+          "bottom": 476,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 1231,
+          "right": 1343,
+          "top": 432,
+          "bottom": 476,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 1280,
+      "h": 800,
+      "scrollWidth": 1265,
+      "clientWidth": 1265,
+      "overflow": false,
+      "wrapHeight": 239,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 1034,
+          "right": 1130,
+          "top": 203,
+          "bottom": 247,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 91,
+          "right": 193,
+          "top": 287,
+          "bottom": 330,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 350,
+          "right": 469,
+          "top": 383,
+          "bottom": 429,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 1082,
+          "right": 1197,
+          "top": 383,
+          "bottom": 430,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 1024,
+      "h": 768,
+      "scrollWidth": 1009,
+      "clientWidth": 1009,
+      "overflow": false,
+      "wrapHeight": 191,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 806,
+          "right": 901,
+          "top": 183,
+          "bottom": 227,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 73,
+          "right": 175,
+          "top": 251,
+          "bottom": 293,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 279,
+          "right": 397,
+          "top": 321,
+          "bottom": 366,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 842,
+          "right": 955,
+          "top": 322,
+          "bottom": 367,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 992,
+      "h": 800,
+      "scrollWidth": 977,
+      "clientWidth": 977,
+      "overflow": false,
+      "wrapHeight": 185,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 777,
+          "right": 873,
+          "top": 182,
+          "bottom": 226,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 70,
+          "right": 172,
+          "top": 247,
+          "bottom": 290,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 270,
+          "right": 388,
+          "top": 314,
+          "bottom": 360,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 811,
+          "right": 926,
+          "top": 314,
+          "bottom": 361,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 991,
+      "h": 800,
+      "scrollWidth": 976,
+      "clientWidth": 976,
+      "overflow": false,
+      "wrapHeight": 185,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 776,
+          "right": 872,
+          "top": 182,
+          "bottom": 226,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 70,
+          "right": 172,
+          "top": 247,
+          "bottom": 290,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 270,
+          "right": 388,
+          "top": 313,
+          "bottom": 360,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 811,
+          "right": 924,
+          "top": 314,
+          "bottom": 360,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": false,
+      "wrapHeight": 145,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 591,
+          "right": 686,
+          "top": 175,
+          "bottom": 219,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 55,
+          "right": 157,
+          "top": 226,
+          "bottom": 269,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 212,
+          "right": 330,
+          "top": 272,
+          "bottom": 318,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 616,
+          "right": 727,
+          "top": 274,
+          "bottom": 318,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 767,
+      "h": 844,
+      "scrollWidth": 767,
+      "clientWidth": 767,
+      "overflow": false,
+      "wrapHeight": 192,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 21,
+          "right": 114,
+          "top": 318,
+          "bottom": 354,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 122,
+          "right": 221,
+          "top": 318,
+          "bottom": 354,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 229,
+          "right": 344,
+          "top": 318,
+          "bottom": 354,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 348,
+          "right": 458,
+          "top": 317,
+          "bottom": 355,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 480,
+      "h": 844,
+      "scrollWidth": 480,
+      "clientWidth": 480,
+      "overflow": false,
+      "wrapHeight": 138,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 16,
+          "right": 109,
+          "top": 296,
+          "bottom": 332,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 116,
+          "right": 216,
+          "top": 296,
+          "bottom": 332,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 223,
+          "right": 338,
+          "top": 296,
+          "bottom": 332,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 342,
+          "right": 452,
+          "top": 295,
+          "bottom": 333,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 479,
+      "h": 844,
+      "scrollWidth": 479,
+      "clientWidth": 479,
+      "overflow": false,
+      "wrapHeight": 163,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 16,
+          "right": 109,
+          "top": 321,
+          "bottom": 357,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 116,
+          "right": 216,
+          "top": 321,
+          "bottom": 357,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 223,
+          "right": 338,
+          "top": 321,
+          "bottom": 357,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 342,
+          "right": 453,
+          "top": 320,
+          "bottom": 358,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 430,
+      "h": 932,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflow": false,
+      "wrapHeight": 205,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 16,
+          "right": 109,
+          "top": 316,
+          "bottom": 352,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 116,
+          "right": 216,
+          "top": 316,
+          "bottom": 352,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 223,
+          "right": 338,
+          "top": 316,
+          "bottom": 352,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 12,
+          "right": 123,
+          "top": 362,
+          "bottom": 400,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "wrapHeight": 195,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 16,
+          "right": 109,
+          "top": 306,
+          "bottom": 342,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 116,
+          "right": 216,
+          "top": 306,
+          "bottom": 342,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 223,
+          "right": 338,
+          "top": 306,
+          "bottom": 342,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 12,
+          "right": 123,
+          "top": 352,
+          "bottom": 390,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 375,
+      "h": 812,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflow": false,
+      "wrapHeight": 191,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 16,
+          "right": 109,
+          "top": 302,
+          "bottom": 338,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 116,
+          "right": 216,
+          "top": 302,
+          "bottom": 338,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 223,
+          "right": 338,
+          "top": 302,
+          "bottom": 338,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 12,
+          "right": 123,
+          "top": 348,
+          "bottom": 386,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflow": false,
+      "wrapHeight": 177,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 16,
+          "right": 109,
+          "top": 306,
+          "bottom": 342,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 116,
+          "right": 216,
+          "top": 306,
+          "bottom": 342,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 15,
+          "right": 132,
+          "top": 353,
+          "bottom": 390,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 134,
+          "right": 246,
+          "top": 352,
+          "bottom": 391,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    },
+    {
+      "w": 568,
+      "h": 320,
+      "scrollWidth": 568,
+      "clientWidth": 568,
+      "overflow": false,
+      "wrapHeight": 155,
+      "pills": [
+        {
+          "text": "Meetings",
+          "left": 16,
+          "right": 109,
+          "top": 280,
+          "bottom": 316,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Incentives",
+          "left": 116,
+          "right": 216,
+          "top": 280,
+          "bottom": 316,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Conferences",
+          "left": 223,
+          "right": 338,
+          "top": 280,
+          "bottom": 316,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Exhibitions",
+          "left": 342,
+          "right": 453,
+          "top": 279,
+          "bottom": 317,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ],
+      "brandText": "The Hype Co."
+    }
+  ],
+  "scrollStates": [
+    {
+      "label": "0pct",
+      "y": 0,
+      "pillText": "Stage 05 of 05",
+      "introColors": [
+        "rgb(107, 94, 87)",
+        "rgb(107, 94, 87)"
+      ]
+    },
+    {
+      "label": "25pct",
+      "y": 2090,
+      "pillText": "Stage 05 of 05",
+      "introColors": [
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)"
+      ]
+    },
+    {
+      "label": "50pct",
+      "y": 4180,
+      "pillText": "Stage 03 of 05",
+      "introColors": [
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)"
+      ]
+    },
+    {
+      "label": "75pct",
+      "y": 6269,
+      "pillText": "Stage 05 of 05",
+      "introColors": [
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)"
+      ]
+    },
+    {
+      "label": "100pct",
+      "y": 8359,
+      "pillText": "Stage 05 of 05",
+      "introColors": [
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)"
+      ]
+    },
+    {
+      "label": "rev40pct",
+      "y": 3344,
+      "pillText": "Stage 01 of 05",
+      "introColors": [
+        "rgb(0, 0, 0)",
+        "rgb(0, 0, 0)"
+      ]
+    }
+  ],
+  "interactions": {
+    "categoryState": {
+      "rowCount": 4,
+      "numbers": [
+        "M",
+        "I",
+        "C",
+        "E"
+      ],
+      "secondExpanded": "true",
+      "thumbsLoaded": true
+    },
+    "stage3": {
+      "selected": "true",
+      "pill": "Stage 03 of 05",
+      "reachedNodes": 2,
+      "currentNodes": 1,
+      "activeImgLoaded": true
+    },
+    "keyboardArrowUp": "Stage 02 of 05",
+    "contactPreselect": {
+      "open": true,
+      "value": "SRV-04"
+    }
+  },
+  "crossLinking": {
+    "servicesLinks": {
+      "srv04ExploreHref": "/services/mice-corporate-travel",
+      "srv05ExploreHref": null
+    },
+    "exhibCrossLink": "/services/mice-corporate-travel"
+  },
+  "accessibility": {
+    "h1Count": 1,
+    "hasSkipLink": true,
+    "mainTabIndex": "-1",
+    "footerCount": 1,
+    "videoCount": 0,
+    "imgCount": 15,
+    "brokenImgs": [],
+    "allDecorativeSvgsAriaHidden": true,
+    "mainNavItems": [
+      "Home",
+      "About",
+      "Services",
+      "Work"
+    ]
+  },
+  "seo": {
+    "title": "MICE & Corporate Travel | The Hype Co.",
+    "description": "Explore The Hype Co.'s MICE and corporate travel services, including meetings, incentives, conferences, exhibitions and corporate experience coordination.",
+    "robots": "noindex, nofollow",
+    "canonical": null
+  },
+  "preloaderReplay": {
+    "sawDirect": true,
+    "sawOnReload": true,
+    "sessionKey": null
+  },
+  "lifecycle10Cycles": [
+    {
+      "cycle": 1,
+      "overflow": false,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialog": false,
+      "cycleReplay": false
+    },
+    {
+      "cycle": 2,
+      "overflow": false,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialog": false,
+      "cycleReplay": false
+    },
+    {
+      "cycle": 3,
+      "overflow": false,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialog": false,
+      "cycleReplay": false
+    },
+    {
+      "cycle": 4,
+      "overflow": false,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialog": false,
+      "cycleReplay": false
+    },
+    {
+      "cycle": 5,
+      "overflow": false,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialog": false,
+      "cycleReplay": false
+    },
+    {
+      "cycle": 6,
+      "overflow": false,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialog": false,
+      "cycleReplay": false
+    },
+    {
+      "cycle": 7,
+      "overflow": false,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialog": false,
+      "cycleReplay": false
+    },
+    {
+      "cycle": 8,
+      "overflow": false,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialog": false,
+      "cycleReplay": false
+    },
+    {
+      "cycle": 9,
+      "overflow": false,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialog": false,
+      "cycleReplay": false
+    },
+    {
+      "cycle": 10,
+      "overflow": false,
+      "footerCount": 1,
+      "scrollLocked": false,
+      "openDialog": false,
+      "cycleReplay": false
+    }
+  ],
+  "all7RoutesRegressions": [
+    {
+      "route": "/",
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "h1Count": 1,
+      "footerCount": 1,
+      "overflow": false,
+      "brandText": "The Hype Co."
+    },
+    {
+      "route": "/about",
+      "title": "About Us | The Hype Co.",
+      "h1Count": 1,
+      "footerCount": 1,
+      "overflow": false,
+      "brandText": "The Hype Co."
+    },
+    {
+      "route": "/services",
+      "title": "Event & Exhibition Services | The Hype Co.",
+      "h1Count": 1,
+      "footerCount": 1,
+      "overflow": false,
+      "brandText": "The Hype Co."
+    },
+    {
+      "route": "/services/events-live-experiences",
+      "title": "Events & Live Experiences | The Hype Co.",
+      "h1Count": 1,
+      "footerCount": 1,
+      "overflow": false,
+      "brandText": "The Hype Co."
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "title": "Exhibitions, Trade Shows & Conferences | The Hype Co.",
+      "h1Count": 1,
+      "footerCount": 1,
+      "overflow": false,
+      "brandText": "The Hype Co."
+    },
+    {
+      "route": "/services/experiential-marketing-brand-activations",
+      "title": "Experiential Marketing & Brand Activations | The Hype Co.",
+      "h1Count": 1,
+      "footerCount": 1,
+      "overflow": false,
+      "brandText": "The Hype Co."
+    },
+    {
+      "route": "/services/mice-corporate-travel",
+      "title": "MICE & Corporate Travel | The Hype Co.",
+      "h1Count": 1,
+      "footerCount": 1,
+      "overflow": false,
+      "brandText": "The Hype Co."
+    }
+  ],
+  "devParity": {
+    "title": "MICE & Corporate Travel | The Hype Co.",
+    "h1Count": 1,
+    "footerCount": 1,
+    "overflow": false
+  },
+  "edgeResults": {
+    "desk": {
+      "title": "The Hype Co. | Events, Exhibitions & Experiences",
+      "overflow": false,
+      "h1Count": 0,
+      "footerCount": 0,
+      "brandText": null
+    },
+    "mob": {
+      "overflow": false,
+      "clientWidth": 390,
+      "scrollWidth": 390
+    },
+    "consoleErrors": 0
+  },
+  "reducedMotion": {
+    "overflow": false,
+    "heroOpacity": "1",
+    "brandText": "The Hype Co."
+  },
+  "performance5x5": {
+    "desktop": [
+      {
+        "run": 1,
+        "lcp": 268,
+        "lcpEl": "img.mice-hero-render-img",
+        "fcp": 112,
+        "cls": 0,
+        "ttfb": 8.6,
+        "tbtProxy": 22,
+        "requests": 23,
+        "transferredBytes": 646273
+      },
+      {
+        "run": 2,
+        "lcp": 244,
+        "lcpEl": "img.mice-hero-render-img",
+        "fcp": 100,
+        "cls": 0,
+        "ttfb": 4.8,
+        "tbtProxy": 20,
+        "requests": 23,
+        "transferredBytes": 646273
+      },
+      {
+        "run": 3,
+        "lcp": 292,
+        "lcpEl": "img.mice-hero-render-img",
+        "fcp": 100,
+        "cls": 0,
+        "ttfb": 4.2,
+        "tbtProxy": 82,
+        "requests": 23,
+        "transferredBytes": 646273
+      },
+      {
+        "run": 4,
+        "lcp": 272,
+        "lcpEl": "img.mice-hero-render-img",
+        "fcp": 88,
+        "cls": 0,
+        "ttfb": 2.5,
+        "tbtProxy": 61,
+        "requests": 23,
+        "transferredBytes": 646273
+      },
+      {
+        "run": 5,
+        "lcp": 240,
+        "lcpEl": "img.mice-hero-render-img",
+        "fcp": 108,
+        "cls": 0,
+        "ttfb": 5,
+        "tbtProxy": 23,
+        "requests": 23,
+        "transferredBytes": 646273
+      }
+    ],
+    "mobile": [
+      {
+        "run": 1,
+        "lcp": 340,
+        "lcpEl": "img.mice-hero-render-img",
+        "fcp": 220,
+        "cls": 0,
+        "ttfb": 2.3,
+        "tbtProxy": 16,
+        "requests": 23,
+        "transferredBytes": 546833
+      },
+      {
+        "run": 2,
+        "lcp": 208,
+        "lcpEl": "img.mice-hero-render-img",
+        "fcp": 92,
+        "cls": 0,
+        "ttfb": 2.8,
+        "tbtProxy": 19,
+        "requests": 23,
+        "transferredBytes": 546833
+      },
+      {
+        "run": 3,
+        "lcp": 204,
+        "lcpEl": "img.mice-hero-render-img",
+        "fcp": 84,
+        "cls": 0,
+        "ttfb": 5.6,
+        "tbtProxy": 16,
+        "requests": 23,
+        "transferredBytes": 546833
+      },
+      {
+        "run": 4,
+        "lcp": 236,
+        "lcpEl": "img.mice-hero-render-img",
+        "fcp": 84,
+        "cls": 0,
+        "ttfb": 3.2,
+        "tbtProxy": 40,
+        "requests": 23,
+        "transferredBytes": 546833
+      },
+      {
+        "run": 5,
+        "lcp": 232,
+        "lcpEl": "img.mice-hero-render-img",
+        "fcp": 96,
+        "cls": 0,
+        "ttfb": 4.6,
+        "tbtProxy": 21,
+        "requests": 23,
+        "transferredBytes": 546833
+      }
+    ]
+  },
+  "consoleErrors": [],
+  "failedRequests": []
+}

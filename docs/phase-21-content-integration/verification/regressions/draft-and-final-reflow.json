@@ -1,0 +1,88 @@
+{
+  "draftConflict": {
+    "name": "Local QA draft",
+    "service": "SRV-01",
+    "conflict": true
+  },
+  "afterSwitch": {
+    "name": "Local QA draft",
+    "service": "SRV-03"
+  },
+  "finalReflow": [
+    {
+      "width": 1920,
+      "scrollWidth": 1905,
+      "linkFont": "16px"
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1425,
+      "linkFont": "16px"
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1265,
+      "linkFont": "16px"
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1009,
+      "linkFont": "16px"
+    },
+    {
+      "width": 992,
+      "scrollWidth": 977,
+      "linkFont": "16px"
+    },
+    {
+      "width": 991,
+      "scrollWidth": 976,
+      "linkFont": "16px"
+    },
+    {
+      "width": 768,
+      "scrollWidth": 753,
+      "linkFont": "16px"
+    },
+    {
+      "width": 767,
+      "scrollWidth": 767,
+      "linkFont": "16px"
+    },
+    {
+      "width": 480,
+      "scrollWidth": 480,
+      "linkFont": "16px"
+    },
+    {
+      "width": 479,
+      "scrollWidth": 479,
+      "linkFont": "16px"
+    },
+    {
+      "width": 430,
+      "scrollWidth": 430,
+      "linkFont": "16px"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "linkFont": "16px"
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "linkFont": "16px"
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "linkFont": "16px"
+    },
+    {
+      "width": 568,
+      "scrollWidth": 568,
+      "linkFont": "16px"
+    }
+  ]
+}

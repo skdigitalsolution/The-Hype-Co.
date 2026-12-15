@@ -1,0 +1,269 @@
+{
+  "method": "Chrome settings native default page zoom; device metrics cleared. Success requires DPR ratio and CSS width change, never selected label alone.",
+  "results": [
+    {
+      "path": "/",
+      "target": 1,
+      "label": "100%",
+      "dpr": 1,
+      "innerWidth": 764,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 749,
+      "clientWidth": 764
+    },
+    {
+      "path": "/",
+      "target": 1.25,
+      "label": "125%",
+      "dpr": 1.25,
+      "innerWidth": 611,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 599,
+      "clientWidth": 611
+    },
+    {
+      "path": "/",
+      "target": 1.5,
+      "label": "150%",
+      "dpr": 1.5,
+      "innerWidth": 509,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 499,
+      "clientWidth": 499
+    },
+    {
+      "path": "/",
+      "target": 2,
+      "label": "200%",
+      "dpr": 2,
+      "innerWidth": 382,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 374,
+      "clientWidth": 374
+    },
+    {
+      "path": "/about",
+      "target": 1,
+      "label": "100%",
+      "dpr": 1,
+      "innerWidth": 764,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 749,
+      "clientWidth": 749
+    },
+    {
+      "path": "/about",
+      "target": 1.25,
+      "label": "125%",
+      "dpr": 1.25,
+      "innerWidth": 611,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 599,
+      "clientWidth": 599
+    },
+    {
+      "path": "/about",
+      "target": 1.5,
+      "label": "150%",
+      "dpr": 1.5,
+      "innerWidth": 509,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 499,
+      "clientWidth": 499
+    },
+    {
+      "path": "/about",
+      "target": 2,
+      "label": "200%",
+      "dpr": 2,
+      "innerWidth": 382,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 374,
+      "clientWidth": 374
+    },
+    {
+      "path": "/services",
+      "target": 1,
+      "label": "100%",
+      "dpr": 1,
+      "innerWidth": 764,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 749,
+      "clientWidth": 749
+    },
+    {
+      "path": "/services",
+      "target": 1.25,
+      "label": "125%",
+      "dpr": 1.25,
+      "innerWidth": 611,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 599,
+      "clientWidth": 599
+    },
+    {
+      "path": "/services",
+      "target": 1.5,
+      "label": "150%",
+      "dpr": 1.5,
+      "innerWidth": 509,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 499,
+      "clientWidth": 499
+    },
+    {
+      "path": "/services",
+      "target": 2,
+      "label": "200%",
+      "dpr": 2,
+      "innerWidth": 382,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 374,
+      "clientWidth": 374
+    },
+    {
+      "path": "/services/events-live-experiences",
+      "target": 1,
+      "label": "100%",
+      "dpr": 1,
+      "innerWidth": 764,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 749,
+      "clientWidth": 749
+    },
+    {
+      "path": "/services/events-live-experiences",
+      "target": 1.25,
+      "label": "125%",
+      "dpr": 1.25,
+      "innerWidth": 611,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 599,
+      "clientWidth": 599
+    },
+    {
+      "path": "/services/events-live-experiences",
+      "target": 1.5,
+      "label": "150%",
+      "dpr": 1.5,
+      "innerWidth": 509,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 499,
+      "clientWidth": 499
+    },
+    {
+      "path": "/services/events-live-experiences",
+      "target": 2,
+      "label": "200%",
+      "dpr": 2,
+      "innerWidth": 382,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 374,
+      "clientWidth": 374
+    },
+    {
+      "path": "/services/exhibitions-trade-shows-conferences",
+      "target": 1,
+      "label": "100%",
+      "dpr": 1,
+      "innerWidth": 764,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 749,
+      "clientWidth": 749
+    },
+    {
+      "path": "/services/exhibitions-trade-shows-conferences",
+      "target": 1.25,
+      "label": "125%",
+      "dpr": 1.25,
+      "innerWidth": 611,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 599,
+      "clientWidth": 599
+    },
+    {
+      "path": "/services/exhibitions-trade-shows-conferences",
+      "target": 1.5,
+      "label": "150%",
+      "dpr": 1.5,
+      "innerWidth": 509,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 499,
+      "clientWidth": 499
+    },
+    {
+      "path": "/services/exhibitions-trade-shows-conferences",
+      "target": 2,
+      "label": "200%",
+      "dpr": 2,
+      "innerWidth": 382,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 374,
+      "clientWidth": 374
+    },
+    {
+      "path": "/services/experiential-marketing-brand-activations",
+      "target": 1,
+      "label": "100%",
+      "dpr": 1,
+      "innerWidth": 764,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 749,
+      "clientWidth": 749
+    },
+    {
+      "path": "/services/experiential-marketing-brand-activations",
+      "target": 1.25,
+      "label": "125%",
+      "dpr": 1.25,
+      "innerWidth": 611,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 599,
+      "clientWidth": 599
+    },
+    {
+      "path": "/services/experiential-marketing-brand-activations",
+      "target": 1.5,
+      "label": "150%",
+      "dpr": 1.5,
+      "innerWidth": 509,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 499,
+      "clientWidth": 499
+    },
+    {
+      "path": "/services/experiential-marketing-brand-activations",
+      "target": 2,
+      "label": "200%",
+      "dpr": 2,
+      "innerWidth": 382,
+      "outerWidth": 780,
+      "visualScale": 1,
+      "scrollWidth": 374,
+      "clientWidth": 374
+    }
+  ]
+}

@@ -79,6 +79,7 @@ export function HeroMedia({ ready, reducedMotion }: HeroMediaProps) {
         decoding="async"
         fetchPriority="high"
       />
+      <p className="home-hero-media-caption">Illustrative stock footage.</p>
       {canPlay && (
         <>
           <video

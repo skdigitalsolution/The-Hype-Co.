@@ -1,0 +1,91 @@
+{
+  "before": {
+    "appJS": {
+      "raw": 108230,
+      "gzip": 32460
+    },
+    "appCSS": {
+      "raw": 65410,
+      "gzip": 13580
+    },
+    "aboutJS": {
+      "raw": 13170,
+      "gzip": 4450
+    },
+    "aboutCSS": {
+      "raw": 8210,
+      "gzip": 2250
+    },
+    "note": "Rounded baseline values from actual initial production build output"
+  },
+  "after": [
+    {
+      "file": "AboutPage-CEXnBG_O.js",
+      "bytes": 17922
+    },
+    {
+      "file": "AboutPage-DC731YWl.css",
+      "bytes": 10000
+    },
+    {
+      "file": "EventsLiveExperiencesPage-CKm1B1hH.js",
+      "bytes": 10055
+    },
+    {
+      "file": "ExhibitionsTradeShowsPage-9LpLZTzQ.css",
+      "bytes": 6112
+    },
+    {
+      "file": "ExhibitionsTradeShowsPage-CiFuJeOI.js",
+      "bytes": 20784
+    },
+    {
+      "file": "ExperientialMarketingPage-DBaiwPnw.css",
+      "bytes": 5162
+    },
+    {
+      "file": "ExperientialMarketingPage-DzawWE_T.js",
+      "bytes": 21283
+    },
+    {
+      "file": "index-BMYlC9Qp.css",
+      "bytes": 66384
+    },
+    {
+      "file": "index-hvxTDmKE.js",
+      "bytes": 109225
+    },
+    {
+      "file": "rolldown-runtime-Dl_DZoUm.js",
+      "bytes": 590
+    },
+    {
+      "file": "ServiceDetailLayout-CJxBidga.css",
+      "bytes": 15363
+    },
+    {
+      "file": "ServiceDetailLayout-CwBsMMkn.js",
+      "bytes": 18578
+    },
+    {
+      "file": "ServicesPage-CgryMVix.css",
+      "bytes": 13721
+    },
+    {
+      "file": "ServicesPage-qUkxRJ5p.js",
+      "bytes": 25194
+    },
+    {
+      "file": "vendor-gsap-DUMqESBb.js",
+      "bytes": 158470
+    },
+    {
+      "file": "vendor-lenis-B5Dkc5Zd.js",
+      "bytes": 22161
+    },
+    {
+      "file": "vendor-react-Dm0VNC3S.js",
+      "bytes": 306045
+    }
+  ]
+}

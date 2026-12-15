@@ -1,0 +1,43 @@
+[
+  {
+    "test": "principle-next",
+    "value": "Creativity, principle 1 / 5"
+  },
+  {
+    "test": "faq",
+    "value": 1
+  },
+  {
+    "test": "contact-pauses-hero",
+    "value": {
+      "open": true,
+      "paused": true
+    }
+  },
+  {
+    "test": "exhibition-stage",
+    "value": "02Structural Frame"
+  },
+  {
+    "test": "activation-stage",
+    "value": "03InteractPurposeful Participation"
+  },
+  {
+    "test": "service-preselection",
+    "value": {
+      "open": true,
+      "service": "SRV-03"
+    }
+  },
+  {
+    "test": "mobile-menu",
+    "value": {
+      "expanded": "true",
+      "paused": true
+    }
+  },
+  {
+    "test": "mobile-menu-escape",
+    "value": "false"
+  }
+]

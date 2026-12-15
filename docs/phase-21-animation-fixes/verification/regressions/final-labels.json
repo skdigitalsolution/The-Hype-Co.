@@ -1,0 +1,2162 @@
+[
+  {
+    "path": "/",
+    "width": 1920,
+    "height": 1080,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 1278,
+          "y": 232.828125,
+          "width": 119,
+          "height": 43.25,
+          "top": 232.828125,
+          "right": 1397,
+          "bottom": 276.078125,
+          "left": 1278
+        },
+        "visibility": "visible",
+        "x": "1278px",
+        "y": "113.25px"
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 457.5,
+          "y": 232.828125,
+          "width": 159.15625,
+          "height": 43.25,
+          "top": 232.828125,
+          "right": 616.65625,
+          "bottom": 276.078125,
+          "left": 457.5
+        },
+        "visibility": "visible",
+        "x": "457.5px",
+        "y": "113.25px"
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 867,
+          "y": 356.828125,
+          "width": 171.421875,
+          "height": 43.25,
+          "top": 356.828125,
+          "right": 1038.421875,
+          "bottom": 400.078125,
+          "left": 867
+        },
+        "visibility": "visible",
+        "x": "867px",
+        "y": "237.25px"
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 1194.34375,
+          "y": 2074.09375,
+          "width": 206.03125,
+          "height": 47.03125,
+          "top": 2074.09375,
+          "right": 1400.375,
+          "bottom": 2121.125,
+          "left": 1194.34375
+        },
+        "visibility": "visible",
+        "x": "863px",
+        "y": "106.25px"
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 656.84375,
+          "y": 2404.09375,
+          "width": 216.859375,
+          "height": 47.03125,
+          "top": 2404.09375,
+          "right": 873.703125,
+          "bottom": 2451.125,
+          "left": 656.84375
+        },
+        "visibility": "visible",
+        "x": "325.5px",
+        "y": "436.25px"
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 1105.84375,
+          "y": 2514.09375,
+          "width": 250.609375,
+          "height": 47.03125,
+          "top": 2514.09375,
+          "right": 1356.453125,
+          "bottom": 2561.125,
+          "left": 1105.84375
+        },
+        "visibility": "visible",
+        "x": "774.5px",
+        "y": "546.25px"
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 1440,
+    "height": 900,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 955,
+          "y": 174.375,
+          "width": 89.53125,
+          "height": 32.859375,
+          "top": 174.375,
+          "right": 1044.53125,
+          "bottom": 207.234375,
+          "left": 955
+        },
+        "visibility": "visible",
+        "x": "955px",
+        "y": "84.75px"
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 342.5,
+          "y": 174.375,
+          "width": 119.578125,
+          "height": 32.859375,
+          "top": 174.375,
+          "right": 462.078125,
+          "bottom": 207.234375,
+          "left": 342.5
+        },
+        "visibility": "visible",
+        "x": "342.5px",
+        "y": "84.75px"
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 648.5,
+          "y": 267.375,
+          "width": 128.75,
+          "height": 32.859375,
+          "top": 267.375,
+          "right": 777.25,
+          "bottom": 300.234375,
+          "left": 648.5
+        },
+        "visibility": "visible",
+        "x": "648.5px",
+        "y": "177.75px"
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 892.359375,
+          "y": 1602,
+          "width": 154.65625,
+          "height": 35.671875,
+          "top": 1602,
+          "right": 1047.015625,
+          "bottom": 1637.671875,
+          "left": 892.359375
+        },
+        "visibility": "visible",
+        "x": "644.5px",
+        "y": "79px"
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 491.359375,
+          "y": 1849,
+          "width": 162.765625,
+          "height": 35.671875,
+          "top": 1849,
+          "right": 654.125,
+          "bottom": 1884.671875,
+          "left": 491.359375
+        },
+        "visibility": "visible",
+        "x": "243.5px",
+        "y": "326px"
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 827.859375,
+          "y": 1931,
+          "width": 188.015625,
+          "height": 35.671875,
+          "top": 1931,
+          "right": 1015.875,
+          "bottom": 1966.671875,
+          "left": 827.859375
+        },
+        "visibility": "visible",
+        "x": "580px",
+        "y": "408px"
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 847.5,
+          "y": 162.5,
+          "width": 81.765625,
+          "height": 30.171875,
+          "top": 162.5,
+          "right": 929.265625,
+          "bottom": 192.671875,
+          "left": 847.5
+        },
+        "visibility": "visible",
+        "x": "847.5px",
+        "y": "74.5px"
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 302,
+          "y": 162.5,
+          "width": 109.734375,
+          "height": 30.171875,
+          "top": 162.5,
+          "right": 411.734375,
+          "bottom": 192.671875,
+          "left": 302
+        },
+        "visibility": "visible",
+        "x": "302px",
+        "y": "74.5px"
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 574,
+          "y": 244.5,
+          "width": 118.28125,
+          "height": 30.171875,
+          "top": 244.5,
+          "right": 692.28125,
+          "bottom": 274.671875,
+          "left": 574
+        },
+        "visibility": "visible",
+        "x": "574px",
+        "y": "156.5px"
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 788.53125,
+          "y": 1436.078125,
+          "width": 144.125,
+          "height": 33.328125,
+          "top": 1436.078125,
+          "right": 932.65625,
+          "bottom": 1469.40625,
+          "left": 788.53125
+        },
+        "visibility": "visible",
+        "x": "568.5px",
+        "y": "69.75px"
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 432.53125,
+          "y": 1655.078125,
+          "width": 151.671875,
+          "height": 33.328125,
+          "top": 1655.078125,
+          "right": 584.203125,
+          "bottom": 1688.40625,
+          "left": 432.53125
+        },
+        "visibility": "visible",
+        "x": "212.5px",
+        "y": "288.75px"
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 730.03125,
+          "y": 1728.078125,
+          "width": 175.171875,
+          "height": 33.328125,
+          "top": 1728.078125,
+          "right": 905.203125,
+          "bottom": 1761.40625,
+          "left": 730.03125
+        },
+        "visibility": "visible",
+        "x": "510px",
+        "y": "361.75px"
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 1024,
+    "height": 768,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 671,
+          "y": 146.75,
+          "width": 74.609375,
+          "height": 28.703125,
+          "top": 146.75,
+          "right": 745.609375,
+          "bottom": 175.453125,
+          "left": 671
+        },
+        "visibility": "visible",
+        "x": "671px",
+        "y": "58.75px"
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 232.5,
+          "y": 146.75,
+          "width": 102.578125,
+          "height": 28.703125,
+          "top": 146.75,
+          "right": 335.078125,
+          "bottom": 175.453125,
+          "left": 232.5
+        },
+        "visibility": "visible",
+        "x": "232.5px",
+        "y": "58.75px"
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 449,
+          "y": 212.75,
+          "width": 111.125,
+          "height": 28.703125,
+          "top": 212.75,
+          "right": 560.125,
+          "bottom": 241.453125,
+          "left": 449
+        },
+        "visibility": "visible",
+        "x": "449px",
+        "y": "124.75px"
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 615.5,
+          "y": 1272.734375,
+          "width": 144.125,
+          "height": 33.328125,
+          "top": 1272.734375,
+          "right": 759.625,
+          "bottom": 1306.0625,
+          "left": 615.5
+        },
+        "visibility": "visible",
+        "x": "475px",
+        "y": "53.75px"
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 676,
+          "y": 1388.734375,
+          "width": 151.671875,
+          "height": 33.328125,
+          "top": 1388.734375,
+          "right": 827.671875,
+          "bottom": 1422.0625,
+          "left": 676
+        },
+        "visibility": "visible",
+        "x": "535.5px",
+        "y": "169.75px"
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 664.5,
+          "y": 1447.734375,
+          "width": 175.171875,
+          "height": 33.328125,
+          "top": 1447.734375,
+          "right": 839.671875,
+          "bottom": 1481.0625,
+          "left": 664.5
+        },
+        "visibility": "visible",
+        "x": "524px",
+        "y": "228.75px"
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 992,
+    "height": 800,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 651.5,
+          "y": 144.75,
+          "width": 73.703125,
+          "height": 28.703125,
+          "top": 144.75,
+          "right": 725.203125,
+          "bottom": 173.453125,
+          "left": 651.5
+        },
+        "visibility": "visible",
+        "x": "651.5px",
+        "y": "56.75px"
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 220.5,
+          "y": 144.75,
+          "width": 101.671875,
+          "height": 28.703125,
+          "top": 144.75,
+          "right": 322.171875,
+          "bottom": 173.453125,
+          "left": 220.5
+        },
+        "visibility": "visible",
+        "x": "220.5px",
+        "y": "56.75px"
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 433,
+          "y": 208.75,
+          "width": 110.21875,
+          "height": 28.703125,
+          "top": 208.75,
+          "right": 543.21875,
+          "bottom": 237.453125,
+          "left": 433
+        },
+        "visibility": "visible",
+        "x": "433px",
+        "y": "120.75px"
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 593.046875,
+          "y": 1266.046875,
+          "width": 144.125,
+          "height": 33.328125,
+          "top": 1266.046875,
+          "right": 737.171875,
+          "bottom": 1299.375,
+          "left": 593.046875
+        },
+        "visibility": "visible",
+        "x": "457px",
+        "y": "51.75px"
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 652.546875,
+          "y": 1379.046875,
+          "width": 151.671875,
+          "height": 33.328125,
+          "top": 1379.046875,
+          "right": 804.21875,
+          "bottom": 1412.375,
+          "left": 652.546875
+        },
+        "visibility": "visible",
+        "x": "516.5px",
+        "y": "164.75px"
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 640.546875,
+          "y": 1435.046875,
+          "width": 175.171875,
+          "height": 33.328125,
+          "top": 1435.046875,
+          "right": 815.71875,
+          "bottom": 1468.375,
+          "left": 640.546875
+        },
+        "visibility": "visible",
+        "x": "504.5px",
+        "y": "220.75px"
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 991,
+    "height": 800,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 297.109375,
+          "y": 427.0625,
+          "width": 85.640625,
+          "height": 46.328125,
+          "top": 427.0625,
+          "right": 382.75,
+          "bottom": 473.390625,
+          "left": 297.109375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 404.21875,
+          "y": 433.609375,
+          "width": 121.171875,
+          "height": 39.78125,
+          "top": 433.609375,
+          "right": 525.390625,
+          "bottom": 473.390625,
+          "left": 404.21875
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 546.859375,
+          "y": 440.15625,
+          "width": 132.015625,
+          "height": 33.234375,
+          "top": 440.15625,
+          "right": 678.875,
+          "bottom": 473.390625,
+          "left": 546.859375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 585.5,
+          "y": 1511.484375,
+          "width": 182.5,
+          "height": 41.796875,
+          "top": 1511.484375,
+          "right": 768,
+          "bottom": 1553.28125,
+          "left": 585.5
+        },
+        "visibility": "visible",
+        "x": "474.5px",
+        "y": "54.5px"
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 648,
+          "y": 1632.484375,
+          "width": 192.078125,
+          "height": 41.796875,
+          "top": 1632.484375,
+          "right": 840.078125,
+          "bottom": 1674.28125,
+          "left": 648
+        },
+        "visibility": "visible",
+        "x": "537px",
+        "y": "175.5px"
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 633,
+          "y": 1692.484375,
+          "width": 221.9375,
+          "height": 41.796875,
+          "top": 1692.484375,
+          "right": 854.9375,
+          "bottom": 1734.28125,
+          "left": 633
+        },
+        "visibility": "visible",
+        "x": "522px",
+        "y": "235.5px"
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 768,
+    "height": 1024,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 226.5625,
+          "y": 342.109375,
+          "width": 67.421875,
+          "height": 39.015625,
+          "top": 342.109375,
+          "right": 293.984375,
+          "bottom": 381.125,
+          "left": 226.5625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 310.546875,
+          "y": 347.265625,
+          "width": 95.390625,
+          "height": 33.859375,
+          "top": 347.265625,
+          "right": 405.9375,
+          "bottom": 381.125,
+          "left": 310.546875
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 422.5,
+          "y": 352.421875,
+          "width": 103.9375,
+          "height": 28.703125,
+          "top": 352.421875,
+          "right": 526.4375,
+          "bottom": 381.125,
+          "left": 422.5
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 474,
+          "y": 1373.828125,
+          "width": 144.125,
+          "height": 33.328125,
+          "top": 1373.828125,
+          "right": 618.125,
+          "bottom": 1407.15625,
+          "left": 474
+        },
+        "visibility": "visible",
+        "x": "435.5px",
+        "y": "49.75px"
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 530,
+          "y": 1481.828125,
+          "width": 151.671875,
+          "height": 33.328125,
+          "top": 1481.828125,
+          "right": 681.671875,
+          "bottom": 1515.15625,
+          "left": 530
+        },
+        "visibility": "visible",
+        "x": "491.5px",
+        "y": "157.75px"
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 519,
+          "y": 1535.828125,
+          "width": 175.171875,
+          "height": 33.328125,
+          "top": 1535.828125,
+          "right": 694.171875,
+          "bottom": 1569.15625,
+          "left": 519
+        },
+        "visibility": "visible",
+        "x": "480.5px",
+        "y": "211.75px"
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 767,
+    "height": 844,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 181.921875,
+          "y": 417.15625,
+          "width": 90.609375,
+          "height": 52.953125,
+          "top": 417.15625,
+          "right": 272.53125,
+          "bottom": 470.109375,
+          "left": 181.921875
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 289.390625,
+          "y": 424.953125,
+          "width": 132.9375,
+          "height": 45.15625,
+          "top": 424.953125,
+          "right": 422.328125,
+          "bottom": 470.109375,
+          "left": 289.390625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 439.1875,
+          "y": 432.765625,
+          "width": 145.875,
+          "height": 37.34375,
+          "top": 432.765625,
+          "right": 585.0625,
+          "bottom": 470.109375,
+          "left": 439.1875
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 153.015625,
+          "y": 1707.921875,
+          "width": 217.109375,
+          "height": 49.46875,
+          "top": 1707.921875,
+          "right": 370.125,
+          "bottom": 1757.390625,
+          "left": 153.015625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 385.453125,
+          "y": 1711.515625,
+          "width": 228.53125,
+          "height": 49.46875,
+          "top": 1711.515625,
+          "right": 613.984375,
+          "bottom": 1760.984375,
+          "left": 385.453125
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 251.4375,
+          "y": 1772.984375,
+          "width": 264.109375,
+          "height": 49.46875,
+          "top": 1772.984375,
+          "right": 515.546875,
+          "bottom": 1822.453125,
+          "left": 251.4375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 480,
+    "height": 844,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 97.953125,
+          "y": 274.984375,
+          "width": 66.171875,
+          "height": 38.46875,
+          "top": 274.984375,
+          "right": 164.125,
+          "bottom": 313.453125,
+          "left": 97.953125
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 174.671875,
+          "y": 279.859375,
+          "width": 94.140625,
+          "height": 33.59375,
+          "top": 279.859375,
+          "right": 268.8125,
+          "bottom": 313.453125,
+          "left": 174.671875
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 279.359375,
+          "y": 284.75,
+          "width": 102.6875,
+          "height": 28.703125,
+          "top": 284.75,
+          "right": 382.046875,
+          "bottom": 313.453125,
+          "left": 279.359375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 86.09375,
+          "y": 1338.546875,
+          "width": 144.125,
+          "height": 33.328125,
+          "top": 1338.546875,
+          "right": 230.21875,
+          "bottom": 1371.875,
+          "left": 86.09375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 242.21875,
+          "y": 1342.140625,
+          "width": 151.671875,
+          "height": 33.328125,
+          "top": 1342.140625,
+          "right": 393.890625,
+          "bottom": 1375.46875,
+          "left": 242.21875
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 152.40625,
+          "y": 1387.46875,
+          "width": 175.171875,
+          "height": 33.328125,
+          "top": 1387.46875,
+          "right": 327.578125,
+          "bottom": 1420.796875,
+          "left": 152.40625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 479,
+    "height": 844,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 64.59375,
+          "y": 297.578125,
+          "width": 80.9375,
+          "height": 48.0625,
+          "top": 297.578125,
+          "right": 145.53125,
+          "bottom": 345.640625,
+          "left": 64.59375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 156.0625,
+          "y": 304.453125,
+          "width": 118.21875,
+          "height": 41.1875,
+          "top": 304.453125,
+          "right": 274.28125,
+          "bottom": 345.640625,
+          "left": 156.0625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 284.8125,
+          "y": 311.328125,
+          "width": 129.59375,
+          "height": 34.3125,
+          "top": 311.328125,
+          "right": 414.40625,
+          "bottom": 345.640625,
+          "left": 284.8125
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 37.046875,
+          "y": 1510.171875,
+          "width": 191.421875,
+          "height": 43.8125,
+          "top": 1510.171875,
+          "right": 228.46875,
+          "bottom": 1553.984375,
+          "left": 37.046875
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 240.46875,
+          "y": 1513.765625,
+          "width": 201.46875,
+          "height": 43.8125,
+          "top": 1513.765625,
+          "right": 441.9375,
+          "bottom": 1557.578125,
+          "left": 240.46875
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 123.09375,
+          "y": 1569.578125,
+          "width": 232.8125,
+          "height": 43.8125,
+          "top": 1569.578125,
+          "right": 355.90625,
+          "bottom": 1613.390625,
+          "left": 123.09375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 430,
+    "height": 932,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 54.640625,
+          "y": 268.453125,
+          "width": 74.890625,
+          "height": 44.359375,
+          "top": 268.453125,
+          "right": 129.53125,
+          "bottom": 312.8125,
+          "left": 54.640625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 138.984375,
+          "y": 274.625,
+          "width": 108.34375,
+          "height": 38.1875,
+          "top": 274.625,
+          "right": 247.328125,
+          "bottom": 312.8125,
+          "left": 138.984375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 256.78125,
+          "y": 280.796875,
+          "width": 118.5625,
+          "height": 32.015625,
+          "top": 280.796875,
+          "right": 375.34375,
+          "bottom": 312.8125,
+          "left": 256.78125
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 32.453125,
+          "y": 1454.828125,
+          "width": 172.03125,
+          "height": 39.515625,
+          "top": 1454.828125,
+          "right": 204.484375,
+          "bottom": 1494.34375,
+          "left": 32.453125
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 216.484375,
+          "y": 1458.421875,
+          "width": 181.0625,
+          "height": 39.515625,
+          "top": 1458.421875,
+          "right": 397.546875,
+          "bottom": 1497.9375,
+          "left": 216.484375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 110.40625,
+          "y": 1509.9375,
+          "width": 209.1875,
+          "height": 39.515625,
+          "top": 1509.9375,
+          "right": 319.59375,
+          "bottom": 1549.453125,
+          "left": 110.40625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 390,
+    "height": 844,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 46.453125,
+          "y": 244.65625,
+          "width": 69.96875,
+          "height": 41.328125,
+          "top": 244.65625,
+          "right": 116.421875,
+          "bottom": 285.984375,
+          "left": 46.453125
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 125,
+          "y": 250.25,
+          "width": 100.34375,
+          "height": 35.734375,
+          "top": 250.25,
+          "right": 225.34375,
+          "bottom": 285.984375,
+          "left": 125
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 233.921875,
+          "y": 255.84375,
+          "width": 109.609375,
+          "height": 30.140625,
+          "top": 255.84375,
+          "right": 343.53125,
+          "bottom": 285.984375,
+          "left": 233.921875
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 28.625,
+          "y": 1331.765625,
+          "width": 156.28125,
+          "height": 36.015625,
+          "top": 1331.765625,
+          "right": 184.90625,
+          "bottom": 1367.78125,
+          "left": 28.625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 196.90625,
+          "y": 1335.359375,
+          "width": 164.46875,
+          "height": 36.015625,
+          "top": 1335.359375,
+          "right": 361.375,
+          "bottom": 1371.375,
+          "left": 196.90625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 100,
+          "y": 1383.375,
+          "width": 189.984375,
+          "height": 36.015625,
+          "top": 1383.375,
+          "right": 289.984375,
+          "bottom": 1419.390625,
+          "left": 100
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 375,
+    "height": 812,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 43.4375,
+          "y": 236.875,
+          "width": 68.109375,
+          "height": 40.203125,
+          "top": 236.875,
+          "right": 111.546875,
+          "bottom": 277.078125,
+          "left": 43.4375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 119.796875,
+          "y": 242.25,
+          "width": 97.296875,
+          "height": 34.828125,
+          "top": 242.25,
+          "right": 217.09375,
+          "bottom": 277.078125,
+          "left": 119.796875
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 225.34375,
+          "y": 247.640625,
+          "width": 106.203125,
+          "height": 29.4375,
+          "top": 247.640625,
+          "right": 331.546875,
+          "bottom": 277.078125,
+          "left": 225.34375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 27.25,
+          "y": 1287.5625,
+          "width": 150.3125,
+          "height": 34.71875,
+          "top": 1287.5625,
+          "right": 177.5625,
+          "bottom": 1322.28125,
+          "left": 27.25
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 189.5625,
+          "y": 1291.15625,
+          "width": 158.1875,
+          "height": 34.71875,
+          "top": 1291.15625,
+          "right": 347.75,
+          "bottom": 1325.875,
+          "left": 189.5625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 96.140625,
+          "y": 1337.875,
+          "width": 182.71875,
+          "height": 34.71875,
+          "top": 1337.875,
+          "right": 278.859375,
+          "bottom": 1372.59375,
+          "left": 96.140625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 320,
+    "height": 568,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 21.46875,
+          "y": 216.90625,
+          "width": 66.171875,
+          "height": 37.890625,
+          "top": 216.90625,
+          "right": 87.640625,
+          "bottom": 254.796875,
+          "left": 21.46875
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 94.671875,
+          "y": 221.5,
+          "width": 94.140625,
+          "height": 33.296875,
+          "top": 221.5,
+          "right": 188.8125,
+          "bottom": 254.796875,
+          "left": 94.671875
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 195.84375,
+          "y": 226.09375,
+          "width": 102.6875,
+          "height": 28.703125,
+          "top": 226.09375,
+          "right": 298.53125,
+          "bottom": 254.796875,
+          "left": 195.84375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 87.9375,
+          "y": 1054.0625,
+          "width": 144.125,
+          "height": 33.328125,
+          "top": 1054.0625,
+          "right": 232.0625,
+          "bottom": 1087.390625,
+          "left": 87.9375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 84.15625,
+          "y": 1106.578125,
+          "width": 151.671875,
+          "height": 33.328125,
+          "top": 1106.578125,
+          "right": 235.828125,
+          "bottom": 1139.90625,
+          "left": 84.15625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 72.40625,
+          "y": 1151.90625,
+          "width": 175.171875,
+          "height": 33.328125,
+          "top": 1151.90625,
+          "right": 247.578125,
+          "bottom": 1185.234375,
+          "left": 72.40625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/",
+    "width": 568,
+    "height": 320,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Events",
+        "rect": {
+          "x": 128.078125,
+          "y": 312.25,
+          "width": 71.53125,
+          "height": 42.3125,
+          "top": 312.25,
+          "right": 199.609375,
+          "bottom": 354.5625,
+          "left": 128.078125
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Exhibitions",
+        "rect": {
+          "x": 212.09375,
+          "y": 318.03125,
+          "width": 102.875,
+          "height": 36.53125,
+          "top": 318.03125,
+          "right": 314.96875,
+          "bottom": 354.5625,
+          "left": 212.09375
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Experiences",
+        "rect": {
+          "x": 327.453125,
+          "y": 323.8125,
+          "width": 112.453125,
+          "height": 30.75,
+          "top": 323.8125,
+          "right": 439.90625,
+          "bottom": 354.5625,
+          "left": 327.453125
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Creative Thinking",
+        "rect": {
+          "x": 112.5,
+          "y": 1372.53125,
+          "width": 161.265625,
+          "height": 37.15625,
+          "top": 1372.53125,
+          "right": 273.765625,
+          "bottom": 1409.6875,
+          "left": 112.5
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Seamless Planning",
+        "rect": {
+          "x": 285.765625,
+          "y": 1376.125,
+          "width": 169.734375,
+          "height": 37.15625,
+          "top": 1376.125,
+          "right": 455.5,
+          "bottom": 1413.28125,
+          "left": 285.765625
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "On-Ground Execution",
+        "rect": {
+          "x": 185.953125,
+          "y": 1425.28125,
+          "width": 196.078125,
+          "height": 37.15625,
+          "top": 1425.28125,
+          "right": 382.03125,
+          "bottom": 1462.4375,
+          "left": 185.953125
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 1920,
+    "height": 1080,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 469.125,
+          "y": 327.390625,
+          "width": 122.25,
+          "height": 43.84375,
+          "top": 327.390625,
+          "right": 591.375,
+          "bottom": 371.234375,
+          "left": 469.125
+        },
+        "visibility": "visible",
+        "x": "421.5px",
+        "y": "175px"
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 1171.125,
+          "y": 513.390625,
+          "width": 145.5625,
+          "height": 43.84375,
+          "top": 513.390625,
+          "right": 1316.6875,
+          "bottom": 557.234375,
+          "left": 1171.125
+        },
+        "visibility": "visible",
+        "x": "1123.5px",
+        "y": "361px"
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 1440,
+    "height": 900,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 339.625,
+          "y": 242.75,
+          "width": 114.140625,
+          "height": 40.78125,
+          "top": 242.75,
+          "right": 453.765625,
+          "bottom": 283.53125,
+          "left": 339.625
+        },
+        "visibility": "visible",
+        "x": "304px",
+        "y": "128.75px"
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 863.125,
+          "y": 381.75,
+          "width": 134.890625,
+          "height": 40.78125,
+          "top": 381.75,
+          "right": 998.015625,
+          "bottom": 422.53125,
+          "left": 863.125
+        },
+        "visibility": "visible",
+        "x": "827.5px",
+        "y": "267.75px"
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 298.625,
+          "y": 225.5,
+          "width": 106.703125,
+          "height": 38.015625,
+          "top": 225.5,
+          "right": 405.328125,
+          "bottom": 263.515625,
+          "left": 298.625
+        },
+        "visibility": "visible",
+        "x": "267px",
+        "y": "113.5px"
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 764.125,
+          "y": 348.5,
+          "width": 125.140625,
+          "height": 38.015625,
+          "top": 348.5,
+          "right": 889.265625,
+          "bottom": 386.515625,
+          "left": 764.125
+        },
+        "visibility": "visible",
+        "x": "732.5px",
+        "y": "236.5px"
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 1024,
+    "height": 768,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 233.21875,
+          "y": 201.5,
+          "width": 94.796875,
+          "height": 33.546875,
+          "top": 201.5,
+          "right": 328.015625,
+          "bottom": 235.046875,
+          "left": 233.21875
+        },
+        "visibility": "visible",
+        "x": "208px",
+        "y": "89.5px"
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 604.71875,
+          "y": 299.5,
+          "width": 109.484375,
+          "height": 33.546875,
+          "top": 299.5,
+          "right": 714.203125,
+          "bottom": 333.046875,
+          "left": 604.71875
+        },
+        "visibility": "visible",
+        "x": "579.5px",
+        "y": "187.5px"
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 992,
+    "height": 800,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 224.921875,
+          "y": 198.75,
+          "width": 94.40625,
+          "height": 33.390625,
+          "top": 198.75,
+          "right": 319.328125,
+          "bottom": 232.140625,
+          "left": 224.921875
+        },
+        "visibility": "visible",
+        "x": "200.5px",
+        "y": "86.75px"
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 583.421875,
+          "y": 293.75,
+          "width": 108.984375,
+          "height": 33.390625,
+          "top": 293.75,
+          "right": 692.40625,
+          "bottom": 327.140625,
+          "left": 583.421875
+        },
+        "visibility": "visible",
+        "x": "559px",
+        "y": "181.75px"
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 991,
+    "height": 800,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 224.890625,
+          "y": 198.75,
+          "width": 94.40625,
+          "height": 33.390625,
+          "top": 198.75,
+          "right": 319.296875,
+          "bottom": 232.140625,
+          "left": 224.890625
+        },
+        "visibility": "visible",
+        "x": "200.5px",
+        "y": "86.75px"
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 583.390625,
+          "y": 293.75,
+          "width": 108.984375,
+          "height": 33.390625,
+          "top": 293.75,
+          "right": 692.375,
+          "bottom": 327.140625,
+          "left": 583.390625
+        },
+        "visibility": "visible",
+        "x": "559px",
+        "y": "181.75px"
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 768,
+    "height": 1024,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 162.8125,
+          "y": 176.75,
+          "width": 94.40625,
+          "height": 33.390625,
+          "top": 176.75,
+          "right": 257.21875,
+          "bottom": 210.140625,
+          "left": 162.8125
+        },
+        "visibility": "visible",
+        "x": "144px",
+        "y": "64.75px"
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 437.3125,
+          "y": 249.75,
+          "width": 108.984375,
+          "height": 33.390625,
+          "top": 249.75,
+          "right": 546.296875,
+          "bottom": 283.140625,
+          "left": 437.3125
+        },
+        "visibility": "visible",
+        "x": "418.5px",
+        "y": "137.75px"
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 767,
+    "height": 844,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 16,
+          "y": 339.0625,
+          "width": 72,
+          "height": 33.1875,
+          "top": 339.0625,
+          "right": 88,
+          "bottom": 372.25,
+          "left": 16
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 100,
+          "y": 339.0625,
+          "width": 86.578125,
+          "height": 33.1875,
+          "top": 339.0625,
+          "right": 186.578125,
+          "bottom": 372.25,
+          "left": 100
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 480,
+    "height": 844,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 16,
+          "y": 260.0625,
+          "width": 72,
+          "height": 26.984375,
+          "top": 260.0625,
+          "right": 88,
+          "bottom": 287.046875,
+          "left": 16
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 100,
+          "y": 260.0625,
+          "width": 86.578125,
+          "height": 26.984375,
+          "top": 260.0625,
+          "right": 186.578125,
+          "bottom": 287.046875,
+          "left": 100
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 479,
+    "height": 844,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 16,
+          "y": 259.8125,
+          "width": 72,
+          "height": 30.1875,
+          "top": 259.8125,
+          "right": 88,
+          "bottom": 290,
+          "left": 16
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 100,
+          "y": 259.8125,
+          "width": 86.578125,
+          "height": 30.1875,
+          "top": 259.8125,
+          "right": 186.578125,
+          "bottom": 290,
+          "left": 100
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 430,
+    "height": 932,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 16,
+          "y": 246.3125,
+          "width": 72,
+          "height": 28.1875,
+          "top": 246.3125,
+          "right": 88,
+          "bottom": 274.5,
+          "left": 16
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 100,
+          "y": 246.3125,
+          "width": 86.578125,
+          "height": 28.1875,
+          "top": 246.3125,
+          "right": 186.578125,
+          "bottom": 274.5,
+          "left": 100
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 390,
+    "height": 844,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 16,
+          "y": 235.3125,
+          "width": 72,
+          "height": 27.1875,
+          "top": 235.3125,
+          "right": 88,
+          "bottom": 262.5,
+          "left": 16
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 100,
+          "y": 235.3125,
+          "width": 86.578125,
+          "height": 27.1875,
+          "top": 235.3125,
+          "right": 186.578125,
+          "bottom": 262.5,
+          "left": 100
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 375,
+    "height": 812,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 16,
+          "y": 231.1875,
+          "width": 72,
+          "height": 26.984375,
+          "top": 231.1875,
+          "right": 88,
+          "bottom": 258.171875,
+          "left": 16
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 100,
+          "y": 231.1875,
+          "width": 86.578125,
+          "height": 26.984375,
+          "top": 231.1875,
+          "right": 186.578125,
+          "bottom": 258.171875,
+          "left": 100
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 320,
+    "height": 568,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 16,
+          "y": 216.0625,
+          "width": 72,
+          "height": 26.984375,
+          "top": 216.0625,
+          "right": 88,
+          "bottom": 243.046875,
+          "left": 16
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 100,
+          "y": 216.0625,
+          "width": 86.578125,
+          "height": 26.984375,
+          "top": 216.0625,
+          "right": 186.578125,
+          "bottom": 243.046875,
+          "left": 100
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 568,
+    "height": 320,
+    "overflow": false,
+    "labels": [
+      {
+        "text": "Planning",
+        "rect": {
+          "x": 16,
+          "y": 284.28125,
+          "width": 72,
+          "height": 27.1875,
+          "top": 284.28125,
+          "right": 88,
+          "bottom": 311.46875,
+          "left": 16
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      },
+      {
+        "text": "Production",
+        "rect": {
+          "x": 100,
+          "y": 284.28125,
+          "width": 86.578125,
+          "height": 27.1875,
+          "top": 284.28125,
+          "right": 186.578125,
+          "bottom": 311.46875,
+          "left": 100
+        },
+        "visibility": "visible",
+        "x": "",
+        "y": ""
+      }
+    ]
+  }
+]

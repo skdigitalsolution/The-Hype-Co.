@@ -1,8 +1,8 @@
 import { useRef } from 'react';
 import { Link } from 'react-router';
+import { BrandLockup } from '@/components/ui/BrandLockup';
 import { COMPANY_CONFIG } from '@/config/company';
 import { APP_ROUTES } from '@/config/routes';
-import { BRAND_ASSETS } from '@/data/assets';
 import { useInteraction } from '@/hooks/useInteraction';
 import { DesktopNavigation } from './DesktopNavigation';
 import { MobileNavigation } from './MobileNavigation';
@@ -27,17 +27,10 @@ export function Header() {
             <Link
               to={APP_ROUTES.HOME}
               onClick={() => setMobileMenuOpen(false)}
-              aria-label={`${COMPANY_CONFIG.brandName} — Home`}
+              aria-label={`${COMPANY_CONFIG.legalTitle} — Home`}
               className="hype-header-zone hype-header-logo-badge"
             >
-              <img
-                src={BRAND_ASSETS.variants[400].url}
-                width={400}
-                height={400}
-                alt={COMPANY_CONFIG.brandName}
-                decoding="async"
-                className="h-full w-full object-contain"
-              />
+              <BrandLockup size="nav" tone="dark-on-light" dockTarget decorative />
             </Link>
 
             <button

@@ -125,7 +125,7 @@ export function ExecutionSection() {
   return (
     <section className="execution" id="home-execution" aria-labelledby="execution-heading">
       <header className="execution-heading">
-        <p>(How we work)</p>
+        <p>(Why choose us)</p>
         <h2 id="execution-heading">
           <span>Good Ideas.</span> <span>Great Execution.</span>
         </h2>

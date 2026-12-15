@@ -1,4 +1,4 @@
-import type { CanonicalImageId, VideoAssetId } from '@/types/media';
+import type { CanonicalImageId, UpgradedPhotoId, VideoAssetId } from '@/types/media';
 import type { ServiceId, ServiceSlug } from '@/types/service';
 
 export interface ServiceDetailHeroConfig {
@@ -24,6 +24,10 @@ export interface ServiceDetailIntroConfig {
   headingLines: readonly [string, string];
   paragraphs: readonly string[];
   scopeTags: readonly string[];
+  media?: {
+    upgradedPhotoId: UpgradedPhotoId;
+    caption: string;
+  };
 }
 
 export interface ServiceExperienceCategoryItem {

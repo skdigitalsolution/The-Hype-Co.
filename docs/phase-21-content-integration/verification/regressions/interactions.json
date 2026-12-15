@@ -1,0 +1,94 @@
+[
+  {
+    "test": "explicit-pause",
+    "paused": true,
+    "pressed": "true"
+  },
+  {
+    "test": "contact-overlay",
+    "path": "/",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "h1": 1,
+    "footer": 1,
+    "open": 1,
+    "locked": true,
+    "playing": 0,
+    "robots": "noindex, nofollow",
+    "broken": []
+  },
+  {
+    "test": "pause-survives-return",
+    "paused": true,
+    "pressed": "true"
+  },
+  {
+    "test": "offscreen-pause",
+    "paused": true
+  },
+  {
+    "test": "audience-open",
+    "path": "/about",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "h1": 1,
+    "footer": 1,
+    "open": 1,
+    "locked": true,
+    "playing": 0,
+    "robots": "noindex, nofollow",
+    "broken": []
+  },
+  {
+    "test": "audience-escape",
+    "path": "/about",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "h1": 1,
+    "footer": 1,
+    "open": 0,
+    "locked": false,
+    "playing": 0,
+    "robots": "noindex, nofollow",
+    "broken": []
+  },
+  {
+    "test": "reduced-motion",
+    "path": "/",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "h1": 1,
+    "footer": 1,
+    "open": 0,
+    "locked": false,
+    "playing": 0,
+    "robots": "noindex, nofollow",
+    "broken": [],
+    "videos": 0,
+    "panels": []
+  },
+  {
+    "test": "reduced-motion",
+    "path": "/about",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "h1": 1,
+    "footer": 1,
+    "open": 0,
+    "locked": false,
+    "playing": 0,
+    "robots": "noindex, nofollow",
+    "broken": [],
+    "videos": 0,
+    "panels": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ]
+  }
+]
