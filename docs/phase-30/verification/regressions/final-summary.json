@@ -1,0 +1,124 @@
+{
+  "checks": [
+    {
+      "script": "format",
+      "exit": 0
+    },
+    {
+      "script": "typecheck",
+      "exit": 0
+    },
+    {
+      "script": "lint",
+      "exit": 0
+    },
+    {
+      "script": "format:check",
+      "exit": 0
+    },
+    {
+      "script": "build",
+      "exit": 0
+    }
+  ],
+  "matrix": [
+    {
+      "engine": "chrome",
+      "combinations": 180,
+      "samples": 1380,
+      "overflow": 0,
+      "clipped": 0,
+      "broken": 0,
+      "structure": 0,
+      "errors": 0
+    },
+    {
+      "engine": "edge",
+      "combinations": 180,
+      "samples": 1380,
+      "overflow": 0,
+      "clipped": 0,
+      "broken": 0,
+      "structure": 0,
+      "errors": 0
+    }
+  ],
+  "lifecycle": [
+    {
+      "engine": "chrome",
+      "transitions": 120,
+      "anomalies": 0,
+      "errors": 0,
+      "heap": [
+        7278959,
+        34888159
+      ],
+      "ticker": [
+        3,
+        2
+      ]
+    },
+    {
+      "engine": "edge",
+      "transitions": 120,
+      "anomalies": 0,
+      "errors": 0,
+      "heap": [
+        6309022,
+        36979542
+      ],
+      "ticker": [
+        3,
+        2
+      ]
+    }
+  ],
+  "ux": [
+    {
+      "engine": "chrome",
+      "checks": 71,
+      "failures": [],
+      "errors": 0
+    },
+    {
+      "engine": "edge",
+      "checks": 71,
+      "failures": [],
+      "errors": 0
+    }
+  ],
+  "work": [
+    {
+      "engine": "chrome",
+      "checks": 69,
+      "failures": [],
+      "errors": 0
+    },
+    {
+      "engine": "edge",
+      "checks": 69,
+      "failures": [],
+      "errors": 0
+    }
+  ],
+  "spacing": [
+    {
+      "section": ".home-about",
+      "beforeHeight": 1705.265625,
+      "afterHeight": 1134.265625,
+      "beforeStage": 844,
+      "afterStage": 574.390625,
+      "beforePin": 760,
+      "afterPin": 459
+    },
+    {
+      "section": ".execution",
+      "beforeHeight": 1120.484375,
+      "afterHeight": 797.734375,
+      "beforeStage": 820,
+      "afterStage": 497.25
+    }
+  ],
+  "issues": 8,
+  "observed": 7
+}

@@ -1,0 +1,1630 @@
+[
+  {
+    "route": "/",
+    "w": 1440,
+    "h": 900,
+    "selector": ".home-about",
+    "y": 1271,
+    "rect": {
+      "x": 0,
+      "y": 0.421875,
+      "width": 1425,
+      "height": 2133,
+      "top": 0.421875,
+      "right": 1425,
+      "bottom": 2133.421875,
+      "left": 0
+    },
+    "stage": {
+      "x": 0,
+      "y": 0.421875,
+      "width": 1425,
+      "height": 900,
+      "top": 0.421875,
+      "right": 1425,
+      "bottom": 900.421875,
+      "left": 0
+    },
+    "pin": [
+      {
+        "id": "home-about-reveal",
+        "start": 1271,
+        "end": 2396,
+        "distance": 1125
+      }
+    ],
+    "triggers": [
+      {
+        "id": "home-about-reveal",
+        "progress": 0,
+        "start": 1271,
+        "end": 2396
+      },
+      {
+        "id": "home-showcase-heading",
+        "progress": 0,
+        "start": 3430,
+        "end": 4390
+      },
+      {
+        "id": "home-execution-heading",
+        "progress": 0,
+        "start": 7940,
+        "end": 8899
+      },
+      {
+        "id": "home-execution-stack",
+        "progress": 0,
+        "start": 8221,
+        "end": 9820
+      },
+      {
+        "id": "home-showcase-marquee-velocity",
+        "progress": 0,
+        "start": 2504,
+        "end": 4151
+      },
+      {
+        "id": "home-showcase-card-0",
+        "progress": 0,
+        "start": 3696,
+        "end": 5142
+      },
+      {
+        "id": "home-showcase-card-1",
+        "progress": 0,
+        "start": 3696,
+        "end": 5142
+      },
+      {
+        "id": "home-showcase-card-2",
+        "progress": 0,
+        "start": 3696,
+        "end": 5142
+      },
+      {
+        "id": "home-showcase-card-3",
+        "progress": 0,
+        "start": 4409,
+        "end": 5855
+      },
+      {
+        "id": "home-showcase-card-4",
+        "progress": 0,
+        "start": 4409,
+        "end": 5855
+      },
+      {
+        "id": "home-showcase-card-5",
+        "progress": 0,
+        "start": 4409,
+        "end": 5855
+      },
+      {
+        "id": "home-services-path",
+        "progress": 0,
+        "start": 5668,
+        "end": 7652
+      }
+    ],
+    "labels": [
+      {
+        "label": "events",
+        "rect": {
+          "x": 955,
+          "y": -1096.625,
+          "width": 89.53125,
+          "height": 32.859375,
+          "top": -1096.625,
+          "right": 1044.53125,
+          "bottom": -1063.765625,
+          "left": 955
+        }
+      },
+      {
+        "label": "exhibitions",
+        "rect": {
+          "x": 342.5,
+          "y": -1096.625,
+          "width": 119.578125,
+          "height": 32.859375,
+          "top": -1096.625,
+          "right": 462.078125,
+          "bottom": -1063.765625,
+          "left": 342.5
+        }
+      },
+      {
+        "label": "experiences",
+        "rect": {
+          "x": 648.5,
+          "y": -1003.625,
+          "width": 128.75,
+          "height": 32.859375,
+          "top": -1003.625,
+          "right": 777.25,
+          "bottom": -970.765625,
+          "left": 648.5
+        }
+      },
+      {
+        "label": "creative",
+        "rect": {
+          "x": 892.359375,
+          "y": 331,
+          "width": 154.65625,
+          "height": 35.671875,
+          "top": 331,
+          "right": 1047.015625,
+          "bottom": 366.671875,
+          "left": 892.359375
+        }
+      },
+      {
+        "label": "planning",
+        "rect": {
+          "x": 491.359375,
+          "y": 578,
+          "width": 162.765625,
+          "height": 35.671875,
+          "top": 578,
+          "right": 654.125,
+          "bottom": 613.671875,
+          "left": 491.359375
+        }
+      },
+      {
+        "label": "execution",
+        "rect": {
+          "x": 827.859375,
+          "y": 660,
+          "width": 188.015625,
+          "height": 35.671875,
+          "top": 660,
+          "right": 1015.875,
+          "bottom": 695.671875,
+          "left": 827.859375
+        }
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "w": 1440,
+    "h": 900,
+    "selector": ".execution",
+    "y": 8675,
+    "rect": {
+      "x": 0,
+      "y": -0.4375,
+      "width": 1425,
+      "height": 1348.140625,
+      "top": -0.4375,
+      "right": 1425,
+      "bottom": 1347.703125,
+      "left": 0
+    },
+    "stage": {
+      "x": 19.375,
+      "y": 283.96875,
+      "width": 1386.25,
+      "height": 861.234375,
+      "top": 283.96875,
+      "right": 1405.625,
+      "bottom": 1145.203125,
+      "left": 19.375
+    },
+    "pin": [
+      {
+        "id": "home-about-reveal",
+        "start": 1271,
+        "end": 2396,
+        "distance": 1125
+      }
+    ],
+    "triggers": [
+      {
+        "id": "home-about-reveal",
+        "progress": 1,
+        "start": 1271,
+        "end": 2396
+      },
+      {
+        "id": "home-execution-heading",
+        "progress": 0.7664233576642335,
+        "start": 7940,
+        "end": 8899
+      },
+      {
+        "id": "home-execution-stack",
+        "progress": 0.28392745465916197,
+        "start": 8221,
+        "end": 9820
+      },
+      {
+        "id": "home-showcase-marquee-velocity",
+        "progress": 1,
+        "start": 2504,
+        "end": 4151
+      },
+      {
+        "id": "home-showcase-card-0",
+        "progress": 1,
+        "start": 3696,
+        "end": 5142
+      },
+      {
+        "id": "home-showcase-card-1",
+        "progress": 1,
+        "start": 3696,
+        "end": 5142
+      },
+      {
+        "id": "home-showcase-card-2",
+        "progress": 1,
+        "start": 3696,
+        "end": 5142
+      },
+      {
+        "id": "home-showcase-card-3",
+        "progress": 1,
+        "start": 4409,
+        "end": 5855
+      },
+      {
+        "id": "home-showcase-card-4",
+        "progress": 1,
+        "start": 4409,
+        "end": 5855
+      },
+      {
+        "id": "home-showcase-card-5",
+        "progress": 1,
+        "start": 4409,
+        "end": 5855
+      },
+      {
+        "id": "home-services-path",
+        "progress": 1,
+        "start": 5668,
+        "end": 7652
+      }
+    ],
+    "labels": [
+      {
+        "label": "events",
+        "rect": {
+          "x": 955,
+          "y": -8500.625,
+          "width": 89.53125,
+          "height": 32.859375,
+          "top": -8500.625,
+          "right": 1044.53125,
+          "bottom": -8467.765625,
+          "left": 955
+        }
+      },
+      {
+        "label": "exhibitions",
+        "rect": {
+          "x": 342.5,
+          "y": -8500.625,
+          "width": 119.578125,
+          "height": 32.859375,
+          "top": -8500.625,
+          "right": 462.078125,
+          "bottom": -8467.765625,
+          "left": 342.5
+        }
+      },
+      {
+        "label": "experiences",
+        "rect": {
+          "x": 648.5,
+          "y": -8407.625,
+          "width": 128.75,
+          "height": 32.859375,
+          "top": -8407.625,
+          "right": 777.25,
+          "bottom": -8374.765625,
+          "left": 648.5
+        }
+      },
+      {
+        "label": "creative",
+        "rect": {
+          "x": 892.359375,
+          "y": -5948,
+          "width": 154.65625,
+          "height": 35.671875,
+          "top": -5948,
+          "right": 1047.015625,
+          "bottom": -5912.328125,
+          "left": 892.359375
+        }
+      },
+      {
+        "label": "planning",
+        "rect": {
+          "x": 491.359375,
+          "y": -5701,
+          "width": 162.765625,
+          "height": 35.671875,
+          "top": -5701,
+          "right": 654.125,
+          "bottom": -5665.328125,
+          "left": 491.359375
+        }
+      },
+      {
+        "label": "execution",
+        "rect": {
+          "x": 827.859375,
+          "y": -5619,
+          "width": 188.015625,
+          "height": 35.671875,
+          "top": -5619,
+          "right": 1015.875,
+          "bottom": -5583.328125,
+          "left": 827.859375
+        }
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "w": 1440,
+    "h": 900,
+    "selector": ".home-showcase-header",
+    "y": 4151,
+    "rect": {
+      "x": 0,
+      "y": -0.34375,
+      "width": 1425,
+      "height": 310.71875,
+      "top": -0.34375,
+      "right": 1425,
+      "bottom": 310.375,
+      "left": 0
+    },
+    "pin": [
+      {
+        "id": "home-about-reveal",
+        "start": 1271,
+        "end": 2396,
+        "distance": 1125
+      }
+    ],
+    "triggers": [
+      {
+        "id": "home-about-reveal",
+        "progress": 1,
+        "start": 1271,
+        "end": 2396
+      },
+      {
+        "id": "home-execution-heading",
+        "progress": 0,
+        "start": 7940,
+        "end": 8899
+      },
+      {
+        "id": "home-execution-stack",
+        "progress": 0,
+        "start": 8221,
+        "end": 9820
+      },
+      {
+        "id": "home-showcase-marquee-velocity",
+        "progress": 1,
+        "start": 2504,
+        "end": 4151
+      },
+      {
+        "id": "home-showcase-card-0",
+        "progress": 0.31466113416320884,
+        "start": 3696,
+        "end": 5142
+      },
+      {
+        "id": "home-showcase-card-1",
+        "progress": 0.31466113416320884,
+        "start": 3696,
+        "end": 5142
+      },
+      {
+        "id": "home-showcase-card-2",
+        "progress": 0.31466113416320884,
+        "start": 3696,
+        "end": 5142
+      },
+      {
+        "id": "home-showcase-card-3",
+        "progress": 0,
+        "start": 4409,
+        "end": 5855
+      },
+      {
+        "id": "home-showcase-card-4",
+        "progress": 0,
+        "start": 4409,
+        "end": 5855
+      },
+      {
+        "id": "home-showcase-card-5",
+        "progress": 0,
+        "start": 4409,
+        "end": 5855
+      },
+      {
+        "id": "home-services-path",
+        "progress": 0,
+        "start": 5668,
+        "end": 7652
+      }
+    ],
+    "labels": [
+      {
+        "label": "events",
+        "rect": {
+          "x": 955,
+          "y": -3976.625,
+          "width": 89.53125,
+          "height": 32.859375,
+          "top": -3976.625,
+          "right": 1044.53125,
+          "bottom": -3943.765625,
+          "left": 955
+        }
+      },
+      {
+        "label": "exhibitions",
+        "rect": {
+          "x": 342.5,
+          "y": -3976.625,
+          "width": 119.578125,
+          "height": 32.859375,
+          "top": -3976.625,
+          "right": 462.078125,
+          "bottom": -3943.765625,
+          "left": 342.5
+        }
+      },
+      {
+        "label": "experiences",
+        "rect": {
+          "x": 648.5,
+          "y": -3883.625,
+          "width": 128.75,
+          "height": 32.859375,
+          "top": -3883.625,
+          "right": 777.25,
+          "bottom": -3850.765625,
+          "left": 648.5
+        }
+      },
+      {
+        "label": "creative",
+        "rect": {
+          "x": 892.359375,
+          "y": -1424,
+          "width": 154.65625,
+          "height": 35.671875,
+          "top": -1424,
+          "right": 1047.015625,
+          "bottom": -1388.328125,
+          "left": 892.359375
+        }
+      },
+      {
+        "label": "planning",
+        "rect": {
+          "x": 491.359375,
+          "y": -1177,
+          "width": 162.765625,
+          "height": 35.671875,
+          "top": -1177,
+          "right": 654.125,
+          "bottom": -1141.328125,
+          "left": 491.359375
+        }
+      },
+      {
+        "label": "execution",
+        "rect": {
+          "x": 827.859375,
+          "y": -1095,
+          "width": 188.015625,
+          "height": 35.671875,
+          "top": -1095,
+          "right": 1015.875,
+          "bottom": -1059.328125,
+          "left": 827.859375
+        }
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "h": 844,
+    "selector": ".home-about",
+    "y": 804,
+    "rect": {
+      "x": 0,
+      "y": 0.015625,
+      "width": 390,
+      "height": 1134.265625,
+      "top": 0.015625,
+      "right": 390,
+      "bottom": 1134.28125,
+      "left": 0
+    },
+    "stage": {
+      "x": 0,
+      "y": 0.015625,
+      "width": 390,
+      "height": 574.390625,
+      "top": 0.015625,
+      "right": 390,
+      "bottom": 574.40625,
+      "left": 0
+    },
+    "pin": [
+      {
+        "id": "home-about-reveal",
+        "start": 804,
+        "end": 1263,
+        "distance": 459
+      }
+    ],
+    "triggers": [
+      {
+        "id": "home-about-reveal",
+        "progress": 0,
+        "start": 804,
+        "end": 1263
+      },
+      {
+        "id": "home-execution-heading",
+        "progress": 0,
+        "start": 7806,
+        "end": 8627
+      },
+      {
+        "id": "home-execution-stack",
+        "progress": 0,
+        "start": 7967,
+        "end": 9156
+      },
+      {
+        "id": "home-showcase-marquee-velocity",
+        "progress": 0,
+        "start": 1094,
+        "end": 2395
+      },
+      {
+        "id": "home-showcase-card-0",
+        "progress": 0,
+        "start": 1937,
+        "end": 3215
+      },
+      {
+        "id": "home-showcase-card-1",
+        "progress": 0,
+        "start": 2517,
+        "end": 3795
+      },
+      {
+        "id": "home-showcase-card-2",
+        "progress": 0,
+        "start": 3097,
+        "end": 4375
+      },
+      {
+        "id": "home-showcase-card-3",
+        "progress": 0,
+        "start": 3677,
+        "end": 4955
+      },
+      {
+        "id": "home-showcase-card-4",
+        "progress": 0,
+        "start": 4257,
+        "end": 5535
+      },
+      {
+        "id": "home-showcase-card-5",
+        "progress": 0,
+        "start": 4837,
+        "end": 6115
+      },
+      {
+        "id": "home-services-path",
+        "progress": 0,
+        "start": 5987,
+        "end": 7518
+      }
+    ],
+    "labels": [
+      {
+        "label": "events",
+        "rect": {
+          "x": 46.453125,
+          "y": -559.34375,
+          "width": 69.96875,
+          "height": 41.328125,
+          "top": -559.34375,
+          "right": 116.421875,
+          "bottom": -518.015625,
+          "left": 46.453125
+        }
+      },
+      {
+        "label": "exhibitions",
+        "rect": {
+          "x": 125,
+          "y": -553.75,
+          "width": 100.34375,
+          "height": 35.734375,
+          "top": -553.75,
+          "right": 225.34375,
+          "bottom": -518.015625,
+          "left": 125
+        }
+      },
+      {
+        "label": "experiences",
+        "rect": {
+          "x": 233.921875,
+          "y": -548.15625,
+          "width": 109.609375,
+          "height": 30.140625,
+          "top": -548.15625,
+          "right": 343.53125,
+          "bottom": -518.015625,
+          "left": 233.921875
+        }
+      },
+      {
+        "label": "creative",
+        "rect": {
+          "x": 28.625,
+          "y": 376.078125,
+          "width": 156.28125,
+          "height": 36.015625,
+          "top": 376.078125,
+          "right": 184.90625,
+          "bottom": 412.09375,
+          "left": 28.625
+        }
+      },
+      {
+        "label": "planning",
+        "rect": {
+          "x": 196.90625,
+          "y": 379.671875,
+          "width": 164.46875,
+          "height": 36.015625,
+          "top": 379.671875,
+          "right": 361.375,
+          "bottom": 415.6875,
+          "left": 196.90625
+        }
+      },
+      {
+        "label": "execution",
+        "rect": {
+          "x": 100,
+          "y": 427.6875,
+          "width": 189.984375,
+          "height": 36.015625,
+          "top": 427.6875,
+          "right": 289.984375,
+          "bottom": 463.703125,
+          "left": 100
+        }
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "h": 844,
+    "selector": ".execution",
+    "y": 8483,
+    "rect": {
+      "x": 0,
+      "y": -0.390625,
+      "width": 390,
+      "height": 797.734375,
+      "top": -0.390625,
+      "right": 390,
+      "bottom": 797.34375,
+      "left": 0
+    },
+    "stage": {
+      "x": 12,
+      "y": 176.09375,
+      "width": 366,
+      "height": 497.25,
+      "top": 176.09375,
+      "right": 378,
+      "bottom": 673.34375,
+      "left": 12
+    },
+    "pin": [
+      {
+        "id": "home-about-reveal",
+        "start": 804,
+        "end": 1263,
+        "distance": 459
+      }
+    ],
+    "triggers": [
+      {
+        "id": "home-about-reveal",
+        "progress": 1,
+        "start": 804,
+        "end": 1263
+      },
+      {
+        "id": "home-execution-heading",
+        "progress": 0.8246041412911084,
+        "start": 7806,
+        "end": 8627
+      },
+      {
+        "id": "home-execution-stack",
+        "progress": 0.4339781328847771,
+        "start": 7967,
+        "end": 9156
+      },
+      {
+        "id": "home-showcase-marquee-velocity",
+        "progress": 1,
+        "start": 1094,
+        "end": 2395
+      },
+      {
+        "id": "home-showcase-card-0",
+        "progress": 1,
+        "start": 1937,
+        "end": 3215
+      },
+      {
+        "id": "home-showcase-card-1",
+        "progress": 1,
+        "start": 2517,
+        "end": 3795
+      },
+      {
+        "id": "home-showcase-card-2",
+        "progress": 1,
+        "start": 3097,
+        "end": 4375
+      },
+      {
+        "id": "home-showcase-card-3",
+        "progress": 1,
+        "start": 3677,
+        "end": 4955
+      },
+      {
+        "id": "home-showcase-card-4",
+        "progress": 1,
+        "start": 4257,
+        "end": 5535
+      },
+      {
+        "id": "home-showcase-card-5",
+        "progress": 1,
+        "start": 4837,
+        "end": 6115
+      },
+      {
+        "id": "home-services-path",
+        "progress": 1,
+        "start": 5987,
+        "end": 7518
+      }
+    ],
+    "labels": [
+      {
+        "label": "events",
+        "rect": {
+          "x": 46.453125,
+          "y": -8238.34375,
+          "width": 69.96875,
+          "height": 41.328125,
+          "top": -8238.34375,
+          "right": 116.421875,
+          "bottom": -8197.015625,
+          "left": 46.453125
+        }
+      },
+      {
+        "label": "exhibitions",
+        "rect": {
+          "x": 125,
+          "y": -8232.75,
+          "width": 100.34375,
+          "height": 35.734375,
+          "top": -8232.75,
+          "right": 225.34375,
+          "bottom": -8197.015625,
+          "left": 125
+        }
+      },
+      {
+        "label": "experiences",
+        "rect": {
+          "x": 233.921875,
+          "y": -8227.15625,
+          "width": 109.609375,
+          "height": 30.140625,
+          "top": -8227.15625,
+          "right": 343.53125,
+          "bottom": -8197.015625,
+          "left": 233.921875
+        }
+      },
+      {
+        "label": "creative",
+        "rect": {
+          "x": 28.625,
+          "y": -6843.921875,
+          "width": 156.28125,
+          "height": 36.015625,
+          "top": -6843.921875,
+          "right": 184.90625,
+          "bottom": -6807.90625,
+          "left": 28.625
+        }
+      },
+      {
+        "label": "planning",
+        "rect": {
+          "x": 196.90625,
+          "y": -6840.328125,
+          "width": 164.46875,
+          "height": 36.015625,
+          "top": -6840.328125,
+          "right": 361.375,
+          "bottom": -6804.3125,
+          "left": 196.90625
+        }
+      },
+      {
+        "label": "execution",
+        "rect": {
+          "x": 100,
+          "y": -6792.3125,
+          "width": 189.984375,
+          "height": 36.015625,
+          "top": -6792.3125,
+          "right": 289.984375,
+          "bottom": -6756.296875,
+          "left": 100
+        }
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "h": 844,
+    "selector": ".home-showcase-header",
+    "y": 2395,
+    "rect": {
+      "x": 0,
+      "y": -0.09375,
+      "width": 390,
+      "height": 259.6875,
+      "top": -0.09375,
+      "right": 390,
+      "bottom": 259.59375,
+      "left": 0
+    },
+    "pin": [
+      {
+        "id": "home-about-reveal",
+        "start": 804,
+        "end": 1263,
+        "distance": 459
+      }
+    ],
+    "triggers": [
+      {
+        "id": "home-about-reveal",
+        "progress": 1,
+        "start": 804,
+        "end": 1263
+      },
+      {
+        "id": "home-execution-heading",
+        "progress": 0,
+        "start": 7806,
+        "end": 8627
+      },
+      {
+        "id": "home-execution-stack",
+        "progress": 0,
+        "start": 7967,
+        "end": 9156
+      },
+      {
+        "id": "home-showcase-marquee-velocity",
+        "progress": 1,
+        "start": 1094,
+        "end": 2395
+      },
+      {
+        "id": "home-showcase-card-0",
+        "progress": 0.35837245696400627,
+        "start": 1937,
+        "end": 3215
+      },
+      {
+        "id": "home-showcase-card-1",
+        "progress": 0,
+        "start": 2517,
+        "end": 3795
+      },
+      {
+        "id": "home-showcase-card-2",
+        "progress": 0,
+        "start": 3097,
+        "end": 4375
+      },
+      {
+        "id": "home-showcase-card-3",
+        "progress": 0,
+        "start": 3677,
+        "end": 4955
+      },
+      {
+        "id": "home-showcase-card-4",
+        "progress": 0,
+        "start": 4257,
+        "end": 5535
+      },
+      {
+        "id": "home-showcase-card-5",
+        "progress": 0,
+        "start": 4837,
+        "end": 6115
+      },
+      {
+        "id": "home-services-path",
+        "progress": 0,
+        "start": 5987,
+        "end": 7518
+      }
+    ],
+    "labels": [
+      {
+        "label": "events",
+        "rect": {
+          "x": 46.453125,
+          "y": -2150.34375,
+          "width": 69.96875,
+          "height": 41.328125,
+          "top": -2150.34375,
+          "right": 116.421875,
+          "bottom": -2109.015625,
+          "left": 46.453125
+        }
+      },
+      {
+        "label": "exhibitions",
+        "rect": {
+          "x": 125,
+          "y": -2144.75,
+          "width": 100.34375,
+          "height": 35.734375,
+          "top": -2144.75,
+          "right": 225.34375,
+          "bottom": -2109.015625,
+          "left": 125
+        }
+      },
+      {
+        "label": "experiences",
+        "rect": {
+          "x": 233.921875,
+          "y": -2139.15625,
+          "width": 109.609375,
+          "height": 30.140625,
+          "top": -2139.15625,
+          "right": 343.53125,
+          "bottom": -2109.015625,
+          "left": 233.921875
+        }
+      },
+      {
+        "label": "creative",
+        "rect": {
+          "x": 28.625,
+          "y": -755.921875,
+          "width": 156.28125,
+          "height": 36.015625,
+          "top": -755.921875,
+          "right": 184.90625,
+          "bottom": -719.90625,
+          "left": 28.625
+        }
+      },
+      {
+        "label": "planning",
+        "rect": {
+          "x": 196.90625,
+          "y": -752.328125,
+          "width": 164.46875,
+          "height": 36.015625,
+          "top": -752.328125,
+          "right": 361.375,
+          "bottom": -716.3125,
+          "left": 196.90625
+        }
+      },
+      {
+        "label": "execution",
+        "rect": {
+          "x": 100,
+          "y": -704.3125,
+          "width": 189.984375,
+          "height": 36.015625,
+          "top": -704.3125,
+          "right": 289.984375,
+          "bottom": -668.296875,
+          "left": 100
+        }
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "w": 568,
+    "h": 320,
+    "selector": ".home-about",
+    "y": 893,
+    "rect": {
+      "x": 0,
+      "y": 0.34375,
+      "width": 568,
+      "height": 708.28125,
+      "top": 0.34375,
+      "right": 568,
+      "bottom": 708.625,
+      "left": 0
+    },
+    "stage": {
+      "x": 0,
+      "y": 0.34375,
+      "width": 568,
+      "height": 660.28125,
+      "top": 0.34375,
+      "right": 568,
+      "bottom": 660.625,
+      "left": 0
+    },
+    "pin": [],
+    "triggers": [
+      {
+        "id": "home-about-reveal",
+        "progress": 0.31801242236024846,
+        "start": 637,
+        "end": 1442
+      },
+      {
+        "id": "home-execution-heading",
+        "progress": 0,
+        "start": 8926,
+        "end": 9316
+      },
+      {
+        "id": "home-execution-stack",
+        "progress": 0,
+        "start": 9085,
+        "end": 10032
+      },
+      {
+        "id": "home-showcase-marquee-velocity",
+        "progress": 0,
+        "start": 1282,
+        "end": 2151
+      },
+      {
+        "id": "home-showcase-card-0",
+        "progress": 0,
+        "start": 2173,
+        "end": 3021
+      },
+      {
+        "id": "home-showcase-card-1",
+        "progress": 0,
+        "start": 2769,
+        "end": 3617
+      },
+      {
+        "id": "home-showcase-card-2",
+        "progress": 0,
+        "start": 3365,
+        "end": 4213
+      },
+      {
+        "id": "home-showcase-card-3",
+        "progress": 0,
+        "start": 3961,
+        "end": 4809
+      },
+      {
+        "id": "home-showcase-card-4",
+        "progress": 0,
+        "start": 4557,
+        "end": 5405
+      },
+      {
+        "id": "home-showcase-card-5",
+        "progress": 0,
+        "start": 5153,
+        "end": 6001
+      },
+      {
+        "id": "home-services-path",
+        "progress": 0,
+        "start": 6243,
+        "end": 8672
+      }
+    ],
+    "labels": [
+      {
+        "label": "events",
+        "rect": {
+          "x": 128.078125,
+          "y": -580.75,
+          "width": 71.53125,
+          "height": 42.3125,
+          "top": -580.75,
+          "right": 199.609375,
+          "bottom": -538.4375,
+          "left": 128.078125
+        }
+      },
+      {
+        "label": "exhibitions",
+        "rect": {
+          "x": 212.09375,
+          "y": -574.96875,
+          "width": 102.875,
+          "height": 36.53125,
+          "top": -574.96875,
+          "right": 314.96875,
+          "bottom": -538.4375,
+          "left": 212.09375
+        }
+      },
+      {
+        "label": "experiences",
+        "rect": {
+          "x": 327.453125,
+          "y": -569.1875,
+          "width": 112.453125,
+          "height": 30.75,
+          "top": -569.1875,
+          "right": 439.90625,
+          "bottom": -538.4375,
+          "left": 327.453125
+        }
+      },
+      {
+        "label": "creative",
+        "rect": {
+          "x": 112.5,
+          "y": 479.53125,
+          "width": 161.265625,
+          "height": 37.15625,
+          "top": 479.53125,
+          "right": 273.765625,
+          "bottom": 516.6875,
+          "left": 112.5
+        }
+      },
+      {
+        "label": "planning",
+        "rect": {
+          "x": 285.765625,
+          "y": 483.125,
+          "width": 169.734375,
+          "height": 37.15625,
+          "top": 483.125,
+          "right": 455.5,
+          "bottom": 520.28125,
+          "left": 285.765625
+        }
+      },
+      {
+        "label": "execution",
+        "rect": {
+          "x": 185.953125,
+          "y": 532.28125,
+          "width": 196.078125,
+          "height": 37.15625,
+          "top": 532.28125,
+          "right": 382.03125,
+          "bottom": 569.4375,
+          "left": 185.953125
+        }
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "w": 568,
+    "h": 320,
+    "selector": ".execution",
+    "y": 9142,
+    "rect": {
+      "x": 0,
+      "y": 0.203125,
+      "width": 568,
+      "height": 1014,
+      "top": 0.203125,
+      "right": 568,
+      "bottom": 1014.203125,
+      "left": 0
+    },
+    "stage": {
+      "x": 12,
+      "y": 205.59375,
+      "width": 544,
+      "height": 684.609375,
+      "top": 205.59375,
+      "right": 556,
+      "bottom": 890.203125,
+      "left": 12
+    },
+    "pin": [],
+    "triggers": [
+      {
+        "id": "home-about-reveal",
+        "progress": 1,
+        "start": 637,
+        "end": 1442
+      },
+      {
+        "id": "home-execution-heading",
+        "progress": 0.5538461538461539,
+        "start": 8926,
+        "end": 9316
+      },
+      {
+        "id": "home-execution-stack",
+        "progress": 0.06019007391763464,
+        "start": 9085,
+        "end": 10032
+      },
+      {
+        "id": "home-showcase-marquee-velocity",
+        "progress": 1,
+        "start": 1282,
+        "end": 2151
+      },
+      {
+        "id": "home-showcase-card-0",
+        "progress": 1,
+        "start": 2173,
+        "end": 3021
+      },
+      {
+        "id": "home-showcase-card-1",
+        "progress": 1,
+        "start": 2769,
+        "end": 3617
+      },
+      {
+        "id": "home-showcase-card-2",
+        "progress": 1,
+        "start": 3365,
+        "end": 4213
+      },
+      {
+        "id": "home-showcase-card-3",
+        "progress": 1,
+        "start": 3961,
+        "end": 4809
+      },
+      {
+        "id": "home-showcase-card-4",
+        "progress": 1,
+        "start": 4557,
+        "end": 5405
+      },
+      {
+        "id": "home-showcase-card-5",
+        "progress": 1,
+        "start": 5153,
+        "end": 6001
+      },
+      {
+        "id": "home-services-path",
+        "progress": 1,
+        "start": 6243,
+        "end": 8672
+      }
+    ],
+    "labels": [
+      {
+        "label": "events",
+        "rect": {
+          "x": 128.078125,
+          "y": -8829.75,
+          "width": 71.53125,
+          "height": 42.3125,
+          "top": -8829.75,
+          "right": 199.609375,
+          "bottom": -8787.4375,
+          "left": 128.078125
+        }
+      },
+      {
+        "label": "exhibitions",
+        "rect": {
+          "x": 212.09375,
+          "y": -8823.96875,
+          "width": 102.875,
+          "height": 36.53125,
+          "top": -8823.96875,
+          "right": 314.96875,
+          "bottom": -8787.4375,
+          "left": 212.09375
+        }
+      },
+      {
+        "label": "experiences",
+        "rect": {
+          "x": 327.453125,
+          "y": -8818.1875,
+          "width": 112.453125,
+          "height": 30.75,
+          "top": -8818.1875,
+          "right": 439.90625,
+          "bottom": -8787.4375,
+          "left": 327.453125
+        }
+      },
+      {
+        "label": "creative",
+        "rect": {
+          "x": 112.5,
+          "y": -7769.46875,
+          "width": 161.265625,
+          "height": 37.15625,
+          "top": -7769.46875,
+          "right": 273.765625,
+          "bottom": -7732.3125,
+          "left": 112.5
+        }
+      },
+      {
+        "label": "planning",
+        "rect": {
+          "x": 285.765625,
+          "y": -7765.875,
+          "width": 169.734375,
+          "height": 37.15625,
+          "top": -7765.875,
+          "right": 455.5,
+          "bottom": -7728.71875,
+          "left": 285.765625
+        }
+      },
+      {
+        "label": "execution",
+        "rect": {
+          "x": 185.953125,
+          "y": -7716.71875,
+          "width": 196.078125,
+          "height": 37.15625,
+          "top": -7716.71875,
+          "right": 382.03125,
+          "bottom": -7679.5625,
+          "left": 185.953125
+        }
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "w": 568,
+    "h": 320,
+    "selector": ".home-showcase-header",
+    "y": 2151,
+    "rect": {
+      "x": 0,
+      "y": -0.15625,
+      "width": 568,
+      "height": 294.28125,
+      "top": -0.15625,
+      "right": 568,
+      "bottom": 294.125,
+      "left": 0
+    },
+    "pin": [],
+    "triggers": [
+      {
+        "id": "home-about-reveal",
+        "progress": 1,
+        "start": 637,
+        "end": 1442
+      },
+      {
+        "id": "home-execution-heading",
+        "progress": 0,
+        "start": 8926,
+        "end": 9316
+      },
+      {
+        "id": "home-execution-stack",
+        "progress": 0,
+        "start": 9085,
+        "end": 10032
+      },
+      {
+        "id": "home-showcase-marquee-velocity",
+        "progress": 1,
+        "start": 1282,
+        "end": 2151
+      },
+      {
+        "id": "home-showcase-card-0",
+        "progress": 0,
+        "start": 2173,
+        "end": 3021
+      },
+      {
+        "id": "home-showcase-card-1",
+        "progress": 0,
+        "start": 2769,
+        "end": 3617
+      },
+      {
+        "id": "home-showcase-card-2",
+        "progress": 0,
+        "start": 3365,
+        "end": 4213
+      },
+      {
+        "id": "home-showcase-card-3",
+        "progress": 0,
+        "start": 3961,
+        "end": 4809
+      },
+      {
+        "id": "home-showcase-card-4",
+        "progress": 0,
+        "start": 4557,
+        "end": 5405
+      },
+      {
+        "id": "home-showcase-card-5",
+        "progress": 0,
+        "start": 5153,
+        "end": 6001
+      },
+      {
+        "id": "home-services-path",
+        "progress": 0,
+        "start": 6243,
+        "end": 8672
+      }
+    ],
+    "labels": [
+      {
+        "label": "events",
+        "rect": {
+          "x": 128.078125,
+          "y": -1838.75,
+          "width": 71.53125,
+          "height": 42.3125,
+          "top": -1838.75,
+          "right": 199.609375,
+          "bottom": -1796.4375,
+          "left": 128.078125
+        }
+      },
+      {
+        "label": "exhibitions",
+        "rect": {
+          "x": 212.09375,
+          "y": -1832.96875,
+          "width": 102.875,
+          "height": 36.53125,
+          "top": -1832.96875,
+          "right": 314.96875,
+          "bottom": -1796.4375,
+          "left": 212.09375
+        }
+      },
+      {
+        "label": "experiences",
+        "rect": {
+          "x": 327.453125,
+          "y": -1827.1875,
+          "width": 112.453125,
+          "height": 30.75,
+          "top": -1827.1875,
+          "right": 439.90625,
+          "bottom": -1796.4375,
+          "left": 327.453125
+        }
+      },
+      {
+        "label": "creative",
+        "rect": {
+          "x": 112.5,
+          "y": -778.46875,
+          "width": 161.265625,
+          "height": 37.15625,
+          "top": -778.46875,
+          "right": 273.765625,
+          "bottom": -741.3125,
+          "left": 112.5
+        }
+      },
+      {
+        "label": "planning",
+        "rect": {
+          "x": 285.765625,
+          "y": -774.875,
+          "width": 169.734375,
+          "height": 37.15625,
+          "top": -774.875,
+          "right": 455.5,
+          "bottom": -737.71875,
+          "left": 285.765625
+        }
+      },
+      {
+        "label": "execution",
+        "rect": {
+          "x": 185.953125,
+          "y": -725.71875,
+          "width": 196.078125,
+          "height": 37.15625,
+          "top": -725.71875,
+          "right": 382.03125,
+          "bottom": -688.5625,
+          "left": 185.953125
+        }
+      }
+    ]
+  },
+  {
+    "route": "/about",
+    "w": 568,
+    "rules": [
+      {
+        "position": "relative",
+        "top": "0px",
+        "height": 296.828125
+      },
+      {
+        "position": "relative",
+        "top": "0px",
+        "height": 296.828125
+      },
+      {
+        "position": "relative",
+        "top": "0px",
+        "height": 296.828125
+      },
+      {
+        "position": "relative",
+        "top": "0px",
+        "height": 296.828125
+      }
+    ]
+  }
+]

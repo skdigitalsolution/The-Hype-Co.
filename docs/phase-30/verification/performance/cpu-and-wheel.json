@@ -1,0 +1,148 @@
+{
+  "method": "Final production preview, cold cache, viewport 390×844, Chrome CPU 1x/4x, no network throttling. Separate desktop native wheel event. Not physical mobile.",
+  "rows": [
+    {
+      "route": "/",
+      "rate": 1,
+      "lcp": [
+        688,
+        1156
+      ],
+      "cls": 0.004886340143091887,
+      "long": [
+        115,
+        90
+      ],
+      "fcp": 688,
+      "bytes": 2951952,
+      "requests": 21,
+      "homePosters": [
+        "http://127.0.0.1:4181/assets/posters/hero-mobile-poster.webp"
+      ],
+      "mp4": 1
+    },
+    {
+      "route": "/work",
+      "rate": 1,
+      "lcp": [
+        456,
+        656,
+        1444
+      ],
+      "cls": 0.0044601876692877285,
+      "long": [],
+      "fcp": 456,
+      "bytes": 510988,
+      "requests": 22,
+      "homePosters": [],
+      "mp4": 0
+    },
+    {
+      "route": "/services",
+      "rate": 1,
+      "lcp": [
+        440,
+        672,
+        876
+      ],
+      "cls": 0.010159806261659004,
+      "long": [
+        78,
+        60
+      ],
+      "fcp": 440,
+      "bytes": 436503,
+      "requests": 21,
+      "homePosters": [],
+      "mp4": 0
+    },
+    {
+      "route": "/",
+      "rate": 4,
+      "lcp": [
+        1088
+      ],
+      "cls": 0.00024826227208249175,
+      "long": [
+        51,
+        501,
+        61,
+        220,
+        73,
+        99,
+        53,
+        651,
+        76
+      ],
+      "fcp": 1088,
+      "bytes": 2951952,
+      "requests": 21,
+      "homePosters": [
+        "http://127.0.0.1:4181/assets/posters/hero-mobile-poster.webp"
+      ],
+      "mp4": 1
+    },
+    {
+      "route": "/work",
+      "rate": 4,
+      "lcp": [
+        240,
+        740
+      ],
+      "cls": 0,
+      "long": [
+        237,
+        83,
+        311,
+        50
+      ],
+      "fcp": 240,
+      "bytes": 510988,
+      "requests": 22,
+      "homePosters": [],
+      "mp4": 0
+    },
+    {
+      "route": "/services",
+      "rate": 4,
+      "lcp": [
+        268,
+        1020
+      ],
+      "cls": 0,
+      "long": [
+        50,
+        377,
+        194,
+        313
+      ],
+      "fcp": 268,
+      "bytes": 436503,
+      "requests": 21,
+      "homePosters": [],
+      "mp4": 0
+    }
+  ],
+  "wheel": [
+    {
+      "ms": 0,
+      "y": 54
+    },
+    {
+      "ms": 100,
+      "y": 302
+    },
+    {
+      "ms": 300,
+      "y": 453
+    },
+    {
+      "ms": 600,
+      "y": 493
+    },
+    {
+      "ms": 1200,
+      "y": 500
+    }
+  ]
+}

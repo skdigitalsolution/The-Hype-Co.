@@ -1,0 +1,1 @@
+import fs from'node:fs';const p='tools/phase30-report.mjs';let s=fs.readFileSync(p,'utf8');s=s.replace('beforePin:b.pin?.[0]?.distance,afterPin:a?.pin?.[0]?.distance',"beforePin:b.selector==='.home-about'?b.pin?.[0]?.distance:undefined,afterPin:b.selector==='.home-about'?a?.pin?.[0]?.distance:undefined");fs.writeFileSync(p,s);

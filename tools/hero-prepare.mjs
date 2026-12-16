@@ -1,0 +1,1 @@
+import fs from'node:fs';for(const d of['after','regressions','motion','comparisons'])fs.mkdirSync('docs/hero-refinement/verification/'+d,{recursive:true});fs.writeFileSync('tools/hero-checks.mjs',fs.readFileSync('tools/phase30-checks.mjs','utf8').replaceAll('docs/phase-30/','docs/hero-refinement/'));

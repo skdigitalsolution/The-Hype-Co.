@@ -1,0 +1,2758 @@
+[
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/",
+    "time": 1797421595897.7,
+    "entries": [
+      {
+        "file": "index-DYj3eX9P.js",
+        "bytes": 156693,
+        "encoded": 45123,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "index-D79LQTHg.css",
+        "bytes": 74929,
+        "encoded": 15065,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/",
+    "time": 1797421566378.8,
+    "entries": [
+      {
+        "file": "index-DYj3eX9P.js",
+        "bytes": 156693,
+        "encoded": 45123,
+        "transfer": 45423
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 890
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 62943
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 6497
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 95693
+      },
+      {
+        "file": "index-D79LQTHg.css",
+        "bytes": 74929,
+        "encoded": 15065,
+        "transfer": 15365
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/work?contactdepth30",
+    "time": 1797421299507.6,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-CH8ww0z-.js",
+        "bytes": 17266,
+        "encoded": 6031,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-Dva0zJ72.css",
+        "bytes": 6695,
+        "encoded": 1996,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/?pins30",
+    "time": 1797421499494.2,
+    "entries": [
+      {
+        "file": "index-DYj3eX9P.js",
+        "bytes": 156693,
+        "encoded": 45123,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "index-D79LQTHg.css",
+        "bytes": 74929,
+        "encoded": 15065,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/about",
+    "time": 1797421483775.4,
+    "entries": [
+      {
+        "file": "index-DYj3eX9P.js",
+        "bytes": 156693,
+        "encoded": 45123,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "index-D79LQTHg.css",
+        "bytes": 74929,
+        "encoded": 15065,
+        "transfer": 300
+      },
+      {
+        "file": "AboutPage-Cj9rK22n.js",
+        "bytes": 19760,
+        "encoded": 5957,
+        "transfer": 6257
+      },
+      {
+        "file": "AboutPage-COw9-8ff.css",
+        "bytes": 10558,
+        "encoded": 2787,
+        "transfer": 3087
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/",
+    "time": 1797421451244.5,
+    "entries": [
+      {
+        "file": "index-DYj3eX9P.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "index-D79LQTHg.css",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797421267849.3,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "ServicesPage-ik0pH5fA.js",
+        "bytes": 26107,
+        "encoded": 7941,
+        "transfer": 300
+      },
+      {
+        "file": "ServicesPage-DJomscBs.css",
+        "bytes": 13972,
+        "encoded": 2799,
+        "transfer": 300
+      },
+      {
+        "file": "AboutPage-DQYwIS2_.js",
+        "bytes": 19760,
+        "encoded": 5955,
+        "transfer": 6255
+      },
+      {
+        "file": "AboutPage-COw9-8ff.css",
+        "bytes": 10558,
+        "encoded": 2787,
+        "transfer": 3087
+      },
+      {
+        "file": "WorkPage-CH8ww0z-.js",
+        "bytes": 17266,
+        "encoded": 6031,
+        "transfer": 6331
+      },
+      {
+        "file": "WorkPage-Dva0zJ72.css",
+        "bytes": 6695,
+        "encoded": 1996,
+        "transfer": 2296
+      },
+      {
+        "file": "EventsLiveExperiencesPage-DI_n9iTc.js",
+        "bytes": 10384,
+        "encoded": 4175,
+        "transfer": 4475
+      },
+      {
+        "file": "ServiceDetailLayout-CqUZJ7Fk.js",
+        "bytes": 20465,
+        "encoded": 5048,
+        "transfer": 5348
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 3339
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-CdmkqVHP.js",
+        "bytes": 22486,
+        "encoded": 7608,
+        "transfer": 7908
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-9LpLZTzQ.css",
+        "bytes": 6112,
+        "encoded": 1474,
+        "transfer": 1774
+      },
+      {
+        "file": "ExperientialMarketingPage-80POKWW3.js",
+        "bytes": 22963,
+        "encoded": 7742,
+        "transfer": 8042
+      },
+      {
+        "file": "ExperientialMarketingPage-DBaiwPnw.css",
+        "bytes": 5162,
+        "encoded": 1281,
+        "transfer": 1581
+      },
+      {
+        "file": "MiceCorporateTravelPage-BtgOhtQf.js",
+        "bytes": 20810,
+        "encoded": 7161,
+        "transfer": 7461
+      },
+      {
+        "file": "MiceCorporateTravelPage-CfZq4eMI.css",
+        "bytes": 7077,
+        "encoded": 1616,
+        "transfer": 1916
+      },
+      {
+        "file": "WeddingsSocialPage-4QycsIwj.js",
+        "bytes": 10079,
+        "encoded": 3780,
+        "transfer": 4080
+      },
+      {
+        "file": "WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 1743,
+        "encoded": 476,
+        "transfer": 776
+      },
+      {
+        "file": "SportsEntertainmentPage-BNrLYIPu.js",
+        "bytes": 13363,
+        "encoded": 5401,
+        "transfer": 5701
+      },
+      {
+        "file": "SportsEntertainmentPage-DhQ9bOo0.css",
+        "bytes": 2332,
+        "encoded": 606,
+        "transfer": 906
+      },
+      {
+        "file": "DigitalVisualPage-DxBjSVym.js",
+        "bytes": 9532,
+        "encoded": 3615,
+        "transfer": 3915
+      },
+      {
+        "file": "DigitalVisualPage-JUx9a8ml.css",
+        "bytes": 1420,
+        "encoded": 435,
+        "transfer": 735
+      },
+      {
+        "file": "PrMediaPage-DMegfGQH.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 4199
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 724
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/",
+    "time": 1797421218858.6,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 45424
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 890
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 62943
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 95693
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 6497
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 15347
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/work?motion30",
+    "time": 1797421135959.5,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-CH8ww0z-.js",
+        "bytes": 17266,
+        "encoded": 6031,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-Dva0zJ72.css",
+        "bytes": 6695,
+        "encoded": 1996,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/work?phase30zoom",
+    "time": 1797421085711,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-CH8ww0z-.js",
+        "bytes": 17266,
+        "encoded": 6031,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-Dva0zJ72.css",
+        "bytes": 6695,
+        "encoded": 1996,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/about",
+    "time": 1797421079735.7,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-CH8ww0z-.js",
+        "bytes": 17266,
+        "encoded": 6031,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-Dva0zJ72.css",
+        "bytes": 6695,
+        "encoded": 1996,
+        "transfer": 300
+      },
+      {
+        "file": "AboutPage-DQYwIS2_.js",
+        "bytes": 19760,
+        "encoded": 5955,
+        "transfer": 300
+      },
+      {
+        "file": "AboutPage-COw9-8ff.css",
+        "bytes": 10558,
+        "encoded": 2787,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797421046414.9,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "EventsLiveExperiencesPage-DI_n9iTc.js",
+        "bytes": 10384,
+        "encoded": 4175,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-CqUZJ7Fk.js",
+        "bytes": 20465,
+        "encoded": 5048,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 300
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-CdmkqVHP.js",
+        "bytes": 22486,
+        "encoded": 7608,
+        "transfer": 300
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-9LpLZTzQ.css",
+        "bytes": 6112,
+        "encoded": 1474,
+        "transfer": 300
+      },
+      {
+        "file": "ExperientialMarketingPage-80POKWW3.js",
+        "bytes": 22963,
+        "encoded": 7742,
+        "transfer": 300
+      },
+      {
+        "file": "ExperientialMarketingPage-DBaiwPnw.css",
+        "bytes": 5162,
+        "encoded": 1281,
+        "transfer": 300
+      },
+      {
+        "file": "MiceCorporateTravelPage-BtgOhtQf.js",
+        "bytes": 20810,
+        "encoded": 7161,
+        "transfer": 300
+      },
+      {
+        "file": "MiceCorporateTravelPage-CfZq4eMI.css",
+        "bytes": 7077,
+        "encoded": 1616,
+        "transfer": 300
+      },
+      {
+        "file": "WeddingsSocialPage-4QycsIwj.js",
+        "bytes": 10079,
+        "encoded": 3780,
+        "transfer": 300
+      },
+      {
+        "file": "WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 1743,
+        "encoded": 476,
+        "transfer": 300
+      },
+      {
+        "file": "SportsEntertainmentPage-BNrLYIPu.js",
+        "bytes": 13363,
+        "encoded": 5401,
+        "transfer": 300
+      },
+      {
+        "file": "SportsEntertainmentPage-DhQ9bOo0.css",
+        "bytes": 2332,
+        "encoded": 606,
+        "transfer": 300
+      },
+      {
+        "file": "DigitalVisualPage-DxBjSVym.js",
+        "bytes": 9532,
+        "encoded": 3615,
+        "transfer": 300
+      },
+      {
+        "file": "DigitalVisualPage-JUx9a8ml.css",
+        "bytes": 1420,
+        "encoded": 435,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-DMegfGQH.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/work?qa30-chrome",
+    "time": 1797421005513,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-CH8ww0z-.js",
+        "bytes": 17266,
+        "encoded": 6031,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-Dva0zJ72.css",
+        "bytes": 6695,
+        "encoded": 1996,
+        "transfer": 300
+      },
+      {
+        "file": "SportsEntertainmentPage-BNrLYIPu.js",
+        "bytes": 13363,
+        "encoded": 5401,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-CqUZJ7Fk.js",
+        "bytes": 20465,
+        "encoded": 5048,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 300
+      },
+      {
+        "file": "SportsEntertainmentPage-DhQ9bOo0.css",
+        "bytes": 2332,
+        "encoded": 606,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797420936089,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "AboutPage-DQYwIS2_.js",
+        "bytes": 19760,
+        "encoded": 5955,
+        "transfer": 300
+      },
+      {
+        "file": "AboutPage-COw9-8ff.css",
+        "bytes": 10558,
+        "encoded": 2787,
+        "transfer": 300
+      },
+      {
+        "file": "ServicesPage-ik0pH5fA.js",
+        "bytes": 26107,
+        "encoded": 7941,
+        "transfer": 300
+      },
+      {
+        "file": "ServicesPage-DJomscBs.css",
+        "bytes": 13972,
+        "encoded": 2799,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-CH8ww0z-.js",
+        "bytes": 17266,
+        "encoded": 6031,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-Dva0zJ72.css",
+        "bytes": 6695,
+        "encoded": 1996,
+        "transfer": 300
+      },
+      {
+        "file": "EventsLiveExperiencesPage-DI_n9iTc.js",
+        "bytes": 10384,
+        "encoded": 4175,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-CqUZJ7Fk.js",
+        "bytes": 20465,
+        "encoded": 5048,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 300
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-CdmkqVHP.js",
+        "bytes": 22486,
+        "encoded": 7608,
+        "transfer": 300
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-9LpLZTzQ.css",
+        "bytes": 6112,
+        "encoded": 1474,
+        "transfer": 300
+      },
+      {
+        "file": "ExperientialMarketingPage-80POKWW3.js",
+        "bytes": 22963,
+        "encoded": 7742,
+        "transfer": 300
+      },
+      {
+        "file": "ExperientialMarketingPage-DBaiwPnw.css",
+        "bytes": 5162,
+        "encoded": 1281,
+        "transfer": 300
+      },
+      {
+        "file": "MiceCorporateTravelPage-BtgOhtQf.js",
+        "bytes": 20810,
+        "encoded": 7161,
+        "transfer": 300
+      },
+      {
+        "file": "MiceCorporateTravelPage-CfZq4eMI.css",
+        "bytes": 7077,
+        "encoded": 1616,
+        "transfer": 300
+      },
+      {
+        "file": "WeddingsSocialPage-4QycsIwj.js",
+        "bytes": 10079,
+        "encoded": 3780,
+        "transfer": 300
+      },
+      {
+        "file": "WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 1743,
+        "encoded": 476,
+        "transfer": 300
+      },
+      {
+        "file": "SportsEntertainmentPage-BNrLYIPu.js",
+        "bytes": 13363,
+        "encoded": 5401,
+        "transfer": 300
+      },
+      {
+        "file": "SportsEntertainmentPage-DhQ9bOo0.css",
+        "bytes": 2332,
+        "encoded": 606,
+        "transfer": 300
+      },
+      {
+        "file": "DigitalVisualPage-DxBjSVym.js",
+        "bytes": 9532,
+        "encoded": 3615,
+        "transfer": 300
+      },
+      {
+        "file": "DigitalVisualPage-JUx9a8ml.css",
+        "bytes": 1420,
+        "encoded": 435,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-DMegfGQH.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797420902638,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "ServicesPage-ik0pH5fA.js",
+        "bytes": 26107,
+        "encoded": 7941,
+        "transfer": 8241
+      },
+      {
+        "file": "ServicesPage-DJomscBs.css",
+        "bytes": 13972,
+        "encoded": 2799,
+        "transfer": 3099
+      },
+      {
+        "file": "AboutPage-DQYwIS2_.js",
+        "bytes": 19760,
+        "encoded": 5955,
+        "transfer": 300
+      },
+      {
+        "file": "AboutPage-COw9-8ff.css",
+        "bytes": 10558,
+        "encoded": 2787,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-CH8ww0z-.js",
+        "bytes": 17266,
+        "encoded": 6031,
+        "transfer": 6331
+      },
+      {
+        "file": "WorkPage-Dva0zJ72.css",
+        "bytes": 6695,
+        "encoded": 1996,
+        "transfer": 2296
+      },
+      {
+        "file": "EventsLiveExperiencesPage-DI_n9iTc.js",
+        "bytes": 10384,
+        "encoded": 4175,
+        "transfer": 4475
+      },
+      {
+        "file": "ServiceDetailLayout-CqUZJ7Fk.js",
+        "bytes": 20465,
+        "encoded": 5048,
+        "transfer": 5348
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 3339
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-CdmkqVHP.js",
+        "bytes": 22486,
+        "encoded": 7608,
+        "transfer": 7908
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-9LpLZTzQ.css",
+        "bytes": 6112,
+        "encoded": 1474,
+        "transfer": 1774
+      },
+      {
+        "file": "ExperientialMarketingPage-80POKWW3.js",
+        "bytes": 22963,
+        "encoded": 7742,
+        "transfer": 8042
+      },
+      {
+        "file": "ExperientialMarketingPage-DBaiwPnw.css",
+        "bytes": 5162,
+        "encoded": 1281,
+        "transfer": 1581
+      },
+      {
+        "file": "MiceCorporateTravelPage-BtgOhtQf.js",
+        "bytes": 20810,
+        "encoded": 7161,
+        "transfer": 7461
+      },
+      {
+        "file": "MiceCorporateTravelPage-CfZq4eMI.css",
+        "bytes": 7077,
+        "encoded": 1616,
+        "transfer": 1916
+      },
+      {
+        "file": "WeddingsSocialPage-4QycsIwj.js",
+        "bytes": 10079,
+        "encoded": 3780,
+        "transfer": 4080
+      },
+      {
+        "file": "WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 1743,
+        "encoded": 476,
+        "transfer": 776
+      },
+      {
+        "file": "SportsEntertainmentPage-BNrLYIPu.js",
+        "bytes": 13363,
+        "encoded": 5401,
+        "transfer": 5701
+      },
+      {
+        "file": "SportsEntertainmentPage-DhQ9bOo0.css",
+        "bytes": 2332,
+        "encoded": 606,
+        "transfer": 906
+      },
+      {
+        "file": "DigitalVisualPage-DxBjSVym.js",
+        "bytes": 9532,
+        "encoded": 3615,
+        "transfer": 3915
+      },
+      {
+        "file": "DigitalVisualPage-JUx9a8ml.css",
+        "bytes": 1420,
+        "encoded": 435,
+        "transfer": 735
+      },
+      {
+        "file": "PrMediaPage-DMegfGQH.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 4199
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 724
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/about",
+    "time": 1797420879274.3,
+    "entries": [
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "AboutPage-DQYwIS2_.js",
+        "bytes": 19760,
+        "encoded": 5955,
+        "transfer": 6255
+      },
+      {
+        "file": "AboutPage-COw9-8ff.css",
+        "bytes": 10558,
+        "encoded": 2787,
+        "transfer": 3087
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797420792212.5,
+    "entries": [
+      {
+        "file": "index-C0s529BU.js",
+        "bytes": 156754,
+        "encoded": 45131,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-BRE9wNJj.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-Dllghv7D.js",
+        "bytes": 20465,
+        "encoded": 5049,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797420323842,
+    "entries": [
+      {
+        "file": "index-CUn718Qe.js",
+        "bytes": 156754,
+        "encoded": 45135,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-BdUwdt6Y.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 4199
+      },
+      {
+        "file": "ServiceDetailLayout-D238w5-P.js",
+        "bytes": 20465,
+        "encoded": 5049,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 724
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797421624428.2,
+    "entries": [
+      {
+        "file": "index-DYj3eX9P.js",
+        "bytes": 156693,
+        "encoded": 45123,
+        "transfer": 0
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 0
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 0
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 0
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 0
+      },
+      {
+        "file": "index-D79LQTHg.css",
+        "bytes": 74929,
+        "encoded": 15065,
+        "transfer": 0
+      },
+      {
+        "file": "PrMediaPage-BqAq1-kU.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 4199
+      },
+      {
+        "file": "ServiceDetailLayout-z5XSsUnx.js",
+        "bytes": 20465,
+        "encoded": 5050,
+        "transfer": 5350
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 3339
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 724
+      }
+    ]
+  },
+  {
+    "port": 9227,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797421624708.1,
+    "entries": [
+      {
+        "file": "index-DYj3eX9P.js",
+        "bytes": 156693,
+        "encoded": 45123,
+        "transfer": 0
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 0
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 0
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 0
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 0
+      },
+      {
+        "file": "index-D79LQTHg.css",
+        "bytes": 74929,
+        "encoded": 15065,
+        "transfer": 0
+      },
+      {
+        "file": "PrMediaPage-BqAq1-kU.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 0
+      },
+      {
+        "file": "ServiceDetailLayout-z5XSsUnx.js",
+        "bytes": 20465,
+        "encoded": 5050,
+        "transfer": 0
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 0
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 0
+      }
+    ]
+  },
+  {
+    "port": 9228,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797421572948.6,
+    "entries": [
+      {
+        "file": "index-DYj3eX9P.js",
+        "bytes": 156693,
+        "encoded": 45123,
+        "transfer": 45423
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 890
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 62943
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 95693
+      },
+      {
+        "file": "index-D79LQTHg.css",
+        "bytes": 74929,
+        "encoded": 15065,
+        "transfer": 15365
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 6497
+      },
+      {
+        "file": "PrMediaPage-BqAq1-kU.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 4199
+      },
+      {
+        "file": "ServiceDetailLayout-z5XSsUnx.js",
+        "bytes": 20465,
+        "encoded": 5050,
+        "transfer": 5350
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 3339
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 724
+      }
+    ]
+  },
+  {
+    "port": 9228,
+    "url": "http://127.0.0.1:4181/",
+    "time": 1797421461753.7,
+    "entries": [
+      {
+        "file": "index-DYj3eX9P.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "index-D79LQTHg.css",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9228,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797421222899.3,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "EventsLiveExperiencesPage-DI_n9iTc.js",
+        "bytes": 10384,
+        "encoded": 4175,
+        "transfer": 4475
+      },
+      {
+        "file": "ServiceDetailLayout-CqUZJ7Fk.js",
+        "bytes": 20465,
+        "encoded": 5048,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 300
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-CdmkqVHP.js",
+        "bytes": 22486,
+        "encoded": 7608,
+        "transfer": 7908
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-9LpLZTzQ.css",
+        "bytes": 6112,
+        "encoded": 1474,
+        "transfer": 1774
+      },
+      {
+        "file": "ExperientialMarketingPage-80POKWW3.js",
+        "bytes": 22963,
+        "encoded": 7742,
+        "transfer": 8042
+      },
+      {
+        "file": "ExperientialMarketingPage-DBaiwPnw.css",
+        "bytes": 5162,
+        "encoded": 1281,
+        "transfer": 1581
+      },
+      {
+        "file": "MiceCorporateTravelPage-BtgOhtQf.js",
+        "bytes": 20810,
+        "encoded": 7161,
+        "transfer": 7461
+      },
+      {
+        "file": "MiceCorporateTravelPage-CfZq4eMI.css",
+        "bytes": 7077,
+        "encoded": 1616,
+        "transfer": 1916
+      },
+      {
+        "file": "WeddingsSocialPage-4QycsIwj.js",
+        "bytes": 10079,
+        "encoded": 3780,
+        "transfer": 4080
+      },
+      {
+        "file": "WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 1743,
+        "encoded": 476,
+        "transfer": 776
+      },
+      {
+        "file": "SportsEntertainmentPage-BNrLYIPu.js",
+        "bytes": 13363,
+        "encoded": 5401,
+        "transfer": 5701
+      },
+      {
+        "file": "SportsEntertainmentPage-DhQ9bOo0.css",
+        "bytes": 2332,
+        "encoded": 606,
+        "transfer": 906
+      },
+      {
+        "file": "DigitalVisualPage-DxBjSVym.js",
+        "bytes": 9532,
+        "encoded": 3615,
+        "transfer": 3915
+      },
+      {
+        "file": "DigitalVisualPage-JUx9a8ml.css",
+        "bytes": 1420,
+        "encoded": 435,
+        "transfer": 735
+      },
+      {
+        "file": "PrMediaPage-DMegfGQH.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9228,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797421210370,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 45424
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 890
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 62943
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 95693
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 6497
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 15347
+      },
+      {
+        "file": "PrMediaPage-DMegfGQH.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 4199
+      },
+      {
+        "file": "ServiceDetailLayout-CqUZJ7Fk.js",
+        "bytes": 20465,
+        "encoded": 5048,
+        "transfer": 5348
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 3339
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 724
+      }
+    ]
+  },
+  {
+    "port": 9228,
+    "url": "http://127.0.0.1:4181/work?phase30zoom",
+    "time": 1797421081073.5,
+    "entries": [
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-CH8ww0z-.js",
+        "bytes": 17266,
+        "encoded": 6031,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-Dva0zJ72.css",
+        "bytes": 6695,
+        "encoded": 1996,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9228,
+    "url": "http://127.0.0.1:4181/about",
+    "time": 1797421074308.5,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-CH8ww0z-.js",
+        "bytes": 17266,
+        "encoded": 6031,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-Dva0zJ72.css",
+        "bytes": 6695,
+        "encoded": 1996,
+        "transfer": 300
+      },
+      {
+        "file": "AboutPage-DQYwIS2_.js",
+        "bytes": 19760,
+        "encoded": 5955,
+        "transfer": 300
+      },
+      {
+        "file": "AboutPage-COw9-8ff.css",
+        "bytes": 10558,
+        "encoded": 2787,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9228,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797421040767.6,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "EventsLiveExperiencesPage-DI_n9iTc.js",
+        "bytes": 10384,
+        "encoded": 4175,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-CqUZJ7Fk.js",
+        "bytes": 20465,
+        "encoded": 5048,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 300
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-CdmkqVHP.js",
+        "bytes": 22486,
+        "encoded": 7608,
+        "transfer": 300
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-9LpLZTzQ.css",
+        "bytes": 6112,
+        "encoded": 1474,
+        "transfer": 300
+      },
+      {
+        "file": "ExperientialMarketingPage-80POKWW3.js",
+        "bytes": 22963,
+        "encoded": 7742,
+        "transfer": 300
+      },
+      {
+        "file": "ExperientialMarketingPage-DBaiwPnw.css",
+        "bytes": 5162,
+        "encoded": 1281,
+        "transfer": 300
+      },
+      {
+        "file": "MiceCorporateTravelPage-BtgOhtQf.js",
+        "bytes": 20810,
+        "encoded": 7161,
+        "transfer": 300
+      },
+      {
+        "file": "MiceCorporateTravelPage-CfZq4eMI.css",
+        "bytes": 7077,
+        "encoded": 1616,
+        "transfer": 300
+      },
+      {
+        "file": "WeddingsSocialPage-4QycsIwj.js",
+        "bytes": 10079,
+        "encoded": 3780,
+        "transfer": 300
+      },
+      {
+        "file": "WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 1743,
+        "encoded": 476,
+        "transfer": 300
+      },
+      {
+        "file": "SportsEntertainmentPage-BNrLYIPu.js",
+        "bytes": 13363,
+        "encoded": 5401,
+        "transfer": 300
+      },
+      {
+        "file": "SportsEntertainmentPage-DhQ9bOo0.css",
+        "bytes": 2332,
+        "encoded": 606,
+        "transfer": 300
+      },
+      {
+        "file": "DigitalVisualPage-DxBjSVym.js",
+        "bytes": 9532,
+        "encoded": 3615,
+        "transfer": 300
+      },
+      {
+        "file": "DigitalVisualPage-JUx9a8ml.css",
+        "bytes": 1420,
+        "encoded": 435,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-DMegfGQH.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9228,
+    "url": "http://127.0.0.1:4181/work?qa30-edge",
+    "time": 1797421000847,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-CH8ww0z-.js",
+        "bytes": 17266,
+        "encoded": 6031,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-Dva0zJ72.css",
+        "bytes": 6695,
+        "encoded": 1996,
+        "transfer": 300
+      },
+      {
+        "file": "SportsEntertainmentPage-BNrLYIPu.js",
+        "bytes": 13363,
+        "encoded": 5401,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-CqUZJ7Fk.js",
+        "bytes": 20465,
+        "encoded": 5048,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 300
+      },
+      {
+        "file": "SportsEntertainmentPage-DhQ9bOo0.css",
+        "bytes": 2332,
+        "encoded": 606,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9228,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797420929472.5,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 0,
+        "encoded": 0,
+        "transfer": 300
+      },
+      {
+        "file": "AboutPage-DQYwIS2_.js",
+        "bytes": 19760,
+        "encoded": 5955,
+        "transfer": 300
+      },
+      {
+        "file": "AboutPage-COw9-8ff.css",
+        "bytes": 10558,
+        "encoded": 2787,
+        "transfer": 300
+      },
+      {
+        "file": "ServicesPage-ik0pH5fA.js",
+        "bytes": 26107,
+        "encoded": 7941,
+        "transfer": 300
+      },
+      {
+        "file": "ServicesPage-DJomscBs.css",
+        "bytes": 13972,
+        "encoded": 2799,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-CH8ww0z-.js",
+        "bytes": 17266,
+        "encoded": 6031,
+        "transfer": 300
+      },
+      {
+        "file": "WorkPage-Dva0zJ72.css",
+        "bytes": 6695,
+        "encoded": 1996,
+        "transfer": 300
+      },
+      {
+        "file": "EventsLiveExperiencesPage-DI_n9iTc.js",
+        "bytes": 10384,
+        "encoded": 4175,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-CqUZJ7Fk.js",
+        "bytes": 20465,
+        "encoded": 5048,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 300
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-CdmkqVHP.js",
+        "bytes": 22486,
+        "encoded": 7608,
+        "transfer": 300
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-9LpLZTzQ.css",
+        "bytes": 6112,
+        "encoded": 1474,
+        "transfer": 300
+      },
+      {
+        "file": "ExperientialMarketingPage-80POKWW3.js",
+        "bytes": 22963,
+        "encoded": 7742,
+        "transfer": 300
+      },
+      {
+        "file": "ExperientialMarketingPage-DBaiwPnw.css",
+        "bytes": 5162,
+        "encoded": 1281,
+        "transfer": 300
+      },
+      {
+        "file": "MiceCorporateTravelPage-BtgOhtQf.js",
+        "bytes": 20810,
+        "encoded": 7161,
+        "transfer": 300
+      },
+      {
+        "file": "MiceCorporateTravelPage-CfZq4eMI.css",
+        "bytes": 7077,
+        "encoded": 1616,
+        "transfer": 300
+      },
+      {
+        "file": "WeddingsSocialPage-4QycsIwj.js",
+        "bytes": 10079,
+        "encoded": 3780,
+        "transfer": 300
+      },
+      {
+        "file": "WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 1743,
+        "encoded": 476,
+        "transfer": 300
+      },
+      {
+        "file": "SportsEntertainmentPage-BNrLYIPu.js",
+        "bytes": 13363,
+        "encoded": 5401,
+        "transfer": 300
+      },
+      {
+        "file": "SportsEntertainmentPage-DhQ9bOo0.css",
+        "bytes": 2332,
+        "encoded": 606,
+        "transfer": 300
+      },
+      {
+        "file": "DigitalVisualPage-DxBjSVym.js",
+        "bytes": 9532,
+        "encoded": 3615,
+        "transfer": 300
+      },
+      {
+        "file": "DigitalVisualPage-JUx9a8ml.css",
+        "bytes": 1420,
+        "encoded": 435,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-DMegfGQH.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 300
+      }
+    ]
+  },
+  {
+    "port": 9228,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797420895777.9,
+    "entries": [
+      {
+        "file": "index-DefSqEan.js",
+        "bytes": 156693,
+        "encoded": 45124,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "ServicesPage-ik0pH5fA.js",
+        "bytes": 26107,
+        "encoded": 7941,
+        "transfer": 8241
+      },
+      {
+        "file": "ServicesPage-DJomscBs.css",
+        "bytes": 13972,
+        "encoded": 2799,
+        "transfer": 3099
+      },
+      {
+        "file": "AboutPage-DQYwIS2_.js",
+        "bytes": 19760,
+        "encoded": 5955,
+        "transfer": 6255
+      },
+      {
+        "file": "AboutPage-COw9-8ff.css",
+        "bytes": 10558,
+        "encoded": 2787,
+        "transfer": 3087
+      },
+      {
+        "file": "WorkPage-CH8ww0z-.js",
+        "bytes": 17266,
+        "encoded": 6031,
+        "transfer": 6331
+      },
+      {
+        "file": "WorkPage-Dva0zJ72.css",
+        "bytes": 6695,
+        "encoded": 1996,
+        "transfer": 2296
+      },
+      {
+        "file": "EventsLiveExperiencesPage-DI_n9iTc.js",
+        "bytes": 10384,
+        "encoded": 4175,
+        "transfer": 4475
+      },
+      {
+        "file": "ServiceDetailLayout-CqUZJ7Fk.js",
+        "bytes": 20465,
+        "encoded": 5048,
+        "transfer": 5348
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 3339
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-CdmkqVHP.js",
+        "bytes": 22486,
+        "encoded": 7608,
+        "transfer": 7908
+      },
+      {
+        "file": "ExhibitionsTradeShowsPage-9LpLZTzQ.css",
+        "bytes": 6112,
+        "encoded": 1474,
+        "transfer": 1774
+      },
+      {
+        "file": "ExperientialMarketingPage-80POKWW3.js",
+        "bytes": 22963,
+        "encoded": 7742,
+        "transfer": 8042
+      },
+      {
+        "file": "ExperientialMarketingPage-DBaiwPnw.css",
+        "bytes": 5162,
+        "encoded": 1281,
+        "transfer": 1581
+      },
+      {
+        "file": "MiceCorporateTravelPage-BtgOhtQf.js",
+        "bytes": 20810,
+        "encoded": 7161,
+        "transfer": 7461
+      },
+      {
+        "file": "MiceCorporateTravelPage-CfZq4eMI.css",
+        "bytes": 7077,
+        "encoded": 1616,
+        "transfer": 1916
+      },
+      {
+        "file": "WeddingsSocialPage-4QycsIwj.js",
+        "bytes": 10079,
+        "encoded": 3780,
+        "transfer": 4080
+      },
+      {
+        "file": "WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 1743,
+        "encoded": 476,
+        "transfer": 776
+      },
+      {
+        "file": "SportsEntertainmentPage-BNrLYIPu.js",
+        "bytes": 13363,
+        "encoded": 5401,
+        "transfer": 5701
+      },
+      {
+        "file": "SportsEntertainmentPage-DhQ9bOo0.css",
+        "bytes": 2332,
+        "encoded": 606,
+        "transfer": 906
+      },
+      {
+        "file": "DigitalVisualPage-DxBjSVym.js",
+        "bytes": 9532,
+        "encoded": 3615,
+        "transfer": 3915
+      },
+      {
+        "file": "DigitalVisualPage-JUx9a8ml.css",
+        "bytes": 1420,
+        "encoded": 435,
+        "transfer": 735
+      },
+      {
+        "file": "PrMediaPage-DMegfGQH.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 4199
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 724
+      }
+    ]
+  },
+  {
+    "port": 9228,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797420697394.1,
+    "entries": [
+      {
+        "file": "index-C0s529BU.js",
+        "bytes": 156754,
+        "encoded": 45131,
+        "transfer": 300
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 300
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 300
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-BRE9wNJj.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 4199
+      },
+      {
+        "file": "ServiceDetailLayout-Dllghv7D.js",
+        "bytes": 20465,
+        "encoded": 5049,
+        "transfer": 300
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 300
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 724
+      }
+    ]
+  },
+  {
+    "port": 9228,
+    "url": "http://127.0.0.1:4181/services/pr-media-engagement",
+    "time": 1797420294942.7,
+    "entries": [
+      {
+        "file": "index-CUn718Qe.js",
+        "bytes": 156754,
+        "encoded": 45135,
+        "transfer": 45435
+      },
+      {
+        "file": "rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 590,
+        "encoded": 590,
+        "transfer": 890
+      },
+      {
+        "file": "vendor-gsap-DUMqESBb.js",
+        "bytes": 158470,
+        "encoded": 62643,
+        "transfer": 62943
+      },
+      {
+        "file": "vendor-react-BoH0j50O.js",
+        "bytes": 306052,
+        "encoded": 95393,
+        "transfer": 95693
+      },
+      {
+        "file": "vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 22161,
+        "encoded": 6197,
+        "transfer": 6497
+      },
+      {
+        "file": "index-C6I2FCn5.css",
+        "bytes": 74860,
+        "encoded": 15047,
+        "transfer": 15347
+      },
+      {
+        "file": "PrMediaPage-BdUwdt6Y.js",
+        "bytes": 10359,
+        "encoded": 3899,
+        "transfer": 4199
+      },
+      {
+        "file": "ServiceDetailLayout-D238w5-P.js",
+        "bytes": 20465,
+        "encoded": 5049,
+        "transfer": 5349
+      },
+      {
+        "file": "ServiceDetailLayout-B1GPkWrr.css",
+        "bytes": 16118,
+        "encoded": 3039,
+        "transfer": 3339
+      },
+      {
+        "file": "PrMediaPage-CdNR9Xo5.css",
+        "bytes": 1252,
+        "encoded": 424,
+        "transfer": 724
+      }
+    ]
+  }
+]

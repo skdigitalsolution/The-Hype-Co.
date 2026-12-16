@@ -1,0 +1,3272 @@
+[
+  {
+    "route": "/",
+    "w": 1440,
+    "brand": [
+      {
+        "time": 196.70000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 230,
+        "stage": "formation"
+      },
+      {
+        "time": 256.29999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 290.90000000596046,
+        "stage": "formation"
+      },
+      {
+        "time": 324.20000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 365.79999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 396.5,
+        "stage": "formation"
+      },
+      {
+        "time": 438,
+        "stage": "assembly"
+      },
+      {
+        "time": 468.59999999403954,
+        "stage": "assembly"
+      },
+      {
+        "time": 507.09999999403954,
+        "stage": "assembly"
+      },
+      {
+        "time": 540,
+        "stage": "assembly"
+      },
+      {
+        "time": 572.0999999940395,
+        "stage": "assembly"
+      },
+      {
+        "time": 609.5999999940395,
+        "stage": "assembly"
+      },
+      {
+        "time": 642.7999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 677,
+        "stage": "assembly"
+      },
+      {
+        "time": 710.4000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 757.2000000029802,
+        "stage": "assembly"
+      },
+      {
+        "time": 787.2999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 818.2999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 856.5999999940395,
+        "stage": "assembly"
+      },
+      {
+        "time": 885.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 922.2999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 960.4000000059605,
+        "stage": "brand-name"
+      },
+      {
+        "time": 993.5999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1025.4000000059605,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1061.4000000059605,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1094.4000000059605,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1137.5999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1169.5999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1200.7999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1247,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1275.9000000059605,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1312.2000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1341.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1379.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1412.7999999970198,
+        "stage": "identity"
+      },
+      {
+        "time": 1446.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1479.5999999940395,
+        "stage": "identity"
+      },
+      {
+        "time": 1526.7999999970198,
+        "stage": "identity"
+      },
+      {
+        "time": 1549.4000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1589.5999999940395,
+        "stage": "identity"
+      },
+      {
+        "time": 1620.5999999940395,
+        "stage": "identity"
+      },
+      {
+        "time": 1661.2000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1694.7000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1728.4000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1759.9000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1794.4000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1835.2000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 1872.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 1903.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 1935.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 1980.5,
+        "stage": "transformation"
+      },
+      {
+        "time": 2015.2000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2043.5999999940395,
+        "stage": "transformation"
+      },
+      {
+        "time": 2080.7000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2114,
+        "stage": "transformation"
+      },
+      {
+        "time": 2148.4000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2181.7999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2214.7000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2250.5,
+        "stage": "transformation"
+      },
+      {
+        "time": 2295.5999999940395,
+        "stage": "transformation"
+      },
+      {
+        "time": 2326.5999999940395,
+        "stage": "transformation"
+      },
+      {
+        "time": 2356.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2398,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2431.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2465.2999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2494.4000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2530.2000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2565.2000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2598.9000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2639.2999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2670.9000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2716.2000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2754.0999999940395,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2891.7999999970198
+      }
+    ],
+    "heading": "We don’t just create events. We create hype.",
+    "pills": [
+      {
+        "text": "Events",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Exhibitions",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Experiences",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "brand": [
+      {
+        "time": 154.80000001192093,
+        "stage": "formation"
+      },
+      {
+        "time": 184.40000000596046,
+        "stage": "formation"
+      },
+      {
+        "time": 207.90000000596046,
+        "stage": "formation"
+      },
+      {
+        "time": 255.6000000089407,
+        "stage": "formation"
+      },
+      {
+        "time": 286.20000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 317.5,
+        "stage": "formation"
+      },
+      {
+        "time": 354.80000001192093,
+        "stage": "formation"
+      },
+      {
+        "time": 385,
+        "stage": "formation"
+      },
+      {
+        "time": 422.1000000089407,
+        "stage": "formation"
+      },
+      {
+        "time": 453.6000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 488.30000001192093,
+        "stage": "assembly"
+      },
+      {
+        "time": 527.1000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 558.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 605.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 637.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 669.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 701.4000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 738.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 769.7000000029802,
+        "stage": "assembly"
+      },
+      {
+        "time": 810.1000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 842.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 874.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 909.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 950.6000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 990.8000000119209,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1023.7000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1057.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1091.4000000059605,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1123.1000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1157.300000011921,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1190.1000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1227.300000011921,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1260.7000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1294.4000000059605,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1342.2000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1376.1000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1408.800000011921,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1443,
+        "stage": "identity"
+      },
+      {
+        "time": 1475,
+        "stage": "identity"
+      },
+      {
+        "time": 1509.2000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1543.300000011921,
+        "stage": "identity"
+      },
+      {
+        "time": 1576.2000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1610,
+        "stage": "identity"
+      },
+      {
+        "time": 1644.300000011921,
+        "stage": "identity"
+      },
+      {
+        "time": 1678.800000011921,
+        "stage": "identity"
+      },
+      {
+        "time": 1719.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1760.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1791.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1822.6000000089407,
+        "stage": "identity"
+      },
+      {
+        "time": 1854.4000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 1896,
+        "stage": "transformation"
+      },
+      {
+        "time": 1930.7000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 1962.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 1996.300000011921,
+        "stage": "transformation"
+      },
+      {
+        "time": 2029.5,
+        "stage": "transformation"
+      },
+      {
+        "time": 2063.5,
+        "stage": "transformation"
+      },
+      {
+        "time": 2098.7000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2133,
+        "stage": "transformation"
+      },
+      {
+        "time": 2180.2000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2211.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2243.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2274.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2313.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2347.1000000089407,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2381.1000000089407,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2414.5,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2448.2000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2494.1000000089407,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2524.300000011921,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2556.300000011921,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2598.4000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2623.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2665.4000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2696.4000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2731.800000011921,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2845.7000000029802
+      }
+    ],
+    "heading": "We don’t just create events. We create hype.",
+    "pills": [
+      {
+        "text": "Events",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Exhibitions",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Experiences",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "route": "/about",
+    "w": 1440,
+    "brand": [
+      {
+        "time": 199.70000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 235.80000001192093,
+        "stage": "formation"
+      },
+      {
+        "time": 267.70000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 303.70000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 343.80000001192093,
+        "stage": "formation"
+      },
+      {
+        "time": 387.90000000596046,
+        "stage": "formation"
+      },
+      {
+        "time": 416.90000000596046,
+        "stage": "formation"
+      },
+      {
+        "time": 447.90000000596046,
+        "stage": "formation"
+      },
+      {
+        "time": 478.90000000596046,
+        "stage": "assembly"
+      },
+      {
+        "time": 518.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 548.4000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 588.3000000119209,
+        "stage": "assembly"
+      },
+      {
+        "time": 622.4000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 653.9000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 689.3000000119209,
+        "stage": "assembly"
+      },
+      {
+        "time": 725,
+        "stage": "assembly"
+      },
+      {
+        "time": 772.6000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 794,
+        "stage": "assembly"
+      },
+      {
+        "time": 832.6000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 873.4000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 904.7000000029802,
+        "stage": "assembly"
+      },
+      {
+        "time": 936.7000000029802,
+        "stage": "assembly"
+      },
+      {
+        "time": 968.7000000029802,
+        "stage": "assembly"
+      },
+      {
+        "time": 1004.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1040.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1074.300000011921,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1107.6000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1155.2000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1178.1000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1219.2000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1251.4000000059605,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1283.300000011921,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1322.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1353.2000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1393.300000011921,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1426.800000011921,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1460.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1495.4000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1531.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1572.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1608.6000000089407,
+        "stage": "identity"
+      },
+      {
+        "time": 1642,
+        "stage": "identity"
+      },
+      {
+        "time": 1673.4000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1707.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1739.300000011921,
+        "stage": "identity"
+      },
+      {
+        "time": 1773.300000011921,
+        "stage": "identity"
+      },
+      {
+        "time": 1808.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1855.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1879,
+        "stage": "transformation"
+      },
+      {
+        "time": 1917.800000011921,
+        "stage": "transformation"
+      },
+      {
+        "time": 1949.7000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 1993.2000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2026.5,
+        "stage": "transformation"
+      },
+      {
+        "time": 2060.5,
+        "stage": "transformation"
+      },
+      {
+        "time": 2090.7000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2123.4000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2160.300000011921,
+        "stage": "transformation"
+      },
+      {
+        "time": 2193.7000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2227.800000011921,
+        "stage": "transformation"
+      },
+      {
+        "time": 2263.2000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2302.7000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2337.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2369.4000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2410.9000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2444.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2477.9000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2509.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2544.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2578.2000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2617.800000011921,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2648.800000011921,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2695.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2725.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2756.4000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2798.9000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2849
+      }
+    ],
+    "heading": "Before the doors open",
+    "pills": [
+      {
+        "text": "Planning",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Production",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "route": "/about",
+    "w": 390,
+    "brand": [
+      {
+        "time": 121.19999998807907,
+        "stage": "formation"
+      },
+      {
+        "time": 164.09999999403954,
+        "stage": "formation"
+      },
+      {
+        "time": 197.3999999910593,
+        "stage": "formation"
+      },
+      {
+        "time": 230.59999999403954,
+        "stage": "formation"
+      },
+      {
+        "time": 264.19999998807907,
+        "stage": "formation"
+      },
+      {
+        "time": 312.29999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 343,
+        "stage": "formation"
+      },
+      {
+        "time": 374.3999999910593,
+        "stage": "formation"
+      },
+      {
+        "time": 413.09999999403954,
+        "stage": "formation"
+      },
+      {
+        "time": 444.59999999403954,
+        "stage": "formation"
+      },
+      {
+        "time": 480.19999998807907,
+        "stage": "assembly"
+      },
+      {
+        "time": 511,
+        "stage": "assembly"
+      },
+      {
+        "time": 548.8999999910593,
+        "stage": "assembly"
+      },
+      {
+        "time": 583,
+        "stage": "assembly"
+      },
+      {
+        "time": 615.6999999880791,
+        "stage": "assembly"
+      },
+      {
+        "time": 649.0999999940395,
+        "stage": "assembly"
+      },
+      {
+        "time": 684.1999999880791,
+        "stage": "assembly"
+      },
+      {
+        "time": 731.2999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 764.6999999880791,
+        "stage": "assembly"
+      },
+      {
+        "time": 796.1999999880791,
+        "stage": "assembly"
+      },
+      {
+        "time": 831.5999999940395,
+        "stage": "assembly"
+      },
+      {
+        "time": 863.8999999910593,
+        "stage": "assembly"
+      },
+      {
+        "time": 894.2999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 933.0999999940395,
+        "stage": "assembly"
+      },
+      {
+        "time": 966.5999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1000.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1033.3999999910593,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1081.199999988079,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1113,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1143.2999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1173,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1217.8999999910593,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1251.3999999910593,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1282.699999988079,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1315.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1351.7999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1385.2999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1418.3999999910593,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1455.699999988079,
+        "stage": "identity"
+      },
+      {
+        "time": 1502.0999999940395,
+        "stage": "identity"
+      },
+      {
+        "time": 1533,
+        "stage": "identity"
+      },
+      {
+        "time": 1565.0999999940395,
+        "stage": "identity"
+      },
+      {
+        "time": 1596.699999988079,
+        "stage": "identity"
+      },
+      {
+        "time": 1628.2999999970198,
+        "stage": "identity"
+      },
+      {
+        "time": 1666.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1701.7999999970198,
+        "stage": "identity"
+      },
+      {
+        "time": 1733.2999999970198,
+        "stage": "identity"
+      },
+      {
+        "time": 1768.3999999910593,
+        "stage": "identity"
+      },
+      {
+        "time": 1804.0999999940395,
+        "stage": "identity"
+      },
+      {
+        "time": 1854.2999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 1883.7999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 1914.699999988079,
+        "stage": "transformation"
+      },
+      {
+        "time": 1945.699999988079,
+        "stage": "transformation"
+      },
+      {
+        "time": 1986.699999988079,
+        "stage": "transformation"
+      },
+      {
+        "time": 2020.5999999940395,
+        "stage": "transformation"
+      },
+      {
+        "time": 2054,
+        "stage": "transformation"
+      },
+      {
+        "time": 2084.2999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2120.8999999910593,
+        "stage": "transformation"
+      },
+      {
+        "time": 2154.3999999910593,
+        "stage": "transformation"
+      },
+      {
+        "time": 2189.2999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2223.5999999940395,
+        "stage": "transformation"
+      },
+      {
+        "time": 2259.5999999940395,
+        "stage": "transformation"
+      },
+      {
+        "time": 2302.699999988079,
+        "stage": "transformation"
+      },
+      {
+        "time": 2334.699999988079,
+        "stage": "transformation"
+      },
+      {
+        "time": 2366.7999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2398.0999999940395,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2438,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2471.5999999940395,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2505.0999999940395,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2538.8999999910593,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2584.5999999940395,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2616.199999988079,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2647.199999988079,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2678.5,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2722.5,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2756,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2827.699999988079
+      }
+    ],
+    "heading": "Before the doors open",
+    "pills": [
+      {
+        "text": "Planning",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Production",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "route": "/services",
+    "w": 1440,
+    "brand": [
+      {
+        "time": 243.5,
+        "stage": "formation"
+      },
+      {
+        "time": 261.79999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 296.29999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 340.20000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 377.5,
+        "stage": "formation"
+      },
+      {
+        "time": 408,
+        "stage": "formation"
+      },
+      {
+        "time": 444.70000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 474.5,
+        "stage": "formation"
+      },
+      {
+        "time": 507.09999999403954,
+        "stage": "assembly"
+      },
+      {
+        "time": 544.2999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 579.7999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 614.0999999940395,
+        "stage": "assembly"
+      },
+      {
+        "time": 647.2999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 681.7999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 731.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 761.2999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 792.5999999940395,
+        "stage": "assembly"
+      },
+      {
+        "time": 824,
+        "stage": "assembly"
+      },
+      {
+        "time": 865.2000000029802,
+        "stage": "assembly"
+      },
+      {
+        "time": 899.7999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 928.2000000029802,
+        "stage": "assembly"
+      },
+      {
+        "time": 966.0999999940395,
+        "stage": "assembly"
+      },
+      {
+        "time": 998.3999999910593,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1032.5999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1065.8999999910593,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1105.0999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1137.5999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1182.2999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1215.7000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1244.7999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1276.0999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1315.7999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1349.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1382.8999999910593,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1416.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1462.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1493.7999999970198,
+        "stage": "identity"
+      },
+      {
+        "time": 1525.3999999910593,
+        "stage": "identity"
+      },
+      {
+        "time": 1563.7000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1593.8999999910593,
+        "stage": "identity"
+      },
+      {
+        "time": 1625.8999999910593,
+        "stage": "identity"
+      },
+      {
+        "time": 1666.3999999910593,
+        "stage": "identity"
+      },
+      {
+        "time": 1700.0999999940395,
+        "stage": "identity"
+      },
+      {
+        "time": 1732.8999999910593,
+        "stage": "identity"
+      },
+      {
+        "time": 1766.3999999910593,
+        "stage": "identity"
+      },
+      {
+        "time": 1815.0999999940395,
+        "stage": "identity"
+      },
+      {
+        "time": 1836.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1876.7999999970198,
+        "stage": "identity"
+      },
+      {
+        "time": 1905.3999999910593,
+        "stage": "transformation"
+      },
+      {
+        "time": 1951,
+        "stage": "transformation"
+      },
+      {
+        "time": 1984.3999999910593,
+        "stage": "transformation"
+      },
+      {
+        "time": 2018.8999999910593,
+        "stage": "transformation"
+      },
+      {
+        "time": 2049,
+        "stage": "transformation"
+      },
+      {
+        "time": 2080.7999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2118.0999999940395,
+        "stage": "transformation"
+      },
+      {
+        "time": 2151.5999999940395,
+        "stage": "transformation"
+      },
+      {
+        "time": 2185.7000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2220.7999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2256.8999999910593,
+        "stage": "transformation"
+      },
+      {
+        "time": 2301,
+        "stage": "transformation"
+      },
+      {
+        "time": 2335.7999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2361,
+        "stage": "transformation"
+      },
+      {
+        "time": 2401.5,
+        "stage": "transformation"
+      },
+      {
+        "time": 2436.2999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2465.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2502.7999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2537.3999999910593,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2578.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2610.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2641,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2683.7999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2714.7999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2753.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2787.0999999940395,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2824.5,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2877.2999999970198
+      }
+    ],
+    "heading": "BIG IDEAS.REAL EXPERIENCES.",
+    "pills": [
+      {
+        "text": "8 Core Disciplines",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Concept to Ground",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "route": "/services",
+    "w": 390,
+    "brand": [
+      {
+        "time": 147.20000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 174,
+        "stage": "formation"
+      },
+      {
+        "time": 218.1000000089407,
+        "stage": "formation"
+      },
+      {
+        "time": 251.5,
+        "stage": "formation"
+      },
+      {
+        "time": 281.90000000596046,
+        "stage": "formation"
+      },
+      {
+        "time": 312.6000000089407,
+        "stage": "formation"
+      },
+      {
+        "time": 350.29999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 385.29999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 418.79999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 452.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 490.20000000298023,
+        "stage": "assembly"
+      },
+      {
+        "time": 536.1000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 566.9000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 597.9000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 628.7999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 671,
+        "stage": "assembly"
+      },
+      {
+        "time": 704.6000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 738.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 771.4000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 804.7999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 838.9000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 874.9000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 922.2000000029802,
+        "stage": "assembly"
+      },
+      {
+        "time": 952,
+        "stage": "assembly"
+      },
+      {
+        "time": 984.7000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1017.6000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1048.1000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1085,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1123.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1158.1000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1188.2000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1223.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1270.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1301,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1328.2000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1367.7000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1398.7999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1441,
+        "stage": "identity"
+      },
+      {
+        "time": 1473.4000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1507.2000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1540.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1573.7000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1615.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1653.2000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1684.9000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1716.9000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1756,
+        "stage": "identity"
+      },
+      {
+        "time": 1789.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1817.9000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1853.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1891.1000000089407,
+        "stage": "transformation"
+      },
+      {
+        "time": 1924,
+        "stage": "transformation"
+      },
+      {
+        "time": 1958,
+        "stage": "transformation"
+      },
+      {
+        "time": 2007.6000000089407,
+        "stage": "transformation"
+      },
+      {
+        "time": 2028.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2067.5,
+        "stage": "transformation"
+      },
+      {
+        "time": 2097.7000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2141.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2175,
+        "stage": "transformation"
+      },
+      {
+        "time": 2208.5,
+        "stage": "transformation"
+      },
+      {
+        "time": 2239.5,
+        "stage": "transformation"
+      },
+      {
+        "time": 2275.1000000089407,
+        "stage": "transformation"
+      },
+      {
+        "time": 2308.6000000089407,
+        "stage": "transformation"
+      },
+      {
+        "time": 2342.7999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2381.5,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2425.5,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2459.2000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2489.5,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2520.5,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2559.4000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2592.7999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2626.2999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2659.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2693.2000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2731.4000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2767.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2845.1000000089407
+      }
+    ],
+    "heading": "BIG IDEAS.REAL EXPERIENCES.",
+    "pills": [
+      {
+        "text": "8 Core Disciplines",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Concept to Ground",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 1440,
+    "brand": [
+      {
+        "time": 222.5,
+        "stage": "formation"
+      },
+      {
+        "time": 237.70000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 276.6000000089407,
+        "stage": "formation"
+      },
+      {
+        "time": 308.1000000089407,
+        "stage": "formation"
+      },
+      {
+        "time": 341.5,
+        "stage": "formation"
+      },
+      {
+        "time": 373.5,
+        "stage": "formation"
+      },
+      {
+        "time": 415.6000000089407,
+        "stage": "formation"
+      },
+      {
+        "time": 449.1000000089407,
+        "stage": "formation"
+      },
+      {
+        "time": 483.1000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 514.4000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 549.6000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 583.3000000119209,
+        "stage": "assembly"
+      },
+      {
+        "time": 629.3000000119209,
+        "stage": "assembly"
+      },
+      {
+        "time": 663.7000000029802,
+        "stage": "assembly"
+      },
+      {
+        "time": 698.8000000119209,
+        "stage": "assembly"
+      },
+      {
+        "time": 728.9000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 764.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 795.9000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 830.9000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 864.6000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 898.2000000029802,
+        "stage": "assembly"
+      },
+      {
+        "time": 935,
+        "stage": "assembly"
+      },
+      {
+        "time": 968.3000000119209,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1013.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1044.6000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1074.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1109.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1153.1000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1179.9000000059605,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1217.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1250.6000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1285.7000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1319.1000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1353,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1400.2000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1431.2000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1462.1000000089407,
+        "stage": "identity"
+      },
+      {
+        "time": 1492.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1533.300000011921,
+        "stage": "identity"
+      },
+      {
+        "time": 1564.7000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1599.2000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1636.7000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1670.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1702.4000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1747.7000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1778.4000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1809.4000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1853.4000000059605,
+        "stage": "identity"
+      },
+      {
+        "time": 1879.800000011921,
+        "stage": "transformation"
+      },
+      {
+        "time": 1919.300000011921,
+        "stage": "transformation"
+      },
+      {
+        "time": 1950.4000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 1987.800000011921,
+        "stage": "transformation"
+      },
+      {
+        "time": 2022,
+        "stage": "transformation"
+      },
+      {
+        "time": 2055.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2088.6000000089407,
+        "stage": "transformation"
+      },
+      {
+        "time": 2122.2000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2167.5,
+        "stage": "transformation"
+      },
+      {
+        "time": 2198.4000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2229.2000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2272.300000011921,
+        "stage": "transformation"
+      },
+      {
+        "time": 2305.7000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2333.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2368.4000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2406.2000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2439.2000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2473.300000011921,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2509.9000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2543.6000000089407,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2589.9000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2621.4000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2652.5,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2690.800000011921,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2723.5,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2758,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2797.6000000089407,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2889.2000000029802
+      }
+    ],
+    "heading": "BUSINESSIN MOTION.",
+    "pills": [
+      {
+        "text": "Meetings",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Incentives",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Conferences",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Exhibitions",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 390,
+    "brand": [
+      {
+        "time": 190.5,
+        "stage": "formation"
+      },
+      {
+        "time": 233.29999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 264.69999998807907,
+        "stage": "formation"
+      },
+      {
+        "time": 296.79999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 327.5,
+        "stage": "formation"
+      },
+      {
+        "time": 365.29999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 399.5,
+        "stage": "formation"
+      },
+      {
+        "time": 431.29999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 466.29999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 501.59999999403954,
+        "stage": "assembly"
+      },
+      {
+        "time": 534.7999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 568.7999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 606.1999999880791,
+        "stage": "assembly"
+      },
+      {
+        "time": 652,
+        "stage": "assembly"
+      },
+      {
+        "time": 682.8999999910593,
+        "stage": "assembly"
+      },
+      {
+        "time": 714.3999999910593,
+        "stage": "assembly"
+      },
+      {
+        "time": 745.2999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 785.8999999910593,
+        "stage": "assembly"
+      },
+      {
+        "time": 819.2999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 849.1999999880791,
+        "stage": "assembly"
+      },
+      {
+        "time": 886.6999999880791,
+        "stage": "assembly"
+      },
+      {
+        "time": 919.8999999910593,
+        "stage": "assembly"
+      },
+      {
+        "time": 957.3999999910593,
+        "stage": "assembly"
+      },
+      {
+        "time": 1003.1999999880791,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1033.7999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1065.199999988079,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1096.199999988079,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1130.7999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1170.3999999910593,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1205,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1238.5999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1271.699999988079,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1304.7999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1347,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1376.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1421.2999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1454.8999999910593,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1480.0999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1516.199999988079,
+        "stage": "identity"
+      },
+      {
+        "time": 1554.5,
+        "stage": "identity"
+      },
+      {
+        "time": 1588.2999999970198,
+        "stage": "identity"
+      },
+      {
+        "time": 1621.699999988079,
+        "stage": "identity"
+      },
+      {
+        "time": 1654.7999999970198,
+        "stage": "identity"
+      },
+      {
+        "time": 1703,
+        "stage": "identity"
+      },
+      {
+        "time": 1734.7999999970198,
+        "stage": "identity"
+      },
+      {
+        "time": 1765.7999999970198,
+        "stage": "identity"
+      },
+      {
+        "time": 1796.5999999940395,
+        "stage": "identity"
+      },
+      {
+        "time": 1828.5999999940395,
+        "stage": "identity"
+      },
+      {
+        "time": 1871.3999999910593,
+        "stage": "identity"
+      },
+      {
+        "time": 1904.3999999910593,
+        "stage": "identity"
+      },
+      {
+        "time": 1934.8999999910593,
+        "stage": "transformation"
+      },
+      {
+        "time": 1972.3999999910593,
+        "stage": "transformation"
+      },
+      {
+        "time": 2003.7999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2039.2999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2074.199999988079,
+        "stage": "transformation"
+      },
+      {
+        "time": 2121.199999988079,
+        "stage": "transformation"
+      },
+      {
+        "time": 2153.0999999940395,
+        "stage": "transformation"
+      },
+      {
+        "time": 2180.699999988079,
+        "stage": "transformation"
+      },
+      {
+        "time": 2215.199999988079,
+        "stage": "transformation"
+      },
+      {
+        "time": 2257.2999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2290.2999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2323.7999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2357.2999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2390.8999999910593,
+        "stage": "transformation"
+      },
+      {
+        "time": 2424.2999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2470.199999988079,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2501.2999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2531.2999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2574.5,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2608.3999999910593,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2640,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2670.0999999940395,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2708.3999999910593,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2742.0999999940395,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2775.3999999910593,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2809.2999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2912
+      }
+    ],
+    "heading": "BUSINESSIN MOTION.",
+    "pills": [
+      {
+        "text": "Meetings",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Incentives",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Conferences",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "Exhibitions",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "route": "/work",
+    "w": 1440,
+    "brand": [
+      {
+        "time": 199.20000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 224.6000000089407,
+        "stage": "formation"
+      },
+      {
+        "time": 260,
+        "stage": "formation"
+      },
+      {
+        "time": 305.5,
+        "stage": "formation"
+      },
+      {
+        "time": 339.20000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 369.20000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 404.30000001192093,
+        "stage": "formation"
+      },
+      {
+        "time": 438.70000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 474.30000001192093,
+        "stage": "formation"
+      },
+      {
+        "time": 506.40000000596046,
+        "stage": "formation"
+      },
+      {
+        "time": 541.7000000029802,
+        "stage": "assembly"
+      },
+      {
+        "time": 576.6000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 614.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 645.6000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 693.8000000119209,
+        "stage": "assembly"
+      },
+      {
+        "time": 723.8000000119209,
+        "stage": "assembly"
+      },
+      {
+        "time": 754.9000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 785.2000000029802,
+        "stage": "assembly"
+      },
+      {
+        "time": 825.9000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 859.6000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 893,
+        "stage": "assembly"
+      },
+      {
+        "time": 923.6000000089407,
+        "stage": "assembly"
+      },
+      {
+        "time": 960,
+        "stage": "assembly"
+      },
+      {
+        "time": 1002.4000000059605,
+        "stage": "assembly"
+      },
+      {
+        "time": 1033.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1064.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1110.9000000059605,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1135.300000011921,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1172.7000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1211,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1244.1000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1277.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1311.1000000089407,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1346,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1379.4000000059605,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1425.800000011921,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1455.9000000059605,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1487.9000000059605,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1519.300000011921,
+        "stage": "identity"
+      },
+      {
+        "time": 1563.300000011921,
+        "stage": "identity"
+      },
+      {
+        "time": 1596.1000000089407,
+        "stage": "identity"
+      },
+      {
+        "time": 1626.2000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1662.2000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1695.6000000089407,
+        "stage": "identity"
+      },
+      {
+        "time": 1734,
+        "stage": "identity"
+      },
+      {
+        "time": 1776.6000000089407,
+        "stage": "identity"
+      },
+      {
+        "time": 1807,
+        "stage": "identity"
+      },
+      {
+        "time": 1837.7000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1869.1000000089407,
+        "stage": "identity"
+      },
+      {
+        "time": 1904.1000000089407,
+        "stage": "identity"
+      },
+      {
+        "time": 1946.9000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 1978.4000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2010.300000011921,
+        "stage": "transformation"
+      },
+      {
+        "time": 2046.7000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2082.1000000089407,
+        "stage": "transformation"
+      },
+      {
+        "time": 2113.800000011921,
+        "stage": "transformation"
+      },
+      {
+        "time": 2150.2000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2184.2000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2231.6000000089407,
+        "stage": "transformation"
+      },
+      {
+        "time": 2262.4000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2293.4000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2328.2000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2359.4000000059605,
+        "stage": "transformation"
+      },
+      {
+        "time": 2397.6000000089407,
+        "stage": "transformation"
+      },
+      {
+        "time": 2431.1000000089407,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2464.1000000089407,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2500,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2546.1000000089407,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2577.300000011921,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2609.2000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2640.300000011921,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2681.9000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2715.4000000059605,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2749.2000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2782.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2816.6000000089407,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2920
+      }
+    ],
+    "heading": "THIS IS WHATHYPE LOOKS LIKE.",
+    "pills": [
+      {
+        "text": "Experience studies",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "In focus",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  },
+  {
+    "route": "/work",
+    "w": 390,
+    "brand": [
+      {
+        "time": 134.79999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 151.29999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 181.20000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 208,
+        "stage": "formation"
+      },
+      {
+        "time": 252.59999999403954,
+        "stage": "formation"
+      },
+      {
+        "time": 283.70000000298023,
+        "stage": "formation"
+      },
+      {
+        "time": 318.79999999701977,
+        "stage": "formation"
+      },
+      {
+        "time": 352.5,
+        "stage": "formation"
+      },
+      {
+        "time": 386.3999999910593,
+        "stage": "formation"
+      },
+      {
+        "time": 422.5,
+        "stage": "formation"
+      },
+      {
+        "time": 455,
+        "stage": "formation"
+      },
+      {
+        "time": 488.79999999701977,
+        "stage": "assembly"
+      },
+      {
+        "time": 535.7999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 568,
+        "stage": "assembly"
+      },
+      {
+        "time": 602.8999999910593,
+        "stage": "assembly"
+      },
+      {
+        "time": 634.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 665.7999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 705.7999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 739.5,
+        "stage": "assembly"
+      },
+      {
+        "time": 772.7999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 807.8999999910593,
+        "stage": "assembly"
+      },
+      {
+        "time": 841.0999999940395,
+        "stage": "assembly"
+      },
+      {
+        "time": 873.7999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 913.0999999940395,
+        "stage": "assembly"
+      },
+      {
+        "time": 944.2999999970198,
+        "stage": "assembly"
+      },
+      {
+        "time": 990.7999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1020.5999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1051.5999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1090.5999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1123.5,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1157.5999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1191.7999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1224.2999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1257.8999999910593,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1299.2000000029802,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1330.2999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1374.7999999970198,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1408.0999999940395,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1440,
+        "stage": "brand-name"
+      },
+      {
+        "time": 1470.5999999940395,
+        "stage": "identity"
+      },
+      {
+        "time": 1502.7999999970198,
+        "stage": "identity"
+      },
+      {
+        "time": 1541.8999999910593,
+        "stage": "identity"
+      },
+      {
+        "time": 1575.5999999940395,
+        "stage": "identity"
+      },
+      {
+        "time": 1608.5999999940395,
+        "stage": "identity"
+      },
+      {
+        "time": 1656.2999999970198,
+        "stage": "identity"
+      },
+      {
+        "time": 1688.2000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1719,
+        "stage": "identity"
+      },
+      {
+        "time": 1751,
+        "stage": "identity"
+      },
+      {
+        "time": 1783,
+        "stage": "identity"
+      },
+      {
+        "time": 1822.8999999910593,
+        "stage": "identity"
+      },
+      {
+        "time": 1853.7000000029802,
+        "stage": "identity"
+      },
+      {
+        "time": 1893.2999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 1926.2999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 1959.5,
+        "stage": "transformation"
+      },
+      {
+        "time": 1993.5,
+        "stage": "transformation"
+      },
+      {
+        "time": 2028,
+        "stage": "transformation"
+      },
+      {
+        "time": 2076.5999999940395,
+        "stage": "transformation"
+      },
+      {
+        "time": 2108.2000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2139.2000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2170.0999999940395,
+        "stage": "transformation"
+      },
+      {
+        "time": 2211.3999999910593,
+        "stage": "transformation"
+      },
+      {
+        "time": 2244.0999999940395,
+        "stage": "transformation"
+      },
+      {
+        "time": 2277.8999999910593,
+        "stage": "transformation"
+      },
+      {
+        "time": 2311.7000000029802,
+        "stage": "transformation"
+      },
+      {
+        "time": 2344.7999999970198,
+        "stage": "transformation"
+      },
+      {
+        "time": 2379.5999999940395,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2416.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2452.2999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2484,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2528.2999999970198,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2562.2000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2593,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2623.0999999940395,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2662,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2695.7000000029802,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2729,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2766.0999999940395,
+        "stage": "website-reveal"
+      },
+      {
+        "time": 2834.5999999940395
+      }
+    ],
+    "heading": "THIS IS WHATHYPE LOOKS LIKE.",
+    "pills": [
+      {
+        "text": "Experience studies",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "text": "In focus",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ]
+  }
+]

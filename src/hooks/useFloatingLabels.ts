@@ -54,6 +54,9 @@ export function useFloatingLabels(
       frame = requestAnimationFrame(position);
     };
     const observer = new ResizeObserver(schedule);
+    // A SplitText rebuild can move anchors without changing the composition's size.
+    const contentObserver = new MutationObserver(schedule);
+    contentObserver.observe(node, { childList: true, subtree: true });
     void document.fonts.ready.then(() => {
       if (!alive) return;
       observer.observe(node);
@@ -69,6 +72,7 @@ export function useFloatingLabels(
       alive = false;
       cancelAnimationFrame(frame);
       observer.disconnect();
+      contentObserver.disconnect();
       delete node.dataset.floatingReady;
       document.fonts.removeEventListener('loadingdone', schedule);
       media.removeEventListener('change', schedule);

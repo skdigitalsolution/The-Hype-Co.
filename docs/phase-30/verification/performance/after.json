@@ -1,0 +1,584 @@
+[
+  {
+    "route": "/",
+    "w": 1440,
+    "lcp": [
+      {
+        "ms": 704,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/posters/hero-desktop-poster.webp"
+      }
+    ],
+    "cls": 0.00003702140829656989,
+    "long": [
+      177,
+      144
+    ],
+    "fcp": 704,
+    "bytes": 2903313,
+    "requests": 19,
+    "mp4": 1,
+    "heap": 10210604
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "lcp": [
+      {
+        "ms": 372,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/posters/hero-mobile-poster.webp"
+      }
+    ],
+    "cls": 0.00024826227208249175,
+    "long": [
+      180,
+      53,
+      158
+    ],
+    "fcp": 372,
+    "bytes": 2951969,
+    "requests": 21,
+    "mp4": 1,
+    "heap": 5711507
+  },
+  {
+    "route": "/about",
+    "w": 1440,
+    "lcp": [
+      {
+        "ms": 328,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/visual-upgrade/3d/about-portal-3d-768w.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      104,
+      61
+    ],
+    "fcp": 128,
+    "bytes": 460536,
+    "requests": 21,
+    "mp4": 0,
+    "heap": 7223363
+  },
+  {
+    "route": "/about",
+    "w": 390,
+    "lcp": [
+      {
+        "ms": 200,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/visual-upgrade/3d/about-portal-3d-480w.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      55
+    ],
+    "fcp": 100,
+    "bytes": 429346,
+    "requests": 21,
+    "mp4": 0,
+    "heap": 12333775
+  },
+  {
+    "route": "/services",
+    "w": 1440,
+    "lcp": [
+      {
+        "ms": 408,
+        "tag": "SPAN",
+        "url": ""
+      }
+    ],
+    "cls": 0,
+    "long": [
+      117,
+      81
+    ],
+    "fcp": 208,
+    "bytes": 448708,
+    "requests": 21,
+    "mp4": 0,
+    "heap": 7900354
+  },
+  {
+    "route": "/services",
+    "w": 390,
+    "lcp": [
+      {
+        "ms": 336,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/visual-upgrade/3d/services-orbit-3d-480w.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      77,
+      52
+    ],
+    "fcp": 172,
+    "bytes": 436522,
+    "requests": 21,
+    "mp4": 0,
+    "heap": 7099572
+  },
+  {
+    "route": "/work",
+    "w": 1440,
+    "lcp": [
+      {
+        "ms": 348,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/sports-entertainment/stage-setup-prep-768w.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      71
+    ],
+    "fcp": 180,
+    "bytes": 528566,
+    "requests": 22,
+    "mp4": 0,
+    "heap": 7414088
+  },
+  {
+    "route": "/work",
+    "w": 390,
+    "lcp": [
+      {
+        "ms": 176,
+        "tag": "DIV",
+        "url": ""
+      },
+      {
+        "ms": 292,
+        "tag": "P",
+        "url": ""
+      },
+      {
+        "ms": 308,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/sports-entertainment/stage-setup-prep-480w.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      50
+    ],
+    "fcp": 176,
+    "bytes": 511006,
+    "requests": 22,
+    "mp4": 0,
+    "heap": 7036442
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 1440,
+    "lcp": [
+      {
+        "ms": 324,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/posters/concert-audience-poster.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      97
+    ],
+    "fcp": 156,
+    "bytes": 2371808,
+    "requests": 22,
+    "mp4": 2,
+    "heap": 7255219
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 390,
+    "lcp": [
+      {
+        "ms": 192,
+        "tag": "DIV",
+        "url": ""
+      },
+      {
+        "ms": 376,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/posters/concert-audience-poster.webp"
+      }
+    ],
+    "cls": 0.0002172294880721803,
+    "long": [
+      76
+    ],
+    "fcp": 192,
+    "bytes": 2306272,
+    "requests": 22,
+    "mp4": 2,
+    "heap": 12688713
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "lcp": [
+      {
+        "ms": 368,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/visual-upgrade/3d/exhibitions-pavilion-hero-3d-1280w.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      105
+    ],
+    "fcp": 148,
+    "bytes": 438511,
+    "requests": 21,
+    "mp4": 0,
+    "heap": 8641306
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "lcp": [
+      {
+        "ms": 180,
+        "tag": "DIV",
+        "url": ""
+      },
+      {
+        "ms": 380,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/visual-upgrade/3d/exhibitions-pavilion-hero-3d-480w.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      94
+    ],
+    "fcp": 180,
+    "bytes": 415145,
+    "requests": 21,
+    "mp4": 0,
+    "heap": 6594860
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "lcp": [
+      {
+        "ms": 180,
+        "tag": "DIV",
+        "url": ""
+      },
+      {
+        "ms": 428,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/visual-upgrade/3d/experiential-hero-3d-1280w.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      125,
+      85
+    ],
+    "fcp": 180,
+    "bytes": 455375,
+    "requests": 22,
+    "mp4": 0,
+    "heap": 11075313
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "lcp": [
+      {
+        "ms": 116,
+        "tag": "DIV",
+        "url": ""
+      },
+      {
+        "ms": 280,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/visual-upgrade/3d/experiential-hero-3d-480w.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      75,
+      67
+    ],
+    "fcp": 116,
+    "bytes": 431745,
+    "requests": 22,
+    "mp4": 0,
+    "heap": 7420354
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 1440,
+    "lcp": [
+      {
+        "ms": 164,
+        "tag": "DIV",
+        "url": ""
+      },
+      {
+        "ms": 416,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/visual-upgrade/3d/mice-hero-3d-1280w.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      134
+    ],
+    "fcp": 164,
+    "bytes": 501916,
+    "requests": 22,
+    "mp4": 0,
+    "heap": 8735451
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 390,
+    "lcp": [
+      {
+        "ms": 340,
+        "tag": "DIV",
+        "url": ""
+      },
+      {
+        "ms": 540,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/visual-upgrade/3d/mice-hero-3d-480w.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      73
+    ],
+    "fcp": 340,
+    "bytes": 431526,
+    "requests": 22,
+    "mp4": 0,
+    "heap": 6031152
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 1440,
+    "lcp": [
+      {
+        "ms": 352,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/posters/indian-wedding-gold-poster.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      96
+    ],
+    "fcp": 168,
+    "bytes": 1586916,
+    "requests": 24,
+    "mp4": 2,
+    "heap": 11001645
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 390,
+    "lcp": [
+      {
+        "ms": 448,
+        "tag": "DIV",
+        "url": ""
+      },
+      {
+        "ms": 668,
+        "tag": "SPAN",
+        "url": ""
+      },
+      {
+        "ms": 900,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/posters/indian-wedding-gold-poster.webp"
+      }
+    ],
+    "cls": 0.019738672631134456,
+    "long": [
+      58,
+      75
+    ],
+    "fcp": 448,
+    "bytes": 1267284,
+    "requests": 24,
+    "mp4": 2,
+    "heap": 5872889
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 1440,
+    "lcp": [
+      {
+        "ms": 236,
+        "tag": "DIV",
+        "url": ""
+      },
+      {
+        "ms": 556,
+        "tag": "SPAN",
+        "url": ""
+      },
+      {
+        "ms": 788,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/sports-entertainment/electronic-festival-stage-poster.webp"
+      }
+    ],
+    "cls": 0.015044985798651298,
+    "long": [
+      105
+    ],
+    "fcp": 236,
+    "bytes": 4713382,
+    "requests": 24,
+    "mp4": 2,
+    "heap": 7654990
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 390,
+    "lcp": [
+      {
+        "ms": 556,
+        "tag": "DIV",
+        "url": ""
+      },
+      {
+        "ms": 1056,
+        "tag": "FIGCAPTION",
+        "url": ""
+      },
+      {
+        "ms": 1440,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/sports-entertainment/electronic-festival-stage-poster.webp"
+      }
+    ],
+    "cls": 0.005145713656663896,
+    "long": [
+      136,
+      60
+    ],
+    "fcp": 556,
+    "bytes": 515188,
+    "requests": 23,
+    "mp4": 1,
+    "heap": 13362800
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 1440,
+    "lcp": [
+      {
+        "ms": 200,
+        "tag": "DIV",
+        "url": ""
+      },
+      {
+        "ms": 668,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/posters/dj-led-stage-poster.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      125,
+      60
+    ],
+    "fcp": 200,
+    "bytes": 3467866,
+    "requests": 24,
+    "mp4": 2,
+    "heap": 7418850
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 390,
+    "lcp": [
+      {
+        "ms": 456,
+        "tag": "DIV",
+        "url": ""
+      },
+      {
+        "ms": 656,
+        "tag": "SPAN",
+        "url": ""
+      },
+      {
+        "ms": 1024,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/posters/dj-led-stage-poster.webp"
+      }
+    ],
+    "cls": 0.01927316084837737,
+    "long": [
+      61
+    ],
+    "fcp": 456,
+    "bytes": 3304054,
+    "requests": 24,
+    "mp4": 2,
+    "heap": 5874718
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 1440,
+    "lcp": [
+      {
+        "ms": 180,
+        "tag": "DIV",
+        "url": ""
+      },
+      {
+        "ms": 380,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/service-media/press-briefing-poster.webp"
+      }
+    ],
+    "cls": 0,
+    "long": [
+      87
+    ],
+    "fcp": 180,
+    "bytes": 1114918,
+    "requests": 24,
+    "mp4": 2,
+    "heap": 7675960
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 390,
+    "lcp": [
+      {
+        "ms": 276,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/service-media/press-briefing-poster.webp"
+      }
+    ],
+    "cls": 0.0002172294880721803,
+    "long": [
+      66,
+      50
+    ],
+    "fcp": 144,
+    "bytes": 1075888,
+    "requests": 24,
+    "mp4": 2,
+    "heap": 5953046
+  }
+]

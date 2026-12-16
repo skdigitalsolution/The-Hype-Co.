@@ -1,0 +1,22 @@
+[
+  {
+    "name": "qa",
+    "exit": 0
+  },
+  {
+    "name": "lifecycle",
+    "exit": 0
+  },
+  {
+    "name": "work",
+    "exit": 0
+  },
+  {
+    "name": "services",
+    "exit": 0
+  },
+  {
+    "name": "dev",
+    "exit": 0
+  }
+]

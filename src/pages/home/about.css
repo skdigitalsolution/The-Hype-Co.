@@ -89,6 +89,12 @@
 }
 
 @media (max-width: 767px) {
+  .home-about-stage {
+    min-height: 0;
+    padding-block: max(var(--about-header-clearance, 5.5rem), clamp(3rem, 8svh, 5rem))
+      clamp(3rem, 8svh, 5rem);
+  }
+
   .home-about-editorial {
     font-size: clamp(1.875rem, 9vw, 3.5rem);
   }
@@ -136,4 +142,24 @@
   display: flex;
   width: fit-content;
   margin-inline: auto;
+}
+@media (max-width: 767px) {
+  .home-about-annotations {
+    position: absolute;
+    inset: 0;
+    display: block;
+    margin: 0;
+    pointer-events: none;
+    z-index: 1;
+  }
+  .home-about-annotation,
+  .home-about-annotation:nth-child(2) {
+    position: absolute;
+    left: var(--floating-x, 0);
+    top: var(--floating-y, 0);
+    margin: 0;
+  }
+  .home-about-pill {
+    font-size: clamp(0.625rem, 2.5vw, 0.875rem);
+  }
 }

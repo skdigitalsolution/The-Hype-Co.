@@ -1,0 +1,9 @@
+{
+  "status": "Exact fresh all-chunk baseline inventory unavailable: initial inventory filter returned an empty array. Earliest surviving responsive tabs were already the first candidate build; they are not relabelled as the original build.",
+  "historicalSource": "docs/phase-29/02-phase-29-completion-report.md",
+  "historicalBuild": {
+    "mainJavaScript": "155.50 kB / 44.98 kB gzip",
+    "mainCSS": "74.78 kB / 15.08 kB gzip"
+  },
+  "qualification": "Historical recorded Phase 29 build sizes, rounded as reported. Fresh route/viewport LCP/FCP/CLS/resource transfer/request baseline samples remain available in before.json. Final exact bundle bytes are in after-bundles.json."
+}

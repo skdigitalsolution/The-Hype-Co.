@@ -1,0 +1,142 @@
+[
+  {
+    "route": "/",
+    "w": 1440,
+    "heading": "We don’t just create events. We create hype."
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "heading": "We don’t just create events. We create hype."
+  },
+  {
+    "route": "/about",
+    "w": 1440,
+    "heading": "Before the doors open"
+  },
+  {
+    "route": "/about",
+    "w": 390,
+    "heading": "Before the doors open"
+  },
+  {
+    "route": "/services",
+    "w": 1440,
+    "heading": "BIG IDEAS.REAL EXPERIENCES."
+  },
+  {
+    "route": "/services",
+    "w": 390,
+    "heading": "BIG IDEAS.REAL EXPERIENCES."
+  },
+  {
+    "route": "/work",
+    "w": 1440,
+    "heading": "THIS IS WHATHYPE LOOKS LIKE."
+  },
+  {
+    "route": "/work",
+    "w": 390,
+    "heading": "THIS IS WHATHYPE LOOKS LIKE."
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 1440,
+    "heading": "MADE TO BEEXPERIENCED."
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 390,
+    "heading": "MADE TO BEEXPERIENCED."
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "heading": "BUILT TOSTAND OUT."
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "heading": "BUILT TOSTAND OUT."
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "heading": "DON'T JUSTBE SEEN."
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "heading": "DON'T JUSTBE SEEN."
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 1440,
+    "heading": "BUSINESSIN MOTION."
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 390,
+    "heading": "BUSINESSIN MOTION."
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 1440,
+    "heading": "MOMENTS MADETO LAST."
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 390,
+    "heading": "MOMENTS MADETO LAST."
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 1440,
+    "heading": "BUILT FOR THEBIG MOMENT."
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 390,
+    "heading": "BUILT FOR THEBIG MOMENT."
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 1440,
+    "heading": "MAKE EVERYMESSAGE MOVE."
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 390,
+    "heading": "MAKE EVERYMESSAGE MOVE."
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 1440,
+    "heading": "MAKE YOURMESSAGE HEARD."
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 390,
+    "heading": "MAKE YOURMESSAGE HEARD."
+  },
+  {
+    "route": "/contact",
+    "w": 1440,
+    "heading": "Destination Not Yet Published"
+  },
+  {
+    "route": "/contact",
+    "w": 390,
+    "heading": "Destination Not Yet Published"
+  },
+  {
+    "route": "/work/example",
+    "w": 1440,
+    "heading": "Destination Not Yet Published"
+  },
+  {
+    "route": "/work/example",
+    "w": 390,
+    "heading": "Destination Not Yet Published"
+  }
+]

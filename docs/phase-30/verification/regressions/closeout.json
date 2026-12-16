@@ -1,0 +1,21 @@
+{
+  "checks": true,
+  "matrix": true,
+  "finalHomeMatrix": true,
+  "lifecycle": true,
+  "ux": true,
+  "work": true,
+  "services": true,
+  "zoom": true,
+  "contactDepth": true,
+  "pinnedHeaderClearance": true,
+  "preloader": true,
+  "protected": true,
+  "noindex": true,
+  "movies": {
+    "before": 24,
+    "after": 24
+  },
+  "sectionCaptures": 276,
+  "pass": true
+}

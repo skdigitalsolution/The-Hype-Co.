@@ -8,6 +8,7 @@ import { CONTACT_MODAL_COPY } from '@/features/contact/contactModes';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { ContactForm } from './ContactForm';
+import { HeroComposition, HeroHeading, FloatingPill } from '@/components/ui/HeroHeading';
 import './contact.css';
 
 const CONTACT_OWNER = 'contact-modal';
@@ -168,10 +169,14 @@ export function ContactModal() {
           </header>
           <div className="contact-layout">
             <div className="contact-intro">
-              <h2 id="contact-heading">
-                <span>{CONTACT_MODAL_COPY.headingLines[0]}</span>{' '}
-                <span>{CONTACT_MODAL_COPY.headingLines[1]}</span>
-              </h2>
+              <HeroComposition variant="contact">
+                <HeroHeading as="h2" id="contact-heading">
+                  <span data-hero-line>{CONTACT_MODAL_COPY.headingLines[0]}</span>{' '}
+                  <span data-hero-line>{CONTACT_MODAL_COPY.headingLines[1]}</span>
+                </HeroHeading>
+                <FloatingPill>Contact Us</FloatingPill>
+                <FloatingPill>Get a Quote</FloatingPill>
+              </HeroComposition>
               <p id="contact-modal-description">{CONTACT_MODAL_COPY.supportingCopy}</p>
               <div className="contact-direct" aria-label="Direct company contact actions">
                 <a href={contact.emailHref} className="contact-direct-link">

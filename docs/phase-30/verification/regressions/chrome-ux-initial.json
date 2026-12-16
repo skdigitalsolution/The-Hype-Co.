@@ -1,0 +1,439 @@
+{
+  "rows": [
+    {
+      "name": "offscreen-pending-home-showcase-heading-1440",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "entered-readable-home-showcase-heading-1440",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "offscreen-pending-home-execution-heading-1440",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "entered-readable-home-execution-heading-1440",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "offscreen-pending-home-execution-stack-1440",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "entered-readable-home-execution-stack-1440",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "fan-cycle-1440",
+      "actual": false,
+      "expected": true,
+      "pass": false
+    },
+    {
+      "name": "curved-marquee-moving-1440",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "manual-pause-1440",
+      "actual": "-23.050636",
+      "expected": "-23.050636",
+      "pass": true
+    },
+    {
+      "name": "offscreen-pause-1440",
+      "actual": "-24.172569",
+      "expected": "-24.172569",
+      "pass": true
+    },
+    {
+      "name": "showcase-loop-moving-1440",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "showcase-overlay-pause-1440",
+      "actual": "matrix(1, 0, 0, 1, -210.068, 0)",
+      "expected": "matrix(1, 0, 0, 1, -210.068, 0)",
+      "pass": true
+    },
+    {
+      "name": "overlay-video-pause-1440",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "offscreen-pending-home-showcase-heading-390",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "entered-readable-home-showcase-heading-390",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "offscreen-pending-home-execution-heading-390",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "entered-readable-home-execution-heading-390",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "offscreen-pending-home-execution-stack-390",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "entered-readable-home-execution-stack-390",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "fan-cycle-390",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "curved-marquee-moving-390",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "manual-pause-390",
+      "actual": "-7.535316",
+      "expected": "-7.535316",
+      "pass": true
+    },
+    {
+      "name": "offscreen-pause-390",
+      "actual": "-7.847235",
+      "expected": "-7.847235",
+      "pass": true
+    },
+    {
+      "name": "showcase-loop-moving-390",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "showcase-overlay-pause-390",
+      "actual": "matrix(1, 0, 0, 1, -130.479, 0)",
+      "expected": "matrix(1, 0, 0, 1, -130.479, 0)",
+      "pass": true
+    },
+    {
+      "name": "overlay-video-pause-390",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "navigator-active-visible",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "landscape-rules-static",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-1920",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-1920",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-1440",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-1440",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-1280",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-1280",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-1024",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-1024",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-992",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-992",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-991",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-991",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-768",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-768",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-767",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-767",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-480",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-480",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-479",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-479",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-430",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-430",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-390",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-390",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-375",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-375",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-320",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-320",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-contact-568",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "contact-fit-quote-568",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "validation-errors-visible",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-visible-/",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-visible-/about",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-visible-/services",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-visible-/work",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-visible-/services/events-live-experiences",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-visible-/services/exhibitions-trade-shows-conferences",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-visible-/services/experiential-marketing-brand-activations",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-visible-/services/mice-corporate-travel",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-visible-/services/weddings-social-celebrations",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-visible-/services/sports-entertainment",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-visible-/services/digital-integrated-communication",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "reduced-visible-/services/pr-media-engagement",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    }
+  ],
+  "failures": [
+    {
+      "name": "fan-cycle-1440",
+      "actual": false,
+      "expected": true,
+      "pass": false
+    }
+  ],
+  "errors": []
+}

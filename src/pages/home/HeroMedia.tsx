@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { preload } from 'react-dom';
 import { HERO_MEDIA_CONFIG } from '@/data/heroMedia';
 import { useDocumentVisible } from '@/hooks/useDocumentVisible';
 import { useInteraction } from '@/hooks/useInteraction';
@@ -23,6 +24,7 @@ export function HeroMedia({ ready, reducedMotion }: HeroMediaProps) {
   const { isMobileMenuOpen, isContactOpen } = useInteraction();
   const { desktop, mobile: portrait } = HERO_MEDIA_CONFIG;
   const media = mobile ? portrait : desktop;
+  preload(media.posterUrl, { as: 'image', fetchPriority: 'high' });
   const overlayOpen = isMobileMenuOpen || isContactOpen;
   const canPlay = ready && !reducedMotion && !failed;
   const shouldPlay = canPlay && inView && docVisible && !overlayOpen && !userPaused;

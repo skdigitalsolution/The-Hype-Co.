@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link } from 'react-router';
+import { HeroComposition, HeroHeading, FloatingPill } from '@/components/ui/HeroHeading';
 import { APP_ROUTES } from '@/config/routes';
 import { IMAGE_REGISTRY, VIDEO_REGISTRY, getImageSrcSet } from '@/data/assets';
 import { useDocumentVisible } from '@/hooks/useDocumentVisible';
@@ -139,28 +140,40 @@ export function ServiceDetailHero({
           <p className="sdetail-eyebrow sdetail-hero-eyebrow">{hero.eyebrow}</p>
         </div>
 
-        <div className="sdetail-hero-heading-wrap">
-          <h1
+        <HeroComposition className="sdetail-hero-heading-wrap" variant={hero.canonicalTitle}>
+          <HeroHeading
             id="service-detail-hero-title"
             className="sdetail-hero-title"
             data-sdetail-hero-reveal
           >
-            <span className="sdetail-hero-line">{hero.headlineLines[0]}</span>
-            <span className="sdetail-hero-line sdetail-hero-line-end">{hero.headlineLines[1]}</span>
-          </h1>
+            <span className="sdetail-hero-line" data-hero-line>
+              {hero.headlineLines[0]}
+            </span>
+            <span className="sdetail-hero-line sdetail-hero-line-end" data-hero-line>
+              {hero.headlineLines[1]}
+            </span>
+          </HeroHeading>
 
           {hero.pills.map((pill, idx) => {
             const letter = (['a', 'b', 'c', 'd'] as const)[idx] ?? 'c';
             return (
-              <span
+              <FloatingPill
                 key={pill}
-                className={`sdetail-hero-pill-anchor sdetail-hero-pill-anchor-${letter}`}
+                className={`sdetail-hero-pill sdetail-hero-pill-${letter}`}
+                tone={
+                  (hero.canonicalTitle.includes('MICE') && (idx === 1 || idx === 3)) ||
+                  ((hero.canonicalTitle.includes('Exhibitions') ||
+                    hero.canonicalTitle.includes('Experiential')) &&
+                    idx === 2)
+                    ? 'orange'
+                    : 'black'
+                }
               >
-                <span className={`sdetail-hero-pill sdetail-hero-pill-${letter}`}>{pill}</span>
-              </span>
+                {pill}
+              </FloatingPill>
             );
           })}
-        </div>
+        </HeroComposition>
 
         <div className="sdetail-hero-meta-row">
           <p className="sdetail-hero-canonical">{hero.canonicalTitle}</p>

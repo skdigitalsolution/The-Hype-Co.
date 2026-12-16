@@ -1,0 +1,42 @@
+[
+  {
+    "name": "targeted",
+    "exit": 0
+  },
+  {
+    "name": "ux",
+    "exit": 0
+  },
+  {
+    "name": "lifecycle",
+    "exit": 0
+  },
+  {
+    "name": "work",
+    "exit": 0
+  },
+  {
+    "name": "services",
+    "exit": 0
+  },
+  {
+    "name": "overlays",
+    "exit": 0
+  },
+  {
+    "name": "zoom",
+    "exit": 0
+  },
+  {
+    "name": "brand-motion",
+    "exit": 0
+  },
+  {
+    "name": "pin-states",
+    "exit": 0
+  },
+  {
+    "name": "performance-extra",
+    "exit": 0
+  }
+]

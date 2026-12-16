@@ -1,0 +1,5519 @@
+[
+  {
+    "route": "/",
+    "w": 1440,
+    "i": 0,
+    "class": "home-hero",
+    "y": 0,
+    "height": 912.46875,
+    "heading": "We don’t just create events. We create hype.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 912.46875,
+      "top": 0,
+      "right": 1425,
+      "bottom": 912.46875,
+      "left": 0
+    },
+    "screenshot": "home-1440-0.jpg"
+  },
+  {
+    "route": "/",
+    "w": 1440,
+    "i": 1,
+    "class": "home-marquee",
+    "y": 876,
+    "height": 394.953125,
+    "rect": {
+      "x": 0,
+      "y": 0.46875,
+      "width": 1425,
+      "height": 394.953125,
+      "top": 0.46875,
+      "right": 1425,
+      "bottom": 395.421875,
+      "left": 0
+    },
+    "screenshot": "home-1440-1.jpg"
+  },
+  {
+    "route": "/",
+    "w": 1440,
+    "i": 2,
+    "class": "home-about",
+    "y": 1271,
+    "height": 2133,
+    "heading": "A bit about us",
+    "rect": {
+      "x": 0,
+      "y": 0.421875,
+      "width": 1425,
+      "height": 2133,
+      "top": 0.421875,
+      "right": 1425,
+      "bottom": 2133.421875,
+      "left": 0
+    },
+    "screenshot": "home-1440-2.jpg"
+  },
+  {
+    "route": "/",
+    "w": 1440,
+    "i": 3,
+    "class": "home-showcase",
+    "y": 3404,
+    "height": 2659.546875,
+    "heading": "ExperienceThe Hype",
+    "rect": {
+      "x": 0,
+      "y": 0.421875,
+      "width": 1425,
+      "height": 2659.546875,
+      "top": 0.421875,
+      "right": 1425,
+      "bottom": 2659.96875,
+      "left": 0
+    },
+    "screenshot": "home-1440-3.jpg"
+  },
+  {
+    "route": "/",
+    "w": 1440,
+    "i": 4,
+    "class": "home-services",
+    "y": 6064,
+    "height": 2610.59375,
+    "heading": "OurServices",
+    "rect": {
+      "x": 0,
+      "y": -0.03125,
+      "width": 1425,
+      "height": 2610.59375,
+      "top": -0.03125,
+      "right": 1425,
+      "bottom": 2610.5625,
+      "left": 0
+    },
+    "screenshot": "home-1440-4.jpg"
+  },
+  {
+    "route": "/",
+    "w": 1440,
+    "i": 5,
+    "class": "execution",
+    "y": 8675,
+    "height": 1348.140625,
+    "heading": "Good Ideas. Great Execution.",
+    "rect": {
+      "x": 0,
+      "y": -0.4375,
+      "width": 1425,
+      "height": 1348.140625,
+      "top": -0.4375,
+      "right": 1425,
+      "bottom": 1347.703125,
+      "left": 0
+    },
+    "screenshot": "home-1440-5.jpg"
+  },
+  {
+    "route": "/",
+    "w": 1440,
+    "i": 6,
+    "class": "home-faq",
+    "y": 10023,
+    "height": 1040.984375,
+    "heading": "Got Questions?",
+    "rect": {
+      "x": 0,
+      "y": -0.296875,
+      "width": 1425,
+      "height": 1040.984375,
+      "top": -0.296875,
+      "right": 1425,
+      "bottom": 1040.6875,
+      "left": 0
+    },
+    "screenshot": "home-1440-6.jpg"
+  },
+  {
+    "route": "/",
+    "w": 768,
+    "i": 0,
+    "class": "home-hero",
+    "y": 0,
+    "height": 717.1875,
+    "heading": "We don’t just create events. We create hype.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 717.1875,
+      "top": 0,
+      "right": 753,
+      "bottom": 717.1875,
+      "left": 0
+    },
+    "screenshot": "home-768-0.jpg"
+  },
+  {
+    "route": "/",
+    "w": 768,
+    "i": 1,
+    "class": "home-marquee",
+    "y": 695,
+    "height": 240.765625,
+    "rect": {
+      "x": 0,
+      "y": -0.390625,
+      "width": 753,
+      "height": 240.765625,
+      "top": -0.390625,
+      "right": 753,
+      "bottom": 240.375,
+      "left": 0
+    },
+    "screenshot": "home-768-1.jpg"
+  },
+  {
+    "route": "/",
+    "w": 768,
+    "i": 2,
+    "class": "home-about",
+    "y": 935,
+    "height": 2426.875,
+    "heading": "A bit about us",
+    "rect": {
+      "x": 0,
+      "y": 0.375,
+      "width": 753,
+      "height": 2426.875,
+      "top": 0.375,
+      "right": 753,
+      "bottom": 2427.25,
+      "left": 0
+    },
+    "screenshot": "home-768-2.jpg"
+  },
+  {
+    "route": "/",
+    "w": 768,
+    "i": 3,
+    "class": "home-showcase",
+    "y": 3362,
+    "height": 3022.6875,
+    "heading": "ExperienceThe Hype",
+    "rect": {
+      "x": 0,
+      "y": 0.25,
+      "width": 753,
+      "height": 3022.6875,
+      "top": 0.25,
+      "right": 753,
+      "bottom": 3022.9375,
+      "left": 0
+    },
+    "screenshot": "home-768-3.jpg"
+  },
+  {
+    "route": "/",
+    "w": 768,
+    "i": 4,
+    "class": "home-services",
+    "y": 6385,
+    "height": 1592.484375,
+    "heading": "OurServices",
+    "rect": {
+      "x": 0,
+      "y": -0.0625,
+      "width": 753,
+      "height": 1592.484375,
+      "top": -0.0625,
+      "right": 753,
+      "bottom": 1592.421875,
+      "left": 0
+    },
+    "screenshot": "home-768-4.jpg"
+  },
+  {
+    "route": "/",
+    "w": 768,
+    "i": 5,
+    "class": "execution",
+    "y": 7977,
+    "height": 1287.828125,
+    "heading": "Good Ideas. Great Execution.",
+    "rect": {
+      "x": 0,
+      "y": 0.421875,
+      "width": 753,
+      "height": 1287.828125,
+      "top": 0.421875,
+      "right": 753,
+      "bottom": 1288.25,
+      "left": 0
+    },
+    "screenshot": "home-768-5.jpg"
+  },
+  {
+    "route": "/",
+    "w": 768,
+    "i": 6,
+    "class": "home-faq",
+    "y": 9265,
+    "height": 1000.578125,
+    "heading": "Got Questions?",
+    "rect": {
+      "x": 0,
+      "y": 0.25,
+      "width": 753,
+      "height": 1000.578125,
+      "top": 0.25,
+      "right": 753,
+      "bottom": 1000.828125,
+      "left": 0
+    },
+    "screenshot": "home-768-6.jpg"
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "i": 0,
+    "class": "home-hero",
+    "y": 0,
+    "height": 628.375,
+    "heading": "We don’t just create events. We create hype.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 628.375,
+      "top": 0,
+      "right": 390,
+      "bottom": 628.375,
+      "left": 0
+    },
+    "screenshot": "home-390-0.jpg"
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "i": 1,
+    "class": "home-marquee",
+    "y": 644,
+    "height": 159.640625,
+    "rect": {
+      "x": 0,
+      "y": 0.375,
+      "width": 390,
+      "height": 159.640625,
+      "top": 0.375,
+      "right": 390,
+      "bottom": 160.015625,
+      "left": 0
+    },
+    "screenshot": "home-390-1.jpg"
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "i": 2,
+    "class": "home-about",
+    "y": 804,
+    "height": 1112.265625,
+    "heading": "A bit about us",
+    "rect": {
+      "x": 0,
+      "y": 0.015625,
+      "width": 390,
+      "height": 1112.265625,
+      "top": 0.015625,
+      "right": 390,
+      "bottom": 1112.28125,
+      "left": 0
+    },
+    "screenshot": "home-390-2.jpg"
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "i": 3,
+    "class": "home-showcase",
+    "y": 1916,
+    "height": 4397.640625,
+    "heading": "ExperienceThe Hype",
+    "rect": {
+      "x": 0,
+      "y": 0.28125,
+      "width": 390,
+      "height": 4397.640625,
+      "top": 0.28125,
+      "right": 390,
+      "bottom": 4397.921875,
+      "left": 0
+    },
+    "screenshot": "home-390-3.jpg"
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "i": 4,
+    "class": "home-services",
+    "y": 6314,
+    "height": 2146.6875,
+    "heading": "OurServices",
+    "rect": {
+      "x": 0,
+      "y": -0.078125,
+      "width": 390,
+      "height": 2146.6875,
+      "top": -0.078125,
+      "right": 390,
+      "bottom": 2146.609375,
+      "left": 0
+    },
+    "screenshot": "home-390-4.jpg"
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "i": 5,
+    "class": "execution",
+    "y": 8461,
+    "height": 797.734375,
+    "heading": "Good Ideas. Great Execution.",
+    "rect": {
+      "x": 0,
+      "y": -0.390625,
+      "width": 390,
+      "height": 797.734375,
+      "top": -0.390625,
+      "right": 390,
+      "bottom": 797.34375,
+      "left": 0
+    },
+    "screenshot": "home-390-5.jpg"
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "i": 6,
+    "class": "home-faq",
+    "y": 9258,
+    "height": 1063.40625,
+    "heading": "Got Questions?",
+    "rect": {
+      "x": 0,
+      "y": 0.34375,
+      "width": 390,
+      "height": 1063.40625,
+      "top": 0.34375,
+      "right": 390,
+      "bottom": 1063.75,
+      "left": 0
+    },
+    "screenshot": "home-390-6.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 1440,
+    "i": 0,
+    "class": "about-hero",
+    "y": 0,
+    "height": 819.578125,
+    "heading": "Before the doors open",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 819.578125,
+      "top": 0,
+      "right": 1425,
+      "bottom": 819.578125,
+      "left": 0
+    },
+    "screenshot": "about-1440-0.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 1440,
+    "i": 1,
+    "class": "about-story",
+    "y": 1005,
+    "height": 684,
+    "heading": "It startswith an idea.",
+    "rect": {
+      "x": 42.75,
+      "y": -0.171875,
+      "width": 1339.5,
+      "height": 684,
+      "top": -0.171875,
+      "right": 1382.25,
+      "bottom": 683.828125,
+      "left": 42.75
+    },
+    "screenshot": "about-1440-1.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 1440,
+    "i": 2,
+    "class": "about-story about-story-reverse",
+    "y": 1689,
+    "height": 684,
+    "heading": "From drawingto show floor",
+    "rect": {
+      "x": 42.75,
+      "y": -0.171875,
+      "width": 1339.5,
+      "height": 684,
+      "top": -0.171875,
+      "right": 1382.25,
+      "bottom": 683.828125,
+      "left": 42.75
+    },
+    "screenshot": "about-1440-2.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 1440,
+    "i": 3,
+    "class": "about-purpose",
+    "y": 2487,
+    "height": 960.65625,
+    "heading": "Purposein action.",
+    "rect": {
+      "x": 0,
+      "y": -0.171875,
+      "width": 1425,
+      "height": 960.65625,
+      "top": -0.171875,
+      "right": 1425,
+      "bottom": 960.484375,
+      "left": 0
+    },
+    "screenshot": "about-1440-3.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 1440,
+    "i": 4,
+    "class": "about-company-process",
+    "y": 3447,
+    "height": 3016.546875,
+    "heading": "How we makeit happen.",
+    "rect": {
+      "x": 0,
+      "y": 0.484375,
+      "width": 1425,
+      "height": 3016.546875,
+      "top": 0.484375,
+      "right": 1425,
+      "bottom": 3017.03125,
+      "left": 0
+    },
+    "screenshot": "about-1440-4.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 1440,
+    "i": 5,
+    "class": "about-audience",
+    "y": 6464,
+    "height": 1024.171875,
+    "heading": "Three ways toread a room",
+    "rect": {
+      "x": 0,
+      "y": 0.03125,
+      "width": 1425,
+      "height": 1024.171875,
+      "top": 0.03125,
+      "right": 1425,
+      "bottom": 1024.203125,
+      "left": 0
+    },
+    "screenshot": "about-1440-5.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 1440,
+    "i": 6,
+    "class": "about-gallery",
+    "y": 7488,
+    "height": 1351.4375,
+    "heading": "The roomin motion",
+    "rect": {
+      "x": 0,
+      "y": 0.203125,
+      "width": 1425,
+      "height": 1351.4375,
+      "top": 0.203125,
+      "right": 1425,
+      "bottom": 1351.640625,
+      "left": 0
+    },
+    "screenshot": "about-1440-6.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 1440,
+    "i": 7,
+    "class": "about-showtime",
+    "y": 8840,
+    "height": 2210.171875,
+    "heading": "Questionsbefore showtime",
+    "rect": {
+      "x": 0,
+      "y": -0.359375,
+      "width": 1425,
+      "height": 2210.171875,
+      "top": -0.359375,
+      "right": 1425,
+      "bottom": 2209.8125,
+      "left": 0
+    },
+    "screenshot": "about-1440-7.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 1440,
+    "i": 8,
+    "class": "about-capabilities",
+    "y": 11050,
+    "height": 859.296875,
+    "heading": "Where itcomes together",
+    "rect": {
+      "x": 0,
+      "y": -0.1875,
+      "width": 1425,
+      "height": 859.296875,
+      "top": -0.1875,
+      "right": 1425,
+      "bottom": 859.109375,
+      "left": 0
+    },
+    "screenshot": "about-1440-8.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 768,
+    "i": 0,
+    "class": "about-hero",
+    "y": 0,
+    "height": 531.03125,
+    "heading": "Before the doors open",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 531.03125,
+      "top": 0,
+      "right": 753,
+      "bottom": 531.03125,
+      "left": 0
+    },
+    "screenshot": "about-768-0.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 768,
+    "i": 1,
+    "class": "about-story",
+    "y": 629,
+    "height": 370.234375,
+    "heading": "It startswith an idea.",
+    "rect": {
+      "x": 22.578125,
+      "y": -0.09375,
+      "width": 707.84375,
+      "height": 370.234375,
+      "top": -0.09375,
+      "right": 730.421875,
+      "bottom": 370.140625,
+      "left": 22.578125
+    },
+    "screenshot": "about-768-1.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 768,
+    "i": 2,
+    "class": "about-story about-story-reverse",
+    "y": 999,
+    "height": 361.4375,
+    "heading": "From drawingto show floor",
+    "rect": {
+      "x": 22.578125,
+      "y": 0.140625,
+      "width": 707.84375,
+      "height": 361.4375,
+      "top": 0.140625,
+      "right": 730.421875,
+      "bottom": 361.578125,
+      "left": 22.578125
+    },
+    "screenshot": "about-768-2.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 768,
+    "i": 3,
+    "class": "about-purpose",
+    "y": 1421,
+    "height": 749.390625,
+    "heading": "Purposein action.",
+    "rect": {
+      "x": 0,
+      "y": -0.1875,
+      "width": 753,
+      "height": 749.390625,
+      "top": -0.1875,
+      "right": 753,
+      "bottom": 749.203125,
+      "left": 0
+    },
+    "screenshot": "about-768-3.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 768,
+    "i": 4,
+    "class": "about-company-process",
+    "y": 2170,
+    "height": 1975.984375,
+    "heading": "How we makeit happen.",
+    "rect": {
+      "x": 0,
+      "y": 0.203125,
+      "width": 753,
+      "height": 1975.984375,
+      "top": 0.203125,
+      "right": 753,
+      "bottom": 1976.1875,
+      "left": 0
+    },
+    "screenshot": "about-768-4.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 768,
+    "i": 5,
+    "class": "about-audience",
+    "y": 4146,
+    "height": 637.984375,
+    "heading": "Three ways toread a room",
+    "rect": {
+      "x": 0,
+      "y": 0.1875,
+      "width": 753,
+      "height": 637.984375,
+      "top": 0.1875,
+      "right": 753,
+      "bottom": 638.171875,
+      "left": 0
+    },
+    "screenshot": "about-768-5.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 768,
+    "i": 6,
+    "class": "about-gallery",
+    "y": 4784,
+    "height": 823.515625,
+    "heading": "The roomin motion",
+    "rect": {
+      "x": 0,
+      "y": 0.171875,
+      "width": 753,
+      "height": 823.515625,
+      "top": 0.171875,
+      "right": 753,
+      "bottom": 823.6875,
+      "left": 0
+    },
+    "screenshot": "about-768-6.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 768,
+    "i": 7,
+    "class": "about-showtime",
+    "y": 5608,
+    "height": 2040.015625,
+    "heading": "Questionsbefore showtime",
+    "rect": {
+      "x": 0,
+      "y": -0.3125,
+      "width": 753,
+      "height": 2040.015625,
+      "top": -0.3125,
+      "right": 753,
+      "bottom": 2039.703125,
+      "left": 0
+    },
+    "screenshot": "about-768-7.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 768,
+    "i": 8,
+    "class": "about-capabilities",
+    "y": 7648,
+    "height": 725.625,
+    "heading": "Where itcomes together",
+    "rect": {
+      "x": 0,
+      "y": -0.296875,
+      "width": 753,
+      "height": 725.625,
+      "top": -0.296875,
+      "right": 753,
+      "bottom": 725.328125,
+      "left": 0
+    },
+    "screenshot": "about-768-8.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 390,
+    "i": 0,
+    "class": "about-hero",
+    "y": 0,
+    "height": 676.46875,
+    "heading": "Before the doors open",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 676.46875,
+      "top": 0,
+      "right": 390,
+      "bottom": 676.46875,
+      "left": 0
+    },
+    "screenshot": "about-390-0.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 390,
+    "i": 1,
+    "class": "about-story",
+    "y": 756,
+    "height": 565.78125,
+    "heading": "It startswith an idea.",
+    "rect": {
+      "x": 16,
+      "y": 0.46875,
+      "width": 358,
+      "height": 565.78125,
+      "top": 0.46875,
+      "right": 374,
+      "bottom": 566.25,
+      "left": 16
+    },
+    "screenshot": "about-390-1.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 390,
+    "i": 2,
+    "class": "about-story about-story-reverse",
+    "y": 1402,
+    "height": 532.40625,
+    "heading": "From drawingto show floor",
+    "rect": {
+      "x": 16,
+      "y": 0.25,
+      "width": 358,
+      "height": 532.40625,
+      "top": 0.25,
+      "right": 374,
+      "bottom": 532.65625,
+      "left": 16
+    },
+    "screenshot": "about-390-2.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 390,
+    "i": 3,
+    "class": "about-purpose",
+    "y": 2063,
+    "height": 1083.984375,
+    "heading": "Purposein action.",
+    "rect": {
+      "x": 0,
+      "y": -0.34375,
+      "width": 390,
+      "height": 1083.984375,
+      "top": -0.34375,
+      "right": 390,
+      "bottom": 1083.640625,
+      "left": 0
+    },
+    "screenshot": "about-390-3.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 390,
+    "i": 4,
+    "class": "about-company-process",
+    "y": 3147,
+    "height": 2720.8125,
+    "heading": "How we makeit happen.",
+    "rect": {
+      "x": 0,
+      "y": -0.359375,
+      "width": 390,
+      "height": 2720.8125,
+      "top": -0.359375,
+      "right": 390,
+      "bottom": 2720.453125,
+      "left": 0
+    },
+    "screenshot": "about-390-4.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 390,
+    "i": 5,
+    "class": "about-audience",
+    "y": 5867,
+    "height": 1757.703125,
+    "heading": "Three ways toread a room",
+    "rect": {
+      "x": 0,
+      "y": 0.453125,
+      "width": 390,
+      "height": 1757.703125,
+      "top": 0.453125,
+      "right": 390,
+      "bottom": 1758.15625,
+      "left": 0
+    },
+    "screenshot": "about-390-5.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 390,
+    "i": 6,
+    "class": "about-gallery",
+    "y": 7625,
+    "height": 800.015625,
+    "heading": "The roomin motion",
+    "rect": {
+      "x": 0,
+      "y": 0.15625,
+      "width": 390,
+      "height": 800.015625,
+      "top": 0.15625,
+      "right": 390,
+      "bottom": 800.171875,
+      "left": 0
+    },
+    "screenshot": "about-390-6.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 390,
+    "i": 7,
+    "class": "about-showtime",
+    "y": 8425,
+    "height": 2061.859375,
+    "heading": "Questionsbefore showtime",
+    "rect": {
+      "x": 0,
+      "y": 0.171875,
+      "width": 390,
+      "height": 2061.859375,
+      "top": 0.171875,
+      "right": 390,
+      "bottom": 2062.03125,
+      "left": 0
+    },
+    "screenshot": "about-390-7.jpg"
+  },
+  {
+    "route": "/about",
+    "w": 390,
+    "i": 8,
+    "class": "about-capabilities",
+    "y": 10487,
+    "height": 1021.03125,
+    "heading": "Where itcomes together",
+    "rect": {
+      "x": 0,
+      "y": 0.03125,
+      "width": 390,
+      "height": 1021.03125,
+      "top": 0.03125,
+      "right": 390,
+      "bottom": 1021.0625,
+      "left": 0
+    },
+    "screenshot": "about-390-8.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 1440,
+    "i": 0,
+    "class": "services-hero",
+    "y": 0,
+    "height": 859.09375,
+    "heading": "BIG IDEAS.REAL EXPERIENCES.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 859.09375,
+      "top": 0,
+      "right": 1425,
+      "bottom": 859.09375,
+      "left": 0
+    },
+    "screenshot": "services-1440-0.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 1440,
+    "i": 1,
+    "class": "services-intro-band",
+    "y": 859,
+    "height": 536.296875,
+    "heading": "From the first idea to the final experience, we bring planning, creativity, production and execution together.",
+    "rect": {
+      "x": 0,
+      "y": 0.09375,
+      "width": 1425,
+      "height": 536.296875,
+      "top": 0.09375,
+      "right": 1425,
+      "bottom": 536.390625,
+      "left": 0
+    },
+    "screenshot": "services-1440-1.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 1440,
+    "i": 2,
+    "class": "services-showcase",
+    "y": 1462,
+    "height": 6080.765625,
+    "heading": "Events & Live Experiences",
+    "rect": {
+      "x": 0,
+      "y": 0.171875,
+      "width": 1425,
+      "height": 6080.765625,
+      "top": 0.171875,
+      "right": 1425,
+      "bottom": 6080.9375,
+      "left": 0
+    },
+    "screenshot": "services-1440-2.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 1440,
+    "i": 3,
+    "class": "services-capabilities",
+    "y": 7543,
+    "height": 1113.59375,
+    "heading": "EVERY DETAIL.ONE EXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": -0.0625,
+      "width": 1425,
+      "height": 1113.59375,
+      "top": -0.0625,
+      "right": 1425,
+      "bottom": 1113.53125,
+      "left": 0
+    },
+    "screenshot": "services-1440-3.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 1440,
+    "i": 4,
+    "class": "services-approach",
+    "y": 8657,
+    "height": 877.515625,
+    "heading": "FROM BRIEFTO GROUND.",
+    "rect": {
+      "x": 0,
+      "y": -0.46875,
+      "width": 1425,
+      "height": 877.515625,
+      "top": -0.46875,
+      "right": 1425,
+      "bottom": 877.046875,
+      "left": 0
+    },
+    "screenshot": "services-1440-4.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 1440,
+    "i": 5,
+    "class": "services-contact-band",
+    "y": 9534,
+    "height": 564.609375,
+    "heading": "WHAT'S YOURNEXT BIG IDEA?",
+    "rect": {
+      "x": 0,
+      "y": 0.046875,
+      "width": 1425,
+      "height": 564.609375,
+      "top": 0.046875,
+      "right": 1425,
+      "bottom": 564.65625,
+      "left": 0
+    },
+    "screenshot": "services-1440-5.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 768,
+    "i": 0,
+    "class": "services-hero",
+    "y": 0,
+    "height": 556.890625,
+    "heading": "BIG IDEAS.REAL EXPERIENCES.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 556.890625,
+      "top": 0,
+      "right": 753,
+      "bottom": 556.890625,
+      "left": 0
+    },
+    "screenshot": "services-768-0.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 768,
+    "i": 1,
+    "class": "services-intro-band",
+    "y": 557,
+    "height": 314.140625,
+    "heading": "From the first idea to the final experience, we bring planning, creativity, production and execution together.",
+    "rect": {
+      "x": 0,
+      "y": -0.109375,
+      "width": 753,
+      "height": 314.140625,
+      "top": -0.109375,
+      "right": 753,
+      "bottom": 314.03125,
+      "left": 0
+    },
+    "screenshot": "services-768-1.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 768,
+    "i": 2,
+    "class": "services-showcase",
+    "y": 938,
+    "height": 8202.40625,
+    "heading": "Events & Live Experiences",
+    "rect": {
+      "x": 0,
+      "y": -0.1875,
+      "width": 753,
+      "height": 8202.40625,
+      "top": -0.1875,
+      "right": 753,
+      "bottom": 8202.21875,
+      "left": 0
+    },
+    "screenshot": "services-768-2.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 768,
+    "i": 3,
+    "class": "services-capabilities",
+    "y": 9140,
+    "height": 1005.21875,
+    "heading": "EVERY DETAIL.ONE EXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": 0.21875,
+      "width": 753,
+      "height": 1005.21875,
+      "top": 0.21875,
+      "right": 753,
+      "bottom": 1005.4375,
+      "left": 0
+    },
+    "screenshot": "services-768-3.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 768,
+    "i": 4,
+    "class": "services-approach",
+    "y": 10145,
+    "height": 871.5625,
+    "heading": "FROM BRIEFTO GROUND.",
+    "rect": {
+      "x": 0,
+      "y": 0.4375,
+      "width": 753,
+      "height": 871.5625,
+      "top": 0.4375,
+      "right": 753,
+      "bottom": 872,
+      "left": 0
+    },
+    "screenshot": "services-768-4.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 768,
+    "i": 5,
+    "class": "services-contact-band",
+    "y": 11017,
+    "height": 408.203125,
+    "heading": "WHAT'S YOURNEXT BIG IDEA?",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 408.203125,
+      "top": 0,
+      "right": 753,
+      "bottom": 408.203125,
+      "left": 0
+    },
+    "screenshot": "services-768-5.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 390,
+    "i": 0,
+    "class": "services-hero",
+    "y": 0,
+    "height": 733.1875,
+    "heading": "BIG IDEAS.REAL EXPERIENCES.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 733.1875,
+      "top": 0,
+      "right": 390,
+      "bottom": 733.1875,
+      "left": 0
+    },
+    "screenshot": "services-390-0.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 390,
+    "i": 1,
+    "class": "services-intro-band",
+    "y": 733,
+    "height": 309.765625,
+    "heading": "From the first idea to the final experience, we bring planning, creativity, production and execution together.",
+    "rect": {
+      "x": 0,
+      "y": 0.1875,
+      "width": 390,
+      "height": 309.765625,
+      "top": 0.1875,
+      "right": 390,
+      "bottom": 309.953125,
+      "left": 0
+    },
+    "screenshot": "services-390-1.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 390,
+    "i": 2,
+    "class": "services-showcase",
+    "y": 1110,
+    "height": 8065.46875,
+    "heading": "Events & Live Experiences",
+    "rect": {
+      "x": 0,
+      "y": -0.265625,
+      "width": 390,
+      "height": 8065.46875,
+      "top": -0.265625,
+      "right": 390,
+      "bottom": 8065.203125,
+      "left": 0
+    },
+    "screenshot": "services-390-2.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 390,
+    "i": 3,
+    "class": "services-capabilities",
+    "y": 9175,
+    "height": 1502.5625,
+    "heading": "EVERY DETAIL.ONE EXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": 0.203125,
+      "width": 390,
+      "height": 1502.5625,
+      "top": 0.203125,
+      "right": 390,
+      "bottom": 1502.765625,
+      "left": 0
+    },
+    "screenshot": "services-390-3.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 390,
+    "i": 4,
+    "class": "services-approach",
+    "y": 10678,
+    "height": 1190.96875,
+    "heading": "FROM BRIEFTO GROUND.",
+    "rect": {
+      "x": 0,
+      "y": -0.234375,
+      "width": 390,
+      "height": 1190.96875,
+      "top": -0.234375,
+      "right": 390,
+      "bottom": 1190.734375,
+      "left": 0
+    },
+    "screenshot": "services-390-4.jpg"
+  },
+  {
+    "route": "/services",
+    "w": 390,
+    "i": 5,
+    "class": "services-contact-band",
+    "y": 11869,
+    "height": 466.375,
+    "heading": "WHAT'S YOURNEXT BIG IDEA?",
+    "rect": {
+      "x": 0,
+      "y": -0.265625,
+      "width": 390,
+      "height": 466.375,
+      "top": -0.265625,
+      "right": 390,
+      "bottom": 466.109375,
+      "left": 0
+    },
+    "screenshot": "services-390-5.jpg"
+  },
+  {
+    "route": "/work",
+    "w": 1440,
+    "i": 0,
+    "class": "work-hero work-container",
+    "y": 0,
+    "height": 1044.140625,
+    "heading": "THIS IS WHATHYPE LOOKS LIKE.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 1044.140625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 1044.140625,
+      "left": 0
+    },
+    "screenshot": "work-1440-0.jpg"
+  },
+  {
+    "route": "/work",
+    "w": 1440,
+    "i": 1,
+    "class": "work-gallery-section work-container",
+    "y": 1044,
+    "height": 6023.296875,
+    "heading": "EXPERIENCESIN FOCUS.",
+    "rect": {
+      "x": 0,
+      "y": 0.140625,
+      "width": 1425,
+      "height": 6023.296875,
+      "top": 0.140625,
+      "right": 1425,
+      "bottom": 6023.4375,
+      "left": 0
+    },
+    "screenshot": "work-1440-1.jpg"
+  },
+  {
+    "route": "/work",
+    "w": 1440,
+    "i": 2,
+    "class": "work-contact work-container",
+    "y": 7067,
+    "height": 694.34375,
+    "heading": "LET’S CREATETHE NEXT BIG THING.",
+    "rect": {
+      "x": 0,
+      "y": 0.671875,
+      "width": 1425,
+      "height": 694.34375,
+      "top": 0.671875,
+      "right": 1425,
+      "bottom": 695.015625,
+      "left": 0
+    },
+    "screenshot": "work-1440-2.jpg"
+  },
+  {
+    "route": "/work",
+    "w": 768,
+    "i": 0,
+    "class": "work-hero work-container",
+    "y": 0,
+    "height": 650.015625,
+    "heading": "THIS IS WHATHYPE LOOKS LIKE.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 650.015625,
+      "top": 0,
+      "right": 753,
+      "bottom": 650.015625,
+      "left": 0
+    },
+    "screenshot": "work-768-0.jpg"
+  },
+  {
+    "route": "/work",
+    "w": 768,
+    "i": 1,
+    "class": "work-gallery-section work-container",
+    "y": 650,
+    "height": 6115.40625,
+    "heading": "EXPERIENCESIN FOCUS.",
+    "rect": {
+      "x": 0,
+      "y": 0.015625,
+      "width": 753,
+      "height": 6115.40625,
+      "top": 0.015625,
+      "right": 753,
+      "bottom": 6115.421875,
+      "left": 0
+    },
+    "screenshot": "work-768-1.jpg"
+  },
+  {
+    "route": "/work",
+    "w": 768,
+    "i": 2,
+    "class": "work-contact work-container",
+    "y": 6765,
+    "height": 514.109375,
+    "heading": "LET’S CREATETHE NEXT BIG THING.",
+    "rect": {
+      "x": 0,
+      "y": 0.421875,
+      "width": 753,
+      "height": 514.109375,
+      "top": 0.421875,
+      "right": 753,
+      "bottom": 514.53125,
+      "left": 0
+    },
+    "screenshot": "work-768-2.jpg"
+  },
+  {
+    "route": "/work",
+    "w": 390,
+    "i": 0,
+    "class": "work-hero work-container",
+    "y": 0,
+    "height": 882.90625,
+    "heading": "THIS IS WHATHYPE LOOKS LIKE.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 882.90625,
+      "top": 0,
+      "right": 390,
+      "bottom": 882.90625,
+      "left": 0
+    },
+    "screenshot": "work-390-0.jpg"
+  },
+  {
+    "route": "/work",
+    "w": 390,
+    "i": 1,
+    "class": "work-gallery-section work-container",
+    "y": 883,
+    "height": 10249.875,
+    "heading": "EXPERIENCESIN FOCUS.",
+    "rect": {
+      "x": 0,
+      "y": -0.09375,
+      "width": 390,
+      "height": 10249.875,
+      "top": -0.09375,
+      "right": 390,
+      "bottom": 10249.78125,
+      "left": 0
+    },
+    "screenshot": "work-390-1.jpg"
+  },
+  {
+    "route": "/work",
+    "w": 390,
+    "i": 2,
+    "class": "work-contact work-container",
+    "y": 11133,
+    "height": 530.359375,
+    "heading": "LET’S CREATETHE NEXT BIG THING.",
+    "rect": {
+      "x": 0,
+      "y": -0.21875,
+      "width": 390,
+      "height": 530.359375,
+      "top": -0.21875,
+      "right": 390,
+      "bottom": 530.140625,
+      "left": 0
+    },
+    "screenshot": "work-390-2.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 1440,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1507.96875,
+    "heading": "MADE TO BEEXPERIENCED.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 1507.96875,
+      "top": 0,
+      "right": 1425,
+      "bottom": 1507.96875,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-1440-0.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 1440,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1508,
+    "height": 708.890625,
+    "heading": "MORE THANJUST AN EVENT.",
+    "rect": {
+      "x": 0,
+      "y": -0.03125,
+      "width": 1425,
+      "height": 708.890625,
+      "top": -0.03125,
+      "right": 1425,
+      "bottom": 708.859375,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-1440-1.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 1440,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2217,
+    "height": 1422.09375,
+    "heading": "EXPERIENCESWE CREATE.",
+    "rect": {
+      "x": 0,
+      "y": -0.140625,
+      "width": 1425,
+      "height": 1422.09375,
+      "top": -0.140625,
+      "right": 1425,
+      "bottom": 1421.953125,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-1440-2.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 1440,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 3639,
+    "height": 3569.796875,
+    "heading": "MADE FORA LIVE AUDIENCE.",
+    "rect": {
+      "x": 0,
+      "y": -0.046875,
+      "width": 1425,
+      "height": 3569.796875,
+      "top": -0.046875,
+      "right": 1425,
+      "bottom": 3569.75,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-1440-3.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 1440,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 7209,
+    "height": 936.953125,
+    "heading": "BEHIND EVERYEXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": -0.25,
+      "width": 1425,
+      "height": 936.953125,
+      "top": -0.25,
+      "right": 1425,
+      "bottom": 936.703125,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-1440-4.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 1440,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 8146,
+    "height": 841.203125,
+    "heading": "FROM IDEATO APPLAUSE.",
+    "rect": {
+      "x": 0,
+      "y": -0.296875,
+      "width": 1425,
+      "height": 841.203125,
+      "top": -0.296875,
+      "right": 1425,
+      "bottom": 840.90625,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-1440-5.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 1440,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 8987,
+    "height": 533.390625,
+    "heading": "LET'S MAKEIT HAPPEN.",
+    "rect": {
+      "x": 0,
+      "y": -0.09375,
+      "width": 1425,
+      "height": 533.390625,
+      "top": -0.09375,
+      "right": 1425,
+      "bottom": 533.296875,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-1440-6.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 1440,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 9520,
+    "height": 539.90625,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": 0.296875,
+      "width": 1425,
+      "height": 539.90625,
+      "top": 0.296875,
+      "right": 1425,
+      "bottom": 540.203125,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-1440-7.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 768,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 936.578125,
+    "heading": "MADE TO BEEXPERIENCED.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 936.578125,
+      "top": 0,
+      "right": 753,
+      "bottom": 936.578125,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-768-0.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 768,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 937,
+    "height": 686.875,
+    "heading": "MORE THANJUST AN EVENT.",
+    "rect": {
+      "x": 0,
+      "y": -0.421875,
+      "width": 753,
+      "height": 686.875,
+      "top": -0.421875,
+      "right": 753,
+      "bottom": 686.453125,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-768-1.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 768,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 1623,
+    "height": 1135,
+    "heading": "EXPERIENCESWE CREATE.",
+    "rect": {
+      "x": 0,
+      "y": 0.453125,
+      "width": 753,
+      "height": 1135,
+      "top": 0.453125,
+      "right": 753,
+      "bottom": 1135.453125,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-768-2.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 768,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 2758,
+    "height": 2260.625,
+    "heading": "MADE FORA LIVE AUDIENCE.",
+    "rect": {
+      "x": 0,
+      "y": 0.453125,
+      "width": 753,
+      "height": 2260.625,
+      "top": 0.453125,
+      "right": 753,
+      "bottom": 2261.078125,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-768-3.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 768,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 5019,
+    "height": 1313.84375,
+    "heading": "BEHIND EVERYEXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": 0.078125,
+      "width": 753,
+      "height": 1313.84375,
+      "top": 0.078125,
+      "right": 753,
+      "bottom": 1313.921875,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-768-4.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 768,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 6333,
+    "height": 890.5,
+    "heading": "FROM IDEATO APPLAUSE.",
+    "rect": {
+      "x": 0,
+      "y": -0.078125,
+      "width": 753,
+      "height": 890.5,
+      "top": -0.078125,
+      "right": 753,
+      "bottom": 890.421875,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-768-5.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 768,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 7223,
+    "height": 378.421875,
+    "heading": "LET'S MAKEIT HAPPEN.",
+    "rect": {
+      "x": 0,
+      "y": 0.421875,
+      "width": 753,
+      "height": 378.421875,
+      "top": 0.421875,
+      "right": 753,
+      "bottom": 378.84375,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-768-6.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 768,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 7602,
+    "height": 710.96875,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": -0.15625,
+      "width": 753,
+      "height": 710.96875,
+      "top": -0.15625,
+      "right": 753,
+      "bottom": 710.8125,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-768-7.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 390,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 879.4375,
+    "heading": "MADE TO BEEXPERIENCED.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 879.4375,
+      "top": 0,
+      "right": 390,
+      "bottom": 879.4375,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-390-0.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 390,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 879,
+    "height": 829.890625,
+    "heading": "MORE THANJUST AN EVENT.",
+    "rect": {
+      "x": 0,
+      "y": 0.4375,
+      "width": 390,
+      "height": 829.890625,
+      "top": 0.4375,
+      "right": 390,
+      "bottom": 830.328125,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-390-1.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 390,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 1709,
+    "height": 1942.96875,
+    "heading": "EXPERIENCESWE CREATE.",
+    "rect": {
+      "x": 0,
+      "y": 0.328125,
+      "width": 390,
+      "height": 1942.96875,
+      "top": 0.328125,
+      "right": 390,
+      "bottom": 1943.296875,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-390-2.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 390,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 3652,
+    "height": 2366.03125,
+    "heading": "MADE FORA LIVE AUDIENCE.",
+    "rect": {
+      "x": 0,
+      "y": 0.296875,
+      "width": 390,
+      "height": 2366.03125,
+      "top": 0.296875,
+      "right": 390,
+      "bottom": 2366.328125,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-390-3.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 390,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 6018,
+    "height": 1784.875,
+    "heading": "BEHIND EVERYEXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": 0.328125,
+      "width": 390,
+      "height": 1784.875,
+      "top": 0.328125,
+      "right": 390,
+      "bottom": 1785.203125,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-390-4.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 390,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 7803,
+    "height": 1195.21875,
+    "heading": "FROM IDEATO APPLAUSE.",
+    "rect": {
+      "x": 0,
+      "y": 0.203125,
+      "width": 390,
+      "height": 1195.21875,
+      "top": 0.203125,
+      "right": 390,
+      "bottom": 1195.421875,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-390-5.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 390,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 8998,
+    "height": 439.1875,
+    "heading": "LET'S MAKEIT HAPPEN.",
+    "rect": {
+      "x": 0,
+      "y": 0.421875,
+      "width": 390,
+      "height": 439.1875,
+      "top": 0.421875,
+      "right": 390,
+      "bottom": 439.609375,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-390-6.jpg"
+  },
+  {
+    "route": "/services/events-live-experiences",
+    "w": 390,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 9438,
+    "height": 1054.453125,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": -0.390625,
+      "width": 390,
+      "height": 1054.453125,
+      "top": -0.390625,
+      "right": 390,
+      "bottom": 1054.0625,
+      "left": 0
+    },
+    "screenshot": "events-live-experiences-390-7.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1592.359375,
+    "heading": "BUILT TOSTAND OUT.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 1592.359375,
+      "top": 0,
+      "right": 1425,
+      "bottom": 1592.359375,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-1440-0.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1592,
+    "height": 768.515625,
+    "heading": "SPACE WITHA PURPOSE.",
+    "rect": {
+      "x": 0,
+      "y": 0.359375,
+      "width": 1425,
+      "height": 768.515625,
+      "top": 0.359375,
+      "right": 1425,
+      "bottom": 768.875,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-1440-1.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2361,
+    "height": 1422.09375,
+    "heading": "STRUCTURESWE DELIVER.",
+    "rect": {
+      "x": 0,
+      "y": -0.125,
+      "width": 1425,
+      "height": 1422.09375,
+      "top": -0.125,
+      "right": 1425,
+      "bottom": 1421.96875,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-1440-2.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "i": 3,
+    "class": "exhib-assembly-section",
+    "y": 3783,
+    "height": 1086.640625,
+    "heading": "FROM PLANTO PAVILION.",
+    "rect": {
+      "x": 0,
+      "y": -0.03125,
+      "width": 1425,
+      "height": 1086.640625,
+      "top": -0.03125,
+      "right": 1425,
+      "bottom": 1086.609375,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-1440-3.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "i": 4,
+    "class": "sdetail-gallery",
+    "y": 4870,
+    "height": 3059,
+    "heading": "SPACE TOMAKE CONNECTIONS.",
+    "rect": {
+      "x": 0,
+      "y": -0.390625,
+      "width": 1425,
+      "height": 3059,
+      "top": -0.390625,
+      "right": 1425,
+      "bottom": 3058.609375,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-1440-4.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "i": 5,
+    "class": "sdetail-capabilities",
+    "y": 7929,
+    "height": 1110.125,
+    "heading": "EVERY DETAILON DISPLAY.",
+    "rect": {
+      "x": 0,
+      "y": -0.390625,
+      "width": 1425,
+      "height": 1110.125,
+      "top": -0.390625,
+      "right": 1425,
+      "bottom": 1109.734375,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-1440-5.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "i": 6,
+    "class": "sdetail-process",
+    "y": 9039,
+    "height": 841.203125,
+    "heading": "FROM CONCEPTTO SHOW FLOOR.",
+    "rect": {
+      "x": 0,
+      "y": -0.265625,
+      "width": 1425,
+      "height": 841.203125,
+      "top": -0.265625,
+      "right": 1425,
+      "bottom": 840.9375,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-1440-6.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "i": 7,
+    "class": "sdetail-contact",
+    "y": 9880,
+    "height": 533.390625,
+    "heading": "LET'S BUILDSOMETHING.",
+    "rect": {
+      "x": 0,
+      "y": -0.0625,
+      "width": 1425,
+      "height": 533.390625,
+      "top": -0.0625,
+      "right": 1425,
+      "bottom": 533.328125,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-1440-7.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "i": 8,
+    "class": "sdetail-related",
+    "y": 10413,
+    "height": 539.90625,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": 0.328125,
+      "width": 1425,
+      "height": 539.90625,
+      "top": 0.328125,
+      "right": 1425,
+      "bottom": 540.234375,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-1440-8.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 768,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1081.71875,
+    "heading": "BUILT TOSTAND OUT.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 1081.71875,
+      "top": 0,
+      "right": 753,
+      "bottom": 1081.71875,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-768-0.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 768,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1082,
+    "height": 784.515625,
+    "heading": "SPACE WITHA PURPOSE.",
+    "rect": {
+      "x": 0,
+      "y": -0.28125,
+      "width": 753,
+      "height": 784.515625,
+      "top": -0.28125,
+      "right": 753,
+      "bottom": 784.234375,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-768-1.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 768,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 1866,
+    "height": 1135,
+    "heading": "STRUCTURESWE DELIVER.",
+    "rect": {
+      "x": 0,
+      "y": 0.234375,
+      "width": 753,
+      "height": 1135,
+      "top": 0.234375,
+      "right": 753,
+      "bottom": 1135.234375,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-768-2.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 768,
+    "i": 3,
+    "class": "exhib-assembly-section",
+    "y": 3001,
+    "height": 1184.21875,
+    "heading": "FROM PLANTO PAVILION.",
+    "rect": {
+      "x": 0,
+      "y": 0.234375,
+      "width": 753,
+      "height": 1184.21875,
+      "top": 0.234375,
+      "right": 753,
+      "bottom": 1184.453125,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-768-3.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 768,
+    "i": 4,
+    "class": "sdetail-gallery",
+    "y": 4185,
+    "height": 1935.546875,
+    "heading": "SPACE TOMAKE CONNECTIONS.",
+    "rect": {
+      "x": 0,
+      "y": 0.453125,
+      "width": 753,
+      "height": 1935.546875,
+      "top": 0.453125,
+      "right": 753,
+      "bottom": 1936,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-768-4.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 768,
+    "i": 5,
+    "class": "sdetail-capabilities",
+    "y": 6121,
+    "height": 1570.8125,
+    "heading": "EVERY DETAILON DISPLAY.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 1570.8125,
+      "top": 0,
+      "right": 753,
+      "bottom": 1570.8125,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-768-5.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 768,
+    "i": 6,
+    "class": "sdetail-process",
+    "y": 7692,
+    "height": 890.5,
+    "heading": "FROM CONCEPTTO SHOW FLOOR.",
+    "rect": {
+      "x": 0,
+      "y": -0.1875,
+      "width": 753,
+      "height": 890.5,
+      "top": -0.1875,
+      "right": 753,
+      "bottom": 890.3125,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-768-6.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 768,
+    "i": 7,
+    "class": "sdetail-contact",
+    "y": 8582,
+    "height": 378.421875,
+    "heading": "LET'S BUILDSOMETHING.",
+    "rect": {
+      "x": 0,
+      "y": 0.3125,
+      "width": 753,
+      "height": 378.421875,
+      "top": 0.3125,
+      "right": 753,
+      "bottom": 378.734375,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-768-7.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 768,
+    "i": 8,
+    "class": "sdetail-related",
+    "y": 8961,
+    "height": 710.96875,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": -0.265625,
+      "width": 753,
+      "height": 710.96875,
+      "top": -0.265625,
+      "right": 753,
+      "bottom": 710.703125,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-768-8.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1148.953125,
+    "heading": "BUILT TOSTAND OUT.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 1148.953125,
+      "top": 0,
+      "right": 390,
+      "bottom": 1148.953125,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-390-0.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1149,
+    "height": 980.21875,
+    "heading": "SPACE WITHA PURPOSE.",
+    "rect": {
+      "x": 0,
+      "y": -0.046875,
+      "width": 390,
+      "height": 980.21875,
+      "top": -0.046875,
+      "right": 390,
+      "bottom": 980.171875,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-390-1.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2129,
+    "height": 2186.9375,
+    "heading": "STRUCTURESWE DELIVER.",
+    "rect": {
+      "x": 0,
+      "y": 0.171875,
+      "width": 390,
+      "height": 2186.9375,
+      "top": 0.171875,
+      "right": 390,
+      "bottom": 2187.109375,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-390-2.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "i": 3,
+    "class": "exhib-assembly-section",
+    "y": 4316,
+    "height": 1308.34375,
+    "heading": "FROM PLANTO PAVILION.",
+    "rect": {
+      "x": 0,
+      "y": 0.109375,
+      "width": 390,
+      "height": 1308.34375,
+      "top": 0.109375,
+      "right": 390,
+      "bottom": 1308.453125,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-390-3.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "i": 4,
+    "class": "sdetail-gallery",
+    "y": 5624,
+    "height": 2058.25,
+    "heading": "SPACE TOMAKE CONNECTIONS.",
+    "rect": {
+      "x": 0,
+      "y": 0.453125,
+      "width": 390,
+      "height": 2058.25,
+      "top": 0.453125,
+      "right": 390,
+      "bottom": 2058.703125,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-390-4.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "i": 5,
+    "class": "sdetail-capabilities",
+    "y": 7683,
+    "height": 1993.703125,
+    "heading": "EVERY DETAILON DISPLAY.",
+    "rect": {
+      "x": 0,
+      "y": -0.296875,
+      "width": 390,
+      "height": 1993.703125,
+      "top": -0.296875,
+      "right": 390,
+      "bottom": 1993.40625,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-390-5.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "i": 6,
+    "class": "sdetail-process",
+    "y": 9676,
+    "height": 1219.21875,
+    "heading": "FROM CONCEPTTO SHOW FLOOR.",
+    "rect": {
+      "x": 0,
+      "y": 0.40625,
+      "width": 390,
+      "height": 1219.21875,
+      "top": 0.40625,
+      "right": 390,
+      "bottom": 1219.625,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-390-6.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "i": 7,
+    "class": "sdetail-contact",
+    "y": 10896,
+    "height": 463.1875,
+    "heading": "LET'S BUILDSOMETHING.",
+    "rect": {
+      "x": 0,
+      "y": -0.375,
+      "width": 390,
+      "height": 463.1875,
+      "top": -0.375,
+      "right": 390,
+      "bottom": 462.8125,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-390-7.jpg"
+  },
+  {
+    "route": "/services/exhibitions-trade-shows-conferences",
+    "w": 390,
+    "i": 8,
+    "class": "sdetail-related",
+    "y": 11359,
+    "height": 1031.65625,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": -0.1875,
+      "width": 390,
+      "height": 1031.65625,
+      "top": -0.1875,
+      "right": 390,
+      "bottom": 1031.46875,
+      "left": 0
+    },
+    "screenshot": "exhibitions-trade-shows-conferences-390-8.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1592.359375,
+    "heading": "DON'T JUSTBE SEEN.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 1592.359375,
+      "top": 0,
+      "right": 1425,
+      "bottom": 1592.359375,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-1440-0.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1592,
+    "height": 708.890625,
+    "heading": "MAKE THECONNECTION.",
+    "rect": {
+      "x": 0,
+      "y": 0.359375,
+      "width": 1425,
+      "height": 708.890625,
+      "top": 0.359375,
+      "right": 1425,
+      "bottom": 709.25,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-1440-1.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2301,
+    "height": 1422.09375,
+    "heading": "EXPERIENCESTHAT ENGAGE.",
+    "rect": {
+      "x": 0,
+      "y": 0.25,
+      "width": 1425,
+      "height": 1422.09375,
+      "top": 0.25,
+      "right": 1425,
+      "bottom": 1422.34375,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-1440-2.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "i": 3,
+    "class": "exp-journey-section",
+    "y": 3723,
+    "height": 1096.375,
+    "heading": "FROM ATTENTIONTO INTERACTION.",
+    "rect": {
+      "x": 0,
+      "y": 0.34375,
+      "width": 1425,
+      "height": 1096.375,
+      "top": 0.34375,
+      "right": 1425,
+      "bottom": 1096.71875,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-1440-3.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "i": 4,
+    "class": "sdetail-gallery",
+    "y": 4798,
+    "height": 3059,
+    "heading": "INVITE PEOPLEINTO THE IDEA.",
+    "rect": {
+      "x": 0,
+      "y": -1.078125,
+      "width": 1425,
+      "height": 3059,
+      "top": -1.078125,
+      "right": 1425,
+      "bottom": 3057.921875,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-1440-4.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "i": 5,
+    "class": "sdetail-capabilities",
+    "y": 7856,
+    "height": 1191,
+    "heading": "EVERY TOUCHPOINTMATTERS.",
+    "rect": {
+      "x": 0,
+      "y": -0.078125,
+      "width": 1425,
+      "height": 1191,
+      "top": -0.078125,
+      "right": 1425,
+      "bottom": 1190.921875,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-1440-5.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "i": 6,
+    "class": "sdetail-process",
+    "y": 9047,
+    "height": 841.203125,
+    "heading": "FROM BRIEF TOBRAND EXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": -0.078125,
+      "width": 1425,
+      "height": 841.203125,
+      "top": -0.078125,
+      "right": 1425,
+      "bottom": 841.125,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-1440-6.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "i": 7,
+    "class": "sdetail-contact",
+    "y": 9888,
+    "height": 533.390625,
+    "heading": "LET'S ACTIVATEYOUR BRAND.",
+    "rect": {
+      "x": 0,
+      "y": 0.125,
+      "width": 1425,
+      "height": 533.390625,
+      "top": 0.125,
+      "right": 1425,
+      "bottom": 533.515625,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-1440-7.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 1440,
+    "i": 8,
+    "class": "sdetail-related",
+    "y": 10422,
+    "height": 517.40625,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": -0.484375,
+      "width": 1425,
+      "height": 517.40625,
+      "top": -0.484375,
+      "right": 1425,
+      "bottom": 516.921875,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-1440-8.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 768,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1058.265625,
+    "heading": "DON'T JUSTBE SEEN.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 1058.265625,
+      "top": 0,
+      "right": 753,
+      "bottom": 1058.265625,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-768-0.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 768,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1058,
+    "height": 709.328125,
+    "heading": "MAKE THECONNECTION.",
+    "rect": {
+      "x": 0,
+      "y": 0.265625,
+      "width": 753,
+      "height": 709.328125,
+      "top": 0.265625,
+      "right": 753,
+      "bottom": 709.59375,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-768-1.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 768,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 1768,
+    "height": 1174.078125,
+    "heading": "EXPERIENCESTHAT ENGAGE.",
+    "rect": {
+      "x": 0,
+      "y": -0.40625,
+      "width": 753,
+      "height": 1174.078125,
+      "top": -0.40625,
+      "right": 753,
+      "bottom": 1173.671875,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-768-2.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 768,
+    "i": 3,
+    "class": "exp-journey-section",
+    "y": 2942,
+    "height": 1187.734375,
+    "heading": "FROM ATTENTIONTO INTERACTION.",
+    "rect": {
+      "x": 0,
+      "y": -0.328125,
+      "width": 753,
+      "height": 1187.734375,
+      "top": -0.328125,
+      "right": 753,
+      "bottom": 1187.40625,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-768-3.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 768,
+    "i": 4,
+    "class": "sdetail-gallery",
+    "y": 4129,
+    "height": 1935.546875,
+    "heading": "INVITE PEOPLEINTO THE IDEA.",
+    "rect": {
+      "x": 0,
+      "y": 0.40625,
+      "width": 753,
+      "height": 1935.546875,
+      "top": 0.40625,
+      "right": 753,
+      "bottom": 1935.953125,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-768-4.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 768,
+    "i": 5,
+    "class": "sdetail-capabilities",
+    "y": 6065,
+    "height": 1547.78125,
+    "heading": "EVERY TOUCHPOINTMATTERS.",
+    "rect": {
+      "x": 0,
+      "y": -0.046875,
+      "width": 753,
+      "height": 1547.78125,
+      "top": -0.046875,
+      "right": 753,
+      "bottom": 1547.734375,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-768-5.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 768,
+    "i": 6,
+    "class": "sdetail-process",
+    "y": 7613,
+    "height": 890.5,
+    "heading": "FROM BRIEF TOBRAND EXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": -0.265625,
+      "width": 753,
+      "height": 890.5,
+      "top": -0.265625,
+      "right": 753,
+      "bottom": 890.234375,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-768-6.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 768,
+    "i": 7,
+    "class": "sdetail-contact",
+    "y": 8503,
+    "height": 378.421875,
+    "heading": "LET'S ACTIVATEYOUR BRAND.",
+    "rect": {
+      "x": 0,
+      "y": 0.234375,
+      "width": 753,
+      "height": 378.421875,
+      "top": 0.234375,
+      "right": 753,
+      "bottom": 378.65625,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-768-7.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 768,
+    "i": 8,
+    "class": "sdetail-related",
+    "y": 8882,
+    "height": 733.765625,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": -0.34375,
+      "width": 753,
+      "height": 733.765625,
+      "top": -0.34375,
+      "right": 753,
+      "bottom": 733.421875,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-768-8.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1205.75,
+    "heading": "DON'T JUSTBE SEEN.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 1205.75,
+      "top": 0,
+      "right": 390,
+      "bottom": 1205.75,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-390-0.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1206,
+    "height": 927.484375,
+    "heading": "MAKE THECONNECTION.",
+    "rect": {
+      "x": 0,
+      "y": -0.25,
+      "width": 390,
+      "height": 927.484375,
+      "top": -0.25,
+      "right": 390,
+      "bottom": 927.234375,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-390-1.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2133,
+    "height": 2066.484375,
+    "heading": "EXPERIENCESTHAT ENGAGE.",
+    "rect": {
+      "x": 0,
+      "y": 0.234375,
+      "width": 390,
+      "height": 2066.484375,
+      "top": 0.234375,
+      "right": 390,
+      "bottom": 2066.71875,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-390-2.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "i": 3,
+    "class": "exp-journey-section",
+    "y": 4200,
+    "height": 1235.703125,
+    "heading": "FROM ATTENTIONTO INTERACTION.",
+    "rect": {
+      "x": 0,
+      "y": -0.28125,
+      "width": 390,
+      "height": 1235.703125,
+      "top": -0.28125,
+      "right": 390,
+      "bottom": 1235.421875,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-390-3.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "i": 4,
+    "class": "sdetail-gallery",
+    "y": 5435,
+    "height": 2058.25,
+    "heading": "INVITE PEOPLEINTO THE IDEA.",
+    "rect": {
+      "x": 0,
+      "y": 0.421875,
+      "width": 390,
+      "height": 2058.25,
+      "top": 0.421875,
+      "right": 390,
+      "bottom": 2058.671875,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-390-4.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "i": 5,
+    "class": "sdetail-capabilities",
+    "y": 7494,
+    "height": 1970.671875,
+    "heading": "EVERY TOUCHPOINTMATTERS.",
+    "rect": {
+      "x": 0,
+      "y": -0.328125,
+      "width": 390,
+      "height": 1970.671875,
+      "top": -0.328125,
+      "right": 390,
+      "bottom": 1970.34375,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-390-5.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "i": 6,
+    "class": "sdetail-process",
+    "y": 9464,
+    "height": 1219.21875,
+    "heading": "FROM BRIEF TOBRAND EXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": 0.34375,
+      "width": 390,
+      "height": 1219.21875,
+      "top": 0.34375,
+      "right": 390,
+      "bottom": 1219.5625,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-390-6.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "i": 7,
+    "class": "sdetail-contact",
+    "y": 10684,
+    "height": 463.1875,
+    "heading": "LET'S ACTIVATEYOUR BRAND.",
+    "rect": {
+      "x": 0,
+      "y": -0.4375,
+      "width": 390,
+      "height": 463.1875,
+      "top": -0.4375,
+      "right": 390,
+      "bottom": 462.75,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-390-7.jpg"
+  },
+  {
+    "route": "/services/experiential-marketing-brand-activations",
+    "w": 390,
+    "i": 8,
+    "class": "sdetail-related",
+    "y": 11147,
+    "height": 1054.453125,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": -0.25,
+      "width": 390,
+      "height": 1054.453125,
+      "top": -0.25,
+      "right": 390,
+      "bottom": 1054.203125,
+      "left": 0
+    },
+    "screenshot": "experiential-marketing-brand-activations-390-8.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 1440,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1561.875,
+    "heading": "BUSINESSIN MOTION.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 1561.875,
+      "top": 0,
+      "right": 1425,
+      "bottom": 1561.875,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-1440-0.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 1440,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1562,
+    "height": 1276.953125,
+    "heading": "BRING BUSINESSTOGETHER.",
+    "rect": {
+      "x": 0,
+      "y": -0.125,
+      "width": 1425,
+      "height": 1276.953125,
+      "top": -0.125,
+      "right": 1425,
+      "bottom": 1276.828125,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-1440-1.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 1440,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2839,
+    "height": 1182.703125,
+    "heading": "FOUR WAYSTO CONNECT.",
+    "rect": {
+      "x": 0,
+      "y": -0.171875,
+      "width": 1425,
+      "height": 1182.703125,
+      "top": -0.171875,
+      "right": 1425,
+      "bottom": 1182.53125,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-1440-2.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 1440,
+    "i": 3,
+    "class": "mice-journey-section",
+    "y": 4022,
+    "height": 1231.421875,
+    "heading": "EVERY JOURNEY,CONNECTED.",
+    "rect": {
+      "x": 0,
+      "y": -0.46875,
+      "width": 1425,
+      "height": 1231.421875,
+      "top": -0.46875,
+      "right": 1425,
+      "bottom": 1230.953125,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-1440-3.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 1440,
+    "i": 4,
+    "class": "sdetail-gallery",
+    "y": 5253,
+    "height": 3595.4375,
+    "heading": "BUSINESS HASA HUMAN SIDE.",
+    "rect": {
+      "x": 0,
+      "y": -0.046875,
+      "width": 1425,
+      "height": 3595.4375,
+      "top": -0.046875,
+      "right": 1425,
+      "bottom": 3595.390625,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-1440-4.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 1440,
+    "i": 5,
+    "class": "sdetail-capabilities",
+    "y": 8848,
+    "height": 1110.125,
+    "heading": "BEYOND THEBOARDROOM.",
+    "rect": {
+      "x": 0,
+      "y": 0.390625,
+      "width": 1425,
+      "height": 1110.125,
+      "top": 0.390625,
+      "right": 1425,
+      "bottom": 1110.515625,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-1440-5.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 1440,
+    "i": 6,
+    "class": "sdetail-process",
+    "y": 9959,
+    "height": 862.515625,
+    "heading": "FROM BRIEF TOBUSINESS EXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": -0.484375,
+      "width": 1425,
+      "height": 862.515625,
+      "top": -0.484375,
+      "right": 1425,
+      "bottom": 862.03125,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-1440-6.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 1440,
+    "i": 7,
+    "class": "sdetail-contact",
+    "y": 10821,
+    "height": 560.109375,
+    "heading": "LET'S PLAN YOURNEXT MOVE.",
+    "rect": {
+      "x": 0,
+      "y": 0.03125,
+      "width": 1425,
+      "height": 560.109375,
+      "top": 0.03125,
+      "right": 1425,
+      "bottom": 560.140625,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-1440-7.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 1440,
+    "i": 8,
+    "class": "sdetail-related",
+    "y": 11381,
+    "height": 539.90625,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": 0.140625,
+      "width": 1425,
+      "height": 539.90625,
+      "top": 0.140625,
+      "right": 1425,
+      "bottom": 540.046875,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-1440-8.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 768,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1058.265625,
+    "heading": "BUSINESSIN MOTION.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 1058.265625,
+      "top": 0,
+      "right": 753,
+      "bottom": 1058.265625,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-768-0.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 768,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1058,
+    "height": 1258.15625,
+    "heading": "BRING BUSINESSTOGETHER.",
+    "rect": {
+      "x": 0,
+      "y": 0.265625,
+      "width": 753,
+      "height": 1258.15625,
+      "top": 0.265625,
+      "right": 753,
+      "bottom": 1258.421875,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-768-1.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 768,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2316,
+    "height": 967.140625,
+    "heading": "FOUR WAYSTO CONNECT.",
+    "rect": {
+      "x": 0,
+      "y": 0.421875,
+      "width": 753,
+      "height": 967.140625,
+      "top": 0.421875,
+      "right": 753,
+      "bottom": 967.5625,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-768-2.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 768,
+    "i": 3,
+    "class": "mice-journey-section",
+    "y": 3284,
+    "height": 1504.75,
+    "heading": "EVERY JOURNEY,CONNECTED.",
+    "rect": {
+      "x": 0,
+      "y": -0.4375,
+      "width": 753,
+      "height": 1504.75,
+      "top": -0.4375,
+      "right": 753,
+      "bottom": 1504.3125,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-768-3.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 768,
+    "i": 4,
+    "class": "sdetail-gallery",
+    "y": 4788,
+    "height": 2284.625,
+    "heading": "BUSINESS HASA HUMAN SIDE.",
+    "rect": {
+      "x": 0,
+      "y": 0.3125,
+      "width": 753,
+      "height": 2284.625,
+      "top": 0.3125,
+      "right": 753,
+      "bottom": 2284.9375,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-768-4.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 768,
+    "i": 5,
+    "class": "sdetail-capabilities",
+    "y": 7073,
+    "height": 1616.875,
+    "heading": "BEYOND THEBOARDROOM.",
+    "rect": {
+      "x": 0,
+      "y": -0.0625,
+      "width": 753,
+      "height": 1616.875,
+      "top": -0.0625,
+      "right": 753,
+      "bottom": 1616.8125,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-768-5.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 768,
+    "i": 6,
+    "class": "sdetail-process",
+    "y": 8690,
+    "height": 911.8125,
+    "heading": "FROM BRIEF TOBUSINESS EXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": -0.1875,
+      "width": 753,
+      "height": 911.8125,
+      "top": -0.1875,
+      "right": 753,
+      "bottom": 911.625,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-768-6.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 768,
+    "i": 7,
+    "class": "sdetail-contact",
+    "y": 9602,
+    "height": 402.421875,
+    "heading": "LET'S PLAN YOURNEXT MOVE.",
+    "rect": {
+      "x": 0,
+      "y": -0.375,
+      "width": 753,
+      "height": 402.421875,
+      "top": -0.375,
+      "right": 753,
+      "bottom": 402.046875,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-768-7.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 768,
+    "i": 8,
+    "class": "sdetail-related",
+    "y": 10004,
+    "height": 733.765625,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": 0.046875,
+      "width": 753,
+      "height": 733.765625,
+      "top": 0.046875,
+      "right": 753,
+      "bottom": 733.8125,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-768-8.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 390,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1115.4375,
+    "heading": "BUSINESSIN MOTION.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 1115.4375,
+      "top": 0,
+      "right": 390,
+      "bottom": 1115.4375,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-390-0.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 390,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1115,
+    "height": 1215.6875,
+    "heading": "BRING BUSINESSTOGETHER.",
+    "rect": {
+      "x": 0,
+      "y": 0.4375,
+      "width": 390,
+      "height": 1215.6875,
+      "top": 0.4375,
+      "right": 390,
+      "bottom": 1216.125,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-390-1.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 390,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2331,
+    "height": 1666.96875,
+    "heading": "FOUR WAYSTO CONNECT.",
+    "rect": {
+      "x": 0,
+      "y": 0.125,
+      "width": 390,
+      "height": 1666.96875,
+      "top": 0.125,
+      "right": 390,
+      "bottom": 1667.09375,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-390-2.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 390,
+    "i": 3,
+    "class": "mice-journey-section",
+    "y": 3998,
+    "height": 1409.796875,
+    "heading": "EVERY JOURNEY,CONNECTED.",
+    "rect": {
+      "x": 0,
+      "y": 0.09375,
+      "width": 390,
+      "height": 1409.796875,
+      "top": 0.09375,
+      "right": 390,
+      "bottom": 1409.890625,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-390-3.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 390,
+    "i": 4,
+    "class": "sdetail-gallery",
+    "y": 5384,
+    "height": 2390.03125,
+    "heading": "BUSINESS HASA HUMAN SIDE.",
+    "rect": {
+      "x": 0,
+      "y": -0.421875,
+      "width": 390,
+      "height": 2390.03125,
+      "top": -0.421875,
+      "right": 390,
+      "bottom": 2389.609375,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-390-4.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 390,
+    "i": 5,
+    "class": "sdetail-capabilities",
+    "y": 7774,
+    "height": 2016.734375,
+    "heading": "BEYOND THEBOARDROOM.",
+    "rect": {
+      "x": 0,
+      "y": -0.390625,
+      "width": 390,
+      "height": 2016.734375,
+      "top": -0.390625,
+      "right": 390,
+      "bottom": 2016.34375,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-390-5.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 390,
+    "i": 6,
+    "class": "sdetail-process",
+    "y": 9790,
+    "height": 1282.453125,
+    "heading": "FROM BRIEF TOBUSINESS EXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": 0.34375,
+      "width": 390,
+      "height": 1282.453125,
+      "top": 0.34375,
+      "right": 390,
+      "bottom": 1282.796875,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-390-6.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 390,
+    "i": 7,
+    "class": "sdetail-contact",
+    "y": 11073,
+    "height": 463.1875,
+    "heading": "LET'S PLAN YOURNEXT MOVE.",
+    "rect": {
+      "x": 0,
+      "y": -0.203125,
+      "width": 390,
+      "height": 463.1875,
+      "top": -0.203125,
+      "right": 390,
+      "bottom": 462.984375,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-390-7.jpg"
+  },
+  {
+    "route": "/services/mice-corporate-travel",
+    "w": 390,
+    "i": 8,
+    "class": "sdetail-related",
+    "y": 11536,
+    "height": 1054.453125,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": -0.015625,
+      "width": 390,
+      "height": 1054.453125,
+      "top": -0.015625,
+      "right": 390,
+      "bottom": 1054.4375,
+      "left": 0
+    },
+    "screenshot": "mice-corporate-travel-390-8.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 1440,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1477.484375,
+    "heading": "MOMENTS MADETO LAST.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 1477.484375,
+      "top": 0,
+      "right": 1425,
+      "bottom": 1477.484375,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-1440-0.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 1440,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1477,
+    "height": 1802.515625,
+    "heading": "EVERY CELEBRATIONTELLS A STORY.",
+    "rect": {
+      "x": 0,
+      "y": 0.484375,
+      "width": 1425,
+      "height": 1802.515625,
+      "top": 0.484375,
+      "right": 1425,
+      "bottom": 1803,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-1440-1.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 1440,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 3280,
+    "height": 1132.265625,
+    "heading": "MADE FORYOUR MOMENT.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 1132.265625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 1132.265625,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-1440-2.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 1440,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 4412,
+    "height": 4488.96875,
+    "heading": "CELEBRATIONSIN MOTION.",
+    "rect": {
+      "x": 0,
+      "y": 0.265625,
+      "width": 1425,
+      "height": 4488.96875,
+      "top": 0.265625,
+      "right": 1425,
+      "bottom": 4489.234375,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-1440-3.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 1440,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 8901,
+    "height": 1184.953125,
+    "heading": "BEAUTY INEVERY DETAIL.",
+    "rect": {
+      "x": 0,
+      "y": 0.234375,
+      "width": 1425,
+      "height": 1184.953125,
+      "top": 0.234375,
+      "right": 1425,
+      "bottom": 1185.1875,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-1440-4.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 1440,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 10086,
+    "height": 988.25,
+    "heading": "FROM FIRST IDEATO FINAL CELEBRATION.",
+    "rect": {
+      "x": 0,
+      "y": 0.1875,
+      "width": 1425,
+      "height": 988.25,
+      "top": 0.1875,
+      "right": 1425,
+      "bottom": 988.4375,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-1440-5.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 1440,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 11074,
+    "height": 533.390625,
+    "heading": "LET’S CELEBRATESOMETHING.",
+    "rect": {
+      "x": 0,
+      "y": 0.4375,
+      "width": 1425,
+      "height": 533.390625,
+      "top": 0.4375,
+      "right": 1425,
+      "bottom": 533.828125,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-1440-6.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 1440,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 11608,
+    "height": 722.8125,
+    "heading": "Explore the possibilities.",
+    "rect": {
+      "x": 0,
+      "y": -0.171875,
+      "width": 1425,
+      "height": 722.8125,
+      "top": -0.171875,
+      "right": 1425,
+      "bottom": 722.640625,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-1440-7.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 768,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 894.28125,
+    "heading": "MOMENTS MADETO LAST.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 894.28125,
+      "top": 0,
+      "right": 753,
+      "bottom": 894.28125,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-768-0.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 768,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 894,
+    "height": 1745.46875,
+    "heading": "EVERY CELEBRATIONTELLS A STORY.",
+    "rect": {
+      "x": 0,
+      "y": 0.28125,
+      "width": 753,
+      "height": 1745.46875,
+      "top": 0.28125,
+      "right": 753,
+      "bottom": 1745.75,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-768-1.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 768,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2640,
+    "height": 837.96875,
+    "heading": "MADE FORYOUR MOMENT.",
+    "rect": {
+      "x": 0,
+      "y": -0.25,
+      "width": 753,
+      "height": 837.96875,
+      "top": -0.25,
+      "right": 753,
+      "bottom": 837.71875,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-768-2.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 768,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 3478,
+    "height": 2832.484375,
+    "heading": "CELEBRATIONSIN MOTION.",
+    "rect": {
+      "x": 0,
+      "y": -0.28125,
+      "width": 753,
+      "height": 2832.484375,
+      "top": -0.28125,
+      "right": 753,
+      "bottom": 2832.203125,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-768-3.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 768,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 6310,
+    "height": 1576.109375,
+    "heading": "BEAUTY INEVERY DETAIL.",
+    "rect": {
+      "x": 0,
+      "y": 0.203125,
+      "width": 753,
+      "height": 1576.109375,
+      "top": 0.203125,
+      "right": 753,
+      "bottom": 1576.3125,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-768-4.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 768,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 7886,
+    "height": 1589.6875,
+    "heading": "FROM FIRST IDEATO FINAL CELEBRATION.",
+    "rect": {
+      "x": 0,
+      "y": 0.3125,
+      "width": 753,
+      "height": 1589.6875,
+      "top": 0.3125,
+      "right": 753,
+      "bottom": 1590,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-768-5.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 768,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 9476,
+    "height": 378.421875,
+    "heading": "LET’S CELEBRATESOMETHING.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 378.421875,
+      "top": 0,
+      "right": 753,
+      "bottom": 378.421875,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-768-6.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 768,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 9854,
+    "height": 605.25,
+    "heading": "Explore the possibilities.",
+    "rect": {
+      "x": 0,
+      "y": 0.421875,
+      "width": 753,
+      "height": 605.25,
+      "top": 0.421875,
+      "right": 753,
+      "bottom": 605.671875,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-768-7.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 390,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 790.734375,
+    "heading": "MOMENTS MADETO LAST.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 790.734375,
+      "top": 0,
+      "right": 390,
+      "bottom": 790.734375,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-390-0.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 390,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 791,
+    "height": 1388.328125,
+    "heading": "EVERY CELEBRATIONTELLS A STORY.",
+    "rect": {
+      "x": 0,
+      "y": -0.265625,
+      "width": 390,
+      "height": 1388.328125,
+      "top": -0.265625,
+      "right": 390,
+      "bottom": 1388.0625,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-390-1.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 390,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2179,
+    "height": 1454.3125,
+    "heading": "MADE FORYOUR MOMENT.",
+    "rect": {
+      "x": 0,
+      "y": 0.0625,
+      "width": 390,
+      "height": 1454.3125,
+      "top": 0.0625,
+      "right": 390,
+      "bottom": 1454.375,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-390-2.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 390,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 3633,
+    "height": 2905.9375,
+    "heading": "CELEBRATIONSIN MOTION.",
+    "rect": {
+      "x": 0,
+      "y": 0.375,
+      "width": 390,
+      "height": 2905.9375,
+      "top": 0.375,
+      "right": 390,
+      "bottom": 2906.3125,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-390-3.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 390,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 6539,
+    "height": 1916.0625,
+    "heading": "BEAUTY INEVERY DETAIL.",
+    "rect": {
+      "x": 0,
+      "y": 0.3125,
+      "width": 390,
+      "height": 1916.0625,
+      "top": 0.3125,
+      "right": 390,
+      "bottom": 1916.375,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-390-4.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 390,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 8455,
+    "height": 2482.140625,
+    "heading": "FROM FIRST IDEATO FINAL CELEBRATION.",
+    "rect": {
+      "x": 0,
+      "y": 0.375,
+      "width": 390,
+      "height": 2482.140625,
+      "top": 0.375,
+      "right": 390,
+      "bottom": 2482.515625,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-390-5.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 390,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 10938,
+    "height": 463.1875,
+    "heading": "LET’S CELEBRATESOMETHING.",
+    "rect": {
+      "x": 0,
+      "y": -0.484375,
+      "width": 390,
+      "height": 463.1875,
+      "top": -0.484375,
+      "right": 390,
+      "bottom": 462.703125,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-390-6.jpg"
+  },
+  {
+    "route": "/services/weddings-social-celebrations",
+    "w": 390,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 11401,
+    "height": 1095.0625,
+    "heading": "Explore the possibilities.",
+    "rect": {
+      "x": 0,
+      "y": -0.296875,
+      "width": 390,
+      "height": 1095.0625,
+      "top": -0.296875,
+      "right": 390,
+      "bottom": 1094.765625,
+      "left": 0
+    },
+    "screenshot": "weddings-social-celebrations-390-7.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 1440,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1477.484375,
+    "heading": "BUILT FOR THEBIG MOMENT.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 1477.484375,
+      "top": 0,
+      "right": 1425,
+      "bottom": 1477.484375,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-1440-0.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 1440,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1477,
+    "height": 1355.421875,
+    "heading": "FEEL THEENERGY.",
+    "rect": {
+      "x": 0,
+      "y": 0.484375,
+      "width": 1425,
+      "height": 1355.421875,
+      "top": 0.484375,
+      "right": 1425,
+      "bottom": 1355.90625,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-1440-1.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 1440,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2833,
+    "height": 1422.09375,
+    "heading": "EXPERIENCES THATMOVE PEOPLE.",
+    "rect": {
+      "x": 0,
+      "y": -0.09375,
+      "width": 1425,
+      "height": 1422.09375,
+      "top": -0.09375,
+      "right": 1425,
+      "bottom": 1422,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-1440-2.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 1440,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 4255,
+    "height": 3256.0625,
+    "heading": "LIVE. LOUD.UNFORGETTABLE.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 3256.0625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 3256.0625,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-1440-3.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 1440,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 7511,
+    "height": 959.453125,
+    "heading": "BEHIND THEBIG STAGE.",
+    "rect": {
+      "x": 0,
+      "y": 0.0625,
+      "width": 1425,
+      "height": 959.453125,
+      "top": 0.0625,
+      "right": 1425,
+      "bottom": 959.515625,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-1440-4.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 1440,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 8471,
+    "height": 1013.890625,
+    "heading": "FROM FIRST PLANTO FINAL CHEER.",
+    "rect": {
+      "x": 0,
+      "y": -0.484375,
+      "width": 1425,
+      "height": 1013.890625,
+      "top": -0.484375,
+      "right": 1425,
+      "bottom": 1013.40625,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-1440-5.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 1440,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 9484,
+    "height": 533.390625,
+    "heading": "LET'S MAKESOME NOISE.",
+    "rect": {
+      "x": 0,
+      "y": 0.40625,
+      "width": 1425,
+      "height": 533.390625,
+      "top": 0.40625,
+      "right": 1425,
+      "bottom": 533.796875,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-1440-6.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 1440,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 10018,
+    "height": 767.8125,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": -0.203125,
+      "width": 1425,
+      "height": 767.8125,
+      "top": -0.203125,
+      "right": 1425,
+      "bottom": 767.609375,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-1440-7.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 768,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 913.125,
+    "heading": "BUILT FOR THEBIG MOMENT.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 913.125,
+      "top": 0,
+      "right": 753,
+      "bottom": 913.125,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-768-0.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 768,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 913,
+    "height": 1280.84375,
+    "heading": "FEEL THEENERGY.",
+    "rect": {
+      "x": 0,
+      "y": 0.125,
+      "width": 753,
+      "height": 1280.84375,
+      "top": 0.125,
+      "right": 753,
+      "bottom": 1280.96875,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-768-1.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 768,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2194,
+    "height": 1174.078125,
+    "heading": "EXPERIENCES THATMOVE PEOPLE.",
+    "rect": {
+      "x": 0,
+      "y": -0.03125,
+      "width": 753,
+      "height": 1174.078125,
+      "top": -0.03125,
+      "right": 753,
+      "bottom": 1174.046875,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-768-2.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 768,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 3368,
+    "height": 2039.109375,
+    "heading": "LIVE. LOUD.UNFORGETTABLE.",
+    "rect": {
+      "x": 0,
+      "y": 0.046875,
+      "width": 753,
+      "height": 2039.109375,
+      "top": 0.046875,
+      "right": 753,
+      "bottom": 2039.15625,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-768-3.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 768,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 5407,
+    "height": 1361.09375,
+    "heading": "BEHIND THEBIG STAGE.",
+    "rect": {
+      "x": 0,
+      "y": 0.15625,
+      "width": 753,
+      "height": 1361.09375,
+      "top": 0.15625,
+      "right": 753,
+      "bottom": 1361.25,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-768-4.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 768,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 6768,
+    "height": 1613.6875,
+    "heading": "FROM FIRST PLANTO FINAL CHEER.",
+    "rect": {
+      "x": 0,
+      "y": 0.25,
+      "width": 753,
+      "height": 1613.6875,
+      "top": 0.25,
+      "right": 753,
+      "bottom": 1613.9375,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-768-5.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 768,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 8382,
+    "height": 378.421875,
+    "heading": "LET'S MAKESOME NOISE.",
+    "rect": {
+      "x": 0,
+      "y": -0.0625,
+      "width": 753,
+      "height": 378.421875,
+      "top": -0.0625,
+      "right": 753,
+      "bottom": 378.359375,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-768-6.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 768,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 8760,
+    "height": 1088.703125,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": 0.359375,
+      "width": 753,
+      "height": 1088.703125,
+      "top": 0.359375,
+      "right": 753,
+      "bottom": 1089.0625,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-768-7.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 390,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 828.421875,
+    "heading": "BUILT FOR THEBIG MOMENT.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 828.421875,
+      "top": 0,
+      "right": 390,
+      "bottom": 828.421875,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-390-0.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 390,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 828,
+    "height": 1291.0625,
+    "heading": "FEEL THEENERGY.",
+    "rect": {
+      "x": 0,
+      "y": 0.421875,
+      "width": 390,
+      "height": 1291.0625,
+      "top": 0.421875,
+      "right": 390,
+      "bottom": 1291.484375,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-390-1.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 390,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2119,
+    "height": 2108.328125,
+    "heading": "EXPERIENCES THATMOVE PEOPLE.",
+    "rect": {
+      "x": 0,
+      "y": 0.484375,
+      "width": 390,
+      "height": 2108.328125,
+      "top": 0.484375,
+      "right": 390,
+      "bottom": 2108.8125,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-390-2.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 390,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 4228,
+    "height": 2435.03125,
+    "heading": "LIVE. LOUD.UNFORGETTABLE.",
+    "rect": {
+      "x": 0,
+      "y": -0.1875,
+      "width": 390,
+      "height": 2435.03125,
+      "top": -0.1875,
+      "right": 390,
+      "bottom": 2434.84375,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-390-3.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 390,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 6663,
+    "height": 1852.46875,
+    "heading": "BEHIND THEBIG STAGE.",
+    "rect": {
+      "x": 0,
+      "y": -0.15625,
+      "width": 390,
+      "height": 1852.46875,
+      "top": -0.15625,
+      "right": 390,
+      "bottom": 1852.3125,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-390-4.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 390,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 8515,
+    "height": 2464.21875,
+    "heading": "FROM FIRST PLANTO FINAL CHEER.",
+    "rect": {
+      "x": 0,
+      "y": 0.3125,
+      "width": 390,
+      "height": 2464.21875,
+      "top": 0.3125,
+      "right": 390,
+      "bottom": 2464.53125,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-390-5.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 390,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 10980,
+    "height": 463.1875,
+    "heading": "LET'S MAKESOME NOISE.",
+    "rect": {
+      "x": 0,
+      "y": -0.46875,
+      "width": 390,
+      "height": 463.1875,
+      "top": -0.46875,
+      "right": 390,
+      "bottom": 462.71875,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-390-6.jpg"
+  },
+  {
+    "route": "/services/sports-entertainment",
+    "w": 390,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 11443,
+    "height": 1608.09375,
+    "heading": "MORE WAYS WE CAN HELP",
+    "rect": {
+      "x": 0,
+      "y": -0.28125,
+      "width": 390,
+      "height": 1608.09375,
+      "top": -0.28125,
+      "right": 390,
+      "bottom": 1607.8125,
+      "left": 0
+    },
+    "screenshot": "sports-entertainment-390-7.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 1440,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1477.484375,
+    "heading": "MAKE EVERYMESSAGE MOVE.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 1477.484375,
+      "top": 0,
+      "right": 1425,
+      "bottom": 1477.484375,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-1440-0.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 1440,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1477,
+    "height": 1198.34375,
+    "heading": "IDEAS BEYONDTHE SCREEN.",
+    "rect": {
+      "x": 0,
+      "y": 0.484375,
+      "width": 1425,
+      "height": 1198.34375,
+      "top": 0.484375,
+      "right": 1425,
+      "bottom": 1198.828125,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-1440-1.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 1440,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2676,
+    "height": 1132.265625,
+    "heading": "A MESSAGE.MANY FORMATS.",
+    "rect": {
+      "x": 0,
+      "y": -0.171875,
+      "width": 1425,
+      "height": 1132.265625,
+      "top": -0.171875,
+      "right": 1425,
+      "bottom": 1132.09375,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-1440-2.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 1440,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 3808,
+    "height": 2519.421875,
+    "heading": "VISUALSIN MOTION.",
+    "rect": {
+      "x": 0,
+      "y": 0.09375,
+      "width": 1425,
+      "height": 2519.421875,
+      "top": 0.09375,
+      "right": 1425,
+      "bottom": 2519.515625,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-1440-3.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 1440,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 6328,
+    "height": 958.28125,
+    "heading": "CREATIVE IDEAS.CONNECTED DETAILS.",
+    "rect": {
+      "x": 0,
+      "y": -0.484375,
+      "width": 1425,
+      "height": 958.28125,
+      "top": -0.484375,
+      "right": 1425,
+      "bottom": 957.796875,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-1440-4.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 1440,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 7286,
+    "height": 1130.015625,
+    "heading": "FROM MESSAGETO EXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": -0.203125,
+      "width": 1425,
+      "height": 1130.015625,
+      "top": -0.203125,
+      "right": 1425,
+      "bottom": 1129.8125,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-1440-5.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 1440,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 8416,
+    "height": 533.390625,
+    "heading": "LET’S MAKE YOURMESSAGE MOVE.",
+    "rect": {
+      "x": 0,
+      "y": -0.1875,
+      "width": 1425,
+      "height": 533.390625,
+      "top": -0.1875,
+      "right": 1425,
+      "bottom": 533.203125,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-1440-6.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 1440,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 8949,
+    "height": 785.59375,
+    "heading": "Explore the possibilities.",
+    "rect": {
+      "x": 0,
+      "y": 0.203125,
+      "width": 1425,
+      "height": 785.59375,
+      "top": 0.203125,
+      "right": 1425,
+      "bottom": 785.796875,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-1440-7.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 768,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 894.28125,
+    "heading": "MAKE EVERYMESSAGE MOVE.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 894.28125,
+      "top": 0,
+      "right": 753,
+      "bottom": 894.28125,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-768-0.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 768,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 894,
+    "height": 1111.671875,
+    "heading": "IDEAS BEYONDTHE SCREEN.",
+    "rect": {
+      "x": 0,
+      "y": 0.28125,
+      "width": 753,
+      "height": 1111.671875,
+      "top": 0.28125,
+      "right": 753,
+      "bottom": 1111.953125,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-768-1.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 768,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2006,
+    "height": 791.140625,
+    "heading": "A MESSAGE.MANY FORMATS.",
+    "rect": {
+      "x": 0,
+      "y": -0.046875,
+      "width": 753,
+      "height": 791.140625,
+      "top": -0.046875,
+      "right": 753,
+      "bottom": 791.09375,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-768-2.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 768,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 2797,
+    "height": 1636.125,
+    "heading": "VISUALSIN MOTION.",
+    "rect": {
+      "x": 0,
+      "y": 0.09375,
+      "width": 753,
+      "height": 1636.125,
+      "top": 0.09375,
+      "right": 753,
+      "bottom": 1636.21875,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-768-3.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 768,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 4433,
+    "height": 1223.5625,
+    "heading": "CREATIVE IDEAS.CONNECTED DETAILS.",
+    "rect": {
+      "x": 0,
+      "y": 0.21875,
+      "width": 753,
+      "height": 1223.5625,
+      "top": 0.21875,
+      "right": 753,
+      "bottom": 1223.78125,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-768-4.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 768,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 5657,
+    "height": 1769.734375,
+    "heading": "FROM MESSAGETO EXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": -0.21875,
+      "width": 753,
+      "height": 1769.734375,
+      "top": -0.21875,
+      "right": 753,
+      "bottom": 1769.515625,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-768-5.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 768,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 7427,
+    "height": 378.421875,
+    "heading": "LET’S MAKE YOURMESSAGE MOVE.",
+    "rect": {
+      "x": 0,
+      "y": -0.484375,
+      "width": 753,
+      "height": 378.421875,
+      "top": -0.484375,
+      "right": 753,
+      "bottom": 377.9375,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-768-6.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 768,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 7805,
+    "height": 636.203125,
+    "heading": "Explore the possibilities.",
+    "rect": {
+      "x": 0,
+      "y": -0.0625,
+      "width": 753,
+      "height": 636.203125,
+      "top": -0.0625,
+      "right": 753,
+      "bottom": 636.140625,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-768-7.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 390,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 790.734375,
+    "heading": "MAKE EVERYMESSAGE MOVE.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 790.734375,
+      "top": 0,
+      "right": 390,
+      "bottom": 790.734375,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-390-0.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 390,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 791,
+    "height": 1020.40625,
+    "heading": "IDEAS BEYONDTHE SCREEN.",
+    "rect": {
+      "x": 0,
+      "y": -0.265625,
+      "width": 390,
+      "height": 1020.40625,
+      "top": -0.265625,
+      "right": 390,
+      "bottom": 1020.140625,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-390-1.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 390,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 1811,
+    "height": 1430.3125,
+    "heading": "A MESSAGE.MANY FORMATS.",
+    "rect": {
+      "x": 0,
+      "y": 0.140625,
+      "width": 390,
+      "height": 1430.3125,
+      "top": 0.140625,
+      "right": 390,
+      "bottom": 1430.453125,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-390-2.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 390,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 3241,
+    "height": 1726.46875,
+    "heading": "VISUALSIN MOTION.",
+    "rect": {
+      "x": 0,
+      "y": 0.453125,
+      "width": 390,
+      "height": 1726.46875,
+      "top": 0.453125,
+      "right": 390,
+      "bottom": 1726.921875,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-390-3.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 390,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 4968,
+    "height": 1692.046875,
+    "heading": "CREATIVE IDEAS.CONNECTED DETAILS.",
+    "rect": {
+      "x": 0,
+      "y": -0.078125,
+      "width": 390,
+      "height": 1692.046875,
+      "top": -0.078125,
+      "right": 390,
+      "bottom": 1691.96875,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-390-4.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 390,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 6660,
+    "height": 2786.078125,
+    "heading": "FROM MESSAGETO EXPERIENCE.",
+    "rect": {
+      "x": 0,
+      "y": -0.03125,
+      "width": 390,
+      "height": 2786.078125,
+      "top": -0.03125,
+      "right": 390,
+      "bottom": 2786.046875,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-390-5.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 390,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 9446,
+    "height": 439.1875,
+    "heading": "LET’S MAKE YOURMESSAGE MOVE.",
+    "rect": {
+      "x": 0,
+      "y": 0.046875,
+      "width": 390,
+      "height": 439.1875,
+      "top": 0.046875,
+      "right": 390,
+      "bottom": 439.234375,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-390-6.jpg"
+  },
+  {
+    "route": "/services/digital-integrated-communication",
+    "w": 390,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 9885,
+    "height": 1159.859375,
+    "heading": "Explore the possibilities.",
+    "rect": {
+      "x": 0,
+      "y": 0.234375,
+      "width": 390,
+      "height": 1159.859375,
+      "top": 0.234375,
+      "right": 390,
+      "bottom": 1160.09375,
+      "left": 0
+    },
+    "screenshot": "digital-integrated-communication-390-7.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 1440,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 1477.484375,
+    "heading": "MAKE YOURMESSAGE HEARD.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 1477.484375,
+      "top": 0,
+      "right": 1425,
+      "bottom": 1477.484375,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-1440-0.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 1440,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 1477,
+    "height": 1228.15625,
+    "heading": "EVERY MESSAGEMATTERS.",
+    "rect": {
+      "x": 0,
+      "y": 0.484375,
+      "width": 1425,
+      "height": 1228.15625,
+      "top": 0.484375,
+      "right": 1425,
+      "bottom": 1228.640625,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-1440-1.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 1440,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2706,
+    "height": 1132.265625,
+    "heading": "CONNECT.COMMUNICATE.",
+    "rect": {
+      "x": 0,
+      "y": -0.359375,
+      "width": 1425,
+      "height": 1132.265625,
+      "top": -0.359375,
+      "right": 1425,
+      "bottom": 1131.90625,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-1440-2.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 1440,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 3838,
+    "height": 3295.90625,
+    "heading": "IN THESPOTLIGHT.",
+    "rect": {
+      "x": 0,
+      "y": -0.09375,
+      "width": 1425,
+      "height": 3295.90625,
+      "top": -0.09375,
+      "right": 1425,
+      "bottom": 3295.8125,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-1440-3.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 1440,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 7134,
+    "height": 877.40625,
+    "heading": "BEHIND EVERYCONVERSATION.",
+    "rect": {
+      "x": 0,
+      "y": -0.1875,
+      "width": 1425,
+      "height": 877.40625,
+      "top": -0.1875,
+      "right": 1425,
+      "bottom": 877.21875,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-1440-4.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 1440,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 8011,
+    "height": 1122.625,
+    "heading": "FROM MESSAGETO MOMENT.",
+    "rect": {
+      "x": 0,
+      "y": 0.21875,
+      "width": 1425,
+      "height": 1122.625,
+      "top": 0.21875,
+      "right": 1425,
+      "bottom": 1122.84375,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-1440-5.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 1440,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 9134,
+    "height": 533.390625,
+    "heading": "LET’S STARTTHE CONVERSATION.",
+    "rect": {
+      "x": 0,
+      "y": -0.15625,
+      "width": 1425,
+      "height": 533.390625,
+      "top": -0.15625,
+      "right": 1425,
+      "bottom": 533.234375,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-1440-6.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 1440,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 9667,
+    "height": 785.578125,
+    "heading": "MORE WAYS TO CONNECT",
+    "rect": {
+      "x": 0,
+      "y": 0.234375,
+      "width": 1425,
+      "height": 785.578125,
+      "top": 0.234375,
+      "right": 1425,
+      "bottom": 785.8125,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-1440-7.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 768,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 913.125,
+    "heading": "MAKE YOURMESSAGE HEARD.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 753,
+      "height": 913.125,
+      "top": 0,
+      "right": 753,
+      "bottom": 913.125,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-768-0.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 768,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 913,
+    "height": 1209.3125,
+    "heading": "EVERY MESSAGEMATTERS.",
+    "rect": {
+      "x": 0,
+      "y": 0.125,
+      "width": 753,
+      "height": 1209.3125,
+      "top": 0.125,
+      "right": 753,
+      "bottom": 1209.4375,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-768-1.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 768,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 2122,
+    "height": 791.140625,
+    "heading": "CONNECT.COMMUNICATE.",
+    "rect": {
+      "x": 0,
+      "y": 0.4375,
+      "width": 753,
+      "height": 791.140625,
+      "top": 0.4375,
+      "right": 753,
+      "bottom": 791.578125,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-768-2.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 768,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 2914,
+    "height": 2078.953125,
+    "heading": "IN THESPOTLIGHT.",
+    "rect": {
+      "x": 0,
+      "y": -0.421875,
+      "width": 753,
+      "height": 2078.953125,
+      "top": -0.421875,
+      "right": 753,
+      "bottom": 2078.53125,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-768-3.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 768,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 4993,
+    "height": 1292.5625,
+    "heading": "BEHIND EVERYCONVERSATION.",
+    "rect": {
+      "x": 0,
+      "y": -0.46875,
+      "width": 753,
+      "height": 1292.5625,
+      "top": -0.46875,
+      "right": 753,
+      "bottom": 1292.09375,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-768-4.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 768,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 6285,
+    "height": 1716.578125,
+    "heading": "FROM MESSAGETO MOMENT.",
+    "rect": {
+      "x": 0,
+      "y": 0.09375,
+      "width": 753,
+      "height": 1716.578125,
+      "top": 0.09375,
+      "right": 753,
+      "bottom": 1716.671875,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-768-5.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 768,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 8002,
+    "height": 378.421875,
+    "heading": "LET’S STARTTHE CONVERSATION.",
+    "rect": {
+      "x": 0,
+      "y": -0.328125,
+      "width": 753,
+      "height": 378.421875,
+      "top": -0.328125,
+      "right": 753,
+      "bottom": 378.09375,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-768-6.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 768,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 8380,
+    "height": 1082.8125,
+    "heading": "MORE WAYS TO CONNECT",
+    "rect": {
+      "x": 0,
+      "y": 0.09375,
+      "width": 753,
+      "height": 1082.8125,
+      "top": 0.09375,
+      "right": 753,
+      "bottom": 1082.90625,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-768-7.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 390,
+    "i": 0,
+    "class": "sdetail-hero",
+    "y": 0,
+    "height": 851.875,
+    "heading": "MAKE YOURMESSAGE HEARD.",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 851.875,
+      "top": 0,
+      "right": 390,
+      "bottom": 851.875,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-390-0.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 390,
+    "i": 1,
+    "class": "sdetail-intro",
+    "y": 852,
+    "height": 1117.296875,
+    "heading": "EVERY MESSAGEMATTERS.",
+    "rect": {
+      "x": 0,
+      "y": -0.125,
+      "width": 390,
+      "height": 1117.296875,
+      "top": -0.125,
+      "right": 390,
+      "bottom": 1117.171875,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-390-1.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 390,
+    "i": 2,
+    "class": "sdetail-categories",
+    "y": 1969,
+    "height": 1317.390625,
+    "heading": "CONNECT.COMMUNICATE.",
+    "rect": {
+      "x": 0,
+      "y": 0.171875,
+      "width": 390,
+      "height": 1317.390625,
+      "top": 0.171875,
+      "right": 390,
+      "bottom": 1317.5625,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-390-2.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 390,
+    "i": 3,
+    "class": "sdetail-gallery",
+    "y": 3287,
+    "height": 2411.03125,
+    "heading": "IN THESPOTLIGHT.",
+    "rect": {
+      "x": 0,
+      "y": -0.4375,
+      "width": 390,
+      "height": 2411.03125,
+      "top": -0.4375,
+      "right": 390,
+      "bottom": 2410.59375,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-390-3.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 390,
+    "i": 4,
+    "class": "sdetail-capabilities",
+    "y": 5698,
+    "height": 1713.96875,
+    "heading": "BEHIND EVERYCONVERSATION.",
+    "rect": {
+      "x": 0,
+      "y": -0.40625,
+      "width": 390,
+      "height": 1713.96875,
+      "top": -0.40625,
+      "right": 390,
+      "bottom": 1713.5625,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-390-4.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 390,
+    "i": 5,
+    "class": "sdetail-process",
+    "y": 7412,
+    "height": 2492.109375,
+    "heading": "FROM MESSAGETO MOMENT.",
+    "rect": {
+      "x": 0,
+      "y": -0.4375,
+      "width": 390,
+      "height": 2492.109375,
+      "top": -0.4375,
+      "right": 390,
+      "bottom": 2491.671875,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-390-5.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 390,
+    "i": 6,
+    "class": "sdetail-contact",
+    "y": 9904,
+    "height": 463.1875,
+    "heading": "LET’S STARTTHE CONVERSATION.",
+    "rect": {
+      "x": 0,
+      "y": -0.328125,
+      "width": 390,
+      "height": 463.1875,
+      "top": -0.328125,
+      "right": 390,
+      "bottom": 462.859375,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-390-6.jpg"
+  },
+  {
+    "route": "/services/pr-media-engagement",
+    "w": 390,
+    "i": 7,
+    "class": "sdetail-related",
+    "y": 10367,
+    "height": 1637.34375,
+    "heading": "MORE WAYS TO CONNECT",
+    "rect": {
+      "x": 0,
+      "y": -0.140625,
+      "width": 390,
+      "height": 1637.34375,
+      "top": -0.140625,
+      "right": 390,
+      "bottom": 1637.203125,
+      "left": 0
+    },
+    "screenshot": "pr-media-engagement-390-7.jpg"
+  }
+]

@@ -1,0 +1,148 @@
+{
+  "rows": [
+    {
+      "slug": "events-live-experiences",
+      "expected": "SRV-01",
+      "selected": "SRV-01"
+    },
+    {
+      "slug": "exhibitions-trade-shows-conferences",
+      "expected": "SRV-02",
+      "selected": "SRV-02"
+    },
+    {
+      "slug": "experiential-marketing-brand-activations",
+      "expected": "SRV-03",
+      "selected": "SRV-03"
+    },
+    {
+      "slug": "mice-corporate-travel",
+      "expected": "SRV-04",
+      "selected": "SRV-03"
+    },
+    {
+      "slug": "weddings-social-celebrations",
+      "expected": "SRV-05",
+      "selected": "SRV-05"
+    },
+    {
+      "slug": "sports-entertainment",
+      "expected": "SRV-06",
+      "selected": "SRV-06"
+    },
+    {
+      "slug": "digital-integrated-communication",
+      "expected": "SRV-07",
+      "selected": "SRV-07"
+    },
+    {
+      "slug": "pr-media-engagement",
+      "expected": "SRV-08",
+      "selected": "SRV-08"
+    },
+    {
+      "slug": "exhibitions-trade-shows-conferences",
+      "stages": [
+        {
+          "selected": "true",
+          "readout": "Stage 01 of 06"
+        },
+        {
+          "selected": "true",
+          "readout": "Stage 02 of 06"
+        },
+        {
+          "selected": "true",
+          "readout": "Stage 03 of 06"
+        },
+        {
+          "selected": "true",
+          "readout": "Stage 04 of 06"
+        },
+        {
+          "selected": "true",
+          "readout": "Stage 05 of 06"
+        },
+        {
+          "selected": "true",
+          "readout": "Stage 06 of 06"
+        }
+      ]
+    },
+    {
+      "slug": "experiential-marketing-brand-activations",
+      "stages": [
+        {
+          "selected": "true",
+          "readout": "Stage 01 of 05"
+        },
+        {
+          "selected": "true",
+          "readout": "Stage 02 of 05"
+        },
+        {
+          "selected": "true",
+          "readout": "Stage 03 of 05"
+        },
+        {
+          "selected": "true",
+          "readout": "Stage 04 of 05"
+        },
+        {
+          "selected": "true",
+          "readout": "Stage 05 of 05"
+        }
+      ]
+    },
+    {
+      "slug": "mice-corporate-travel",
+      "stages": [
+        {
+          "selected": "true",
+          "readout": "Stage 01 of 05"
+        },
+        {
+          "selected": "true",
+          "readout": "Stage 02 of 05"
+        },
+        {
+          "selected": "true",
+          "readout": "Stage 03 of 05"
+        },
+        {
+          "selected": "true",
+          "readout": "Stage 04 of 05"
+        },
+        {
+          "selected": "true",
+          "readout": "Stage 05 of 05"
+        }
+      ]
+    },
+    {
+      "slug": "sports-entertainment",
+      "before": {
+        "playing": 1,
+        "categories": 6
+      },
+      "overlayPlaying": 0
+    },
+    {
+      "slug": "digital-integrated-communication",
+      "before": {
+        "playing": 1,
+        "categories": 4
+      },
+      "overlayPlaying": 0
+    },
+    {
+      "slug": "pr-media-engagement",
+      "before": {
+        "playing": 1,
+        "categories": 4
+      },
+      "overlayPlaying": 0
+    }
+  ],
+  "errors": []
+}

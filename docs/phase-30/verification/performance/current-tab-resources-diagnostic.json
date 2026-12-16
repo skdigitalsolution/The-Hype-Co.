@@ -1,0 +1,150 @@
+{
+  "time": 1797421267849.3,
+  "entries": [
+    {
+      "file": "index-DefSqEan.js",
+      "bytes": 45124,
+      "transfer": 300
+    },
+    {
+      "file": "rolldown-runtime-Dl_DZoUm.js",
+      "bytes": 590,
+      "transfer": 300
+    },
+    {
+      "file": "vendor-gsap-DUMqESBb.js",
+      "bytes": 62643,
+      "transfer": 300
+    },
+    {
+      "file": "vendor-lenis-B5Dkc5Zd.js",
+      "bytes": 6197,
+      "transfer": 300
+    },
+    {
+      "file": "vendor-react-BoH0j50O.js",
+      "bytes": 95393,
+      "transfer": 300
+    },
+    {
+      "file": "index-C6I2FCn5.css",
+      "bytes": 15047,
+      "transfer": 300
+    },
+    {
+      "file": "ServicesPage-ik0pH5fA.js",
+      "bytes": 7941,
+      "transfer": 300
+    },
+    {
+      "file": "ServicesPage-DJomscBs.css",
+      "bytes": 2799,
+      "transfer": 300
+    },
+    {
+      "file": "AboutPage-DQYwIS2_.js",
+      "bytes": 5955,
+      "transfer": 6255
+    },
+    {
+      "file": "AboutPage-COw9-8ff.css",
+      "bytes": 2787,
+      "transfer": 3087
+    },
+    {
+      "file": "WorkPage-CH8ww0z-.js",
+      "bytes": 6031,
+      "transfer": 6331
+    },
+    {
+      "file": "WorkPage-Dva0zJ72.css",
+      "bytes": 1996,
+      "transfer": 2296
+    },
+    {
+      "file": "EventsLiveExperiencesPage-DI_n9iTc.js",
+      "bytes": 4175,
+      "transfer": 4475
+    },
+    {
+      "file": "ServiceDetailLayout-CqUZJ7Fk.js",
+      "bytes": 5048,
+      "transfer": 5348
+    },
+    {
+      "file": "ServiceDetailLayout-B1GPkWrr.css",
+      "bytes": 3039,
+      "transfer": 3339
+    },
+    {
+      "file": "ExhibitionsTradeShowsPage-CdmkqVHP.js",
+      "bytes": 7608,
+      "transfer": 7908
+    },
+    {
+      "file": "ExhibitionsTradeShowsPage-9LpLZTzQ.css",
+      "bytes": 1474,
+      "transfer": 1774
+    },
+    {
+      "file": "ExperientialMarketingPage-80POKWW3.js",
+      "bytes": 7742,
+      "transfer": 8042
+    },
+    {
+      "file": "ExperientialMarketingPage-DBaiwPnw.css",
+      "bytes": 1281,
+      "transfer": 1581
+    },
+    {
+      "file": "MiceCorporateTravelPage-BtgOhtQf.js",
+      "bytes": 7161,
+      "transfer": 7461
+    },
+    {
+      "file": "MiceCorporateTravelPage-CfZq4eMI.css",
+      "bytes": 1616,
+      "transfer": 1916
+    },
+    {
+      "file": "WeddingsSocialPage-4QycsIwj.js",
+      "bytes": 3780,
+      "transfer": 4080
+    },
+    {
+      "file": "WeddingsSocialPage-uuUbmCMN.css",
+      "bytes": 476,
+      "transfer": 776
+    },
+    {
+      "file": "SportsEntertainmentPage-BNrLYIPu.js",
+      "bytes": 5401,
+      "transfer": 5701
+    },
+    {
+      "file": "SportsEntertainmentPage-DhQ9bOo0.css",
+      "bytes": 606,
+      "transfer": 906
+    },
+    {
+      "file": "DigitalVisualPage-DxBjSVym.js",
+      "bytes": 3615,
+      "transfer": 3915
+    },
+    {
+      "file": "DigitalVisualPage-JUx9a8ml.css",
+      "bytes": 435,
+      "transfer": 735
+    },
+    {
+      "file": "PrMediaPage-DMegfGQH.js",
+      "bytes": 3899,
+      "transfer": 4199
+    },
+    {
+      "file": "PrMediaPage-CdNR9Xo5.css",
+      "bytes": 424,
+      "transfer": 724
+    }
+  ]
+}

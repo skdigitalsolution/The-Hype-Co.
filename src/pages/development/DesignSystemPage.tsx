@@ -13,6 +13,7 @@ import { ArrowIcon, type ArrowDirection } from '@/components/ui/ArrowIcon';
 import { Button } from '@/components/ui/Button';
 import { Pill } from '@/components/ui/Pill';
 import { SectionLabel } from '@/components/ui/SectionLabel';
+import { HeroComposition, HeroHeading, FloatingPill } from '@/components/ui/HeroHeading';
 import { TextLink } from '@/components/ui/TextLink';
 import { COMPANY_CONFIG } from '@/config/company';
 import { LOGO_ISOLATED_COLORS, REFERENCE_COLOR_SWATCHES } from '@/config/theme';
@@ -194,10 +195,12 @@ export function DesignSystemPage() {
       <header className="surface-blush border-b border-[var(--color-border-subtle)] py-6">
         <div className="hype-container flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div className="flex flex-col gap-2">
-            <SectionLabel index="05">Dev-Only Design System Verification</SectionLabel>
-            <h1 className="type-display-md text-[var(--color-text-primary)]">
-              {COMPANY_CONFIG.brandName}
-            </h1>
+            <HeroComposition variant="development">
+              <HeroHeading className="type-display-md">
+                <span data-hero-line>{COMPANY_CONFIG.brandName}</span>
+              </HeroHeading>
+              <FloatingPill>05 Dev-Only Design System Verification</FloatingPill>
+            </HeroComposition>
             <p className="type-body-sm text-[var(--color-text-muted)]">
               {COMPANY_CONFIG.tagline} — Independent reference fidelity baseline. Not a final
               marketing page.

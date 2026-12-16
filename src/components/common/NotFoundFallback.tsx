@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router';
-import { SectionLabel } from '@/components/ui/SectionLabel';
+import { HeroComposition, HeroHeading, FloatingPill } from '@/components/ui/HeroHeading';
 import { APP_ROUTES } from '@/config/routes';
 
 /**
@@ -12,12 +12,12 @@ export function NotFoundFallback() {
   return (
     <section className="surface-cream min-h-[75dvh] pt-32 pb-20">
       <div className="hype-container-narrow flex flex-col items-start gap-5">
-        <SectionLabel index="ROUTE" tone="accent">
-          Scheduled Future Phase
-        </SectionLabel>
-        <h1 className="type-section-heading text-[var(--color-text-primary)]">
-          Destination Not Yet Published
-        </h1>
+        <HeroComposition variant="fallback">
+          <HeroHeading data-hero-fallback className="type-section-heading">
+            <span data-hero-line>Destination Not Yet Published</span>
+          </HeroHeading>
+          <FloatingPill>ROUTE · Scheduled Future Phase</FloatingPill>
+        </HeroComposition>
         <p className="type-body max-w-xl text-[var(--color-text-muted)]">
           The route <code>{pathname}</code> is reserved in the site navigation and will be built in
           its dedicated page phase. The global header and smooth scroll remain active without

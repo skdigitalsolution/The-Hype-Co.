@@ -1,0 +1,4 @@
+import fs from'node:fs';import{spawnSync}from'node:child_process';
+fs.writeFileSync('tools/phase30-home-motion.mjs',fs.readFileSync('tools/phase30-motion-performance.mjs','utf8').replace('for(const route of routes)','for(const route of [\'/\'])').replace('performance/${stage}.json','performance/${stage}-home-motion.json').replace('animations/${stage}-states.json','animations/${stage}-home-states.json'));
+fs.writeFileSync('tools/phase30-home-audit.mjs',fs.readFileSync('tools/phase30-audit.mjs','utf8').replace('for(const route of routes)','for(const route of [\'/\'])'));
+for(const name of['home-motion','home-audit']){const r=spawnSync(process.execPath,['tools/phase30-'+name+'.mjs'],{encoding:'utf8',windowsHide:true,env:{...process.env,AUDIT_STAGE:'after'}});fs.writeFileSync('docs/phase-30/verification/regressions/'+name+'-refresh.log',r.stdout+r.stderr);console.log(name,r.status);}

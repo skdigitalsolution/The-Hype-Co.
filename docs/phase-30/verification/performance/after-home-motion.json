@@ -1,0 +1,44 @@
+[
+  {
+    "route": "/",
+    "w": 1440,
+    "lcp": [
+      {
+        "ms": 540,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/posters/hero-desktop-poster.webp"
+      }
+    ],
+    "cls": 0.00003702140829656989,
+    "long": [
+      118,
+      115
+    ],
+    "fcp": 540,
+    "bytes": 2903313,
+    "requests": 19,
+    "mp4": 1,
+    "heap": 8531130
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "lcp": [
+      {
+        "ms": 556,
+        "tag": "IMG",
+        "url": "http://127.0.0.1:4181/assets/posters/hero-mobile-poster.webp"
+      }
+    ],
+    "cls": 0.00024826227208249175,
+    "long": [
+      100,
+      114
+    ],
+    "fcp": 556,
+    "bytes": 2951969,
+    "requests": 21,
+    "mp4": 1,
+    "heap": 5843384
+  }
+]

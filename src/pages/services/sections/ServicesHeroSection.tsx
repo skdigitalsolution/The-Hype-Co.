@@ -1,4 +1,5 @@
 import { SERVICES_HERO_CONTENT } from '../data/servicesPageContent';
+import { HeroComposition, HeroHeading, FloatingPill } from '@/components/ui/HeroHeading';
 import { ServicesHeroArt } from '../components/ServicesHeroArt';
 
 /**
@@ -12,21 +13,27 @@ export function ServicesHeroSection() {
       <div className="services-container">
         <p className="services-eyebrow">{SERVICES_HERO_CONTENT.eyebrow}</p>
 
-        <div className="services-hero-heading-wrap">
-          <h1 id="services-hero-title" className="services-hero-title" data-services-hero-reveal>
-            <span className="services-hero-line">{SERVICES_HERO_CONTENT.headlineLine1}</span>
-            <span className="services-hero-line services-hero-line-end">
+        <HeroComposition className="services-hero-heading-wrap" variant="services">
+          <HeroHeading
+            id="services-hero-title"
+            className="services-hero-title"
+            data-services-hero-reveal
+          >
+            <span className="services-hero-line" data-hero-line>
+              {SERVICES_HERO_CONTENT.headlineLine1}
+            </span>
+            <span className="services-hero-line services-hero-line-end" data-hero-line>
               {SERVICES_HERO_CONTENT.headlineLine2}
             </span>
-          </h1>
+          </HeroHeading>
 
-          <span className="services-hero-pill services-hero-pill-a">
+          <FloatingPill className="services-hero-pill services-hero-pill-a">
             {SERVICES_HERO_CONTENT.pills[0]}
-          </span>
-          <span className="services-hero-pill services-hero-pill-b">
+          </FloatingPill>
+          <FloatingPill className="services-hero-pill services-hero-pill-b">
             {SERVICES_HERO_CONTENT.pills[1]}
-          </span>
-        </div>
+          </FloatingPill>
+        </HeroComposition>
 
         <div className="services-hero-subrow">
           <div className="services-hero-art-box">

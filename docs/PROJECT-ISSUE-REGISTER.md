@@ -1,6 +1,6 @@
 # Project issue register
 
-Updated 16 December 2026 during Phase 27. Entries remain open unless evidence explicitly closes them. Technical route availability does not indicate final client or publication approval.
+Updated 16 December 2026 through Phase 30. Entries remain open unless evidence explicitly closes them. Technical route availability does not indicate final client or publication approval.
 
 | ID | Scope | Open requirement | Next evidence / owner |
 | --- | --- | --- | --- |
@@ -23,3 +23,11 @@ Updated 16 December 2026 during Phase 27. Entries remain open unless evidence ex
 | P27-03 | Historical media manifest | Phase 24's festival record uses legacy ID VID-16, while the current central registry correctly uses VID-19. Work resolves the source by the exact runtime path and verifies Mixkit 4188; VID-16 remains the separate business-meeting clip. | Preserve historical evidence; reconcile old manifest labels in a later authorized audit. No runtime ID collision introduced. |
 
 Phase 25 remains **Partially Completed** against its full brief. Phase 26 development does not close those requirements. See [the Phase 25 report](phase-25/15-phase-25-completion-report.md) and [the eight-service readiness matrix](phase-26/16-all-eight-services-readiness-matrix.md).
+
+## Phase 30 refinement and carry-forward
+
+The [Phase 30 issue register](phase-30/issue-register.json) tracks seven observed frontend issues and one preventive label-lifecycle improvement. Mobile Home spacing, missing viewport entrances, the route-inappropriate poster preload and active service-index visibility were refined within the existing design. [The completion report](phase-30/15-phase-30-completion-report.md) contains the exact executed browser, section, motion, lifecycle and performance results.
+
+Phase 30 expands P25-05/P25-06 verification with all twelve routes at fifteen viewports, representative section screenshots, complete desktop/mobile scroll recordings and targeted service interactions. It does not close unavailable physical-device/live-assistive-technology coverage or client publication approvals. ALL-03 remains open for field performance; local measurements, including CPU emulation, do not replace real-user data.
+
+Phase 28's formal privacy/client-information approvals remain pending. Phase 29 live EmailJS delivery remains **Blocked—Configuration and Recipient Confirmation Required**: four valid configuration values, authorized dashboard setup and confirmation of actual receipt are still required. No custom backend, database, fabricated success, public deployment, indexing activation or later-phase work was introduced.

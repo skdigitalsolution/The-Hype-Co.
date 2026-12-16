@@ -1,0 +1,506 @@
+[
+  {
+    "route": "/dev/design-system",
+    "w": 320,
+    "h": 568,
+    "heading": "THE HYPE CO.",
+    "font": "\"Barlow Condensed\", Arial, sans-serif",
+    "weight": "800",
+    "color": "rgb(224, 74, 0)",
+    "lineHeight": "40.96px",
+    "headingRect": {
+      "x": 16,
+      "y": 24,
+      "width": 288,
+      "height": 40.953125,
+      "top": 24,
+      "right": 304,
+      "bottom": 64.953125,
+      "left": 16
+    },
+    "root": {
+      "x": 16,
+      "y": 24,
+      "width": 288,
+      "height": 52.953125,
+      "top": 24,
+      "right": 304,
+      "bottom": 76.953125,
+      "left": 16
+    },
+    "pills": [
+      {
+        "text": "05 Dev-Only Design System Verification",
+        "rect": {
+          "x": 25.089385986328125,
+          "y": 42.60181427001953,
+          "width": 230.08685302734375,
+          "height": 43.57762908935547,
+          "top": 42.60181427001953,
+          "right": 255.17623901367188,
+          "bottom": 86.179443359375,
+          "left": 25.089385986328125
+        },
+        "position": "absolute",
+        "transform": "matrix(0.996195, 0.0871557, -0.0871557, 0.996195, 0, 0)",
+        "visibility": "visible",
+        "opacity": "1",
+        "background": "rgb(0, 0, 0)",
+        "color": "rgb(253, 248, 245)",
+        "outline": "none",
+        "shadow": "none"
+      }
+    ],
+    "overflow": false,
+    "clipped": [],
+    "outside": [],
+    "notFloating": [],
+    "overlap": [
+      true
+    ],
+    "header": 1,
+    "footer": 0,
+    "h1": 1
+  },
+  {
+    "route": "/dev/design-system",
+    "w": 375,
+    "h": 812,
+    "heading": "THE HYPE CO.",
+    "font": "\"Barlow Condensed\", Arial, sans-serif",
+    "weight": "800",
+    "color": "rgb(224, 74, 0)",
+    "lineHeight": "48px",
+    "headingRect": {
+      "x": 16,
+      "y": 24,
+      "width": 343,
+      "height": 48,
+      "top": 24,
+      "right": 359,
+      "bottom": 72,
+      "left": 16
+    },
+    "root": {
+      "x": 16,
+      "y": 24,
+      "width": 343,
+      "height": 60,
+      "top": 24,
+      "right": 359,
+      "bottom": 84,
+      "left": 16
+    },
+    "pills": [
+      {
+        "text": "05 Dev-Only Design System Verification",
+        "rect": {
+          "x": 46.4480094909668,
+          "y": 49.16571044921875,
+          "width": 230.15086364746094,
+          "height": 44.3092041015625,
+          "top": 49.16571044921875,
+          "right": 276.59887313842773,
+          "bottom": 93.47491455078125,
+          "left": 46.4480094909668
+        },
+        "position": "absolute",
+        "transform": "matrix(0.996195, 0.0871557, -0.0871557, 0.996195, 0, 0)",
+        "visibility": "visible",
+        "opacity": "1",
+        "background": "rgb(0, 0, 0)",
+        "color": "rgb(253, 248, 245)",
+        "outline": "none",
+        "shadow": "none"
+      }
+    ],
+    "overflow": false,
+    "clipped": [],
+    "outside": [],
+    "notFloating": [],
+    "overlap": [
+      true
+    ],
+    "header": 1,
+    "footer": 0,
+    "h1": 1
+  },
+  {
+    "route": "/dev/design-system",
+    "w": 390,
+    "h": 844,
+    "heading": "THE HYPE CO.",
+    "font": "\"Barlow Condensed\", Arial, sans-serif",
+    "weight": "800",
+    "color": "rgb(224, 74, 0)",
+    "lineHeight": "49.92px",
+    "headingRect": {
+      "x": 16,
+      "y": 24,
+      "width": 358,
+      "height": 49.90625,
+      "top": 24,
+      "right": 374,
+      "bottom": 73.90625,
+      "left": 16
+    },
+    "root": {
+      "x": 16,
+      "y": 24,
+      "width": 358,
+      "height": 61.90625,
+      "top": 24,
+      "right": 374,
+      "bottom": 85.90625,
+      "left": 16
+    },
+    "pills": [
+      {
+        "text": "05 Dev-Only Design System Verification",
+        "rect": {
+          "x": 52.6231803894043,
+          "y": 50.37073516845703,
+          "width": 230.23802185058594,
+          "height": 45.30540466308594,
+          "top": 50.37073516845703,
+          "right": 282.86120223999023,
+          "bottom": 95.67613983154297,
+          "left": 52.6231803894043
+        },
+        "position": "absolute",
+        "transform": "matrix(0.996195, 0.0871557, -0.0871557, 0.996195, 0, 0)",
+        "visibility": "visible",
+        "opacity": "1",
+        "background": "rgb(0, 0, 0)",
+        "color": "rgb(253, 248, 245)",
+        "outline": "none",
+        "shadow": "none"
+      }
+    ],
+    "overflow": false,
+    "clipped": [],
+    "outside": [],
+    "notFloating": [],
+    "overlap": [
+      true
+    ],
+    "header": 1,
+    "footer": 0,
+    "h1": 1
+  },
+  {
+    "route": "/dev/design-system",
+    "w": 430,
+    "h": 932,
+    "heading": "THE HYPE CO.",
+    "font": "\"Barlow Condensed\", Arial, sans-serif",
+    "weight": "800",
+    "color": "rgb(224, 74, 0)",
+    "lineHeight": "55.04px",
+    "headingRect": {
+      "x": 16,
+      "y": 24,
+      "width": 398,
+      "height": 55.03125,
+      "top": 24,
+      "right": 414,
+      "bottom": 79.03125,
+      "left": 16
+    },
+    "root": {
+      "x": 16,
+      "y": 24,
+      "width": 398,
+      "height": 67.03125,
+      "top": 24,
+      "right": 414,
+      "bottom": 91.03125,
+      "left": 16
+    },
+    "pills": [
+      {
+        "text": "05 Dev-Only Design System Verification",
+        "rect": {
+          "x": 61.23067855834961,
+          "y": 54.24358367919922,
+          "width": 243.05426025390625,
+          "height": 48.43470764160156,
+          "top": 54.24358367919922,
+          "right": 304.28493881225586,
+          "bottom": 102.67829132080078,
+          "left": 61.23067855834961
+        },
+        "position": "absolute",
+        "transform": "matrix(0.996195, 0.0871557, -0.0871557, 0.996195, 0, 0)",
+        "visibility": "visible",
+        "opacity": "1",
+        "background": "rgb(0, 0, 0)",
+        "color": "rgb(253, 248, 245)",
+        "outline": "none",
+        "shadow": "none"
+      }
+    ],
+    "overflow": false,
+    "clipped": [],
+    "outside": [],
+    "notFloating": [],
+    "overlap": [
+      true
+    ],
+    "header": 1,
+    "footer": 0,
+    "h1": 1
+  },
+  {
+    "route": "/dev/design-system",
+    "w": 768,
+    "h": 1024,
+    "heading": "THE HYPE CO.",
+    "font": "\"Barlow Condensed\", Arial, sans-serif",
+    "weight": "800",
+    "color": "rgb(224, 74, 0)",
+    "lineHeight": "72.1957px",
+    "headingRect": {
+      "x": 18.8125,
+      "y": 24,
+      "width": 325.859375,
+      "height": 144.375,
+      "top": 24,
+      "right": 344.671875,
+      "bottom": 168.375,
+      "left": 18.8125
+    },
+    "root": {
+      "x": 18.8125,
+      "y": 24,
+      "width": 325.859375,
+      "height": 156.375,
+      "top": 24,
+      "right": 344.671875,
+      "bottom": 180.375,
+      "left": 18.8125
+    },
+    "pills": [
+      {
+        "text": "05 Dev-Only Design System Verification",
+        "rect": {
+          "x": 71.37063598632812,
+          "y": 131.086181640625,
+          "width": 230.08685302734375,
+          "height": 43.57763671875,
+          "top": 131.086181640625,
+          "right": 301.4574890136719,
+          "bottom": 174.663818359375,
+          "left": 71.37063598632812
+        },
+        "position": "absolute",
+        "transform": "matrix(0.996195, 0.0871557, -0.0871557, 0.996195, 0, 0)",
+        "visibility": "visible",
+        "opacity": "1",
+        "background": "rgb(0, 0, 0)",
+        "color": "rgb(253, 248, 245)",
+        "outline": "none",
+        "shadow": "none"
+      }
+    ],
+    "overflow": false,
+    "clipped": [],
+    "outside": [],
+    "notFloating": [],
+    "overlap": [
+      true
+    ],
+    "header": 1,
+    "footer": 0,
+    "h1": 1
+  },
+  {
+    "route": "/dev/design-system",
+    "w": 1024,
+    "h": 768,
+    "heading": "THE HYPE CO.",
+    "font": "\"Barlow Condensed\", Arial, sans-serif",
+    "weight": "800",
+    "color": "rgb(224, 74, 0)",
+    "lineHeight": "68.6681px",
+    "headingRect": {
+      "x": 25.21875,
+      "y": 24,
+      "width": 439.171875,
+      "height": 68.65625,
+      "top": 24,
+      "right": 464.390625,
+      "bottom": 92.65625,
+      "left": 25.21875
+    },
+    "root": {
+      "x": 25.21875,
+      "y": 24,
+      "width": 439.171875,
+      "height": 83.78125,
+      "top": 24,
+      "right": 464.390625,
+      "bottom": 107.78125,
+      "left": 25.21875
+    },
+    "pills": [
+      {
+        "text": "05 Dev-Only Design System Verification",
+        "rect": {
+          "x": 131.60501098632812,
+          "y": 68.945556640625,
+          "width": 230.08685302734375,
+          "height": 43.57762908935547,
+          "top": 68.945556640625,
+          "right": 361.6918640136719,
+          "bottom": 112.52318572998047,
+          "left": 131.60501098632812
+        },
+        "position": "absolute",
+        "transform": "matrix(0.996195, 0.0871557, -0.0871557, 0.996195, 0, 0)",
+        "visibility": "visible",
+        "opacity": "1",
+        "background": "rgb(0, 0, 0)",
+        "color": "rgb(253, 248, 245)",
+        "outline": "none",
+        "shadow": "none"
+      }
+    ],
+    "overflow": false,
+    "clipped": [],
+    "outside": [],
+    "notFloating": [],
+    "overlap": [
+      true
+    ],
+    "header": 1,
+    "footer": 0,
+    "h1": 1
+  },
+  {
+    "route": "/dev/design-system",
+    "w": 1440,
+    "h": 900,
+    "heading": "THE HYPE CO.",
+    "font": "\"Barlow Condensed\", Arial, sans-serif",
+    "weight": "800",
+    "color": "rgb(224, 74, 0)",
+    "lineHeight": "96.9792px",
+    "headingRect": {
+      "x": 35.625,
+      "y": 24,
+      "width": 607.84375,
+      "height": 96.96875,
+      "top": 24,
+      "right": 643.46875,
+      "bottom": 120.96875,
+      "left": 35.625
+    },
+    "root": {
+      "x": 35.625,
+      "y": 24,
+      "width": 607.84375,
+      "height": 118.34375,
+      "top": 24,
+      "right": 643.46875,
+      "bottom": 142.34375,
+      "left": 35.625
+    },
+    "pills": [
+      {
+        "text": "05 Dev-Only Design System Verification",
+        "rect": {
+          "x": 191.8723907470703,
+          "y": 88.0732421875,
+          "width": 312.9427490234375,
+          "height": 59.306640625,
+          "top": 88.0732421875,
+          "right": 504.8151397705078,
+          "bottom": 147.3798828125,
+          "left": 191.8723907470703
+        },
+        "position": "absolute",
+        "transform": "matrix(0.996195, 0.0871557, -0.0871557, 0.996195, 0, 0)",
+        "visibility": "visible",
+        "opacity": "1",
+        "background": "rgb(0, 0, 0)",
+        "color": "rgb(253, 248, 245)",
+        "outline": "none",
+        "shadow": "none"
+      }
+    ],
+    "overflow": false,
+    "clipped": [],
+    "outside": [],
+    "notFloating": [],
+    "overlap": [
+      true
+    ],
+    "header": 1,
+    "footer": 0,
+    "h1": 1
+  },
+  {
+    "route": "/dev/design-system",
+    "w": 1920,
+    "h": 1080,
+    "heading": "THE HYPE CO.",
+    "font": "\"Barlow Condensed\", Arial, sans-serif",
+    "weight": "800",
+    "color": "rgb(224, 74, 0)",
+    "lineHeight": "129.646px",
+    "headingRect": {
+      "x": 40,
+      "y": 24,
+      "width": 857.921875,
+      "height": 129.640625,
+      "top": 24,
+      "right": 897.921875,
+      "bottom": 153.640625,
+      "left": 40
+    },
+    "root": {
+      "x": 40,
+      "y": 24,
+      "width": 857.921875,
+      "height": 157.640625,
+      "top": 24,
+      "right": 897.921875,
+      "bottom": 181.640625,
+      "left": 40
+    },
+    "pills": [
+      {
+        "text": "05 Dev-Only Design System Verification",
+        "rect": {
+          "x": 280.20697021484375,
+          "y": 107.8770751953125,
+          "width": 355.6016845703125,
+          "height": 79.542724609375,
+          "top": 107.8770751953125,
+          "right": 635.8086547851562,
+          "bottom": 187.4197998046875,
+          "left": 280.20697021484375
+        },
+        "position": "absolute",
+        "transform": "matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)",
+        "visibility": "visible",
+        "opacity": "1",
+        "background": "rgb(0, 0, 0)",
+        "color": "rgb(253, 248, 245)",
+        "outline": "none",
+        "shadow": "none"
+      }
+    ],
+    "overflow": false,
+    "clipped": [],
+    "outside": [],
+    "notFloating": [],
+    "overlap": [
+      true
+    ],
+    "header": 1,
+    "footer": 0,
+    "h1": 1
+  }
+]

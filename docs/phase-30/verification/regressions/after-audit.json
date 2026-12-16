@@ -1,0 +1,1175 @@
+[
+  {
+    "route": "/",
+    "w": 1440,
+    "h": 900,
+    "sections": [
+      {
+        "class": "home-hero",
+        "top": 0,
+        "height": 912
+      },
+      {
+        "class": "home-marquee",
+        "top": 876,
+        "height": 395
+      },
+      {
+        "class": "home-about",
+        "top": 1271,
+        "height": 2133
+      },
+      {
+        "class": "home-showcase",
+        "top": 3404,
+        "height": 2660
+      },
+      {
+        "class": "home-services",
+        "top": 6064,
+        "height": 2611
+      },
+      {
+        "class": "execution",
+        "top": 8675,
+        "height": 1348
+      },
+      {
+        "class": "home-faq",
+        "top": 10023,
+        "height": 1041
+      }
+    ],
+    "width": 1440,
+    "height": 11997,
+    "overflow": -15,
+    "headings": [
+      {
+        "text": "We don’t just create events. We create hype.",
+        "class": "type-display-lg home-hero-heading",
+        "x": 35.625,
+        "width": 1353.75,
+        "scroll": 1354,
+        "client": 1354,
+        "font": "102.917px"
+      },
+      {
+        "text": "A bit about us",
+        "class": "type-label home-about-label",
+        "x": 35.625,
+        "width": 1353.75,
+        "scroll": 1354,
+        "client": 1354,
+        "font": "15.8333px"
+      },
+      {
+        "text": "ExperienceThe Hype",
+        "class": "home-showcase-title",
+        "x": 500.4375,
+        "width": 424.109375,
+        "scroll": 424,
+        "client": 424,
+        "font": "98.9583px"
+      },
+      {
+        "text": "Events & Live Experiences",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 64.93603515625,
+        "width": 220.785888671875,
+        "scroll": 220,
+        "client": 220,
+        "font": "14px"
+      },
+      {
+        "text": "Weddings & Social Celebrations",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 544.43212890625,
+        "width": 255.00604248046875,
+        "scroll": 254,
+        "client": 254,
+        "font": "14px"
+      },
+      {
+        "text": "Cultural & Concert Nights",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 1024.43603515625,
+        "width": 217.73095703125,
+        "scroll": 217,
+        "client": 217,
+        "font": "14px"
+      },
+      {
+        "text": "Exhibitions & Activations",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 64.68211364746094,
+        "width": 196.5359344482422,
+        "scroll": 196,
+        "client": 196,
+        "font": "14px"
+      },
+      {
+        "text": "Sports & Entertainment",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 544.68603515625,
+        "width": 209.0206298828125,
+        "scroll": 209,
+        "client": 209,
+        "font": "14px"
+      },
+      {
+        "text": "PR & Media Engagement",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 1024.18212890625,
+        "width": 193.059326171875,
+        "scroll": 193,
+        "client": 193,
+        "font": "14px"
+      },
+      {
+        "text": "OurServices",
+        "class": "home-services-title",
+        "x": 537.25,
+        "width": 350.5,
+        "scroll": 351,
+        "client": 351,
+        "font": "104.5px"
+      },
+      {
+        "text": "Events & Live Experiences: Corporate events, product launches, annual meets, conferences, and live eventsEvents &Experiences",
+        "class": "home-services-node-heading",
+        "x": 684.4296875,
+        "width": 572.703125,
+        "scroll": 573,
+        "client": 573,
+        "font": "56.2083px"
+      },
+      {
+        "text": "Exhibitions, Trade Shows & Conferences: Exhibition stall design, fabrication, trade-show management, and on-site signageExhibitions& Conferences",
+        "class": "home-services-node-heading",
+        "x": 49.09375,
+        "width": 756.8125,
+        "scroll": 757,
+        "client": 757,
+        "font": "56.2083px"
+      },
+      {
+        "text": "Experiential Marketing & Brand Activations: Brand activation campaigns, consumer engagement, installations, and roadshowsBrandActivations",
+        "class": "home-services-node-heading",
+        "x": 748.3515625,
+        "width": 498.296875,
+        "scroll": 498,
+        "client": 498,
+        "font": "56.2083px"
+      },
+      {
+        "text": "MICE & Corporate Travel: Meetings, incentives, conferences, exhibitions, and corporate travel coordinationMICE &Travel",
+        "class": "home-services-node-heading",
+        "x": 258.375,
+        "width": 409.5,
+        "scroll": 410,
+        "client": 410,
+        "font": "56.2083px"
+      },
+      {
+        "text": "Weddings & Social Celebrations: Weddings, sangeet, birthdays, anniversaries, social and festival celebrationsWeddings &Celebrations",
+        "class": "home-services-node-heading",
+        "x": 636.7421875,
+        "width": 650.265625,
+        "scroll": 650,
+        "client": 650,
+        "font": "56.2083px"
+      },
+      {
+        "text": "Sports & Entertainment: Sporting events, live entertainment, concerts, public events, and cultural programsSports &Entertainment",
+        "class": "home-services-node-heading",
+        "x": 52.890625,
+        "width": 767.03125,
+        "scroll": 767,
+        "client": 767,
+        "font": "56.2083px"
+      },
+      {
+        "text": "Digital & Integrated Communication: Digital and integrated communication aligned with event and brand experiencesDigitalCommunication",
+        "class": "home-services-node-heading",
+        "x": 698.3359375,
+        "width": 580.515625,
+        "scroll": 581,
+        "client": 581,
+        "font": "56.2083px"
+      },
+      {
+        "text": "PR & Media Engagement: PR and media engagement coordination supporting client announcements and eventsPR & MediaEngagement",
+        "class": "home-services-node-heading",
+        "x": 164.125,
+        "width": 633.625,
+        "scroll": 634,
+        "client": 634,
+        "font": "56.2083px"
+      },
+      {
+        "text": "Good Ideas. Great Execution.",
+        "class": "",
+        "x": 392.296875,
+        "width": 640.40625,
+        "scroll": 640,
+        "client": 640,
+        "font": "99.75px"
+      },
+      {
+        "text": "Creativity",
+        "class": "",
+        "x": 341.671875,
+        "width": 741.640625,
+        "scroll": 742,
+        "client": 742,
+        "font": "64.8375px"
+      },
+      {
+        "text": "Quality",
+        "class": "",
+        "x": 359.608642578125,
+        "width": 743.224853515625,
+        "scroll": 742,
+        "client": 742,
+        "font": "64.8375px"
+      },
+      {
+        "text": "Safety",
+        "class": "",
+        "x": 323.5434875488281,
+        "width": 736.381591796875,
+        "scroll": 742,
+        "client": 742,
+        "font": "64.8375px"
+      },
+      {
+        "text": "Timely Delivery",
+        "class": "",
+        "x": 366.7187194824219,
+        "width": 729.02685546875,
+        "scroll": 742,
+        "client": 742,
+        "font": "64.8375px"
+      },
+      {
+        "text": "End-to-End Execution",
+        "class": "",
+        "x": 323.37713623046875,
+        "width": 720.2688598632812,
+        "scroll": 742,
+        "client": 742,
+        "font": "64.8375px"
+      },
+      {
+        "text": "Got Questions?",
+        "class": "",
+        "x": 19.796875,
+        "width": 552.671875,
+        "scroll": 553,
+        "client": 553,
+        "font": "98.9662px"
+      },
+      {
+        "text": "What services does The Hype Co. offer?",
+        "class": "",
+        "x": 603.8125,
+        "width": 801.390625,
+        "scroll": 801,
+        "client": 801,
+        "font": "15.8333px"
+      },
+      {
+        "text": "Do you manage events from start to finish?",
+        "class": "",
+        "x": 603.8125,
+        "width": 801.390625,
+        "scroll": 801,
+        "client": 801,
+        "font": "15.8333px"
+      },
+      {
+        "text": "Do you handle corporate and social events?",
+        "class": "",
+        "x": 603.8125,
+        "width": 801.390625,
+        "scroll": 801,
+        "client": 801,
+        "font": "15.8333px"
+      },
+      {
+        "text": "Can you design and fabricate exhibition stalls?",
+        "class": "",
+        "x": 603.8125,
+        "width": 801.390625,
+        "scroll": 801,
+        "client": 801,
+        "font": "15.8333px"
+      },
+      {
+        "text": "Can you create a customised event experience?",
+        "class": "",
+        "x": 603.8125,
+        "width": 801.390625,
+        "scroll": 801,
+        "client": 801,
+        "font": "15.8333px"
+      },
+      {
+        "text": "How much does an event cost?",
+        "class": "",
+        "x": 603.8125,
+        "width": 801.390625,
+        "scroll": 801,
+        "client": 801,
+        "font": "15.8333px"
+      },
+      {
+        "text": "Where do you provide your services?",
+        "class": "",
+        "x": 603.8125,
+        "width": 801.390625,
+        "scroll": 801,
+        "client": 801,
+        "font": "15.8333px"
+      },
+      {
+        "text": "How do I get started?",
+        "class": "",
+        "x": 603.8125,
+        "width": 801.390625,
+        "scroll": 801,
+        "client": 801,
+        "font": "15.8333px"
+      },
+      {
+        "text": "Let's makesome hype.",
+        "class": "",
+        "x": 19.9375,
+        "width": 357.40625,
+        "scroll": 357,
+        "client": 357,
+        "font": "89.0625px"
+      },
+      {
+        "text": "Main menu",
+        "class": "",
+        "x": 855.71875,
+        "width": 179.796875,
+        "scroll": 180,
+        "client": 180,
+        "font": "17.4562px"
+      },
+      {
+        "text": "Contact",
+        "class": "",
+        "x": 1071.140625,
+        "width": 333.921875,
+        "scroll": 334,
+        "client": 334,
+        "font": "17.4562px"
+      },
+      {
+        "text": "Let's create some hype.",
+        "class": "",
+        "x": 0,
+        "width": 0,
+        "scroll": 0,
+        "client": 0,
+        "font": "105.45px"
+      },
+      {
+        "text": "Start a conversation.",
+        "class": "",
+        "x": 0,
+        "width": 0,
+        "scroll": 0,
+        "client": 0,
+        "font": "45.6px"
+      }
+    ],
+    "outside": [],
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 768,
+    "h": 1024,
+    "sections": [
+      {
+        "class": "home-hero",
+        "top": 0,
+        "height": 717
+      },
+      {
+        "class": "home-marquee",
+        "top": 695,
+        "height": 241
+      },
+      {
+        "class": "home-about",
+        "top": 935,
+        "height": 2427
+      },
+      {
+        "class": "home-showcase",
+        "top": 3362,
+        "height": 3023
+      },
+      {
+        "class": "home-services",
+        "top": 6385,
+        "height": 1592
+      },
+      {
+        "class": "execution",
+        "top": 7977,
+        "height": 1288
+      },
+      {
+        "class": "home-faq",
+        "top": 9265,
+        "height": 1001
+      }
+    ],
+    "width": 768,
+    "height": 11298,
+    "overflow": -15,
+    "headings": [
+      {
+        "text": "We don’t just create events. We create hype.",
+        "class": "type-display-lg home-hero-heading",
+        "x": 18.8125,
+        "width": 715.375,
+        "scroll": 715,
+        "client": 715,
+        "font": "95.7698px"
+      },
+      {
+        "text": "A bit about us",
+        "class": "type-label home-about-label",
+        "x": 18.8125,
+        "width": 715.375,
+        "scroll": 715,
+        "client": 715,
+        "font": "14.7338px"
+      },
+      {
+        "text": "ExperienceThe Hype",
+        "class": "home-showcase-title",
+        "x": 179.171875,
+        "width": 394.65625,
+        "scroll": 395,
+        "client": 395,
+        "font": "92.0863px"
+      },
+      {
+        "text": "Events & Live Experiences",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 64.36894989013672,
+        "width": 214.65301513671875,
+        "scroll": 214,
+        "client": 214,
+        "font": "14px"
+      },
+      {
+        "text": "Weddings & Social Celebrations",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 444.54681396484375,
+        "width": 243.00421142578125,
+        "scroll": 242,
+        "client": 242,
+        "font": "14px"
+      },
+      {
+        "text": "Cultural & Concert Nights",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 64.36894989013672,
+        "width": 213.94754028320312,
+        "scroll": 213,
+        "client": 213,
+        "font": "14px"
+      },
+      {
+        "text": "Exhibitions & Activations",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 444.54937744140625,
+        "width": 196.592041015625,
+        "scroll": 196,
+        "client": 196,
+        "font": "14px"
+      },
+      {
+        "text": "Sports & Entertainment",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 64.36894989013672,
+        "width": 203.22445678710938,
+        "scroll": 203,
+        "client": 203,
+        "font": "14px"
+      },
+      {
+        "text": "PR & Media Engagement",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 444.54937744140625,
+        "width": 187.64801025390625,
+        "scroll": 187,
+        "client": 187,
+        "font": "14px"
+      },
+      {
+        "text": "OurServices",
+        "class": "home-services-title",
+        "x": 213.421875,
+        "width": 326.15625,
+        "scroll": 326,
+        "client": 326,
+        "font": "97.2432px"
+      },
+      {
+        "text": "Events & Live Experiences: Corporate events, product launches, annual meets, conferences, and live eventsEvents &Experiences",
+        "class": "home-services-node-heading",
+        "x": 335.9765625,
+        "width": 353.984375,
+        "scroll": 354,
+        "client": 354,
+        "font": "34.6245px"
+      },
+      {
+        "text": "Exhibitions, Trade Shows & Conferences: Exhibition stall design, fabrication, trade-show management, and on-site signageExhibitions& Conferences",
+        "class": "home-services-node-heading",
+        "x": -7.796875,
+        "width": 467.375,
+        "scroll": 467,
+        "client": 467,
+        "font": "34.6245px"
+      },
+      {
+        "text": "Experiential Marketing & Brand Activations: Brand activation campaigns, consumer engagement, installations, and roadshowsBrandActivations",
+        "class": "home-services-node-heading",
+        "x": 373.0234375,
+        "width": 308.140625,
+        "scroll": 308,
+        "client": 308,
+        "font": "34.6245px"
+      },
+      {
+        "text": "MICE & Corporate Travel: Meetings, incentives, conferences, exhibitions, and corporate travel coordinationMICE &Travel",
+        "class": "home-services-node-heading",
+        "x": 118,
+        "width": 253.4375,
+        "scroll": 253,
+        "client": 253,
+        "font": "34.6245px"
+      },
+      {
+        "text": "Weddings & Social Celebrations: Weddings, sangeet, birthdays, anniversaries, social and festival celebrationsWeddings &Celebrations",
+        "class": "home-services-node-heading",
+        "x": 307.3984375,
+        "width": 401.734375,
+        "scroll": 402,
+        "client": 402,
+        "font": "34.6245px"
+      },
+      {
+        "text": "Sports & Entertainment: Sporting events, live entertainment, concerts, public events, and cultural programsSports &Entertainment",
+        "class": "home-services-node-heading",
+        "x": -6.25,
+        "width": 473.6875,
+        "scroll": 474,
+        "client": 474,
+        "font": "34.6245px"
+      },
+      {
+        "text": "Digital & Integrated Communication: Digital and integrated communication aligned with event and brand experiencesDigitalCommunication",
+        "class": "home-services-node-heading",
+        "x": 342.9921875,
+        "width": 358.796875,
+        "scroll": 359,
+        "client": 359,
+        "font": "34.6245px"
+      },
+      {
+        "text": "PR & Media Engagement: PR and media engagement coordination supporting client announcements and eventsPR & MediaEngagement",
+        "class": "home-services-node-heading",
+        "x": 58.375,
+        "width": 391.5,
+        "scroll": 392,
+        "client": 392,
+        "font": "34.6245px"
+      },
+      {
+        "text": "Good Ideas. Great Execution.",
+        "class": "",
+        "x": 207.296875,
+        "width": 338.40625,
+        "scroll": 338,
+        "client": 338,
+        "font": "52.71px"
+      },
+      {
+        "text": "Creativity",
+        "class": "",
+        "x": 117.90625,
+        "width": 517.171875,
+        "scroll": 517,
+        "client": 517,
+        "font": "34.4px"
+      },
+      {
+        "text": "Quality",
+        "class": "",
+        "x": 128.09544372558594,
+        "width": 517.8345336914062,
+        "scroll": 517,
+        "client": 517,
+        "font": "34.4px"
+      },
+      {
+        "text": "Safety",
+        "class": "",
+        "x": 108.70780944824219,
+        "width": 512.8780517578125,
+        "scroll": 517,
+        "client": 517,
+        "font": "34.4px"
+      },
+      {
+        "text": "Timely Delivery",
+        "class": "",
+        "x": 132.73849487304688,
+        "width": 507.7214050292969,
+        "scroll": 517,
+        "client": 517,
+        "font": "34.4px"
+      },
+      {
+        "text": "End-to-End Execution",
+        "class": "",
+        "x": 109.60093688964844,
+        "width": 502.0469970703125,
+        "scroll": 517,
+        "client": 517,
+        "font": "34.4px"
+      },
+      {
+        "text": "Got Questions?",
+        "class": "",
+        "x": 10.453125,
+        "width": 292.046875,
+        "scroll": 292,
+        "client": 292,
+        "font": "52.2958px"
+      },
+      {
+        "text": "What services does The Hype Co. offer?",
+        "class": "",
+        "x": 319.0625,
+        "width": 423.46875,
+        "scroll": 423,
+        "client": 423,
+        "font": "14.7338px"
+      },
+      {
+        "text": "Do you manage events from start to finish?",
+        "class": "",
+        "x": 319.0625,
+        "width": 423.46875,
+        "scroll": 423,
+        "client": 423,
+        "font": "14.7338px"
+      },
+      {
+        "text": "Do you handle corporate and social events?",
+        "class": "",
+        "x": 319.0625,
+        "width": 423.46875,
+        "scroll": 423,
+        "client": 423,
+        "font": "14.7338px"
+      },
+      {
+        "text": "Can you design and fabricate exhibition stalls?",
+        "class": "",
+        "x": 319.0625,
+        "width": 423.46875,
+        "scroll": 423,
+        "client": 423,
+        "font": "14.7338px"
+      },
+      {
+        "text": "Can you create a customised event experience?",
+        "class": "",
+        "x": 319.0625,
+        "width": 423.46875,
+        "scroll": 423,
+        "client": 423,
+        "font": "14.7338px"
+      },
+      {
+        "text": "How much does an event cost?",
+        "class": "",
+        "x": 319.0625,
+        "width": 423.46875,
+        "scroll": 423,
+        "client": 423,
+        "font": "14.7338px"
+      },
+      {
+        "text": "Where do you provide your services?",
+        "class": "",
+        "x": 319.0625,
+        "width": 423.46875,
+        "scroll": 423,
+        "client": 423,
+        "font": "14.7338px"
+      },
+      {
+        "text": "How do I get started?",
+        "class": "",
+        "x": 319.0625,
+        "width": 423.46875,
+        "scroll": 423,
+        "client": 423,
+        "font": "14.7338px"
+      },
+      {
+        "text": "Let's makesome hype.",
+        "class": "",
+        "x": 12.796875,
+        "width": 224.734375,
+        "scroll": 225,
+        "client": 225,
+        "font": "56px"
+      },
+      {
+        "text": "Main menu",
+        "class": "",
+        "x": 392.765625,
+        "width": 115.015625,
+        "scroll": 115,
+        "client": 115,
+        "font": "16.8px"
+      },
+      {
+        "text": "Contact",
+        "class": "",
+        "x": 526.59375,
+        "width": 213.609375,
+        "scroll": 214,
+        "client": 214,
+        "font": "16.8px"
+      },
+      {
+        "text": "Let's create some hype.",
+        "class": "",
+        "x": 0,
+        "width": 0,
+        "scroll": 0,
+        "client": 0,
+        "font": "57.6px"
+      },
+      {
+        "text": "Start a conversation.",
+        "class": "",
+        "x": 0,
+        "width": 0,
+        "scroll": 0,
+        "client": 0,
+        "font": "32px"
+      }
+    ],
+    "outside": [],
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "h": 844,
+    "sections": [
+      {
+        "class": "home-hero",
+        "top": 0,
+        "height": 628
+      },
+      {
+        "class": "home-marquee",
+        "top": 644,
+        "height": 160
+      },
+      {
+        "class": "home-about",
+        "top": 804,
+        "height": 1134
+      },
+      {
+        "class": "home-showcase",
+        "top": 1938,
+        "height": 4398
+      },
+      {
+        "class": "home-services",
+        "top": 6336,
+        "height": 2147
+      },
+      {
+        "class": "execution",
+        "top": 8483,
+        "height": 798
+      },
+      {
+        "class": "home-faq",
+        "top": 9280,
+        "height": 1063
+      }
+    ],
+    "width": 390,
+    "height": 11188,
+    "overflow": 0,
+    "headings": [
+      {
+        "text": "We don’t just create events. We create hype.",
+        "class": "type-display-lg home-hero-heading",
+        "x": 16,
+        "width": 358,
+        "scroll": 358,
+        "client": 358,
+        "font": "56.16px"
+      },
+      {
+        "text": "A bit about us",
+        "class": "type-label home-about-label",
+        "x": 16,
+        "width": 358,
+        "scroll": 358,
+        "client": 358,
+        "font": "16px"
+      },
+      {
+        "text": "ExperienceThe Hype",
+        "class": "home-showcase-title",
+        "x": 94.703125,
+        "width": 200.59375,
+        "scroll": 201,
+        "client": 201,
+        "font": "46.8px"
+      },
+      {
+        "text": "Events & Live Experiences",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 65.21511840820312,
+        "width": 222.8765869140625,
+        "scroll": 223,
+        "client": 223,
+        "font": "14px"
+      },
+      {
+        "text": "Weddings & Social Celebrations",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 65.08685302734375,
+        "width": 254.66207885742188,
+        "scroll": 254,
+        "client": 254,
+        "font": "14px"
+      },
+      {
+        "text": "Cultural & Concert Nights",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 65.21511840820312,
+        "width": 219.7939453125,
+        "scroll": 220,
+        "client": 220,
+        "font": "14px"
+      },
+      {
+        "text": "Exhibitions & Activations",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 65.08685302734375,
+        "width": 196.25994873046875,
+        "scroll": 196,
+        "client": 196,
+        "font": "14px"
+      },
+      {
+        "text": "Sports & Entertainment",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 65.21511840820312,
+        "width": 210.99990844726562,
+        "scroll": 211,
+        "client": 211,
+        "font": "14px"
+      },
+      {
+        "text": "PR & Media Engagement",
+        "class": "type-body-sm home-showcase-caption-title font-medium uppercase tracking-wide text-[var(--color-brand-black)]",
+        "x": 65.08685302734375,
+        "width": 194.82095336914062,
+        "scroll": 195,
+        "client": 195,
+        "font": "14px"
+      },
+      {
+        "text": "OurServices",
+        "class": "home-services-title",
+        "x": 103.421875,
+        "width": 183.140625,
+        "scroll": 183,
+        "client": 183,
+        "font": "54.6px"
+      },
+      {
+        "text": "Events & Live Experiences: Corporate events, product launches, annual meets, conferences, and live eventsEvents &Experiences",
+        "class": "home-services-node-heading",
+        "x": 51.665626525878906,
+        "width": 188.125,
+        "scroll": 188,
+        "client": 188,
+        "font": "29.64px"
+      },
+      {
+        "text": "Exhibitions, Trade Shows & Conferences: Exhibition stall design, fabrication, trade-show management, and on-site signageExhibitions& Conferences",
+        "class": "home-services-node-heading",
+        "x": 119.02188110351562,
+        "width": 219.296875,
+        "scroll": 219,
+        "client": 219,
+        "font": "29.64px"
+      },
+      {
+        "text": "Experiential Marketing & Brand Activations: Brand activation campaigns, consumer engagement, installations, and roadshowsBrandActivations",
+        "class": "home-services-node-heading",
+        "x": 51.665626525878906,
+        "width": 183.203125,
+        "scroll": 183,
+        "client": 183,
+        "font": "29.64px"
+      },
+      {
+        "text": "MICE & Corporate Travel: Meetings, incentives, conferences, exhibitions, and corporate travel coordinationMICE &Travel",
+        "class": "home-services-node-heading",
+        "x": 210.60000610351562,
+        "width": 127.71875,
+        "scroll": 128,
+        "client": 128,
+        "font": "29.64px"
+      },
+      {
+        "text": "Weddings & Social Celebrations: Weddings, sangeet, birthdays, anniversaries, social and festival celebrationsWeddings &Celebrations",
+        "class": "home-services-node-heading",
+        "x": 51.665626525878906,
+        "width": 201.984375,
+        "scroll": 202,
+        "client": 202,
+        "font": "29.64px"
+      },
+      {
+        "text": "Sports & Entertainment: Sporting events, live entertainment, concerts, public events, and cultural programsSports &Entertainment",
+        "class": "home-services-node-heading",
+        "x": 116.31875610351562,
+        "width": 222,
+        "scroll": 222,
+        "client": 222,
+        "font": "29.64px"
+      },
+      {
+        "text": "Digital & Integrated Communication: Digital and integrated communication aligned with event and brand experiencesDigitalCommunication",
+        "class": "home-services-node-heading",
+        "x": 51.665626525878906,
+        "width": 217.96875,
+        "scroll": 218,
+        "client": 218,
+        "font": "29.64px"
+      },
+      {
+        "text": "PR & Media Engagement: PR and media engagement coordination supporting client announcements and eventsPR & MediaEngagement",
+        "class": "home-services-node-heading",
+        "x": 151.50625610351562,
+        "width": 186.8125,
+        "scroll": 187,
+        "client": 187,
+        "font": "29.64px"
+      },
+      {
+        "text": "Good Ideas. Great Execution.",
+        "class": "",
+        "x": 12,
+        "width": 366,
+        "scroll": 366,
+        "client": 366,
+        "font": "46.8px"
+      },
+      {
+        "text": "Creativity",
+        "class": "",
+        "x": 65.59375,
+        "width": 258.796875,
+        "scroll": 259,
+        "client": 259,
+        "font": "34.4px"
+      },
+      {
+        "text": "Quality",
+        "class": "",
+        "x": 77.47823333740234,
+        "width": 260.4367370605469,
+        "scroll": 259,
+        "client": 259,
+        "font": "34.4px"
+      },
+      {
+        "text": "Safety",
+        "class": "",
+        "x": 54.8680419921875,
+        "width": 257.6211242675781,
+        "scroll": 259,
+        "client": 259,
+        "font": "34.4px"
+      },
+      {
+        "text": "Timely Delivery",
+        "class": "",
+        "x": 76.64693450927734,
+        "width": 254.73590087890625,
+        "scroll": 259,
+        "client": 259,
+        "font": "34.4px"
+      },
+      {
+        "text": "End-to-End Execution",
+        "class": "",
+        "x": 52.64926528930664,
+        "width": 255.44223022460938,
+        "scroll": 259,
+        "client": 259,
+        "font": "34.4px"
+      },
+      {
+        "text": "Got Questions?",
+        "class": "",
+        "x": 8,
+        "width": 217.1875,
+        "scroll": 217,
+        "client": 217,
+        "font": "46.02px"
+      },
+      {
+        "text": "What services does The Hype Co. offer?",
+        "class": "",
+        "x": 8,
+        "width": 374,
+        "scroll": 374,
+        "client": 374,
+        "font": "16px"
+      },
+      {
+        "text": "Do you manage events from start to finish?",
+        "class": "",
+        "x": 8,
+        "width": 374,
+        "scroll": 374,
+        "client": 374,
+        "font": "16px"
+      },
+      {
+        "text": "Do you handle corporate and social events?",
+        "class": "",
+        "x": 8,
+        "width": 374,
+        "scroll": 374,
+        "client": 374,
+        "font": "16px"
+      },
+      {
+        "text": "Can you design and fabricate exhibition stalls?",
+        "class": "",
+        "x": 8,
+        "width": 374,
+        "scroll": 374,
+        "client": 374,
+        "font": "16px"
+      },
+      {
+        "text": "Can you create a customised event experience?",
+        "class": "",
+        "x": 8,
+        "width": 374,
+        "scroll": 374,
+        "client": 374,
+        "font": "16px"
+      },
+      {
+        "text": "How much does an event cost?",
+        "class": "",
+        "x": 8,
+        "width": 374,
+        "scroll": 374,
+        "client": 374,
+        "font": "16px"
+      },
+      {
+        "text": "Where do you provide your services?",
+        "class": "",
+        "x": 8,
+        "width": 374,
+        "scroll": 374,
+        "client": 374,
+        "font": "16px"
+      },
+      {
+        "text": "How do I get started?",
+        "class": "",
+        "x": 8,
+        "width": 374,
+        "scroll": 374,
+        "client": 374,
+        "font": "16px"
+      },
+      {
+        "text": "Let's makesome hype.",
+        "class": "",
+        "x": 12.796875,
+        "width": 208.6875,
+        "scroll": 209,
+        "client": 209,
+        "font": "52px"
+      },
+      {
+        "text": "Main menu",
+        "class": "",
+        "x": 12.796875,
+        "width": 113.21875,
+        "scroll": 113,
+        "client": 113,
+        "font": "17.64px"
+      },
+      {
+        "text": "Contact",
+        "class": "",
+        "x": 142.015625,
+        "width": 235.1875,
+        "scroll": 235,
+        "client": 235,
+        "font": "17.64px"
+      },
+      {
+        "text": "Let's create some hype.",
+        "class": "",
+        "x": 0,
+        "width": 0,
+        "scroll": 0,
+        "client": 0,
+        "font": "54.6px"
+      },
+      {
+        "text": "Start a conversation.",
+        "class": "",
+        "x": 0,
+        "width": 0,
+        "scroll": 0,
+        "client": 0,
+        "font": "32px"
+      }
+    ],
+    "outside": [],
+    "broken": []
+  }
+]

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { CSSProperties, PointerEvent } from 'react';
-import { gsap, useGSAP } from '@/animations/core/gsap';
+import { gsap, SplitText, useGSAP } from '@/animations/core/gsap';
 import { MOTION_DURATION, MOTION_EASE } from '@/animations/presets/motionTokens';
 import { ArrowIcon } from '@/components/ui/ArrowIcon';
 import { useInteraction } from '@/hooks/useInteraction';
@@ -34,6 +34,7 @@ function slotFor(card: number, front: number) {
 }
 
 export function ExecutionSection() {
+  const section = useRef<HTMLElement>(null);
   const stage = useRef<HTMLDivElement>(null);
   const cursor = useRef<HTMLSpanElement>(null);
   const transition = useRef<(() => void) | null>(null);
@@ -41,6 +42,48 @@ export function ExecutionSection() {
   const reducedMotion = useReducedMotion();
   const { isMobileMenuOpen, isContactOpen } = useInteraction();
   const overlayOpen = isMobileMenuOpen || isContactOpen;
+
+  useGSAP(
+    () => {
+      if (reducedMotion || !section.current) return;
+      const title = section.current.querySelector('h2');
+      if (!title) return;
+      const split = SplitText.create(title, {
+        type: 'lines',
+        mask: 'lines',
+        autoSplit: true,
+        onSplit: (self) =>
+          gsap.from(self.lines, {
+            yPercent: 105,
+            duration: 0.75,
+            stagger: 0.08,
+            ease: 'power3.out',
+            scrollTrigger: {
+              id: 'home-execution-heading',
+              trigger: title,
+              start: 'top 88%',
+              once: true,
+            },
+          }),
+      });
+      gsap.from('.execution-stack', {
+        y: 36,
+        opacity: 0,
+        rotateX: 6,
+        transformPerspective: 920,
+        duration: 0.85,
+        ease: 'power2.out',
+        scrollTrigger: {
+          id: 'home-execution-stack',
+          trigger: stage.current,
+          start: 'top 82%',
+          once: true,
+        },
+      });
+      return () => split.revert();
+    },
+    { scope: section, dependencies: [reducedMotion], revertOnUpdate: true },
+  );
 
   useEffect(() => {
     if ((reducedMotion || overlayOpen) && cursor.current) {
@@ -123,7 +166,12 @@ export function ExecutionSection() {
   }
 
   return (
-    <section className="execution" id="home-execution" aria-labelledby="execution-heading">
+    <section
+      ref={section}
+      className="execution"
+      id="home-execution"
+      aria-labelledby="execution-heading"
+    >
       <header className="execution-heading">
         <p>(Why choose us)</p>
         <h2 id="execution-heading">

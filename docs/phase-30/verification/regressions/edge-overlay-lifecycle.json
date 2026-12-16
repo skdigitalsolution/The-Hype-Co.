@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "test": "playing",
+      "value": 1
+    },
+    {
+      "test": "mobile-overlay",
+      "lightbox": false,
+      "playing": 0,
+      "locked": true,
+      "expanded": "true"
+    },
+    {
+      "test": "menu-release",
+      "locked": false
+    },
+    {
+      "test": "filter-route-cleanup",
+      "work": false,
+      "dialog": false,
+      "locked": false,
+      "preloader": false
+    }
+  ],
+  "errors": []
+}

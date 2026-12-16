@@ -1,0 +1,1367 @@
+[
+  {
+    "route": "/",
+    "w": 1920,
+    "h": 1080,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 1219.5625
+      },
+      {
+        "class": "home-marquee",
+        "y": 1183.5625,
+        "height": 502.84375
+      },
+      {
+        "class": "home-about",
+        "y": 1686.40625,
+        "height": 2559.59375
+      },
+      {
+        "class": "home-showcase",
+        "y": 4246,
+        "height": 3338.015625
+      },
+      {
+        "class": "home-services",
+        "y": 7584.015625,
+        "height": 3408.890625
+      },
+      {
+        "class": "execution",
+        "y": 10992.90625,
+        "height": 1658.859375
+      },
+      {
+        "class": "home-faq",
+        "y": 12651.765625,
+        "height": 1383.859375
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 1184,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 1686,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 4246,
+        "playing": 2,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 7584,
+        "playing": 2,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 10993,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 12652,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 1440,
+    "h": 900,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 912.46875
+      },
+      {
+        "class": "home-marquee",
+        "y": 876.46875,
+        "height": 394.953125
+      },
+      {
+        "class": "home-about",
+        "y": 1271.421875,
+        "height": 2133
+      },
+      {
+        "class": "home-showcase",
+        "y": 3404.421875,
+        "height": 2659.546875
+      },
+      {
+        "class": "home-services",
+        "y": 6063.96875,
+        "height": 2610.59375
+      },
+      {
+        "class": "execution",
+        "y": 8674.5625,
+        "height": 1348.140625
+      },
+      {
+        "class": "home-faq",
+        "y": 10022.703125,
+        "height": 1040.984375
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 876,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 1271,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 3404,
+        "playing": 2,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 6064,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 8675,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 10023,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 1280,
+    "h": 800,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 818.4375
+      },
+      {
+        "class": "home-marquee",
+        "y": 782.4375,
+        "height": 358.25
+      },
+      {
+        "class": "home-about",
+        "y": 1140.6875,
+        "height": 1896
+      },
+      {
+        "class": "home-showcase",
+        "y": 3036.6875,
+        "height": 2377.8125
+      },
+      {
+        "class": "home-services",
+        "y": 5414.5,
+        "height": 2323.109375
+      },
+      {
+        "class": "execution",
+        "y": 7737.609375,
+        "height": 1204.546875
+      },
+      {
+        "class": "home-faq",
+        "y": 8942.15625,
+        "height": 932.25
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 782,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 1141,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 3037,
+        "playing": 2,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 5415,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 7738,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 8942,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 1024,
+    "h": 768,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 677.3125
+      },
+      {
+        "class": "home-marquee",
+        "y": 647.046875,
+        "height": 299.5
+      },
+      {
+        "class": "home-about",
+        "y": 946.546875,
+        "height": 1820.15625
+      },
+      {
+        "class": "home-showcase",
+        "y": 2766.703125,
+        "height": 2002.4375
+      },
+      {
+        "class": "home-services",
+        "y": 4769.140625,
+        "height": 1889.671875
+      },
+      {
+        "class": "execution",
+        "y": 6658.8125,
+        "height": 1102.796875
+      },
+      {
+        "class": "home-faq",
+        "y": 7761.609375,
+        "height": 897.09375
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 647,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 947,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 2767,
+        "playing": 2,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 4769,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 6659,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 7762,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 992,
+    "h": 800,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 661.828125
+      },
+      {
+        "class": "home-marquee",
+        "y": 632.53125,
+        "height": 292.171875
+      },
+      {
+        "class": "home-about",
+        "y": 924.703125,
+        "height": 1896
+      },
+      {
+        "class": "home-showcase",
+        "y": 2820.703125,
+        "height": 1993.21875
+      },
+      {
+        "class": "home-services",
+        "y": 4813.921875,
+        "height": 1845.65625
+      },
+      {
+        "class": "execution",
+        "y": 6659.578125,
+        "height": 1126.09375
+      },
+      {
+        "class": "home-faq",
+        "y": 7785.671875,
+        "height": 910.953125
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 633,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 925,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 2821,
+        "playing": 2,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 4814,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 6660,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 7786,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 991,
+    "h": 800,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 902.265625
+      },
+      {
+        "class": "home-marquee",
+        "y": 873,
+        "height": 291.9375
+      },
+      {
+        "class": "home-about",
+        "y": 1164.9375,
+        "height": 1896
+      },
+      {
+        "class": "home-showcase",
+        "y": 3060.9375,
+        "height": 3561.96875
+      },
+      {
+        "class": "home-services",
+        "y": 6622.90625,
+        "height": 1926.828125
+      },
+      {
+        "class": "execution",
+        "y": 8549.734375,
+        "height": 1125.796875
+      },
+      {
+        "class": "home-faq",
+        "y": 9675.53125,
+        "height": 1235.6875
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 873,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 1165,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 3061,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 6623,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 8550,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 9676,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 768,
+    "h": 1024,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 717.1875
+      },
+      {
+        "class": "home-marquee",
+        "y": 694.609375,
+        "height": 240.765625
+      },
+      {
+        "class": "home-about",
+        "y": 935.375,
+        "height": 2426.875
+      },
+      {
+        "class": "home-showcase",
+        "y": 3362.25,
+        "height": 3022.6875
+      },
+      {
+        "class": "home-services",
+        "y": 6384.9375,
+        "height": 1592.484375
+      },
+      {
+        "class": "execution",
+        "y": 7977.421875,
+        "height": 1287.828125
+      },
+      {
+        "class": "home-faq",
+        "y": 9265.25,
+        "height": 1000.578125
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 695,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 935,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 3362,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 6385,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 7977,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 9265,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 767,
+    "h": 844,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 942.3125
+      },
+      {
+        "class": "home-marquee",
+        "y": 919.3125,
+        "height": 243.984375
+      },
+      {
+        "class": "home-about",
+        "y": 1163.296875,
+        "height": 1286.265625
+      },
+      {
+        "class": "home-showcase",
+        "y": 2449.5625,
+        "height": 4709.015625
+      },
+      {
+        "class": "home-services",
+        "y": 7158.578125,
+        "height": 3870.25
+      },
+      {
+        "class": "execution",
+        "y": 11028.828125,
+        "height": 1064.796875
+      },
+      {
+        "class": "home-faq",
+        "y": 12093.625,
+        "height": 1054.703125
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 919,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 1163,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 2450,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 7159,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 11029,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 12094,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 480,
+    "h": 844,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 621.453125
+      },
+      {
+        "class": "home-marquee",
+        "y": 607.0625,
+        "height": 178.125
+      },
+      {
+        "class": "home-about",
+        "y": 785.1875,
+        "height": 1221.265625
+      },
+      {
+        "class": "home-showcase",
+        "y": 2006.453125,
+        "height": 3984.921875
+      },
+      {
+        "class": "home-services",
+        "y": 5991.375,
+        "height": 2558.09375
+      },
+      {
+        "class": "execution",
+        "y": 8549.46875,
+        "height": 910.625
+      },
+      {
+        "class": "home-faq",
+        "y": 9460.09375,
+        "height": 956.5625
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 607,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 785,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 2006,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 5991,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 8549,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 9460,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 479,
+    "h": 844,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 759.234375
+      },
+      {
+        "class": "home-marquee",
+        "y": 775.234375,
+        "height": 179.265625
+      },
+      {
+        "class": "home-about",
+        "y": 954.5,
+        "height": 1298.265625
+      },
+      {
+        "class": "home-showcase",
+        "y": 2252.765625,
+        "height": 4646.296875
+      },
+      {
+        "class": "home-services",
+        "y": 6899.0625,
+        "height": 2570.390625
+      },
+      {
+        "class": "execution",
+        "y": 9469.453125,
+        "height": 909.390625
+      },
+      {
+        "class": "home-faq",
+        "y": 10378.84375,
+        "height": 996.28125
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 775,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 955,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 2253,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 6899,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 9469,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 10379,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 430,
+    "h": 932,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 687.203125
+      },
+      {
+        "class": "home-marquee",
+        "y": 703.203125,
+        "height": 169.046875
+      },
+      {
+        "class": "home-about",
+        "y": 872.25,
+        "height": 1225.828125
+      },
+      {
+        "class": "home-showcase",
+        "y": 2098.078125,
+        "height": 4574.984375
+      },
+      {
+        "class": "home-services",
+        "y": 6673.0625,
+        "height": 2354.734375
+      },
+      {
+        "class": "execution",
+        "y": 9027.796875,
+        "height": 847.90625
+      },
+      {
+        "class": "home-faq",
+        "y": 9875.703125,
+        "height": 1028.53125
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 703,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 872,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 2098,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 6673,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 9028,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 9876,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 390,
+    "h": 844,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 628.375
+      },
+      {
+        "class": "home-marquee",
+        "y": 644.375,
+        "height": 159.640625
+      },
+      {
+        "class": "home-about",
+        "y": 804.015625,
+        "height": 1134.265625
+      },
+      {
+        "class": "home-showcase",
+        "y": 1938.28125,
+        "height": 4397.640625
+      },
+      {
+        "class": "home-services",
+        "y": 6335.921875,
+        "height": 2146.6875
+      },
+      {
+        "class": "execution",
+        "y": 8482.609375,
+        "height": 797.734375
+      },
+      {
+        "class": "home-faq",
+        "y": 9280.34375,
+        "height": 1063.40625
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 644,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 804,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 1938,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 6336,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 8483,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 9280,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 375,
+    "h": 812,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 607.46875
+      },
+      {
+        "class": "home-marquee",
+        "y": 623.46875,
+        "height": 156.125
+      },
+      {
+        "class": "home-about",
+        "y": 779.59375,
+        "height": 1101.4375
+      },
+      {
+        "class": "home-showcase",
+        "y": 1881.03125,
+        "height": 4237.9375
+      },
+      {
+        "class": "home-services",
+        "y": 6118.96875,
+        "height": 2068.96875
+      },
+      {
+        "class": "execution",
+        "y": 8187.9375,
+        "height": 778.953125
+      },
+      {
+        "class": "home-faq",
+        "y": 8966.890625,
+        "height": 1076.5625
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 623,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 780,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 1881,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 6119,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 8188,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 8967,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 320,
+    "h": 568,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 541.1875
+      },
+      {
+        "class": "home-marquee",
+        "y": 557.1875,
+        "height": 148.09375
+      },
+      {
+        "class": "home-about",
+        "y": 705.28125,
+        "height": 1090.15625
+      },
+      {
+        "class": "home-showcase",
+        "y": 1795.4375,
+        "height": 3680.984375
+      },
+      {
+        "class": "home-services",
+        "y": 5476.421875,
+        "height": 1794.1875
+      },
+      {
+        "class": "execution",
+        "y": 7270.609375,
+        "height": 709.953125
+      },
+      {
+        "class": "home-faq",
+        "y": 7980.5625,
+        "height": 1086.203125
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 557,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 705,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 1795,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 5476,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 7271,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 7981,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  },
+  {
+    "route": "/",
+    "w": 568,
+    "h": 320,
+    "sections": [
+      {
+        "class": "home-hero",
+        "y": 0,
+        "height": 712.0625
+      },
+      {
+        "class": "home-marquee",
+        "y": 695.03125,
+        "height": 198.3125
+      },
+      {
+        "class": "home-about",
+        "y": 893.34375,
+        "height": 708.28125
+      },
+      {
+        "class": "home-showcase",
+        "y": 1601.625,
+        "height": 4601.59375
+      },
+      {
+        "class": "home-services",
+        "y": 6203.21875,
+        "height": 2938.984375
+      },
+      {
+        "class": "execution",
+        "y": 9142.203125,
+        "height": 1014
+      },
+      {
+        "class": "home-faq",
+        "y": 10156.203125,
+        "height": 977.453125
+      }
+    ],
+    "samples": [
+      {
+        "y": 0,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 695,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 893,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 1602,
+        "playing": 1,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 6203,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 9142,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      },
+      {
+        "y": 10156,
+        "playing": 0,
+        "overflow": false,
+        "clipped": []
+      }
+    ],
+    "overflow": false,
+    "header": 1,
+    "footer": 1,
+    "h1": 1,
+    "broken": []
+  }
+]

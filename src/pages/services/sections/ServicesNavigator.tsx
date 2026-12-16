@@ -1,4 +1,4 @@
-import { useCallback, type RefObject } from 'react';
+import { useCallback, useEffect, type RefObject } from 'react';
 import { useSmoothScroll } from '@/hooks/useSmoothScroll';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import type { ServiceId } from '@/types/service';
@@ -22,6 +22,20 @@ export function ServicesNavigator({
 }: ServicesNavigatorProps) {
   const { scrollTo } = useSmoothScroll();
   const reducedMotion = useReducedMotion();
+
+  useEffect(() => {
+    const track = navRef.current?.querySelector<HTMLElement>('.services-navigator-inner');
+    const active = track?.querySelector<HTMLElement>('[aria-current="location"]');
+    if (!track || !active) return;
+    const item = active.getBoundingClientRect();
+    const viewport = track.getBoundingClientRect();
+    if (item.left < viewport.left || item.right > viewport.right) {
+      track.scrollTo({
+        left: track.scrollLeft + item.left - viewport.left - (viewport.width - item.width) / 2,
+        behavior: reducedMotion ? 'instant' : 'smooth',
+      });
+    }
+  }, [activeServiceId, navRef, reducedMotion]);
 
   const handleNavigate = useCallback(
     (serviceId: ServiceId) => {

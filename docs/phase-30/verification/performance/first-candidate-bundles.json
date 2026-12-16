@@ -1,0 +1,62 @@
+[
+  {
+    "file": "index-CUn718Qe.js",
+    "bytes": 156754,
+    "encoded": 45135,
+    "transfer": 45435
+  },
+  {
+    "file": "rolldown-runtime-Dl_DZoUm.js",
+    "bytes": 590,
+    "encoded": 590,
+    "transfer": 890
+  },
+  {
+    "file": "vendor-gsap-DUMqESBb.js",
+    "bytes": 158470,
+    "encoded": 62643,
+    "transfer": 62943
+  },
+  {
+    "file": "vendor-react-BoH0j50O.js",
+    "bytes": 306052,
+    "encoded": 95393,
+    "transfer": 95693
+  },
+  {
+    "file": "vendor-lenis-B5Dkc5Zd.js",
+    "bytes": 22161,
+    "encoded": 6197,
+    "transfer": 6497
+  },
+  {
+    "file": "index-C6I2FCn5.css",
+    "bytes": 74860,
+    "encoded": 15047,
+    "transfer": 15347
+  },
+  {
+    "file": "PrMediaPage-BdUwdt6Y.js",
+    "bytes": 10359,
+    "encoded": 3899,
+    "transfer": 4199
+  },
+  {
+    "file": "ServiceDetailLayout-D238w5-P.js",
+    "bytes": 20465,
+    "encoded": 5049,
+    "transfer": 5349
+  },
+  {
+    "file": "ServiceDetailLayout-B1GPkWrr.css",
+    "bytes": 16118,
+    "encoded": 3039,
+    "transfer": 3339
+  },
+  {
+    "file": "PrMediaPage-CdNR9Xo5.css",
+    "bytes": 1252,
+    "encoded": 424,
+    "transfer": 724
+  }
+]

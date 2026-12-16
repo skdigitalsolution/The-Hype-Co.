@@ -1,0 +1,344 @@
+{
+  "entries": [
+    {
+      "id": "conference",
+      "title": "A room for ideas",
+      "category": "corporate-events",
+      "serviceId": "SRV-01",
+      "assetId": "PHOTO-CONF-HALL",
+      "alternativeText": "Delegates seated facing a conference presentation",
+      "description": "Delegates seated facing a conference presentation",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-CONF-HALL",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "exhibition",
+      "title": "Spaces to discover",
+      "category": "exhibitions",
+      "serviceId": "SRV-02",
+      "assetId": "PHOTO-EXHIBITION-HALL",
+      "alternativeText": "Visitors moving through an exhibition hall with display stands",
+      "description": "Visitors moving through an exhibition hall with display stands",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-EXHIBITION-HALL",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "mandap",
+      "title": "A setting for celebration",
+      "category": "weddings",
+      "serviceId": "SRV-05",
+      "assetId": "PHOTO-WEDDING-MANDAP",
+      "alternativeText": "A floral wedding mandap prepared for a celebration",
+      "description": "A floral wedding mandap prepared for a celebration",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-WEDDING-MANDAP",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "business-motion",
+      "title": "Conversations in motion",
+      "category": "corporate-events",
+      "serviceId": "SRV-01",
+      "assetId": "VID-16",
+      "alternativeText": "Colleagues seated at a conference table with microphones during a business meeting",
+      "description": "Colleagues seated at a conference table with microphones during a business meeting",
+      "mediaType": "video",
+      "sourceClassification": "licensed-illustrative-video",
+      "sourceReference": "src/data/assets.ts#VID-16",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "participation",
+      "title": "Immersive participation",
+      "category": "brand-activations",
+      "serviceId": "SRV-03",
+      "assetId": "PHOTO-PARTICIPATION",
+      "alternativeText": "Two participants using VR headsets in an immersive experience; illustrative audience interaction",
+      "description": "Two participants using VR headsets in an immersive experience; illustrative audience interaction",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-PARTICIPATION",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "concert-arena",
+      "title": "In the spotlight",
+      "category": "concerts",
+      "serviceId": "SRV-06",
+      "assetId": "PHOTO-CONCERT-ARENA",
+      "alternativeText": "A concert arena filled with an audience beneath warm stage lighting",
+      "description": "A concert arena filled with an audience beneath warm stage lighting",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-CONCERT-ARENA",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "stadium",
+      "title": "Shared anticipation",
+      "category": "sports",
+      "serviceId": "SRV-06",
+      "assetId": "PHOTO-SPORTS-STADIUM",
+      "alternativeText": "Spectators filling tiered stadium grandstands",
+      "description": "Spectators filling tiered stadium grandstands",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-SPORTS-STADIUM",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "wedding-motion",
+      "title": "Celebration in motion",
+      "category": "weddings",
+      "serviceId": "SRV-05",
+      "assetId": "VID-12",
+      "alternativeText": "A decorated wedding environment with warm golden details",
+      "description": "A decorated wedding environment with warm golden details",
+      "mediaType": "video",
+      "sourceClassification": "licensed-illustrative-video",
+      "sourceReference": "src/data/assets.ts#VID-12",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "wedding-table",
+      "title": "Around the table",
+      "category": "weddings",
+      "serviceId": "SRV-05",
+      "assetId": "PHOTO-WEDDING-TABLE",
+      "alternativeText": "A reception table arranged with floral details and place settings",
+      "description": "A reception table arranged with floral details and place settings",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-WEDDING-TABLE",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "meeting-room",
+      "title": "Ready to gather",
+      "category": "mice",
+      "serviceId": "SRV-04",
+      "assetId": "PHOTO-MEETING-CIRCLE",
+      "alternativeText": "An unbranded meeting space with a projection screen and circular seating",
+      "description": "An unbranded meeting space with a projection screen and circular seating",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-MEETING-CIRCLE",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "multimedia",
+      "title": "Preparing the visual story",
+      "category": "digital",
+      "serviceId": "SRV-07",
+      "assetId": "PHOTO-DIGITAL-WORKSPACE",
+      "alternativeText": "Monitors, microphone and keyboard on a multimedia editing desk",
+      "description": "Monitors, microphone and keyboard on a multimedia editing desk",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-DIGITAL-WORKSPACE",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "concert-motion",
+      "title": "Energy after dark",
+      "category": "concerts",
+      "serviceId": "SRV-06",
+      "assetId": "VID-19",
+      "alternativeText": "An electronic festival stage and audience under amber lighting",
+      "description": "An electronic festival stage and audience under amber lighting",
+      "mediaType": "video",
+      "sourceClassification": "licensed-illustrative-video",
+      "sourceReference": "src/data/assets.ts#VID-19",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "media-interview",
+      "title": "Space for a conversation",
+      "category": "pr",
+      "serviceId": "SRV-08",
+      "assetId": "PHOTO-PR-INTERVIEW",
+      "alternativeText": "Camera operators filming two seated participants in an outdoor interview",
+      "description": "Camera operators filming two seated participants in an outdoor interview",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-PR-INTERVIEW",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "floral-detail",
+      "title": "The details that frame it",
+      "category": "weddings",
+      "serviceId": "SRV-05",
+      "assetId": "PHOTO-WEDDING-FLORALS",
+      "alternativeText": "Floral decoration arranged for a wedding celebration",
+      "description": "Floral decoration arranged for a wedding celebration",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-WEDDING-FLORALS",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "led-motion",
+      "title": "A visual rhythm",
+      "category": "digital",
+      "serviceId": "SRV-07",
+      "assetId": "VID-07",
+      "alternativeText": "A DJ stage with LED display surfaces and moving light",
+      "description": "A DJ stage with LED display surfaces and moving light",
+      "mediaType": "video",
+      "sourceClassification": "licensed-illustrative-video",
+      "sourceReference": "src/data/assets.ts#VID-07",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "microphone",
+      "title": "Before the first word",
+      "category": "pr",
+      "serviceId": "SRV-08",
+      "assetId": "PHOTO-PRESS",
+      "alternativeText": "An unbranded microphone in a presentation environment",
+      "description": "An unbranded microphone in a presentation environment",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-PRESS",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "rigging",
+      "title": "Behind the stage",
+      "category": "behind-the-scenes",
+      "serviceId": "SRV-01",
+      "assetId": "PHOTO-STAGE-RIG",
+      "alternativeText": "Lighting towers, stage equipment and road cases prepared before a show",
+      "description": "Lighting towers, stage equipment and road cases prepared before a show",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-STAGE-RIG",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "sound",
+      "title": "At the sound desk",
+      "category": "behind-the-scenes",
+      "serviceId": "SRV-06",
+      "assetId": "PHOTO-SOUND-CONSOLE",
+      "alternativeText": "Hands adjusting illuminated channels on an audio mixing console",
+      "description": "Hands adjusting illuminated channels on an audio mixing console",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-SOUND-CONSOLE",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "press-motion",
+      "title": "In conversation",
+      "category": "pr",
+      "serviceId": "SRV-08",
+      "assetId": "VID-15",
+      "alternativeText": "A spokesperson responding to reporters with microphones",
+      "description": "A spokesperson responding to reporters with microphones",
+      "mediaType": "video",
+      "sourceClassification": "licensed-illustrative-video",
+      "sourceReference": "src/data/assets.ts#VID-15",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "wedding-preparation",
+      "title": "Before guests arrive",
+      "category": "behind-the-scenes",
+      "serviceId": "SRV-05",
+      "assetId": "PHOTO-WEDDING-PREP",
+      "alternativeText": "Wedding preparation and decorative details before the occasion",
+      "description": "Wedding preparation and decorative details before the occasion",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-WEDDING-PREP",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "camera-crew",
+      "title": "On the production side",
+      "category": "behind-the-scenes",
+      "serviceId": "SRV-08",
+      "assetId": "PHOTO-PR-CAMERA",
+      "alternativeText": "Crew operating a camera rig on a filming set",
+      "description": "Crew operating a camera rig on a filming set",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-PR-CAMERA",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    }
+  ],
+  "categories": [
+    {
+      "id": "all",
+      "label": "All"
+    },
+    {
+      "id": "corporate-events",
+      "label": "Corporate Events"
+    },
+    {
+      "id": "exhibitions",
+      "label": "Exhibitions"
+    },
+    {
+      "id": "weddings",
+      "label": "Weddings"
+    },
+    {
+      "id": "brand-activations",
+      "label": "Brand Activations"
+    },
+    {
+      "id": "concerts",
+      "label": "Concerts"
+    },
+    {
+      "id": "sports",
+      "label": "Sports"
+    },
+    {
+      "id": "mice",
+      "label": "MICE & Travel"
+    },
+    {
+      "id": "digital",
+      "label": "Digital & Visual"
+    },
+    {
+      "id": "pr",
+      "label": "PR & Media"
+    },
+    {
+      "id": "behind-the-scenes",
+      "label": "Behind the Scenes"
+    }
+  ]
+}

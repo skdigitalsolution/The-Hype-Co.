@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent }
 import { gsap, useGSAP } from '@/animations/core/gsap';
 import { Footer } from '@/components/layout/Footer/Footer';
 import { MagneticCTA } from '@/components/ui/MagneticCTA';
+import { HeroComposition, HeroHeading, FloatingPill } from '@/components/ui/HeroHeading';
 import { UPGRADED_PHOTO_REGISTRY, getUpgradedPhotoSrcSet } from '@/data/assets';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
@@ -115,18 +116,18 @@ export function Component() {
     <div ref={root} className="work-page">
       <section className="work-hero work-container" aria-labelledby="work-title">
         <p className="work-eyebrow">(EVENTS. EXHIBITIONS. EXPERIENCES.)</p>
-        <div className="work-hero-heading">
-          <h1 id="work-title" data-work-heading>
-            <span className="work-hero-line work-hero-line-first">THIS IS WHAT</span>
-            <span className="work-hero-line">HYPE LOOKS LIKE.</span>
-          </h1>
-          <span className="work-label-anchor work-label-a">
-            <span data-work-label>Experience studies</span>
-          </span>
-          <span className="work-label-anchor work-label-b">
-            <span data-work-label>In focus</span>
-          </span>
-        </div>
+        <HeroComposition className="work-hero-heading" variant="work">
+          <HeroHeading id="work-title" data-work-heading>
+            <span className="work-hero-line work-hero-line-first" data-hero-line>
+              THIS IS WHAT
+            </span>
+            <span className="work-hero-line" data-hero-line>
+              HYPE LOOKS LIKE.
+            </span>
+          </HeroHeading>
+          <FloatingPill data-work-label>Experience studies</FloatingPill>
+          <FloatingPill data-work-label>In focus</FloatingPill>
+        </HeroComposition>
         <div className="work-hero-bottom">
           <figure data-work-hero-media>
             <img

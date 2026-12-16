@@ -13,7 +13,7 @@ import {
 import { SERVICE_CATEGORIES } from '@/data/services';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
-import { useFloatingLabels } from '@/hooks/useFloatingLabels';
+import { HeroComposition, HeroHeading, FloatingPill } from '@/components/ui/HeroHeading';
 import { useDocumentVisible } from '@/hooks/useDocumentVisible';
 import { audiences, questions } from './data/aboutContent';
 import { CompanyPurposeAndProcess } from './CompanyPurposeAndProcess';
@@ -44,6 +44,19 @@ function Gallery() {
             { xPercent: i ? 0 : -50, duration: 36, repeat: -1, ease: 'none', paused: true },
           ),
         );
+      gsap.from('.about-gallery-window', {
+        y: 28,
+        opacity: 0,
+        duration: 0.8,
+        stagger: 0.12,
+        ease: 'power3.out',
+        scrollTrigger: {
+          id: 'about-gallery-entrance',
+          trigger: ref.current,
+          start: 'top 82%',
+          once: true,
+        },
+      });
       return () => {
         loops.current = [];
       };
@@ -73,7 +86,7 @@ function Gallery() {
   return (
     <section className="about-gallery" ref={ref} aria-labelledby="gallery-title">
       <p className="about-eyebrow">A sense of atmosphere</p>
-      <h2 id="gallery-title" className="about-display about-center">
+      <h2 id="gallery-title" className="about-display about-center" data-about-reveal>
         The room
         <br />
         in motion
@@ -247,8 +260,6 @@ function Audience() {
 
 export function Component() {
   const root = useRef<HTMLDivElement>(null);
-  const heroComposition = useRef<HTMLDivElement>(null);
-  useFloatingLabels(heroComposition);
   const reduced = useReducedMotion();
   const { hasCompletedPreloader, triggerContactAction } = useInteraction();
   useGSAP(
@@ -325,22 +336,18 @@ export function Component() {
   return (
     <div className="about-page" ref={root}>
       <section className="about-hero" aria-labelledby="about-title">
-        <div ref={heroComposition} className="about-hero-heading-wrap">
-          <h1 id="about-title" data-about-reveal>
-            <span className="about-title-line" data-floating-line>
+        <HeroComposition className="about-hero-heading-wrap" variant="about">
+          <HeroHeading id="about-title" data-about-reveal>
+            <span className="about-title-line" data-hero-line>
               <span data-floating-anchor="planning">Before the</span>
             </span>{' '}
-            <span className="about-title-line about-title-end" data-floating-line>
+            <span className="about-title-line about-title-end" data-hero-line>
               <span data-floating-anchor="production">doors open</span>
             </span>
-          </h1>
-          <span className="about-hero-tag-anchor" data-floating-label="planning">
-            <span className="about-hero-tag">Planning</span>
-          </span>
-          <span className="about-hero-tag-anchor" data-floating-label="production">
-            <span className="about-hero-tag second">Production</span>
-          </span>
-        </div>
+          </HeroHeading>
+          <FloatingPill className="about-hero-tag">Planning</FloatingPill>
+          <FloatingPill className="about-hero-tag second">Production</FloatingPill>
+        </HeroComposition>
         <div className="about-hero-bottom">
           <figure className="about-hero-media">
             <img

@@ -15,7 +15,7 @@ export function AboutSection({ ready }: { ready: boolean }) {
   const manifesto = useRef<HTMLParagraphElement>(null);
   const reducedMotion = useReducedMotion();
   const editorial = useRef<HTMLDivElement>(null);
-  useFloatingLabels(editorial);
+  useFloatingLabels(editorial, '(min-width: 0px)');
 
   useGSAP(
     () => {
@@ -70,7 +70,9 @@ export function AboutSection({ ready }: { ready: boolean }) {
                         gsap.utils.clamp(
                           420,
                           1440,
-                          window.innerHeight * (window.innerWidth < 768 ? 0.9 : 1.25),
+                          window.innerWidth < 768
+                            ? copy.offsetHeight * 1.1
+                            : window.innerHeight * 1.25,
                         ),
                       )
                   : 'bottom 35%',

@@ -1,0 +1,19 @@
+{
+  "scroll": 0,
+  "viewport": 320,
+  "rect": {
+    "x": 265.609375,
+    "y": 14.796875,
+    "width": 42.390625,
+    "height": 42.390625,
+    "top": 14.796875,
+    "right": 308,
+    "bottom": 57.1875,
+    "left": 265.609375
+  },
+  "display": "flex",
+  "opacity": "1",
+  "visibility": "visible",
+  "hit": true,
+  "inert": false
+}

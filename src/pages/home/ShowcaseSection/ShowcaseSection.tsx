@@ -10,7 +10,7 @@ export function ShowcaseSection({ ready }: { ready: boolean }) {
   return (
     <section id="home-showcase" aria-labelledby="home-showcase-heading" className="home-showcase">
       <ShowcaseMarquee ready={ready} />
-      <ShowcaseHeading />
+      <ShowcaseHeading ready={ready} />
       <ShowcaseGrid ready={ready} />
     </section>
   );
