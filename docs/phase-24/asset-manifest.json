@@ -1,0 +1,277 @@
+{
+  "photos": {
+    "PHOTO-SPORTS-STADIUM": {
+      "id": "PHOTO-SPORTS-STADIUM",
+      "pexelsId": 40317576,
+      "slug": "sports-stadium-crowd",
+      "naturalWidth": 4416,
+      "naturalHeight": 2944,
+      "variants": {
+        "480": {
+          "width": 480,
+          "height": 320,
+          "url": "assets/sports-entertainment/sports-stadium-crowd-480w.webp",
+          "bytes": 51034
+        },
+        "768": {
+          "width": 768,
+          "height": 512,
+          "url": "assets/sports-entertainment/sports-stadium-crowd-768w.webp",
+          "bytes": 109592
+        },
+        "1280": {
+          "width": 1280,
+          "height": 853,
+          "url": "assets/sports-entertainment/sports-stadium-crowd-1280w.webp",
+          "bytes": 243726
+        },
+        "1920": {
+          "width": 1920,
+          "height": 1280,
+          "url": "assets/sports-entertainment/sports-stadium-crowd-1920w.webp",
+          "bytes": 440348
+        }
+      }
+    },
+    "PHOTO-CONCERT-ARENA": {
+      "id": "PHOTO-CONCERT-ARENA",
+      "pexelsId": 17718209,
+      "slug": "concert-stage-lights",
+      "naturalWidth": 5472,
+      "naturalHeight": 3648,
+      "variants": {
+        "480": {
+          "width": 480,
+          "height": 320,
+          "url": "assets/sports-entertainment/concert-stage-lights-480w.webp",
+          "bytes": 27858
+        },
+        "768": {
+          "width": 768,
+          "height": 512,
+          "url": "assets/sports-entertainment/concert-stage-lights-768w.webp",
+          "bytes": 64432
+        },
+        "1280": {
+          "width": 1280,
+          "height": 853,
+          "url": "assets/sports-entertainment/concert-stage-lights-1280w.webp",
+          "bytes": 168242
+        },
+        "1920": {
+          "width": 1920,
+          "height": 1280,
+          "url": "assets/sports-entertainment/concert-stage-lights-1920w.webp",
+          "bytes": 423422
+        }
+      }
+    },
+    "PHOTO-FESTIVAL-DUSK": {
+      "id": "PHOTO-FESTIVAL-DUSK",
+      "pexelsId": 15203359,
+      "slug": "festival-outdoor-crowd",
+      "naturalWidth": 5000,
+      "naturalHeight": 3340,
+      "variants": {
+        "480": {
+          "width": 480,
+          "height": 320,
+          "url": "assets/sports-entertainment/festival-outdoor-crowd-480w.webp",
+          "bytes": 12670
+        },
+        "768": {
+          "width": 768,
+          "height": 513,
+          "url": "assets/sports-entertainment/festival-outdoor-crowd-768w.webp",
+          "bytes": 25512
+        },
+        "1280": {
+          "width": 1280,
+          "height": 855,
+          "url": "assets/sports-entertainment/festival-outdoor-crowd-1280w.webp",
+          "bytes": 65348
+        },
+        "1920": {
+          "width": 1920,
+          "height": 1283,
+          "url": "assets/sports-entertainment/festival-outdoor-crowd-1920w.webp",
+          "bytes": 201634
+        }
+      }
+    },
+    "PHOTO-STAGE-PREP": {
+      "id": "PHOTO-STAGE-PREP",
+      "pexelsId": 29858811,
+      "slug": "stage-setup-prep",
+      "naturalWidth": 5472,
+      "naturalHeight": 3648,
+      "variants": {
+        "480": {
+          "width": 480,
+          "height": 320,
+          "url": "assets/sports-entertainment/stage-setup-prep-480w.webp",
+          "bytes": 15520
+        },
+        "768": {
+          "width": 768,
+          "height": 512,
+          "url": "assets/sports-entertainment/stage-setup-prep-768w.webp",
+          "bytes": 33080
+        },
+        "1280": {
+          "width": 1280,
+          "height": 853,
+          "url": "assets/sports-entertainment/stage-setup-prep-1280w.webp",
+          "bytes": 73376
+        },
+        "1920": {
+          "width": 1920,
+          "height": 1280,
+          "url": "assets/sports-entertainment/stage-setup-prep-1920w.webp",
+          "bytes": 139302
+        }
+      }
+    },
+    "PHOTO-SOUND-CONSOLE": {
+      "id": "PHOTO-SOUND-CONSOLE",
+      "pexelsId": 4889280,
+      "slug": "sound-mixing-console",
+      "naturalWidth": 2384,
+      "naturalHeight": 4240,
+      "variants": {
+        "480": {
+          "width": 480,
+          "height": 854,
+          "url": "assets/sports-entertainment/sound-mixing-console-480w.webp",
+          "bytes": 25528
+        },
+        "768": {
+          "width": 768,
+          "height": 1366,
+          "url": "assets/sports-entertainment/sound-mixing-console-768w.webp",
+          "bytes": 51318
+        },
+        "1280": {
+          "width": 1280,
+          "height": 2277,
+          "url": "assets/sports-entertainment/sound-mixing-console-1280w.webp",
+          "bytes": 234872
+        },
+        "1920": {
+          "width": 1920,
+          "height": 3415,
+          "url": "assets/sports-entertainment/sound-mixing-console-1920w.webp",
+          "bytes": 982744
+        }
+      }
+    },
+    "PHOTO-STAGE-SPOTS": {
+      "id": "PHOTO-STAGE-SPOTS",
+      "pexelsId": 5389619,
+      "slug": "stage-spotlight-beam",
+      "naturalWidth": 3264,
+      "naturalHeight": 4928,
+      "variants": {
+        "480": {
+          "width": 480,
+          "height": 725,
+          "url": "assets/sports-entertainment/stage-spotlight-beam-480w.webp",
+          "bytes": 3762
+        },
+        "768": {
+          "width": 768,
+          "height": 1160,
+          "url": "assets/sports-entertainment/stage-spotlight-beam-768w.webp",
+          "bytes": 7370
+        },
+        "1280": {
+          "width": 1280,
+          "height": 1933,
+          "url": "assets/sports-entertainment/stage-spotlight-beam-1280w.webp",
+          "bytes": 16074
+        },
+        "1920": {
+          "width": 1920,
+          "height": 2899,
+          "url": "assets/sports-entertainment/stage-spotlight-beam-1920w.webp",
+          "bytes": 32672
+        }
+      }
+    },
+    "PHOTO-NIGHT-CROWD": {
+      "id": "PHOTO-NIGHT-CROWD",
+      "pexelsId": 26447525,
+      "slug": "night-concert-audience",
+      "naturalWidth": 4597,
+      "naturalHeight": 6896,
+      "variants": {
+        "480": {
+          "width": 480,
+          "height": 721,
+          "url": "assets/sports-entertainment/night-concert-audience-480w.webp",
+          "bytes": 34614
+        },
+        "768": {
+          "width": 768,
+          "height": 1152,
+          "url": "assets/sports-entertainment/night-concert-audience-768w.webp",
+          "bytes": 70340
+        },
+        "1280": {
+          "width": 1280,
+          "height": 1921,
+          "url": "assets/sports-entertainment/night-concert-audience-1280w.webp",
+          "bytes": 148258
+        },
+        "1920": {
+          "width": 1920,
+          "height": 2880,
+          "url": "assets/sports-entertainment/night-concert-audience-1920w.webp",
+          "bytes": 266700
+        }
+      }
+    }
+  },
+  "videos": {
+    "VID-15": {
+      "id": "VID-15",
+      "slug": "sports-stadium-aerial",
+      "pageUrl": "https://mixkit.co/free-stock-video/football-stadium-aerial-shot-4262/",
+      "original": {
+        "width": 1920,
+        "height": 1080,
+        "duration": 7.566667
+      },
+      "optimized": {
+        "mp4Url": "assets/sports-entertainment/sports-stadium-aerial-720p.mp4",
+        "mp4Bytes": 1990525,
+        "posterUrl": "assets/sports-entertainment/sports-stadium-aerial-poster.webp",
+        "posterBytes": 140818,
+        "width": 1280,
+        "height": 720,
+        "durationSeconds": 7.57,
+        "hasAudio": false
+      }
+    },
+    "VID-16": {
+      "id": "VID-16",
+      "slug": "electronic-festival-stage",
+      "pageUrl": "https://mixkit.co/free-stock-video/stage-of-an-electronic-music-festival-4188/",
+      "original": {
+        "width": 1280,
+        "height": 720,
+        "duration": 19.533333
+      },
+      "optimized": {
+        "mp4Url": "assets/sports-entertainment/electronic-festival-stage-720p.mp4",
+        "mp4Bytes": 4267346,
+        "posterUrl": "assets/sports-entertainment/electronic-festival-stage-poster.webp",
+        "posterBytes": 59242,
+        "width": 1280,
+        "height": 720,
+        "durationSeconds": 10,
+        "hasAudio": false
+      }
+    }
+  }
+}

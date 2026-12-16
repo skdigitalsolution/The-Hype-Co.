@@ -1,0 +1,1877 @@
+[
+  {
+    "cycle": 0,
+    "slug": "events-live-experiences",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5",
+      "events-detail-intro-prose",
+      "events-detail-media-0",
+      "events-detail-media-1",
+      "events-detail-media-2",
+      "events-detail-media-3",
+      "events-detail-media-4",
+      "events-detail-media-5",
+      "events-detail-media-6",
+      "events-detail-cap-rays",
+      "events-detail-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 1110.784912109375,
+        "right": 1331.886962890625,
+        "y": 246.17678833007812
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 116.02945709228516,
+        "right": 301.6893081665039,
+        "y": 422.4717102050781
+      }
+    ]
+  },
+  {
+    "cycle": 0,
+    "slug": "exhibitions-trade-shows-conferences",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-heading-0",
+      "exhibitions-detail-heading-1",
+      "exhibitions-detail-heading-2",
+      "exhibitions-detail-heading-3",
+      "exhibitions-detail-heading-4",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6",
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-media-0",
+      "exhibitions-detail-media-1",
+      "exhibitions-detail-media-2",
+      "exhibitions-detail-media-3",
+      "exhibitions-detail-media-4",
+      "exhibitions-detail-media-5",
+      "exhibitions-detail-cap-rays",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 1243.9566650390625,
+        "right": 1329.9964599609375,
+        "y": 254.855712890625
+      },
+      {
+        "text": "Fabrication",
+        "x": 121.11319732666016,
+        "right": 241.9649200439453,
+        "y": 427.3020935058594
+      },
+      {
+        "text": "Installation",
+        "x": 346.6667785644531,
+        "right": 470.2550964355469,
+        "y": 329.27886962890625
+      }
+    ]
+  },
+  {
+    "cycle": 0,
+    "slug": "experiential-marketing-brand-activations",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6",
+      "experiential-detail-intro-prose",
+      "experiential-detail-media-0",
+      "experiential-detail-media-1",
+      "experiential-detail-media-2",
+      "experiential-detail-media-3",
+      "experiential-detail-media-4",
+      "experiential-detail-media-5",
+      "experiential-detail-cap-rays",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 1163.6280517578125,
+        "right": 1330.2938232421875,
+        "y": 249.77919006347656
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 116.60885620117188,
+        "right": 322.2505187988281,
+        "y": 421.51422119140625
+      },
+      {
+        "text": "Activations",
+        "x": 333.1197509765625,
+        "right": 457.3177490234375,
+        "y": 329.5077209472656
+      }
+    ]
+  },
+  {
+    "cycle": 0,
+    "slug": "mice-corporate-travel",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6",
+      "mice-detail-intro-prose",
+      "mice-detail-media-0",
+      "mice-detail-media-1",
+      "mice-detail-media-2",
+      "mice-detail-media-3",
+      "mice-detail-media-4",
+      "mice-detail-media-5",
+      "mice-detail-media-6",
+      "mice-detail-media-7",
+      "mice-detail-cap-rays",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 1170.76611328125,
+        "right": 1273.07763671875,
+        "y": 222.8986053466797
+      },
+      {
+        "text": "Incentives",
+        "x": 98.32355499267578,
+        "right": 215.23895263671875,
+        "y": 316.34051513671875
+      },
+      {
+        "text": "Conferences",
+        "x": 389.93731689453125,
+        "right": 524.9689331054688,
+        "y": 427.994140625
+      },
+      {
+        "text": "Exhibitions",
+        "x": 1240.4183349609375,
+        "right": 1333.8941650390625,
+        "y": 435.7794494628906
+      }
+    ]
+  },
+  {
+    "cycle": 0,
+    "slug": "weddings-social-celebrations",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5",
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-media-0",
+      "weddings-social-celebrations-media-1",
+      "weddings-social-celebrations-media-2",
+      "weddings-social-celebrations-media-3",
+      "weddings-social-celebrations-media-4",
+      "weddings-social-celebrations-media-5",
+      "weddings-social-celebrations-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 1139.5482177734375,
+        "right": 1330.5455322265625,
+        "y": 248.2379150390625
+      },
+      {
+        "text": "Personal Moments",
+        "x": 117.2224349975586,
+        "right": 294.52758026123047,
+        "y": 423.1869812011719
+      }
+    ]
+  },
+  {
+    "cycle": 0,
+    "slug": "sports-entertainment",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-heading-0",
+      "sports-entertainment-heading-1",
+      "sports-entertainment-heading-2",
+      "sports-entertainment-heading-3",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5",
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-media-0",
+      "sports-entertainment-media-1",
+      "sports-entertainment-media-2",
+      "sports-entertainment-media-3",
+      "sports-entertainment-media-4",
+      "sports-entertainment-media-5",
+      "sports-entertainment-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 1100.4000244140625,
+        "right": 1329.4593505859375,
+        "y": 246.0753936767578
+      },
+      {
+        "text": "Audience Energy",
+        "x": 120.09243774414062,
+        "right": 281.0950622558594,
+        "y": 424.7579345703125
+      }
+    ]
+  },
+  {
+    "cycle": 0,
+    "slug": "digital-integrated-communication",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5",
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-media-0",
+      "digital-integrated-communication-media-1",
+      "digital-integrated-communication-media-2",
+      "digital-integrated-communication-media-3",
+      "digital-integrated-communication-media-4",
+      "digital-integrated-communication-media-5",
+      "digital-integrated-communication-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 1197.7960205078125,
+        "right": 1332.6258544921875,
+        "y": 251.10018920898438
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 113.02303314208984,
+        "right": 355.3519515991211,
+        "y": 418.8501281738281
+      }
+    ]
+  },
+  {
+    "cycle": 0,
+    "slug": "pr-media-engagement",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5",
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-media-0",
+      "pr-media-engagement-media-1",
+      "pr-media-engagement-media-2",
+      "pr-media-engagement-media-3",
+      "pr-media-engagement-media-4",
+      "pr-media-engagement-media-5",
+      "pr-media-engagement-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 1168.78173828125,
+        "right": 1329.81201171875,
+        "y": 250.23074340820312
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 116.63687896728516,
+        "right": 369.5037612915039,
+        "y": 418.8577880859375
+      }
+    ]
+  },
+  {
+    "cycle": 1,
+    "slug": "events-live-experiences",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5",
+      "events-detail-intro-prose",
+      "events-detail-media-0",
+      "events-detail-media-1",
+      "events-detail-media-2",
+      "events-detail-media-3",
+      "events-detail-media-4",
+      "events-detail-media-5",
+      "events-detail-media-6",
+      "events-detail-cap-rays",
+      "events-detail-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 1112.29931640625,
+        "right": 1330.37255859375,
+        "y": 246.60910034179688
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 117.23703002929688,
+        "right": 300.4817199707031,
+        "y": 422.8698425292969
+      }
+    ]
+  },
+  {
+    "cycle": 1,
+    "slug": "exhibitions-trade-shows-conferences",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-heading-0",
+      "exhibitions-detail-heading-1",
+      "exhibitions-detail-heading-2",
+      "exhibitions-detail-heading-3",
+      "exhibitions-detail-heading-4",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6",
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-media-0",
+      "exhibitions-detail-media-1",
+      "exhibitions-detail-media-2",
+      "exhibitions-detail-media-3",
+      "exhibitions-detail-media-4",
+      "exhibitions-detail-media-5",
+      "exhibitions-detail-cap-rays",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 1243.952392578125,
+        "right": 1330.000732421875,
+        "y": 254.85342407226562
+      },
+      {
+        "text": "Fabrication",
+        "x": 120.4412841796875,
+        "right": 242.6368408203125,
+        "y": 427.0154724121094
+      },
+      {
+        "text": "Installation",
+        "x": 346.70611572265625,
+        "right": 470.21575927734375,
+        "y": 329.29412841796875
+      }
+    ]
+  },
+  {
+    "cycle": 1,
+    "slug": "experiential-marketing-brand-activations",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6",
+      "experiential-detail-intro-prose",
+      "experiential-detail-media-0",
+      "experiential-detail-media-1",
+      "experiential-detail-media-2",
+      "experiential-detail-media-3",
+      "experiential-detail-media-4",
+      "experiential-detail-media-5",
+      "experiential-detail-cap-rays",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 1164.2237548828125,
+        "right": 1329.6981201171875,
+        "y": 249.97901916503906
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 118.91117095947266,
+        "right": 319.9482192993164,
+        "y": 422.220947265625
+      },
+      {
+        "text": "Activations",
+        "x": 332.3304443359375,
+        "right": 458.1070556640625,
+        "y": 329.2059326171875
+      }
+    ]
+  },
+  {
+    "cycle": 1,
+    "slug": "mice-corporate-travel",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6",
+      "mice-detail-intro-prose",
+      "mice-detail-media-0",
+      "mice-detail-media-1",
+      "mice-detail-media-2",
+      "mice-detail-media-3",
+      "mice-detail-media-4",
+      "mice-detail-media-5",
+      "mice-detail-media-6",
+      "mice-detail-media-7",
+      "mice-detail-cap-rays",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 1171.0897216796875,
+        "right": 1272.7540283203125,
+        "y": 223.04080200195312
+      },
+      {
+        "text": "Incentives",
+        "x": 98.8313217163086,
+        "right": 214.73117065429688,
+        "y": 316.54400634765625
+      },
+      {
+        "text": "Conferences",
+        "x": 389.2168884277344,
+        "right": 525.6893920898438,
+        "y": 427.7264709472656
+      },
+      {
+        "text": "Exhibitions",
+        "x": 1237.2529296875,
+        "right": 1337.0595703125,
+        "y": 434.55389404296875
+      }
+    ]
+  },
+  {
+    "cycle": 1,
+    "slug": "weddings-social-celebrations",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5",
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-media-0",
+      "weddings-social-celebrations-media-1",
+      "weddings-social-celebrations-media-2",
+      "weddings-social-celebrations-media-3",
+      "weddings-social-celebrations-media-4",
+      "weddings-social-celebrations-media-5",
+      "weddings-social-celebrations-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 1137.7042236328125,
+        "right": 1332.3895263671875,
+        "y": 247.66836547851562
+      },
+      {
+        "text": "Personal Moments",
+        "x": 115.93380737304688,
+        "right": 295.8161926269531,
+        "y": 422.75250244140625
+      }
+    ]
+  },
+  {
+    "cycle": 1,
+    "slug": "sports-entertainment",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-heading-0",
+      "sports-entertainment-heading-1",
+      "sports-entertainment-heading-2",
+      "sports-entertainment-heading-3",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5",
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-media-0",
+      "sports-entertainment-media-1",
+      "sports-entertainment-media-2",
+      "sports-entertainment-media-3",
+      "sports-entertainment-media-4",
+      "sports-entertainment-media-5",
+      "sports-entertainment-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 1100.4000244140625,
+        "right": 1329.4593505859375,
+        "y": 246.0753936767578
+      },
+      {
+        "text": "Audience Energy",
+        "x": 120.49198913574219,
+        "right": 280.69549560546875,
+        "y": 424.89849853515625
+      }
+    ]
+  },
+  {
+    "cycle": 1,
+    "slug": "digital-integrated-communication",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5",
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-media-0",
+      "digital-integrated-communication-media-1",
+      "digital-integrated-communication-media-2",
+      "digital-integrated-communication-media-3",
+      "digital-integrated-communication-media-4",
+      "digital-integrated-communication-media-5",
+      "digital-integrated-communication-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 1197.9639892578125,
+        "right": 1332.4578857421875,
+        "y": 251.1665802001953
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 113.06710052490234,
+        "right": 355.3078842163086,
+        "y": 418.8625793457031
+      }
+    ]
+  },
+  {
+    "cycle": 1,
+    "slug": "pr-media-engagement",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5",
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-media-0",
+      "pr-media-engagement-media-1",
+      "pr-media-engagement-media-2",
+      "pr-media-engagement-media-3",
+      "pr-media-engagement-media-4",
+      "pr-media-engagement-media-5",
+      "pr-media-engagement-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 1166.21630859375,
+        "right": 1332.37744140625,
+        "y": 249.35443115234375
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 112.49581146240234,
+        "right": 373.6447982788086,
+        "y": 417.7369384765625
+      }
+    ]
+  },
+  {
+    "cycle": 2,
+    "slug": "events-live-experiences",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5",
+      "events-detail-intro-prose",
+      "events-detail-media-0",
+      "events-detail-media-1",
+      "events-detail-media-2",
+      "events-detail-media-3",
+      "events-detail-media-4",
+      "events-detail-media-5",
+      "events-detail-media-6",
+      "events-detail-cap-rays",
+      "events-detail-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 1109.9844970703125,
+        "right": 1332.6873779296875,
+        "y": 245.94830322265625
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 115.67227935791016,
+        "right": 302.0464859008789,
+        "y": 422.35394287109375
+      }
+    ]
+  },
+  {
+    "cycle": 2,
+    "slug": "exhibitions-trade-shows-conferences",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-heading-0",
+      "exhibitions-detail-heading-1",
+      "exhibitions-detail-heading-2",
+      "exhibitions-detail-heading-3",
+      "exhibitions-detail-heading-4",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6",
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-media-0",
+      "exhibitions-detail-media-1",
+      "exhibitions-detail-media-2",
+      "exhibitions-detail-media-3",
+      "exhibitions-detail-media-4",
+      "exhibitions-detail-media-5",
+      "exhibitions-detail-cap-rays",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 1243.8922119140625,
+        "right": 1330.0609130859375,
+        "y": 254.82139587402344
+      },
+      {
+        "text": "Fabrication",
+        "x": 119.92576599121094,
+        "right": 243.15235900878906,
+        "y": 426.79559326171875
+      },
+      {
+        "text": "Installation",
+        "x": 346.89154052734375,
+        "right": 470.03033447265625,
+        "y": 329.3660888671875
+      }
+    ]
+  },
+  {
+    "cycle": 2,
+    "slug": "experiential-marketing-brand-activations",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6",
+      "experiential-detail-intro-prose",
+      "experiential-detail-media-0",
+      "experiential-detail-media-1",
+      "experiential-detail-media-2",
+      "experiential-detail-media-3",
+      "experiential-detail-media-4",
+      "experiential-detail-media-5",
+      "experiential-detail-cap-rays",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 1164.2154541015625,
+        "right": 1329.7064208984375,
+        "y": 249.97625732421875
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 118.66278839111328,
+        "right": 320.1966018676758,
+        "y": 422.14471435546875
+      },
+      {
+        "text": "Activations",
+        "x": 332.3590393066406,
+        "right": 458.0784606933594,
+        "y": 329.21685791015625
+      }
+    ]
+  },
+  {
+    "cycle": 2,
+    "slug": "mice-corporate-travel",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6",
+      "mice-detail-intro-prose",
+      "mice-detail-media-0",
+      "mice-detail-media-1",
+      "mice-detail-media-2",
+      "mice-detail-media-3",
+      "mice-detail-media-4",
+      "mice-detail-media-5",
+      "mice-detail-media-6",
+      "mice-detail-media-7",
+      "mice-detail-cap-rays",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 1170.7205810546875,
+        "right": 1273.1231689453125,
+        "y": 222.87860107421875
+      },
+      {
+        "text": "Incentives",
+        "x": 98.26953887939453,
+        "right": 215.29296875,
+        "y": 316.3188781738281
+      },
+      {
+        "text": "Conferences",
+        "x": 390.0438232421875,
+        "right": 524.8624267578125,
+        "y": 428.0337219238281
+      },
+      {
+        "text": "Exhibitions",
+        "x": 1240.8238525390625,
+        "right": 1333.4886474609375,
+        "y": 435.93646240234375
+      }
+    ]
+  },
+  {
+    "cycle": 2,
+    "slug": "weddings-social-celebrations",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5",
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-media-0",
+      "weddings-social-celebrations-media-1",
+      "weddings-social-celebrations-media-2",
+      "weddings-social-celebrations-media-3",
+      "weddings-social-celebrations-media-4",
+      "weddings-social-celebrations-media-5",
+      "weddings-social-celebrations-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 1138.6593017578125,
+        "right": 1331.4344482421875,
+        "y": 247.96336364746094
+      },
+      {
+        "text": "Personal Moments",
+        "x": 116.44269561767578,
+        "right": 295.3073196411133,
+        "y": 422.924072265625
+      }
+    ]
+  },
+  {
+    "cycle": 2,
+    "slug": "sports-entertainment",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-heading-0",
+      "sports-entertainment-heading-1",
+      "sports-entertainment-heading-2",
+      "sports-entertainment-heading-3",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5",
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-media-0",
+      "sports-entertainment-media-1",
+      "sports-entertainment-media-2",
+      "sports-entertainment-media-3",
+      "sports-entertainment-media-4",
+      "sports-entertainment-media-5",
+      "sports-entertainment-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 1097.9490966796875,
+        "right": 1331.9102783203125,
+        "y": 245.39788818359375
+      },
+      {
+        "text": "Audience Energy",
+        "x": 116.75006866455078,
+        "right": 284.4374465942383,
+        "y": 423.5821228027344
+      }
+    ]
+  },
+  {
+    "cycle": 2,
+    "slug": "digital-integrated-communication",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5",
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-media-0",
+      "digital-integrated-communication-media-1",
+      "digital-integrated-communication-media-2",
+      "digital-integrated-communication-media-3",
+      "digital-integrated-communication-media-4",
+      "digital-integrated-communication-media-5",
+      "digital-integrated-communication-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 1199.237060546875,
+        "right": 1331.184814453125,
+        "y": 251.66954040527344
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 114.00362396240234,
+        "right": 354.3713607788086,
+        "y": 419.12713623046875
+      }
+    ]
+  },
+  {
+    "cycle": 2,
+    "slug": "pr-media-engagement",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5",
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-media-0",
+      "pr-media-engagement-media-1",
+      "pr-media-engagement-media-2",
+      "pr-media-engagement-media-3",
+      "pr-media-engagement-media-4",
+      "pr-media-engagement-media-5",
+      "pr-media-engagement-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 1167.285888671875,
+        "right": 1331.307861328125,
+        "y": 249.71978759765625
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 113.36448669433594,
+        "right": 372.7761688232422,
+        "y": 417.9720458984375
+      }
+    ]
+  },
+  {
+    "cycle": 3,
+    "slug": "events-live-experiences",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5",
+      "events-detail-intro-prose",
+      "events-detail-media-0",
+      "events-detail-media-1",
+      "events-detail-media-2",
+      "events-detail-media-3",
+      "events-detail-media-4",
+      "events-detail-media-5",
+      "events-detail-media-6",
+      "events-detail-cap-rays",
+      "events-detail-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 1110.784912109375,
+        "right": 1331.886962890625,
+        "y": 246.17678833007812
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 116.02945709228516,
+        "right": 301.6893081665039,
+        "y": 422.4717102050781
+      }
+    ]
+  },
+  {
+    "cycle": 3,
+    "slug": "exhibitions-trade-shows-conferences",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-heading-0",
+      "exhibitions-detail-heading-1",
+      "exhibitions-detail-heading-2",
+      "exhibitions-detail-heading-3",
+      "exhibitions-detail-heading-4",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6",
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-media-0",
+      "exhibitions-detail-media-1",
+      "exhibitions-detail-media-2",
+      "exhibitions-detail-media-3",
+      "exhibitions-detail-media-4",
+      "exhibitions-detail-media-5",
+      "exhibitions-detail-cap-rays",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 1243.0833740234375,
+        "right": 1330.8697509765625,
+        "y": 254.39126586914062
+      },
+      {
+        "text": "Fabrication",
+        "x": 118.37921142578125,
+        "right": 244.69891357421875,
+        "y": 426.1358642578125
+      },
+      {
+        "text": "Installation",
+        "x": 348.8919677734375,
+        "right": 468.0299072265625,
+        "y": 330.14208984375
+      }
+    ]
+  },
+  {
+    "cycle": 3,
+    "slug": "experiential-marketing-brand-activations",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6",
+      "experiential-detail-intro-prose",
+      "experiential-detail-media-0",
+      "experiential-detail-media-1",
+      "experiential-detail-media-2",
+      "experiential-detail-media-3",
+      "experiential-detail-media-4",
+      "experiential-detail-media-5",
+      "experiential-detail-cap-rays",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 1164.2237548828125,
+        "right": 1329.6981201171875,
+        "y": 249.97901916503906
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 122.53182220458984,
+        "right": 316.3275375366211,
+        "y": 423.3324279785156
+      },
+      {
+        "text": "Activations",
+        "x": 333.1540832519531,
+        "right": 457.2834167480469,
+        "y": 329.5208435058594
+      }
+    ]
+  },
+  {
+    "cycle": 3,
+    "slug": "mice-corporate-travel",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6",
+      "mice-detail-intro-prose",
+      "mice-detail-media-0",
+      "mice-detail-media-1",
+      "mice-detail-media-2",
+      "mice-detail-media-3",
+      "mice-detail-media-4",
+      "mice-detail-media-5",
+      "mice-detail-media-6",
+      "mice-detail-media-7",
+      "mice-detail-cap-rays",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 1171.271728515625,
+        "right": 1272.572021484375,
+        "y": 223.12078857421875
+      },
+      {
+        "text": "Incentives",
+        "x": 99.32288360595703,
+        "right": 214.2396240234375,
+        "y": 316.740966796875
+      },
+      {
+        "text": "Conferences",
+        "x": 388.8096618652344,
+        "right": 526.0965576171875,
+        "y": 427.5751953125
+      },
+      {
+        "text": "Exhibitions",
+        "x": 1234.8197021484375,
+        "right": 1339.4927978515625,
+        "y": 433.61181640625
+      }
+    ]
+  },
+  {
+    "cycle": 3,
+    "slug": "weddings-social-celebrations",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5",
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-media-0",
+      "weddings-social-celebrations-media-1",
+      "weddings-social-celebrations-media-2",
+      "weddings-social-celebrations-media-3",
+      "weddings-social-celebrations-media-4",
+      "weddings-social-celebrations-media-5",
+      "weddings-social-celebrations-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 1139.387451171875,
+        "right": 1330.706298828125,
+        "y": 248.18826293945312
+      },
+      {
+        "text": "Personal Moments",
+        "x": 117.0500717163086,
+        "right": 294.69994354248047,
+        "y": 423.12884521484375
+      }
+    ]
+  },
+  {
+    "cycle": 3,
+    "slug": "sports-entertainment",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-heading-0",
+      "sports-entertainment-heading-1",
+      "sports-entertainment-heading-2",
+      "sports-entertainment-heading-3",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5",
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-media-0",
+      "sports-entertainment-media-1",
+      "sports-entertainment-media-2",
+      "sports-entertainment-media-3",
+      "sports-entertainment-media-4",
+      "sports-entertainment-media-5",
+      "sports-entertainment-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 1098.1895751953125,
+        "right": 1331.6697998046875,
+        "y": 245.46437072753906
+      },
+      {
+        "text": "Audience Energy",
+        "x": 116.87300872802734,
+        "right": 284.3145065307617,
+        "y": 423.6253662109375
+      }
+    ]
+  },
+  {
+    "cycle": 3,
+    "slug": "digital-integrated-communication",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5",
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-media-0",
+      "digital-integrated-communication-media-1",
+      "digital-integrated-communication-media-2",
+      "digital-integrated-communication-media-3",
+      "digital-integrated-communication-media-4",
+      "digital-integrated-communication-media-5",
+      "digital-integrated-communication-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 1199.27587890625,
+        "right": 1331.14599609375,
+        "y": 251.6848602294922
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 114.04769897460938,
+        "right": 354.3273010253906,
+        "y": 419.13958740234375
+      }
+    ]
+  },
+  {
+    "cycle": 3,
+    "slug": "pr-media-engagement",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5",
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-media-0",
+      "pr-media-engagement-media-1",
+      "pr-media-engagement-media-2",
+      "pr-media-engagement-media-3",
+      "pr-media-engagement-media-4",
+      "pr-media-engagement-media-5",
+      "pr-media-engagement-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 1165.5086669921875,
+        "right": 1333.0850830078125,
+        "y": 249.11268615722656
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 112.2340316772461,
+        "right": 373.90657806396484,
+        "y": 417.66607666015625
+      }
+    ]
+  },
+  {
+    "cycle": 4,
+    "slug": "events-live-experiences",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5",
+      "events-detail-intro-prose",
+      "events-detail-media-0",
+      "events-detail-media-1",
+      "events-detail-media-2",
+      "events-detail-media-3",
+      "events-detail-media-4",
+      "events-detail-media-5",
+      "events-detail-media-6",
+      "events-detail-cap-rays",
+      "events-detail-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 1108.77294921875,
+        "right": 1333.89892578125,
+        "y": 245.6024627685547
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 115.37464141845703,
+        "right": 302.34412384033203,
+        "y": 422.25579833984375
+      }
+    ]
+  },
+  {
+    "cycle": 4,
+    "slug": "exhibitions-trade-shows-conferences",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-heading-0",
+      "exhibitions-detail-heading-1",
+      "exhibitions-detail-heading-2",
+      "exhibitions-detail-heading-3",
+      "exhibitions-detail-heading-4",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6",
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-media-0",
+      "exhibitions-detail-media-1",
+      "exhibitions-detail-media-2",
+      "exhibitions-detail-media-3",
+      "exhibitions-detail-media-4",
+      "exhibitions-detail-media-5",
+      "exhibitions-detail-cap-rays",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 1243.4404296875,
+        "right": 1330.5126953125,
+        "y": 254.58116149902344
+      },
+      {
+        "text": "Fabrication",
+        "x": 118.8252182006836,
+        "right": 244.25291442871094,
+        "y": 426.32611083984375
+      },
+      {
+        "text": "Installation",
+        "x": 347.9535827636719,
+        "right": 468.9682922363281,
+        "y": 329.778076171875
+      }
+    ]
+  },
+  {
+    "cycle": 4,
+    "slug": "experiential-marketing-brand-activations",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6",
+      "experiential-detail-intro-prose",
+      "experiential-detail-media-0",
+      "experiential-detail-media-1",
+      "experiential-detail-media-2",
+      "experiential-detail-media-3",
+      "experiential-detail-media-4",
+      "experiential-detail-media-5",
+      "experiential-detail-cap-rays",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 1163.2308349609375,
+        "right": 1330.6910400390625,
+        "y": 249.64596557617188
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 115.99745178222656,
+        "right": 322.8619384765625,
+        "y": 421.3265075683594
+      },
+      {
+        "text": "Activations",
+        "x": 333.6288146972656,
+        "right": 456.8086853027344,
+        "y": 329.70233154296875
+      }
+    ]
+  },
+  {
+    "cycle": 4,
+    "slug": "mice-corporate-travel",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6",
+      "mice-detail-intro-prose",
+      "mice-detail-media-0",
+      "mice-detail-media-1",
+      "mice-detail-media-2",
+      "mice-detail-media-3",
+      "mice-detail-media-4",
+      "mice-detail-media-5",
+      "mice-detail-media-6",
+      "mice-detail-media-7",
+      "mice-detail-cap-rays",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 1171.236328125,
+        "right": 1272.607421875,
+        "y": 223.10523986816406
+      },
+      {
+        "text": "Incentives",
+        "x": 99.18783569335938,
+        "right": 214.37466430664062,
+        "y": 316.6868591308594
+      },
+      {
+        "text": "Conferences",
+        "x": 388.8973693847656,
+        "right": 526.0089111328125,
+        "y": 427.6077880859375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 1235.439208984375,
+        "right": 1338.873291015625,
+        "y": 433.8516845703125
+      }
+    ]
+  },
+  {
+    "cycle": 4,
+    "slug": "weddings-social-celebrations",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5",
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-media-0",
+      "weddings-social-celebrations-media-1",
+      "weddings-social-celebrations-media-2",
+      "weddings-social-celebrations-media-3",
+      "weddings-social-celebrations-media-4",
+      "weddings-social-celebrations-media-5",
+      "weddings-social-celebrations-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 1137.0045166015625,
+        "right": 1333.0892333984375,
+        "y": 247.45223999023438
+      },
+      {
+        "text": "Personal Moments",
+        "x": 115.71219635009766,
+        "right": 296.0378189086914,
+        "y": 422.6777648925781
+      }
+    ]
+  },
+  {
+    "cycle": 4,
+    "slug": "sports-entertainment",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-heading-0",
+      "sports-entertainment-heading-1",
+      "sports-entertainment-heading-2",
+      "sports-entertainment-heading-3",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5",
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-media-0",
+      "sports-entertainment-media-1",
+      "sports-entertainment-media-2",
+      "sports-entertainment-media-3",
+      "sports-entertainment-media-4",
+      "sports-entertainment-media-5",
+      "sports-entertainment-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 1095.681396484375,
+        "right": 1334.177978515625,
+        "y": 244.7710418701172
+      },
+      {
+        "text": "Audience Energy",
+        "x": 116.12000274658203,
+        "right": 285.06751251220703,
+        "y": 423.3604736328125
+      }
+    ]
+  },
+  {
+    "cycle": 4,
+    "slug": "digital-integrated-communication",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5",
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-media-0",
+      "digital-integrated-communication-media-1",
+      "digital-integrated-communication-media-2",
+      "digital-integrated-communication-media-3",
+      "digital-integrated-communication-media-4",
+      "digital-integrated-communication-media-5",
+      "digital-integrated-communication-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 1199.7799072265625,
+        "right": 1330.6419677734375,
+        "y": 251.88400268554688
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 114.84099578857422,
+        "right": 353.5339889526367,
+        "y": 419.3636779785156
+      }
+    ]
+  },
+  {
+    "cycle": 4,
+    "slug": "pr-media-engagement",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5",
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-media-0",
+      "pr-media-engagement-media-1",
+      "pr-media-engagement-media-2",
+      "pr-media-engagement-media-3",
+      "pr-media-engagement-media-4",
+      "pr-media-engagement-media-5",
+      "pr-media-engagement-process-path"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 1166.4173583984375,
+        "right": 1332.1763916015625,
+        "y": 249.423095703125
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 112.60291290283203,
+        "right": 373.53772735595703,
+        "y": 417.76593017578125
+      }
+    ]
+  }
+]

@@ -1,0 +1,3062 @@
+[
+  {
+    "w": 1920,
+    "h": 1080,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1905,
+          "height": 98.421875,
+          "top": 0,
+          "right": 1905,
+          "bottom": 98.421875,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 1631.1387939453125,
+              "y": 276.3742980957031,
+              "width": 115.628662109375,
+              "height": 50.00140380859375,
+              "top": 276.3742980957031,
+              "right": 1746.7674560546875,
+              "bottom": 326.3757019042969,
+              "left": 1631.1387939453125
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 176.32766723632812,
+              "y": 556.88720703125,
+              "width": 136.79779052734375,
+              "height": 52.6005859375,
+              "top": 556.88720703125,
+              "right": 313.1254577636719,
+              "bottom": 609.48779296875,
+              "left": 176.32766723632812
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 663.2080078125,
+              "y": 455.2411193847656,
+              "width": 131.443359375,
+              "height": 45.54901123046875,
+              "top": 455.2411193847656,
+              "right": 794.6513671875,
+              "bottom": 500.7901306152344,
+              "left": 663.2080078125
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 52,
+          "y": 236.203125,
+          "width": 1801,
+          "height": 360.5,
+          "top": 236.203125,
+          "right": 1853,
+          "bottom": 596.703125,
+          "left": 52
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 830.078125,
+          "y": 11264.65625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 11264.65625,
+          "right": 1074.921875,
+          "bottom": 11325.765625,
+          "left": 830.078125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 830.078125,
+          "y": 8912.65625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 8912.65625,
+          "right": 1074.921875,
+          "bottom": 8973.765625,
+          "left": 830.078125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 830.078125,
+          "y": 8133.65625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 8133.65625,
+          "right": 1074.921875,
+          "bottom": 8194.765625,
+          "left": 830.078125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 830.078125,
+          "y": 3068.65625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 3068.65625,
+          "right": 1074.921875,
+          "bottom": 3129.765625,
+          "left": 830.078125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 830.078125,
+          "y": 1812.65625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 1812.65625,
+          "right": 1074.921875,
+          "bottom": 1873.765625,
+          "left": 830.078125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 830.078125,
+          "y": 551.65625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 551.65625,
+          "right": 1074.921875,
+          "bottom": 612.765625,
+          "left": 830.078125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 830.078125,
+          "y": -65.34375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -65.34375,
+          "right": 1074.921875,
+          "bottom": -4.234375,
+          "left": 830.078125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 830.078125,
+          "y": -905.34375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -905.34375,
+          "right": 1074.921875,
+          "bottom": -844.234375,
+          "left": 830.078125
+        }
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 73.625,
+          "top": 0,
+          "right": 1425,
+          "bottom": 73.625,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 1198.818115234375,
+              "y": 223.88841247558594,
+              "width": 107.39501953125,
+              "height": 48.37944030761719,
+              "top": 223.88841247558594,
+              "right": 1306.213134765625,
+              "bottom": 272.2678527832031,
+              "left": 1198.818115234375
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 132.31082153320312,
+              "y": 426.13690185546875,
+              "width": 126.25335693359375,
+              "height": 50.6949462890625,
+              "top": 426.13690185546875,
+              "right": 258.5641784667969,
+              "bottom": 476.83184814453125,
+              "left": 132.31082153320312
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 496.1393737792969,
+              "y": 358.09295654296875,
+              "width": 121.31497192382812,
+              "height": 44.2203369140625,
+              "top": 358.09295654296875,
+              "right": 617.454345703125,
+              "bottom": 402.31329345703125,
+              "left": 496.1393737792969
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 39.890625,
+          "y": 195.03125,
+          "width": 1345.21875,
+          "height": 269.65625,
+          "top": 195.03125,
+          "right": 1385.109375,
+          "bottom": 464.6875,
+          "left": 39.890625
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 590.078125,
+          "y": 10077.09375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 10077.09375,
+          "right": 834.921875,
+          "bottom": 10138.203125,
+          "left": 590.078125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 590.078125,
+          "y": 7872.09375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 7872.09375,
+          "right": 834.921875,
+          "bottom": 7933.203125,
+          "left": 590.078125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 590.078125,
+          "y": 7142.09375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 7142.09375,
+          "right": 834.921875,
+          "bottom": 7203.203125,
+          "left": 590.078125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 590.078125,
+          "y": 2653.09375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 2653.09375,
+          "right": 834.921875,
+          "bottom": 2714.203125,
+          "left": 590.078125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 590.078125,
+          "y": 1468.09375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 1468.09375,
+          "right": 834.921875,
+          "bottom": 1529.203125,
+          "left": 590.078125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 590.078125,
+          "y": 480.09375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 480.09375,
+          "right": 834.921875,
+          "bottom": 541.203125,
+          "left": 590.078125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 590.078125,
+          "y": -53.90625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -53.90625,
+          "right": 834.921875,
+          "bottom": 7.203125,
+          "left": 590.078125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 590.078125,
+          "y": -776.90625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -776.90625,
+          "right": 834.921875,
+          "bottom": -715.796875,
+          "left": 590.078125
+        }
+      }
+    ]
+  },
+  {
+    "w": 1280,
+    "h": 800,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1265,
+          "height": 72,
+          "top": 0,
+          "right": 1265,
+          "bottom": 72,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 1058.2181396484375,
+              "y": 203.35577392578125,
+              "width": 101.563720703125,
+              "height": 47.6634521484375,
+              "top": 203.35577392578125,
+              "right": 1159.7818603515625,
+              "bottom": 251.01922607421875,
+              "left": 1058.2181396484375
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 117.2201919555664,
+              "y": 379.3623962402344,
+              "width": 118.76274871826172,
+              "height": 49.77520751953125,
+              "top": 379.3623962402344,
+              "right": 235.98294067382812,
+              "bottom": 429.1376037597656,
+              "left": 117.2201919555664
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 440.3024597167969,
+              "y": 322.6260070800781,
+              "width": 114.11380004882812,
+              "height": 43.71673583984375,
+              "top": 322.6260070800781,
+              "right": 554.416259765625,
+              "bottom": 366.3427429199219,
+              "left": 440.3024597167969
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 35.40625,
+          "y": 178.078125,
+          "width": 1194.1875,
+          "height": 239.375,
+          "top": 178.078125,
+          "right": 1229.59375,
+          "bottom": 417.453125,
+          "left": 35.40625
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 510.078125,
+          "y": 9539.28125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 9539.28125,
+          "right": 754.921875,
+          "bottom": 9600.390625,
+          "left": 510.078125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 510.078125,
+          "y": 7436.28125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 7436.28125,
+          "right": 754.921875,
+          "bottom": 7497.390625,
+          "left": 510.078125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 510.078125,
+          "y": 6765.28125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 6765.28125,
+          "right": 754.921875,
+          "bottom": 6826.390625,
+          "left": 510.078125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 510.078125,
+          "y": 2487.28125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 2487.28125,
+          "right": 754.921875,
+          "bottom": 2548.390625,
+          "left": 510.078125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 510.078125,
+          "y": 1344.28125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 1344.28125,
+          "right": 754.921875,
+          "bottom": 1405.390625,
+          "left": 510.078125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 510.078125,
+          "y": 445.28125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 445.28125,
+          "right": 754.921875,
+          "bottom": 506.390625,
+          "left": 510.078125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 510.078125,
+          "y": -43.71875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -43.71875,
+          "right": 754.921875,
+          "bottom": 17.390625,
+          "left": 510.078125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 510.078125,
+          "y": -730.71875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -730.71875,
+          "right": 754.921875,
+          "bottom": -669.609375,
+          "left": 510.078125
+        }
+      }
+    ]
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1009,
+          "height": 72,
+          "top": 0,
+          "right": 1009,
+          "bottom": 72,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 823.8743896484375,
+              "y": 183.18389892578125,
+              "width": 101.563720703125,
+              "height": 47.6634521484375,
+              "top": 183.18389892578125,
+              "right": 925.4381103515625,
+              "bottom": 230.84735107421875,
+              "left": 823.8743896484375
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 93.1576919555664,
+              "y": 317.0498962402344,
+              "width": 118.76274871826172,
+              "height": 49.77520751953125,
+              "top": 317.0498962402344,
+              "right": 211.92044067382812,
+              "bottom": 366.8251037597656,
+              "left": 93.1576919555664
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 350.9743347167969,
+              "y": 278.7197570800781,
+              "width": 114.11383056640625,
+              "height": 43.71673583984375,
+              "top": 278.7197570800781,
+              "right": 465.0881652832031,
+              "bottom": 322.4364929199219,
+              "left": 350.9743347167969
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 28.25,
+          "y": 164.203125,
+          "width": 952.5,
+          "height": 190.9375,
+          "top": 164.203125,
+          "right": 980.75,
+          "bottom": 355.140625,
+          "left": 28.25
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 382.078125,
+          "y": 9278.375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 9278.375,
+          "right": 626.921875,
+          "bottom": 9339.484375,
+          "left": 382.078125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 382.078125,
+          "y": 7479.375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 7479.375,
+          "right": 626.921875,
+          "bottom": 7540.484375,
+          "left": 382.078125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 382.078125,
+          "y": 6906.375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 6906.375,
+          "right": 626.921875,
+          "bottom": 6967.484375,
+          "left": 382.078125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 382.078125,
+          "y": 3290.375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 3290.375,
+          "right": 626.921875,
+          "bottom": 3351.484375,
+          "left": 382.078125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 382.078125,
+          "y": 2296.375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 2296.375,
+          "right": 626.921875,
+          "bottom": 2357.484375,
+          "left": 382.078125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 382.078125,
+          "y": 400.375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 400.375,
+          "right": 626.921875,
+          "bottom": 461.484375,
+          "left": 382.078125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 382.078125,
+          "y": -26.625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -26.625,
+          "right": 626.921875,
+          "bottom": 34.484375,
+          "left": 382.078125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 382.078125,
+          "y": -628.625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -628.625,
+          "right": 626.921875,
+          "bottom": -567.515625,
+          "left": 382.078125
+        }
+      }
+    ]
+  },
+  {
+    "w": 992,
+    "h": 800,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 977,
+          "height": 72,
+          "top": 0,
+          "right": 977,
+          "bottom": 72,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 794.5931396484375,
+              "y": 181.63702392578125,
+              "width": 101.563720703125,
+              "height": 47.6634521484375,
+              "top": 181.63702392578125,
+              "right": 896.1568603515625,
+              "bottom": 229.30047607421875,
+              "left": 794.5931396484375
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 90.1264419555664,
+              "y": 310.2217712402344,
+              "width": 118.76274871826172,
+              "height": 49.77520751953125,
+              "top": 310.2217712402344,
+              "right": 208.88919067382812,
+              "bottom": 359.9969787597656,
+              "left": 90.1264419555664
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 339.8024597167969,
+              "y": 274.1885070800781,
+              "width": 114.11383056640625,
+              "height": 43.71673583984375,
+              "top": 274.1885070800781,
+              "right": 453.9162902832031,
+              "bottom": 317.9052429199219,
+              "left": 339.8024597167969
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 27.34375,
+          "y": 163.4375,
+          "width": 922.3125,
+          "height": 184.875,
+          "top": 163.4375,
+          "right": 949.65625,
+          "bottom": 348.3125,
+          "left": 27.34375
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 366.078125,
+          "y": 9064.96875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 9064.96875,
+          "right": 610.921875,
+          "bottom": 9126.078125,
+          "left": 366.078125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 366.078125,
+          "y": 7284.96875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 7284.96875,
+          "right": 610.921875,
+          "bottom": 7346.078125,
+          "left": 366.078125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 366.078125,
+          "y": 6723.96875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 6723.96875,
+          "right": 610.921875,
+          "bottom": 6785.078125,
+          "left": 366.078125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 366.078125,
+          "y": 3211.96875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 3211.96875,
+          "right": 610.921875,
+          "bottom": 3273.078125,
+          "left": 366.078125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 366.078125,
+          "y": 2244.96875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 2244.96875,
+          "right": 610.921875,
+          "bottom": 2306.078125,
+          "left": 366.078125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 366.078125,
+          "y": 393.96875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 393.96875,
+          "right": 610.921875,
+          "bottom": 455.078125,
+          "left": 366.078125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 366.078125,
+          "y": -25.03125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -25.03125,
+          "right": 610.921875,
+          "bottom": 36.078125,
+          "left": 366.078125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 366.078125,
+          "y": -617.03125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -617.03125,
+          "right": 610.921875,
+          "bottom": -555.921875,
+          "left": 366.078125
+        }
+      }
+    ]
+  },
+  {
+    "w": 991,
+    "h": 800,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 976,
+          "height": 87.0625,
+          "top": 0,
+          "right": 976,
+          "bottom": 87.0625,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 793.6712646484375,
+              "y": 181.59014892578125,
+              "width": 101.563720703125,
+              "height": 47.6634521484375,
+              "top": 181.59014892578125,
+              "right": 895.2349853515625,
+              "bottom": 229.25360107421875,
+              "left": 793.6712646484375
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 90.0326919555664,
+              "y": 310.0186462402344,
+              "width": 118.76274871826172,
+              "height": 49.77520751953125,
+              "top": 310.0186462402344,
+              "right": 208.79544067382812,
+              "bottom": 359.7938537597656,
+              "left": 90.0326919555664
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 339.4587097167969,
+              "y": 274.0635070800781,
+              "width": 114.11383056640625,
+              "height": 43.71673583984375,
+              "top": 274.0635070800781,
+              "right": 453.5725402832031,
+              "bottom": 317.7802429199219,
+              "left": 339.4587097167969
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 27.3125,
+          "y": 163.421875,
+          "width": 921.375,
+          "height": 184.6875,
+          "top": 163.421875,
+          "right": 948.6875,
+          "bottom": 348.109375,
+          "left": 27.3125
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 365.578125,
+          "y": 9976.828125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 9976.828125,
+          "right": 610.421875,
+          "bottom": 10037.9375,
+          "left": 365.578125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 365.578125,
+          "y": 7898.828125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 7898.828125,
+          "right": 610.421875,
+          "bottom": 7959.9375,
+          "left": 365.578125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 365.578125,
+          "y": 7337.828125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 7337.828125,
+          "right": 610.421875,
+          "bottom": 7398.9375,
+          "left": 365.578125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 365.578125,
+          "y": 3828.828125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 3828.828125,
+          "right": 610.421875,
+          "bottom": 3889.9375,
+          "left": 365.578125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 365.578125,
+          "y": 2242.828125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 2242.828125,
+          "right": 610.421875,
+          "bottom": 2303.9375,
+          "left": 365.578125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 365.578125,
+          "y": 393.828125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 393.828125,
+          "right": 610.421875,
+          "bottom": 454.9375,
+          "left": 365.578125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 365.578125,
+          "y": -24.171875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -24.171875,
+          "right": 610.421875,
+          "bottom": 36.9375,
+          "left": 365.578125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 365.578125,
+          "y": -682.171875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -682.171875,
+          "right": 610.421875,
+          "bottom": -621.0625,
+          "left": 365.578125
+        }
+      }
+    ]
+  },
+  {
+    "w": 768,
+    "h": 1024,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 753,
+          "height": 72,
+          "top": 0,
+          "right": 753,
+          "bottom": 72,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 589.5462646484375,
+              "y": 174.27764892578125,
+              "width": 101.563720703125,
+              "height": 47.6634521484375,
+              "top": 174.27764892578125,
+              "right": 691.1099853515625,
+              "bottom": 221.94110107421875,
+              "left": 589.5462646484375
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 69.0639419555664,
+              "y": 266.0030212402344,
+              "width": 118.76274871826172,
+              "height": 49.77520751953125,
+              "top": 266.0030212402344,
+              "right": 187.82669067382812,
+              "bottom": 315.7782287597656,
+              "left": 69.0639419555664
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 261.6305847167969,
+              "y": 246.07913208007812,
+              "width": 114.11383056640625,
+              "height": 43.71673583984375,
+              "top": 246.07913208007812,
+              "right": 375.7444152832031,
+              "bottom": 289.7958679199219,
+              "left": 261.6305847167969
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 21.078125,
+          "y": 161.59375,
+          "width": 710.84375,
+          "height": 142.5,
+          "top": 161.59375,
+          "right": 731.921875,
+          "bottom": 304.09375,
+          "left": 21.078125
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 254.078125,
+          "y": 8943.3125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 8943.3125,
+          "right": 498.921875,
+          "bottom": 9004.421875,
+          "left": 254.078125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 254.078125,
+          "y": 6932.3125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 6932.3125,
+          "right": 498.921875,
+          "bottom": 6993.421875,
+          "left": 254.078125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 1,
+        "cta": {
+          "x": 254.078125,
+          "y": 6359.3125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 6359.3125,
+          "right": 498.921875,
+          "bottom": 6420.421875,
+          "left": 254.078125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 254.078125,
+          "y": 3527.3125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 3527.3125,
+          "right": 498.921875,
+          "bottom": 3588.421875,
+          "left": 254.078125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 254.078125,
+          "y": 1951.3125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 1951.3125,
+          "right": 498.921875,
+          "bottom": 2012.421875,
+          "left": 254.078125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 254.078125,
+          "y": 361.3125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 361.3125,
+          "right": 498.921875,
+          "bottom": 422.421875,
+          "left": 254.078125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 254.078125,
+          "y": -16.6875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -16.6875,
+          "right": 498.921875,
+          "bottom": 44.421875,
+          "left": 254.078125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 254.078125,
+          "y": -622.6875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -622.6875,
+          "right": 498.921875,
+          "bottom": -561.578125,
+          "left": 254.078125
+        }
+      }
+    ]
+  },
+  {
+    "w": 767,
+    "h": 844,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 767,
+          "height": 103.75,
+          "top": 0,
+          "right": 767,
+          "bottom": 103.75,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 19.63998794555664,
+              "y": 314.48077392578125,
+              "width": 101.56376647949219,
+              "height": 47.6634521484375,
+              "top": 314.48077392578125,
+              "right": 121.20375442504883,
+              "bottom": 362.14422607421875,
+              "left": 19.63998794555664
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 125.6108169555664,
+              "y": 313.4248962402344,
+              "width": 118.76274871826172,
+              "height": 49.77520751953125,
+              "top": 313.4248962402344,
+              "right": 244.37356567382812,
+              "bottom": 363.2001037597656,
+              "left": 125.6108169555664
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 249.48995971679688,
+              "y": 316.4541320800781,
+              "width": 114.11383056640625,
+              "height": 43.71673583984375,
+              "top": 316.4541320800781,
+              "right": 363.6037902832031,
+              "bottom": 360.1708679199219,
+              "left": 249.48995971679688
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 21.46875,
+          "y": 161.59375,
+          "width": 724.0625,
+          "height": 145.125,
+          "top": 161.59375,
+          "right": 745.53125,
+          "bottom": 306.71875,
+          "left": 21.46875
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 261.078125,
+          "y": 13426.03125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 13426.03125,
+          "right": 505.921875,
+          "bottom": 13487.140625,
+          "left": 261.078125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 261.078125,
+          "y": 11438.03125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 11438.03125,
+          "right": 505.921875,
+          "bottom": 11499.140625,
+          "left": 261.078125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 261.078125,
+          "y": 10688.03125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 10688.03125,
+          "right": 505.921875,
+          "bottom": 10749.140625,
+          "left": 261.078125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 261.078125,
+          "y": 5982.03125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 5982.03125,
+          "right": 505.921875,
+          "bottom": 6043.140625,
+          "left": 261.078125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 261.078125,
+          "y": 4082.03125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 4082.03125,
+          "right": 505.921875,
+          "bottom": 4143.140625,
+          "left": 261.078125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 261.078125,
+          "y": 363.03125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 363.03125,
+          "right": 505.921875,
+          "bottom": 424.140625,
+          "left": 261.078125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 261.078125,
+          "y": -16.96875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -16.96875,
+          "right": 505.921875,
+          "bottom": 44.140625,
+          "left": 261.078125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 261.078125,
+          "y": -1395.96875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -1395.96875,
+          "right": 505.921875,
+          "bottom": -1334.859375,
+          "left": 261.078125
+        }
+      }
+    ]
+  },
+  {
+    "w": 480,
+    "h": 844,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 480,
+          "height": 72,
+          "top": 0,
+          "right": 480,
+          "bottom": 72,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 14.171238899230957,
+              "y": 292.60577392578125,
+              "width": 101.56376647949219,
+              "height": 47.6634521484375,
+              "top": 292.60577392578125,
+              "right": 115.73500537872314,
+              "bottom": 340.26922607421875,
+              "left": 14.171238899230957
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 120.1420669555664,
+              "y": 291.5498962402344,
+              "width": 118.76274871826172,
+              "height": 49.77520751953125,
+              "top": 291.5498962402344,
+              "right": 238.90481567382812,
+              "bottom": 341.3251037597656,
+              "left": 120.1420669555664
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 244.02120971679688,
+              "y": 294.5791320800781,
+              "width": 114.11383056640625,
+              "height": 43.71673583984375,
+              "top": 294.5791320800781,
+              "right": 358.1350402832031,
+              "bottom": 338.2958679199219,
+              "left": 244.02120971679688
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 16,
+          "y": 194.03125,
+          "width": 448,
+          "height": 90.8125,
+          "top": 194.03125,
+          "right": 464,
+          "bottom": 284.84375,
+          "left": 16
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.578125,
+          "y": 10941.6875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 10941.6875,
+          "right": 362.421875,
+          "bottom": 11002.796875,
+          "left": 117.578125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.578125,
+          "y": 9259.6875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 9259.6875,
+          "right": 362.421875,
+          "bottom": 9320.796875,
+          "left": 117.578125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.578125,
+          "y": 8357.6875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 8357.6875,
+          "right": 362.421875,
+          "bottom": 8418.796875,
+          "left": 117.578125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.578125,
+          "y": 5047.6875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 5047.6875,
+          "right": 362.421875,
+          "bottom": 5108.796875,
+          "left": 117.578125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.578125,
+          "y": 3049.6875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 3049.6875,
+          "right": 362.421875,
+          "bottom": 3110.796875,
+          "left": 117.578125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.578125,
+          "y": 354.6875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 354.6875,
+          "right": 362.421875,
+          "bottom": 415.796875,
+          "left": 117.578125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.578125,
+          "y": -17.3125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -17.3125,
+          "right": 362.421875,
+          "bottom": 43.796875,
+          "left": 117.578125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.578125,
+          "y": -1191.3125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -1191.3125,
+          "right": 362.421875,
+          "bottom": -1130.203125,
+          "left": 117.578125
+        }
+      }
+    ]
+  },
+  {
+    "w": 479,
+    "h": 844,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 479,
+          "height": 91.375,
+          "top": 0,
+          "right": 479,
+          "bottom": 91.375,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 14.171238899230957,
+              "y": 317.29327392578125,
+              "width": 101.56376647949219,
+              "height": 47.6634521484375,
+              "top": 317.29327392578125,
+              "right": 115.73500537872314,
+              "bottom": 364.95672607421875,
+              "left": 14.171238899230957
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 120.1420669555664,
+              "y": 316.2373962402344,
+              "width": 118.76274871826172,
+              "height": 49.77520751953125,
+              "top": 316.2373962402344,
+              "right": 238.90481567382812,
+              "bottom": 366.0126037597656,
+              "left": 120.1420669555664
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 244.02120971679688,
+              "y": 319.2666320800781,
+              "width": 114.11383056640625,
+              "height": 43.71673583984375,
+              "top": 319.2666320800781,
+              "right": 358.1350402832031,
+              "bottom": 362.9833679199219,
+              "left": 244.02120971679688
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 16,
+          "y": 194.03125,
+          "width": 447,
+          "height": 115.5,
+          "top": 194.03125,
+          "right": 463,
+          "bottom": 309.53125,
+          "left": 16
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.078125,
+          "y": 11257.171875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 11257.171875,
+          "right": 361.921875,
+          "bottom": 11318.28125,
+          "left": 117.078125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.078125,
+          "y": 9546.171875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 9546.171875,
+          "right": 361.921875,
+          "bottom": 9607.28125,
+          "left": 117.078125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.078125,
+          "y": 8426.171875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 8426.171875,
+          "right": 361.921875,
+          "bottom": 8487.28125,
+          "left": 117.078125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.078125,
+          "y": 5106.171875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 5106.171875,
+          "right": 361.921875,
+          "bottom": 5167.28125,
+          "left": 117.078125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.078125,
+          "y": 3076.171875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 3076.171875,
+          "right": 361.921875,
+          "bottom": 3137.28125,
+          "left": 117.078125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.078125,
+          "y": 369.171875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 369.171875,
+          "right": 361.921875,
+          "bottom": 430.28125,
+          "left": 117.078125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.078125,
+          "y": -16.828125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -16.828125,
+          "right": 361.921875,
+          "bottom": 44.28125,
+          "left": 117.078125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 117.078125,
+          "y": -1189.828125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -1189.828125,
+          "right": 361.921875,
+          "bottom": -1128.71875,
+          "left": 117.078125
+        }
+      }
+    ]
+  },
+  {
+    "w": 430,
+    "h": 932,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 82.015625,
+          "top": 0,
+          "right": 430,
+          "bottom": 82.015625,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 14.171238899230957,
+              "y": 312.41827392578125,
+              "width": 101.56376647949219,
+              "height": 47.6634521484375,
+              "top": 312.41827392578125,
+              "right": 115.73500537872314,
+              "bottom": 360.08172607421875,
+              "left": 14.171238899230957
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 120.1420669555664,
+              "y": 311.3623962402344,
+              "width": 118.76274871826172,
+              "height": 49.77520751953125,
+              "top": 311.3623962402344,
+              "right": 238.90481567382812,
+              "bottom": 361.1376037597656,
+              "left": 120.1420669555664
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 244.02120971679688,
+              "y": 314.3916320800781,
+              "width": 114.11383056640625,
+              "height": 43.71673583984375,
+              "top": 314.3916320800781,
+              "right": 358.1350402832031,
+              "bottom": 358.1083679199219,
+              "left": 244.02120971679688
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 16,
+          "y": 194.03125,
+          "width": 398,
+          "height": 110.625,
+          "top": 194.03125,
+          "right": 414,
+          "bottom": 304.65625,
+          "left": 16
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 92.578125,
+          "y": 10862.21875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 10862.21875,
+          "right": 337.421875,
+          "bottom": 10923.328125,
+          "left": 92.578125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 92.578125,
+          "y": 9201.21875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 9201.21875,
+          "right": 337.421875,
+          "bottom": 9262.328125,
+          "left": 92.578125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 92.578125,
+          "y": 8059.21875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 8059.21875,
+          "right": 337.421875,
+          "bottom": 8120.328125,
+          "left": 92.578125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 92.578125,
+          "y": 4976.21875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 4976.21875,
+          "right": 337.421875,
+          "bottom": 5037.328125,
+          "left": 92.578125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 92.578125,
+          "y": 3017.21875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 3017.21875,
+          "right": 337.421875,
+          "bottom": 3078.328125,
+          "left": 92.578125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 92.578125,
+          "y": 368.21875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 368.21875,
+          "right": 337.421875,
+          "bottom": 429.328125,
+          "left": 92.578125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 92.578125,
+          "y": -16.78125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -16.78125,
+          "right": 337.421875,
+          "bottom": 44.328125,
+          "left": 92.578125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 92.578125,
+          "y": -1156.78125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -1156.78125,
+          "right": 337.421875,
+          "bottom": -1095.671875,
+          "left": 92.578125
+        }
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 74.390625,
+          "top": 0,
+          "right": 390,
+          "bottom": 74.390625,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 14.171238899230957,
+              "y": 302.13702392578125,
+              "width": 101.56376647949219,
+              "height": 47.6634521484375,
+              "top": 302.13702392578125,
+              "right": 115.73500537872314,
+              "bottom": 349.80047607421875,
+              "left": 14.171238899230957
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 120.1420669555664,
+              "y": 301.0811462402344,
+              "width": 118.76274871826172,
+              "height": 49.77520751953125,
+              "top": 301.0811462402344,
+              "right": 238.90481567382812,
+              "bottom": 350.8563537597656,
+              "left": 120.1420669555664
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 244.02120971679688,
+              "y": 304.1103820800781,
+              "width": 114.11383056640625,
+              "height": 43.71673583984375,
+              "top": 304.1103820800781,
+              "right": 358.1350402832031,
+              "bottom": 347.8271179199219,
+              "left": 244.02120971679688
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 16,
+          "y": 194.03125,
+          "width": 358,
+          "height": 100.34375,
+          "top": 194.03125,
+          "right": 374,
+          "bottom": 294.375,
+          "left": 16
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 72.578125,
+          "y": 10530.203125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 10530.203125,
+          "right": 317.421875,
+          "bottom": 10591.3125,
+          "left": 72.578125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 72.578125,
+          "y": 8854.203125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 8854.203125,
+          "right": 317.421875,
+          "bottom": 8915.3125,
+          "left": 72.578125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 72.578125,
+          "y": 7688.203125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 7688.203125,
+          "right": 317.421875,
+          "bottom": 7749.3125,
+          "left": 72.578125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 72.578125,
+          "y": 4782.203125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 4782.203125,
+          "right": 317.421875,
+          "bottom": 4843.3125,
+          "left": 72.578125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 72.578125,
+          "y": 2866.203125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 2866.203125,
+          "right": 317.421875,
+          "bottom": 2927.3125,
+          "left": 72.578125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 72.578125,
+          "y": 383.203125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 383.203125,
+          "right": 317.421875,
+          "bottom": 444.3125,
+          "left": 72.578125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 72.578125,
+          "y": -16.796875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -16.796875,
+          "right": 317.421875,
+          "bottom": 44.3125,
+          "left": 72.578125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 72.578125,
+          "y": -1111.796875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -1111.796875,
+          "right": 317.421875,
+          "bottom": -1050.6875,
+          "left": 72.578125
+        }
+      }
+    ]
+  },
+  {
+    "w": 375,
+    "h": 812,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 72,
+          "top": 0,
+          "right": 375,
+          "bottom": 72,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 14.171238899230957,
+              "y": 298.26202392578125,
+              "width": 101.56376647949219,
+              "height": 47.6634521484375,
+              "top": 298.26202392578125,
+              "right": 115.73500537872314,
+              "bottom": 345.92547607421875,
+              "left": 14.171238899230957
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 120.1420669555664,
+              "y": 297.2061462402344,
+              "width": 118.76274871826172,
+              "height": 49.77520751953125,
+              "top": 297.2061462402344,
+              "right": 238.90481567382812,
+              "bottom": 346.9813537597656,
+              "left": 120.1420669555664
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 14.880590438842773,
+              "y": 349.8291320800781,
+              "width": 114.11382293701172,
+              "height": 43.71673583984375,
+              "top": 349.8291320800781,
+              "right": 128.9944133758545,
+              "bottom": 393.5458679199219,
+              "left": 14.880590438842773
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 16,
+          "y": 194.03125,
+          "width": 343,
+          "height": 96.46875,
+          "top": 194.03125,
+          "right": 359,
+          "bottom": 290.5,
+          "left": 16
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 65.078125,
+          "y": 10432.640625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 10432.640625,
+          "right": 309.921875,
+          "bottom": 10493.75,
+          "left": 65.078125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 65.078125,
+          "y": 8759.640625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 8759.640625,
+          "right": 309.921875,
+          "bottom": 8820.75,
+          "left": 65.078125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 65.078125,
+          "y": 7592.640625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 7592.640625,
+          "right": 309.921875,
+          "bottom": 7653.75,
+          "left": 65.078125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 65.078125,
+          "y": 4736.640625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 4736.640625,
+          "right": 309.921875,
+          "bottom": 4797.75,
+          "left": 65.078125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 65.078125,
+          "y": 2800.640625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 2800.640625,
+          "right": 309.921875,
+          "bottom": 2861.75,
+          "left": 65.078125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 65.078125,
+          "y": 380.640625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 380.640625,
+          "right": 309.921875,
+          "bottom": 441.75,
+          "left": 65.078125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 65.078125,
+          "y": -17.359375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -17.359375,
+          "right": 309.921875,
+          "bottom": 43.75,
+          "left": 65.078125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 65.078125,
+          "y": -1126.359375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -1126.359375,
+          "right": 309.921875,
+          "bottom": -1065.25,
+          "left": 65.078125
+        }
+      }
+    ]
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 72,
+          "top": 0,
+          "right": 320,
+          "bottom": 72,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 14.171238899230957,
+              "y": 302.94952392578125,
+              "width": 101.56376647949219,
+              "height": 47.6634521484375,
+              "top": 302.94952392578125,
+              "right": 115.73500537872314,
+              "bottom": 350.61297607421875,
+              "left": 14.171238899230957
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 120.1420669555664,
+              "y": 301.8936462402344,
+              "width": 118.76274871826172,
+              "height": 49.77520751953125,
+              "top": 301.8936462402344,
+              "right": 238.90481567382812,
+              "bottom": 351.6688537597656,
+              "left": 120.1420669555664
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 14.880590438842773,
+              "y": 354.5166320800781,
+              "width": 114.11382293701172,
+              "height": 43.71673583984375,
+              "top": 354.5166320800781,
+              "right": 128.9944133758545,
+              "bottom": 398.2333679199219,
+              "left": 14.880590438842773
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 16,
+          "y": 212.875,
+          "width": 288,
+          "height": 82.3125,
+          "top": 212.875,
+          "right": 304,
+          "bottom": 295.1875,
+          "left": 16
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 37.578125,
+          "y": 9970.796875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 9970.796875,
+          "right": 282.421875,
+          "bottom": 10031.90625,
+          "left": 37.578125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 37.578125,
+          "y": 8301.796875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 8301.796875,
+          "right": 282.421875,
+          "bottom": 8362.90625,
+          "left": 37.578125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 37.578125,
+          "y": 7070.796875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 7070.796875,
+          "right": 282.421875,
+          "bottom": 7131.90625,
+          "left": 37.578125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 37.578125,
+          "y": 4472.796875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 4472.796875,
+          "right": 282.421875,
+          "bottom": 4533.90625,
+          "left": 37.578125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 37.578125,
+          "y": 2558.796875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 2558.796875,
+          "right": 282.421875,
+          "bottom": 2619.90625,
+          "left": 37.578125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 37.578125,
+          "y": 368.796875,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 368.796875,
+          "right": 282.421875,
+          "bottom": 429.90625,
+          "left": 37.578125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 37.578125,
+          "y": -17.203125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -17.203125,
+          "right": 282.421875,
+          "bottom": 43.90625,
+          "left": 37.578125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 37.578125,
+          "y": -1087.203125,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -1087.203125,
+          "right": 282.421875,
+          "bottom": -1026.09375,
+          "left": 37.578125
+        }
+      }
+    ]
+  },
+  {
+    "w": 568,
+    "h": 320,
+    "positions": [
+      {
+        "section": "hero",
+        "h1": 1,
+        "footer": 1,
+        "overflow": false,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 568,
+          "height": 76.828125,
+          "top": 0,
+          "right": 568,
+          "bottom": 76.828125,
+          "left": 0
+        },
+        "pills": [
+          {
+            "label": "Weddings",
+            "rect": {
+              "x": 14.171238899230957,
+              "y": 276.82452392578125,
+              "width": 101.56376647949219,
+              "height": 47.6634521484375,
+              "top": 276.82452392578125,
+              "right": 115.73500537872314,
+              "bottom": 324.48797607421875,
+              "left": 14.171238899230957
+            },
+            "transform": "matrix(0.992546, 0.12187, -0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Celebrations",
+            "rect": {
+              "x": 120.1420669555664,
+              "y": 275.7686462402344,
+              "width": 118.76274871826172,
+              "height": 49.77520751953125,
+              "top": 275.7686462402344,
+              "right": 238.90481567382812,
+              "bottom": 325.5438537597656,
+              "left": 120.1420669555664
+            },
+            "transform": "matrix(0.992546, -0.12187, 0.12187, 0.992546, 0, 0)"
+          },
+          {
+            "label": "Experiences",
+            "rect": {
+              "x": 244.02120971679688,
+              "y": 278.7978820800781,
+              "width": 114.11383056640625,
+              "height": 43.71673583984375,
+              "top": 278.7978820800781,
+              "right": 358.1350402832031,
+              "bottom": 322.5146179199219,
+              "left": 244.02120971679688
+            },
+            "transform": "matrix(0.997564, -0.0697603, 0.0697603, 0.997564, 0, 0)"
+          }
+        ],
+        "heading": {
+          "x": 16,
+          "y": 161.59375,
+          "width": 536,
+          "height": 107.46875,
+          "top": 161.59375,
+          "right": 552,
+          "bottom": 269.0625,
+          "left": 16
+        }
+      },
+      {
+        "section": ".sdetail-intro",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 161.578125,
+          "y": 11773.859375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 11773.859375,
+          "right": 406.421875,
+          "bottom": 11834.96875,
+          "left": 161.578125
+        }
+      },
+      {
+        "section": ".sdetail-category-list",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 161.578125,
+          "y": 10034.859375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 10034.859375,
+          "right": 406.421875,
+          "bottom": 10095.96875,
+          "left": 161.578125
+        }
+      },
+      {
+        "section": ".sdetail-gallery",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 161.578125,
+          "y": 9172.859375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 9172.859375,
+          "right": 406.421875,
+          "bottom": 9233.96875,
+          "left": 161.578125
+        }
+      },
+      {
+        "section": ".sdetail-capabilities",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 161.578125,
+          "y": 5385.859375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 5385.859375,
+          "right": 406.421875,
+          "bottom": 5446.96875,
+          "left": 161.578125
+        }
+      },
+      {
+        "section": ".sdetail-process",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 161.578125,
+          "y": 3341.859375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 3341.859375,
+          "right": 406.421875,
+          "bottom": 3402.96875,
+          "left": 161.578125
+        }
+      },
+      {
+        "section": ".sdetail-contact",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 161.578125,
+          "y": 353.859375,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": 353.859375,
+          "right": 406.421875,
+          "bottom": 414.96875,
+          "left": 161.578125
+        }
+      },
+      {
+        "section": ".sdetail-related",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 161.578125,
+          "y": -17.140625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -17.140625,
+          "right": 406.421875,
+          "bottom": 43.96875,
+          "left": 161.578125
+        }
+      },
+      {
+        "section": "footer",
+        "overflow": false,
+        "broken": [],
+        "playing": 0,
+        "cta": {
+          "x": 161.578125,
+          "y": -1184.140625,
+          "width": 244.84375,
+          "height": 61.109375,
+          "top": -1184.140625,
+          "right": 406.421875,
+          "bottom": -1123.03125,
+          "left": 161.578125
+        }
+      }
+    ]
+  }
+]

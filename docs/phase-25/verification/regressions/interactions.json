@@ -1,0 +1,37 @@
+[
+  {
+    "category": 0,
+    "expanded": "false"
+  },
+  {
+    "category": 1,
+    "expanded": "true"
+  },
+  {
+    "category": 2,
+    "expanded": "true"
+  },
+  {
+    "category": 3,
+    "expanded": "true"
+  },
+  {
+    "contactService": "SRV-07"
+  },
+  {
+    "focusRestored": true,
+    "locked": false
+  },
+  {
+    "playing": 1
+  },
+  {
+    "overlayPlaying": 0
+  },
+  {
+    "reducedPlaying": 0
+  },
+  {
+    "unnamed": 0
+  }
+]

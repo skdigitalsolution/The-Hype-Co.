@@ -1,0 +1,36 @@
+[
+  {
+    "path": "/services/sports-entertainment",
+    "title": "Sports & Entertainment | The Hype Co.",
+    "robots": "noindex, nofollow",
+    "h1": 1,
+    "footer": 1,
+    "links": [
+      "/services/events-live-experiences",
+      "/services/experiential-marketing-brand-activations",
+      "/services/digital-integrated-communication"
+    ]
+  },
+  {
+    "path": "/services/pr-media-engagement",
+    "title": "PR & Media Engagement | The Hype Co.",
+    "robots": "noindex, nofollow",
+    "h1": 1,
+    "footer": 1,
+    "links": [
+      "/services/events-live-experiences",
+      "/services/digital-integrated-communication"
+    ]
+  },
+  {
+    "path": "/services/digital-integrated-communication",
+    "title": "Digital & Integrated Communication | The Hype Co.",
+    "robots": "noindex, nofollow",
+    "h1": 1,
+    "footer": 1,
+    "links": [
+      "/services/experiential-marketing-brand-activations",
+      "/services/exhibitions-trade-shows-conferences"
+    ]
+  }
+]

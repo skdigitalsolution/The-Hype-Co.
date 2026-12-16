@@ -1,0 +1,153 @@
+[
+  {
+    "slug": "events-live-experiences",
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 572
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 592
+      }
+    ],
+    "cls": 0.014940698083110961,
+    "resources": 22,
+    "transferBytes": 1872864,
+    "videoRequests": [
+      "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4",
+      "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4"
+    ]
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 196
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 264
+      }
+    ],
+    "cls": 0,
+    "resources": 22,
+    "transferBytes": 15686,
+    "videoRequests": []
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 52
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 96
+      }
+    ],
+    "cls": 0.004125209713112997,
+    "resources": 25,
+    "transferBytes": 180301,
+    "videoRequests": []
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 44
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 172
+      }
+    ],
+    "cls": 0,
+    "resources": 24,
+    "transferBytes": 15968,
+    "videoRequests": []
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 56
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 112
+      }
+    ],
+    "cls": 0,
+    "resources": 25,
+    "transferBytes": 1202810,
+    "videoRequests": [
+      "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+      "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4"
+    ]
+  },
+  {
+    "slug": "sports-entertainment",
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 68
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 116
+      }
+    ],
+    "cls": 0,
+    "resources": 24,
+    "transferBytes": 1654007,
+    "videoRequests": [
+      "http://127.0.0.1:4179/assets/videos/festivals/festival-audience-720p.mp4",
+      "http://127.0.0.1:4179/assets/videos/festivals/festival-audience-720p.mp4"
+    ]
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 64
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 104
+      }
+    ],
+    "cls": 0,
+    "resources": 25,
+    "transferBytes": 2822522,
+    "videoRequests": [
+      "http://127.0.0.1:4179/assets/videos/festivals/dj-led-stage-720p.mp4",
+      "http://127.0.0.1:4179/assets/videos/festivals/dj-led-stage-720p.mp4"
+    ]
+  },
+  {
+    "slug": "pr-media-engagement",
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 76
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 120
+      }
+    ],
+    "cls": 0,
+    "resources": 25,
+    "transferBytes": 93199,
+    "videoRequests": [
+      "http://127.0.0.1:4179/assets/service-media/press-briefing.mp4",
+      "http://127.0.0.1:4179/assets/service-media/press-briefing.mp4"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "checksPass": true,
+  "viewports": 15,
+  "sectionSamples": 120,
+  "noOverflow": true,
+  "noBrokenLoadedImages": true,
+  "concurrentVideos": 1,
+  "chromeTransitions": 110,
+  "edgeTransitions": 110,
+  "preselections": true,
+  "journeyStages": true,
+  "preservedCriticalSources": true,
+  "noPrivateDistFiles": true,
+  "actualProcessSamples": 14,
+  "allDocumentsPresent": true,
+  "phase25StatusPreserved": true,
+  "manifestPresent": true
+}

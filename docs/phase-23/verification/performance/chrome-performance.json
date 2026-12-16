@@ -1,0 +1,980 @@
+[
+  {
+    "w": 1440,
+    "h": 900,
+    "run": 0,
+    "lcp": [
+      {
+        "ms": 148,
+        "size": 3360,
+        "tag": "DIV",
+        "cls": "min-h-screen bg-brand-cream p-8"
+      },
+      {
+        "ms": 376,
+        "size": 327707,
+        "tag": "IMG",
+        "cls": "sdetail-hero-poster"
+      }
+    ],
+    "cls": 0.015214028641814556,
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 84
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 148
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+        "bytes": 300,
+        "duration": 4.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+        "bytes": 300,
+        "duration": 6.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/hero-desktop-poster.webp",
+        "bytes": 300,
+        "duration": 28.400000005960464
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-CifwzeIw.js",
+        "bytes": 300,
+        "duration": 8.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 300,
+        "duration": 8.599999994039536
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-gsap-DUMqESBb.js",
+        "bytes": 300,
+        "duration": 9.800000011920929
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-react-Dm0VNC3S.js",
+        "bytes": 300,
+        "duration": 11.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 300,
+        "duration": 13
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-COPMYVdI.css",
+        "bytes": 300,
+        "duration": 10.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-BeiRIE8b.js",
+        "bytes": 300,
+        "duration": 3.5999999940395355
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-piI5kv_x.js",
+        "bytes": 300,
+        "duration": 4.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-sX7TK96V.css",
+        "bytes": 300,
+        "duration": 4.399999991059303
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 300,
+        "duration": 4.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/favicon.ico",
+        "bytes": 300,
+        "duration": 4.899999991059303
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/circle.webp",
+        "bytes": 300,
+        "duration": 4
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/h.webp",
+        "bytes": 300,
+        "duration": 10.199999988079071
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/emblem.webp",
+        "bytes": 300,
+        "duration": 8.599999994039536
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/tagline.webp",
+        "bytes": 300,
+        "duration": 11.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/the-hype-co-emblem-160w.webp",
+        "bytes": 300,
+        "duration": 5.100000008940697
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/service-media/wedding-mandap-1280w.webp",
+        "bytes": 300,
+        "duration": 4.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/indian-wedding-gold-poster.webp",
+        "bytes": 300,
+        "duration": 5.9000000059604645
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+        "bytes": 300,
+        "duration": 125
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-700-normal.woff2",
+        "bytes": 300,
+        "duration": 114.79999999701977
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 300,
+        "duration": 19.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 3305421,
+        "duration": 29.400000005960464
+      }
+    ],
+    "videos": [
+      {
+        "url": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "paused": false
+      }
+    ],
+    "title": "Weddings & Social Celebrations | The Hype Co.",
+    "robots": "noindex, nofollow"
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "run": 1,
+    "lcp": [
+      {
+        "ms": 104,
+        "size": 3360,
+        "tag": "DIV",
+        "cls": "min-h-screen bg-brand-cream p-8"
+      },
+      {
+        "ms": 192,
+        "size": 322685,
+        "tag": "IMG",
+        "cls": "sdetail-hero-poster"
+      }
+    ],
+    "cls": 0,
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 88
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 104
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+        "bytes": 300,
+        "duration": 6.399999991059303
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+        "bytes": 300,
+        "duration": 6.9000000059604645
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/hero-desktop-poster.webp",
+        "bytes": 300,
+        "duration": 28.69999998807907
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-CifwzeIw.js",
+        "bytes": 300,
+        "duration": 11.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 300,
+        "duration": 16.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-gsap-DUMqESBb.js",
+        "bytes": 300,
+        "duration": 27.099999994039536
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-react-Dm0VNC3S.js",
+        "bytes": 300,
+        "duration": 27.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 300,
+        "duration": 22.599999994039536
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-COPMYVdI.css",
+        "bytes": 300,
+        "duration": 20.100000008940697
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-BeiRIE8b.js",
+        "bytes": 300,
+        "duration": 3
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-piI5kv_x.js",
+        "bytes": 300,
+        "duration": 7.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-sX7TK96V.css",
+        "bytes": 300,
+        "duration": 8.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 300,
+        "duration": 8.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/circle.webp",
+        "bytes": 300,
+        "duration": 4.5999999940395355
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/h.webp",
+        "bytes": 300,
+        "duration": 6.600000008940697
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/emblem.webp",
+        "bytes": 300,
+        "duration": 8.199999988079071
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/tagline.webp",
+        "bytes": 300,
+        "duration": 10.600000008940697
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/the-hype-co-emblem-160w.webp",
+        "bytes": 300,
+        "duration": 8.699999988079071
+      },
+      {
+        "name": "http://127.0.0.1:4179/favicon.ico",
+        "bytes": 300,
+        "duration": 4.899999991059303
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/indian-wedding-gold-poster.webp",
+        "bytes": 300,
+        "duration": 6
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/service-media/wedding-mandap-1280w.webp",
+        "bytes": 300,
+        "duration": 3.5999999940395355
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+        "bytes": 300,
+        "duration": 3.2000000029802322
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-700-normal.woff2",
+        "bytes": 300,
+        "duration": 2.3999999910593033
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 300,
+        "duration": 10.899999991059303
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 3370957,
+        "duration": 33.5
+      }
+    ],
+    "videos": [
+      {
+        "url": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "paused": false
+      }
+    ],
+    "title": "Weddings & Social Celebrations | The Hype Co.",
+    "robots": "noindex, nofollow"
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "run": 2,
+    "lcp": [
+      {
+        "ms": 160,
+        "size": 322685,
+        "tag": "IMG",
+        "cls": "sdetail-hero-poster"
+      }
+    ],
+    "cls": 0,
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 52
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 96
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+        "bytes": 300,
+        "duration": 5.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+        "bytes": 300,
+        "duration": 7.0999999940395355
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/hero-desktop-poster.webp",
+        "bytes": 300,
+        "duration": 25.80000001192093
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-CifwzeIw.js",
+        "bytes": 300,
+        "duration": 15.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 300,
+        "duration": 13.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-gsap-DUMqESBb.js",
+        "bytes": 300,
+        "duration": 17.100000008940697
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-react-Dm0VNC3S.js",
+        "bytes": 300,
+        "duration": 12
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 300,
+        "duration": 10.399999991059303
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-COPMYVdI.css",
+        "bytes": 300,
+        "duration": 12.400000005960464
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-BeiRIE8b.js",
+        "bytes": 300,
+        "duration": 3.2999999970197678
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-piI5kv_x.js",
+        "bytes": 300,
+        "duration": 4
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-sX7TK96V.css",
+        "bytes": 300,
+        "duration": 4.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 300,
+        "duration": 5.399999991059303
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/the-hype-co-emblem-160w.webp",
+        "bytes": 300,
+        "duration": 3.2999999970197678
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/circle.webp",
+        "bytes": 300,
+        "duration": 5.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/h.webp",
+        "bytes": 300,
+        "duration": 6.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/emblem.webp",
+        "bytes": 300,
+        "duration": 7.699999988079071
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/tagline.webp",
+        "bytes": 300,
+        "duration": 10.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/indian-wedding-gold-poster.webp",
+        "bytes": 300,
+        "duration": 6.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/service-media/wedding-mandap-1280w.webp",
+        "bytes": 300,
+        "duration": 6.100000008940697
+      },
+      {
+        "name": "http://127.0.0.1:4179/favicon.ico",
+        "bytes": 300,
+        "duration": 7.399999991059303
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+        "bytes": 300,
+        "duration": 2.1000000089406967
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-700-normal.woff2",
+        "bytes": 300,
+        "duration": 3.5999999940395355
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 300,
+        "duration": 10.800000011920929
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 3436493,
+        "duration": 25.299999997019768
+      }
+    ],
+    "videos": [
+      {
+        "url": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "paused": false
+      }
+    ],
+    "title": "Weddings & Social Celebrations | The Hype Co.",
+    "robots": "noindex, nofollow"
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "run": 0,
+    "lcp": [
+      {
+        "ms": 220,
+        "size": 70816,
+        "tag": "IMG",
+        "cls": "sdetail-hero-poster"
+      }
+    ],
+    "cls": 0.0002172294880721803,
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 100
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 140
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+        "bytes": 300,
+        "duration": 3.4000000059604645
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+        "bytes": 300,
+        "duration": 4.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/hero-mobile-poster.webp",
+        "bytes": 300,
+        "duration": 35.79999999701977
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-CifwzeIw.js",
+        "bytes": 300,
+        "duration": 30.900000005960464
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 300,
+        "duration": 30.599999994039536
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-gsap-DUMqESBb.js",
+        "bytes": 300,
+        "duration": 31.400000005960464
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-react-Dm0VNC3S.js",
+        "bytes": 300,
+        "duration": 30.099999994039536
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 300,
+        "duration": 30.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-COPMYVdI.css",
+        "bytes": 300,
+        "duration": 31.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-BeiRIE8b.js",
+        "bytes": 300,
+        "duration": 4.600000008940697
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-piI5kv_x.js",
+        "bytes": 300,
+        "duration": 5.800000011920929
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-sX7TK96V.css",
+        "bytes": 300,
+        "duration": 6.4000000059604645
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 300,
+        "duration": 6.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/circle.webp",
+        "bytes": 300,
+        "duration": 6.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/h.webp",
+        "bytes": 300,
+        "duration": 15.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/emblem.webp",
+        "bytes": 300,
+        "duration": 15.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/tagline.webp",
+        "bytes": 300,
+        "duration": 16.099999994039536
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/the-hype-co-emblem-160w.webp",
+        "bytes": 300,
+        "duration": 11.400000005960464
+      },
+      {
+        "name": "http://127.0.0.1:4179/favicon.ico",
+        "bytes": 300,
+        "duration": 12.099999994039536
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/indian-wedding-gold-poster.webp",
+        "bytes": 300,
+        "duration": 12.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/service-media/wedding-mandap-480w.webp",
+        "bytes": 300,
+        "duration": 9.399999991059303
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+        "bytes": 300,
+        "duration": 2.7000000029802322
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-700-normal.woff2",
+        "bytes": 300,
+        "duration": 2.5999999940395355
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 300,
+        "duration": 10.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 3567565,
+        "duration": 27.599999994039536
+      }
+    ],
+    "videos": [
+      {
+        "url": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "paused": false
+      }
+    ],
+    "title": "Weddings & Social Celebrations | The Hype Co.",
+    "robots": "noindex, nofollow"
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "run": 1,
+    "lcp": [
+      {
+        "ms": 100,
+        "size": 3402,
+        "tag": "DIV",
+        "cls": "min-h-screen bg-brand-cream p-8"
+      },
+      {
+        "ms": 232,
+        "size": 70977,
+        "tag": "IMG",
+        "cls": "sdetail-hero-poster"
+      }
+    ],
+    "cls": 0.0002172294880721803,
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 76
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 100
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+        "bytes": 300,
+        "duration": 4.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+        "bytes": 300,
+        "duration": 7
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/hero-mobile-poster.webp",
+        "bytes": 300,
+        "duration": 36.599999994039536
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-CifwzeIw.js",
+        "bytes": 300,
+        "duration": 12.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 300,
+        "duration": 12.600000008940697
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-gsap-DUMqESBb.js",
+        "bytes": 300,
+        "duration": 15.899999991059303
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-react-Dm0VNC3S.js",
+        "bytes": 300,
+        "duration": 17
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 300,
+        "duration": 19
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-COPMYVdI.css",
+        "bytes": 300,
+        "duration": 18
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-BeiRIE8b.js",
+        "bytes": 300,
+        "duration": 7.899999991059303
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-piI5kv_x.js",
+        "bytes": 300,
+        "duration": 7.9000000059604645
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-sX7TK96V.css",
+        "bytes": 300,
+        "duration": 7.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 300,
+        "duration": 13.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/circle.webp",
+        "bytes": 300,
+        "duration": 24.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/h.webp",
+        "bytes": 300,
+        "duration": 26.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/emblem.webp",
+        "bytes": 300,
+        "duration": 16.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/tagline.webp",
+        "bytes": 300,
+        "duration": 16.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/the-hype-co-emblem-160w.webp",
+        "bytes": 300,
+        "duration": 13.900000005960464
+      },
+      {
+        "name": "http://127.0.0.1:4179/favicon.ico",
+        "bytes": 300,
+        "duration": 71.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/indian-wedding-gold-poster.webp",
+        "bytes": 300,
+        "duration": 10.099999994039536
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/service-media/wedding-mandap-480w.webp",
+        "bytes": 300,
+        "duration": 13.599999994039536
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+        "bytes": 300,
+        "duration": 88.90000000596046
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-700-normal.woff2",
+        "bytes": 300,
+        "duration": 166.70000000298023
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 300,
+        "duration": 122.29999999701977
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 3436493,
+        "duration": 46.1000000089407
+      }
+    ],
+    "videos": [
+      {
+        "url": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "paused": false
+      }
+    ],
+    "title": "Weddings & Social Celebrations | The Hype Co.",
+    "robots": "noindex, nofollow"
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "run": 2,
+    "lcp": [
+      {
+        "ms": 128,
+        "size": 3402,
+        "tag": "DIV",
+        "cls": "min-h-screen bg-brand-cream p-8"
+      },
+      {
+        "ms": 240,
+        "size": 70816,
+        "tag": "IMG",
+        "cls": "sdetail-hero-poster"
+      }
+    ],
+    "cls": 0.0002172294880721803,
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 128
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 128
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+        "bytes": 300,
+        "duration": 8.600000008940697
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+        "bytes": 300,
+        "duration": 10.100000008940697
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/hero-mobile-poster.webp",
+        "bytes": 300,
+        "duration": 21.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-CifwzeIw.js",
+        "bytes": 300,
+        "duration": 10.699999988079071
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 300,
+        "duration": 11.800000011920929
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-gsap-DUMqESBb.js",
+        "bytes": 300,
+        "duration": 12.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-react-Dm0VNC3S.js",
+        "bytes": 300,
+        "duration": 13.400000005960464
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 300,
+        "duration": 14.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-COPMYVdI.css",
+        "bytes": 300,
+        "duration": 15.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-BeiRIE8b.js",
+        "bytes": 300,
+        "duration": 3.3999999910593033
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-piI5kv_x.js",
+        "bytes": 300,
+        "duration": 4
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-sX7TK96V.css",
+        "bytes": 300,
+        "duration": 4.699999988079071
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-uuUbmCMN.css",
+        "bytes": 300,
+        "duration": 5.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/favicon.ico",
+        "bytes": 300,
+        "duration": 9
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/circle.webp",
+        "bytes": 300,
+        "duration": 7.600000008940697
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/h.webp",
+        "bytes": 300,
+        "duration": 8.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/emblem.webp",
+        "bytes": 300,
+        "duration": 10
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/tagline.webp",
+        "bytes": 300,
+        "duration": 10.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/the-hype-co-emblem-160w.webp",
+        "bytes": 300,
+        "duration": 7.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/indian-wedding-gold-poster.webp",
+        "bytes": 300,
+        "duration": 8.899999991059303
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/service-media/wedding-mandap-480w.webp",
+        "bytes": 300,
+        "duration": 11.300000011920929
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+        "bytes": 300,
+        "duration": 3.5
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-700-normal.woff2",
+        "bytes": 300,
+        "duration": 10.100000008940697
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 300,
+        "duration": 17.100000008940697
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 3174349,
+        "duration": 119.19999998807907
+      }
+    ],
+    "videos": [
+      {
+        "url": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "paused": false
+      }
+    ],
+    "title": "Weddings & Social Celebrations | The Hype Co.",
+    "robots": "noindex, nofollow"
+  }
+]

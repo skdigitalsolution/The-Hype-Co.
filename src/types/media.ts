@@ -23,6 +23,23 @@ export interface BrandAsset {
 export type CanonicalImageId = 'IMG-01' | 'IMG-02' | 'IMG-03' | 'IMG-04' | 'IMG-05';
 
 export type UpgradedPhotoId =
+  | 'PHOTO-PR-INTERVIEW'
+  | 'PHOTO-PR-CAMERA'
+  | 'PHOTO-DIGITAL-WORKSPACE'
+  | 'PHOTO-VISUAL-EDITOR'
+  | 'PHOTO-SPORTS-STADIUM'
+  | 'PHOTO-CONCERT-ARENA'
+  | 'PHOTO-FESTIVAL-DUSK'
+  | 'PHOTO-STAGE-PREP'
+  | 'PHOTO-SOUND-CONSOLE'
+  | 'PHOTO-STAGE-SPOTS'
+  | 'PHOTO-NIGHT-CROWD'
+  | 'PHOTO-WEDDING-PREP'
+  | 'PHOTO-WEDDING-TABLE'
+  | 'PHOTO-WEDDING-FLORALS'
+  | 'PHOTO-EXHIBITION-HALL'
+  | 'PHOTO-WEDDING-MANDAP'
+  | 'PHOTO-PARTICIPATION'
   | 'PHOTO-CONF-HALL'
   | 'PHOTO-STAGE-RIG'
   | 'PHOTO-BANQUET'
@@ -92,7 +109,12 @@ export type VideoAssetId =
   | 'VID-11'
   | 'VID-12'
   | 'VID-13'
-  | 'VID-14';
+  | 'VID-14'
+  | 'VID-15'
+  | 'VID-16'
+  | 'VID-17'
+  | 'VID-18'
+  | 'VID-19';
 
 export interface VideoVariant {
   url: string;

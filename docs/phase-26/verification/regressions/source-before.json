@@ -1,0 +1,30 @@
+[
+  {
+    "path": "src/pages/service-detail/pr-media-engagement/content.ts",
+    "sha256": "9ccb1637a483f78d71c0e65959aa68db055f69c80b24cead35bea9d8c3bd4665"
+  },
+  {
+    "path": "src/pages/service-detail/pr-media-engagement/PrMediaPage.tsx",
+    "sha256": "24458f58077467f22e9cba5c9e66d370892895ebbc7d6c1f4dd6afe34972b6dc"
+  },
+  {
+    "path": "src/config/routes.ts",
+    "sha256": "dc4bbf0380ae365377d64ab46684afacb2f2503f444ca1bda18bad5c8c066e44"
+  },
+  {
+    "path": "src/components/layout/Preloader/Preloader.tsx",
+    "sha256": "eb4cea6840be0323798ba496b9c2a0b7c7c980f3e6a999b2aaaf761d48261a93"
+  },
+  {
+    "path": "src/components/contact/ContactModal.tsx",
+    "sha256": "7a669cb7f4e8e241a009ef79c15b75a17254c4604969174c69ceb614844c9633"
+  },
+  {
+    "path": "src/pages/service-detail/digital-integrated-communication/content.ts",
+    "sha256": "b708c5f85aaf57ce1f1cddf0da2dd38dbb18addbc1d824a443f146f93819a478"
+  },
+  {
+    "path": "src/pages/service-detail/digital-integrated-communication/DigitalVisualPage.tsx",
+    "sha256": "da5982a89dada177b7d73f46195af939a0f18c55d43c28265539fe9dc3824ec9"
+  }
+]

@@ -1,0 +1,569 @@
+{
+  "generatedAt": "2026-12-16T07:42:22.935Z",
+  "bundle": {
+    "totalDistFiles": 270,
+    "indexJsKB": 150,
+    "indexCssKB": 74
+  },
+  "viewports15": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "tier": "desktop",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "tier": "desktop",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 1280,
+      "h": 800,
+      "tier": "desktop",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 1024,
+      "h": 768,
+      "tier": "tablet",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 992,
+      "h": 800,
+      "tier": "desktop",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 991,
+      "h": 800,
+      "tier": "tablet",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "tier": "tablet",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 767,
+      "h": 844,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 480,
+      "h": 844,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 479,
+      "h": 844,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 430,
+      "h": 932,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 375,
+      "h": 812,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 568,
+      "h": 320,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    }
+  ],
+  "nativeZoomChrome": [
+    {
+      "zoomPct": 100,
+      "effW": 1440,
+      "docOverflow": false,
+      "modalOverflow": false
+    },
+    {
+      "zoomPct": 125,
+      "effW": 1152,
+      "docOverflow": false,
+      "modalOverflow": false
+    },
+    {
+      "zoomPct": 150,
+      "effW": 960,
+      "docOverflow": false,
+      "modalOverflow": false
+    },
+    {
+      "zoomPct": 200,
+      "effW": 720,
+      "docOverflow": false,
+      "modalOverflow": false
+    }
+  ],
+  "nativeZoomEdge": [
+    {
+      "zoomPct": 100,
+      "docOverflow": false,
+      "modalOverflow": false
+    },
+    {
+      "zoomPct": 125,
+      "docOverflow": false,
+      "modalOverflow": false
+    },
+    {
+      "zoomPct": 150,
+      "docOverflow": false,
+      "modalOverflow": false
+    },
+    {
+      "zoomPct": 200,
+      "docOverflow": false,
+      "modalOverflow": false
+    }
+  ],
+  "functionalMatrix": {
+    "modalIntro": {
+      "open": true,
+      "ariaModal": "true",
+      "heading": "Let's create some hype.",
+      "hasEmailHref": true,
+      "hasPhoneHref": true,
+      "hasRegion": true,
+      "hasWhatsapp": false,
+      "hasFakeMap": false,
+      "activeTab": "tab-contact",
+      "consentCheckedDefault": false
+    },
+    "invalidCheck": {
+      "summaryText": "Please check the highlighted 6 fields below. Your entered details remain intact.",
+      "focusedId": "contact-fullName",
+      "errorIds": [
+        "contact-fullName-error",
+        "contact-email-error",
+        "contact-phone-error",
+        "contact-serviceId-error",
+        "contact-message-error",
+        "contact-contactAcknowledgement-error"
+      ],
+      "emailKeptOnError": "invalid@"
+    },
+    "contactReview": {
+      "reviewHeading": "Your enquiry is ready.",
+      "mailtoHref": "mailto:connectjavedkshaikh@gmail.com?subject=Contact%20Enquiry%20%E2%80%94%20Other%20%2F%20Not%20sure%20yet%20%7C%20THE%20HYPE%20CO.&body=Enquiry%20Type%3A%20General%20Contact%20Enquiry%0D%0AFull%20Name%3A%20%E0%A4%86%E0%A4%B0%E0%A4%B5%20%E0%A4%B6%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BE%20%2F%20Test%20Designer%0D%0AEmail%20Address%3A%20qa-test%40example.invalid%0D%0APhone%20Number%3A%20%2B44%207700%20900077%0D%0ACompany%20%2F%20Organization%3A%20Sample%20Test%20Co%0D%0AService%20of%20Interest%3A%20Other%20%2F%20Not%20sure%20yet%20%28other%29%0D%0A%0D%0AMessage%3A%0D%0ATesting%20general%20enquiry%20without%20quote%20fields.",
+      "hasFakeSuccess": false,
+      "urlHasFormData": false,
+      "storageHasEmail": false
+    },
+    "sharedPreservedOnQuoteSwitch": {
+      "fullName": "आरव शर्मा / Test Designer",
+      "email": "qa-test@example.invalid",
+      "serviceId": "other"
+    },
+    "pastDateError": "! Choose today or a future date (on or after 16 Dec 2026), or mark Not decided yet.",
+    "contactExcludesQuoteFields": true,
+    "quoteFieldsStillPreserved": {
+      "eventDate": "2027-06-15",
+      "venue": "Mumbai Exhibition Precinct",
+      "audience": "501-1000",
+      "budget": "10-25-lakh"
+    },
+    "quoteReview": {
+      "hasFormattedDate": true,
+      "hasVenue": true,
+      "hasAudience": true,
+      "hasBudget": true
+    },
+    "closedInfo": {
+      "isOpen": false,
+      "scrollLocked": false,
+      "restoredHeaderFocus": true
+    },
+    "draftConflict": {
+      "bannerShown": true,
+      "keptCurrent": "SRV-02",
+      "switchedToSrv05": "SRV-05"
+    }
+  },
+  "all8ServicesPreselection": [
+    {
+      "route": "/services/events-live-experiences",
+      "expected": "SRV-01",
+      "actualService": "SRV-01",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "expected": "SRV-02",
+      "actualService": "SRV-02",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/experiential-marketing-brand-activations",
+      "expected": "SRV-03",
+      "actualService": "SRV-03",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/mice-corporate-travel",
+      "expected": "SRV-04",
+      "actualService": "SRV-04",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/weddings-social-celebrations",
+      "expected": "SRV-05",
+      "actualService": "SRV-05",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/sports-entertainment",
+      "expected": "SRV-06",
+      "actualService": "SRV-06",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/digital-integrated-communication",
+      "expected": "SRV-07",
+      "actualService": "SRV-07",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/pr-media-engagement",
+      "expected": "SRV-08",
+      "actualService": "SRV-08",
+      "actualMode": "tab-quote"
+    }
+  ],
+  "lightboxCoordination": {
+    "lightboxWasOpen": true,
+    "lightboxStillOpen": false,
+    "contactOpen": true,
+    "contactMode": "tab-quote",
+    "selectedService": "SRV-01"
+  },
+  "cycles12RouteChrome": [
+    {
+      "cycle": 1,
+      "path": "/",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "cycle": 2,
+      "path": "/about",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "cycle": 3,
+      "path": "/services",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "cycle": 4,
+      "path": "/work",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "cycle": 5,
+      "path": "/services/events-live-experiences",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "cycle": 6,
+      "path": "/services/exhibitions-trade-shows-conferences",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "cycle": 7,
+      "path": "/services/experiential-marketing-brand-activations",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "cycle": 8,
+      "path": "/services/mice-corporate-travel",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "cycle": 9,
+      "path": "/services/weddings-social-celebrations",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "cycle": 10,
+      "path": "/services/sports-entertainment",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "cycle": "extra",
+      "path": "/services/digital-integrated-communication",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "cycle": "extra",
+      "path": "/services/pr-media-engagement",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    }
+  ],
+  "cycles12RouteEdge": [
+    {
+      "cycle": 1,
+      "path": "/",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "cycle": 2,
+      "path": "/about",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "cycle": 3,
+      "path": "/services",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "cycle": 4,
+      "path": "/work",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "cycle": 5,
+      "path": "/services/events-live-experiences",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "cycle": 6,
+      "path": "/services/exhibitions-trade-shows-conferences",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "cycle": 7,
+      "path": "/services/experiential-marketing-brand-activations",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "cycle": 8,
+      "path": "/services/mice-corporate-travel",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "cycle": 9,
+      "path": "/services/weddings-social-celebrations",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "cycle": 10,
+      "path": "/services/sports-entertainment",
+      "footerCount": 1,
+      "overflow": false
+    }
+  ],
+  "reducedMotion": {
+    "phaseInstant": "open",
+    "open": true
+  },
+  "performance": {
+    "domContentLoadedMs": 66,
+    "loadMs": 67,
+    "fcpMs": 196,
+    "resourceCount": 20,
+    "transferredKB": 2266,
+    "noindexMeta": "noindex, nofollow",
+    "modalOpenMs": 762,
+    "tabSwitchMs": 51,
+    "quoteFieldsRendered": 6,
+    "shiftTabInsideDialog": true
+  },
+  "consoleErrors": [],
+  "failedAssets": []
+}

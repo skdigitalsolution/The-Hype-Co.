@@ -1,0 +1,42 @@
+{
+  "method": "Chrome native settingsPrivate default-page-zoom API, device metrics cleared; success requires actual DPR/CSS viewport change.",
+  "available": true,
+  "records": [
+    {
+      "target": 1.25,
+      "dpr": 1.25,
+      "width": 605,
+      "outerWidth": 780,
+      "overflow": false,
+      "baseline": {
+        "dpr": 1,
+        "width": 756,
+        "outerWidth": 780
+      }
+    },
+    {
+      "target": 1.5,
+      "dpr": 1.5,
+      "width": 504,
+      "outerWidth": 780,
+      "overflow": false,
+      "baseline": {
+        "dpr": 1,
+        "width": 756,
+        "outerWidth": 780
+      }
+    },
+    {
+      "target": 2,
+      "dpr": 2,
+      "width": 378,
+      "outerWidth": 780,
+      "overflow": false,
+      "baseline": {
+        "dpr": 1,
+        "width": 756,
+        "outerWidth": 780
+      }
+    }
+  ]
+}

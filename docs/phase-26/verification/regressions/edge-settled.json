@@ -1,0 +1,37 @@
+[
+  {
+    "path": "/services/pr-media-engagement",
+    "orphanedObservers": 0,
+    "detached": 0,
+    "duplicateIds": [],
+    "lenisRoots": 1
+  },
+  {
+    "path": "/about",
+    "orphanedObservers": 0,
+    "detached": 0,
+    "duplicateIds": [],
+    "lenisRoots": 1
+  },
+  {
+    "path": "/services/sports-entertainment",
+    "orphanedObservers": 0,
+    "detached": 0,
+    "duplicateIds": [],
+    "lenisRoots": 1
+  },
+  {
+    "path": "/services/digital-integrated-communication",
+    "orphanedObservers": 0,
+    "detached": 0,
+    "duplicateIds": [],
+    "lenisRoots": 1
+  },
+  {
+    "path": "/services/pr-media-engagement",
+    "orphanedObservers": 0,
+    "detached": 0,
+    "duplicateIds": [],
+    "lenisRoots": 1
+  }
+]

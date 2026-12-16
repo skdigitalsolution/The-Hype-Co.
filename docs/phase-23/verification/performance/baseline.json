@@ -1,0 +1,280 @@
+[
+  {
+    "w": 1440,
+    "h": 900,
+    "lcp": [
+      {
+        "ms": 144,
+        "size": 3360,
+        "tag": "DIV",
+        "cls": "min-h-screen bg-brand-cream p-8"
+      },
+      {
+        "ms": 364,
+        "size": 289686,
+        "tag": "IMG",
+        "cls": "sdetail-hero-poster"
+      }
+    ],
+    "cls": 0.01569898667407461,
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 120
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 144
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/hero-desktop-poster.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-DlPSgh0s.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-gsap-DUMqESBb.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-react-Dm0VNC3S.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-COPMYVdI.css",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-MfhiDYXl.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-C2pI7sUz.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-sX7TK96V.css",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServicePhoto-Dsl0-nFg.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/circle.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/h.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/emblem.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/tagline.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/the-hype-co-emblem-160w.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/indian-wedding-gold-poster.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-700-normal.woff2",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/service-media/wedding-mandap-1280w.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 3436493
+      }
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 73.625,
+      "top": 0,
+      "right": 1425,
+      "bottom": 73.625,
+      "left": 0
+    }
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "lcp": [
+      {
+        "ms": 136,
+        "size": 3402,
+        "tag": "DIV",
+        "cls": "min-h-screen bg-brand-cream p-8"
+      },
+      {
+        "ms": 220,
+        "size": 70844,
+        "tag": "IMG",
+        "cls": "sdetail-hero-poster"
+      }
+    ],
+    "cls": 0.0002172294880721803,
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 84
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 136
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-800-normal.woff2",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-400-normal.woff2",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/hero-mobile-poster.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/rolldown-runtime-Dl_DZoUm.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-DlPSgh0s.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-gsap-DUMqESBb.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-react-Dm0VNC3S.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/vendor-lenis-B5Dkc5Zd.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/index-COPMYVdI.css",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/WeddingsSocialPage-MfhiDYXl.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-C2pI7sUz.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServiceDetailLayout-sX7TK96V.css",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/ServicePhoto-Dsl0-nFg.js",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/favicon.ico",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/the-hype-co-emblem-160w.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/circle.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/h.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/emblem.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/brand/transparent/animation/tagline.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/posters/indian-wedding-gold-poster.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/service-media/wedding-mandap-480w.webp",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/body/dm-sans-latin-500-normal.woff2",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/fonts/display/barlow-condensed-latin-700-normal.woff2",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 300
+      },
+      {
+        "name": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+        "bytes": 3567565
+      }
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 74.390625,
+      "top": 0,
+      "right": 390,
+      "bottom": 74.390625,
+      "left": 0
+    }
+  }
+]

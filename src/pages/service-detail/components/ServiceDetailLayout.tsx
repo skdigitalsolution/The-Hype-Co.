@@ -79,9 +79,8 @@ export function ServiceDetailLayout({
         categories={config.categories}
         renderCategoryEmblem={renderCategoryEmblem}
       />
-      {showcaseSlot ? (
-        showcaseSlot
-      ) : config.gallery ? (
+      {showcaseSlot ? showcaseSlot : null}
+      {config.gallery ? (
         <ServiceAtmosphereGallery
           gallery={config.gallery}
           activeVideoSlot={activeVideoSlot}

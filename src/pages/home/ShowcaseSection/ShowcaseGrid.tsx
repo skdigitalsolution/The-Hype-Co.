@@ -1,4 +1,5 @@
 import { useRef } from 'react';
+import { Link } from 'react-router';
 import { gsap, ScrollTrigger, useGSAP } from '@/animations/core/gsap';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { SHOWCASE_CARDS, SHOWCASE_SECTION_COPY } from '../showcaseContent';
@@ -118,6 +119,14 @@ export function ShowcaseGrid({ ready }: { ready: boolean }) {
       <p className="type-caption mt-8 px-1 text-center text-[var(--color-text-muted)]">
         {SHOWCASE_SECTION_COPY.disclaimer}
       </p>
+      <div className="mt-6 flex justify-center">
+        <Link
+          to="/work"
+          className="inline-flex min-h-11 items-center gap-4 rounded-full border border-black/20 px-6 py-3 text-sm hover:border-brand-primary"
+        >
+          View Experiences <span aria-hidden="true">↗</span>
+        </Link>
+      </div>
     </div>
   );
 }

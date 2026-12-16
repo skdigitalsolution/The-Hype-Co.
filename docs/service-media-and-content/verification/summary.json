@@ -1,0 +1,40 @@
+{
+  "chrome": {
+    "viewports": 120,
+    "responsiveIssues": 0,
+    "routeTransitions": 40,
+    "lifecycleIssues": 0,
+    "contactChecks": 8,
+    "contactFailures": 0,
+    "axNameFailures": 0,
+    "reducedMotionFailures": 0,
+    "videoPlacements": 16,
+    "playbackIssues": 0,
+    "scrollSequences": 16,
+    "scrollIssues": 0,
+    "runtimeExceptions": 0,
+    "httpErrors": 0,
+    "refreshReplayed": true,
+    "contactBoundsChecks": 24,
+    "contactBoundsFailures": 0
+  },
+  "edge": {
+    "viewports": 120,
+    "responsiveIssues": 0,
+    "routeTransitions": 40,
+    "lifecycleIssues": 0,
+    "contactChecks": 8,
+    "contactFailures": 0,
+    "axNameFailures": 0,
+    "reducedMotionFailures": 0,
+    "videoPlacements": 16,
+    "playbackIssues": 0,
+    "scrollSequences": 16,
+    "scrollIssues": 0,
+    "runtimeExceptions": 0,
+    "httpErrors": 0,
+    "refreshReplayed": true,
+    "contactBoundsChecks": 24,
+    "contactBoundsFailures": 0
+  }
+}

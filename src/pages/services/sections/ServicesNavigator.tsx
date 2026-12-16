@@ -59,6 +59,7 @@ export function ServicesNavigator({
               type="button"
               className={`services-nav-pill${isActive ? ' is-active' : ''}`}
               aria-current={isActive ? 'location' : undefined}
+              aria-label={`View ${item.category.title}`}
               onClick={() => handleNavigate(item.id)}
             >
               <span className="services-nav-num">{item.orderLabel}</span>

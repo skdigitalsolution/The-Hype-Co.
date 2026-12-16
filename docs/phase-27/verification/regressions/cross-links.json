@@ -1,0 +1,27 @@
+[
+  {
+    "test": "home-showcase-work",
+    "path": "/work",
+    "title": "Work & Experiences | The Hype Co.",
+    "active": "page",
+    "robots": "noindex, nofollow",
+    "footer": 1,
+    "preloader": false
+  },
+  {
+    "test": "shared-link-/about",
+    "path": "/work",
+    "footer": 1,
+    "preloader": false
+  },
+  {
+    "test": "shared-link-/services",
+    "path": "/work",
+    "footer": 1,
+    "preloader": false
+  },
+  {
+    "test": "mobile-nav-work",
+    "path": "/work"
+  }
+]

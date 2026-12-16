@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-16",
+  "phase30Readiness": "Review input only; no public release or later-phase authorization.",
+  "services": [
+    {
+      "serviceId": "SRV-01",
+      "name": "Events & Live Experiences",
+      "canonicalRoute": "/services/events-live-experiences",
+      "implementationStatus": "Dedicated page implemented",
+      "acceptanceStatus": "Prior phase implementation delivered; client/publication review pending",
+      "heroMedia": "VID-05",
+      "supportingPhotographs": [
+        "IMG-01",
+        "PHOTO-CONF-HALL",
+        "PHOTO-STAGE-RIG",
+        "PHOTO-SEMINAR",
+        "PHOTO-PODIUM"
+      ],
+      "supportingVideos": [
+        "VID-05",
+        "VID-11"
+      ],
+      "uniqueContent": {
+        "headline": "MADE TO BE / EXPERIENCED.",
+        "categoryCount": 6,
+        "capabilityCount": 6,
+        "processStages": 5
+      },
+      "animation": {
+        "namespace": "events-detail",
+        "shared": "GSAP/SplitText/DrawSVG/ScrollTrigger; single shared Lenis",
+        "verification": "Current route lifecycle + targeted samples; prior motion evidence retained"
+      },
+      "contactPreselection": "SRV-01",
+      "relatedServices": [
+        {
+          "id": "SRV-02",
+          "route": "/services/exhibitions-trade-shows-conferences"
+        },
+        {
+          "id": "SRV-03",
+          "route": "/services/experiential-marketing-brand-activations"
+        },
+        {
+          "id": "SRV-06",
+          "route": "/services/sports-entertainment"
+        }
+      ],
+      "clientApprovalStatus": "Pending — proposed copy, detailed scope and stock publication",
+      "outstandingMedia": "Genuine client project media not established; stock/conceptual disclosure remains. Detailed media targets require client review.",
+      "outstandingVerification": "Physical mobile/Safari/Firefox/live screen reader unavailable; exhaustive accessibility and motion review remains for Phase 30.",
+      "phase25Issues": []
+    },
+    {
+      "serviceId": "SRV-02",
+      "name": "Exhibitions, Trade Shows & Conferences",
+      "canonicalRoute": "/services/exhibitions-trade-shows-conferences",
+      "implementationStatus": "Dedicated page implemented",
+      "acceptanceStatus": "Prior phase implementation delivered; client/publication review pending",
+      "heroMedia": "3D-EXHIB-HERO",
+      "supportingPhotographs": [
+        "PHOTO-EXHIBITION-HALL",
+        "PHOTO-CONF-SEATING",
+        "PHOTO-NETWORKING",
+        "PHOTO-STAGE-RIG"
+      ],
+      "supportingVideos": [
+        "VID-16"
+      ],
+      "uniqueContent": {
+        "headline": "BUILT TO / STAND OUT.",
+        "categoryCount": 6,
+        "capabilityCount": 6,
+        "processStages": 5
+      },
+      "animation": {
+        "namespace": "exhibitions-detail",
+        "shared": "GSAP/SplitText/DrawSVG/ScrollTrigger; single shared Lenis",
+        "verification": "Current route lifecycle + targeted samples; prior motion evidence retained"
+      },
+      "contactPreselection": "SRV-02",
+      "relatedServices": [
+        {
+          "id": "SRV-01",
+          "route": "/services/events-live-experiences"
+        },
+        {
+          "id": "SRV-03",
+          "route": "/services/experiential-marketing-brand-activations"
+        },
+        {
+          "id": "SRV-04",
+          "route": "/services/mice-corporate-travel"
+        }
+      ],
+      "clientApprovalStatus": "Pending — proposed copy, detailed scope and stock publication",
+      "outstandingMedia": "Genuine client project media not established; stock/conceptual disclosure remains. Detailed media targets require client review.",
+      "outstandingVerification": "Physical mobile/Safari/Firefox/live screen reader unavailable; exhaustive accessibility and motion review remains for Phase 30.",
+      "phase25Issues": []
+    },
+    {
+      "serviceId": "SRV-03",
+      "name": "Experiential Marketing & Brand Activations",
+      "canonicalRoute": "/services/experiential-marketing-brand-activations",
+      "implementationStatus": "Dedicated page implemented",
+      "acceptanceStatus": "Prior phase implementation delivered; client/publication review pending",
+      "heroMedia": "3D-EXP-HERO",
+      "supportingPhotographs": [
+        "PHOTO-PARTICIPATION",
+        "PHOTO-NETWORKING",
+        "PHOTO-SEMINAR",
+        "PHOTO-EXHIBITION-HALL"
+      ],
+      "supportingVideos": [
+        "VID-17"
+      ],
+      "uniqueContent": {
+        "headline": "DON'T JUST / BE SEEN.",
+        "categoryCount": 6,
+        "capabilityCount": 6,
+        "processStages": 5
+      },
+      "animation": {
+        "namespace": "experiential-detail",
+        "shared": "GSAP/SplitText/DrawSVG/ScrollTrigger; single shared Lenis",
+        "verification": "Current route lifecycle + targeted samples; prior motion evidence retained"
+      },
+      "contactPreselection": "SRV-03",
+      "relatedServices": [
+        {
+          "id": "SRV-01",
+          "route": "/services/events-live-experiences"
+        },
+        {
+          "id": "SRV-02",
+          "route": "/services/exhibitions-trade-shows-conferences"
+        },
+        {
+          "id": "SRV-07",
+          "route": "/services/digital-integrated-communication"
+        }
+      ],
+      "clientApprovalStatus": "Pending — proposed copy, detailed scope and stock publication",
+      "outstandingMedia": "Genuine client project media not established; stock/conceptual disclosure remains. Detailed media targets require client review.",
+      "outstandingVerification": "Physical mobile/Safari/Firefox/live screen reader unavailable; exhaustive accessibility and motion review remains for Phase 30.",
+      "phase25Issues": []
+    },
+    {
+      "serviceId": "SRV-04",
+      "name": "MICE & Corporate Travel",
+      "canonicalRoute": "/services/mice-corporate-travel",
+      "implementationStatus": "Dedicated page implemented",
+      "acceptanceStatus": "Prior phase implementation delivered; client/publication review pending",
+      "heroMedia": "3D-MICE-HERO",
+      "supportingPhotographs": [
+        "PHOTO-CONF-HALL",
+        "PHOTO-MEETING-CIRCLE",
+        "PHOTO-NETWORKING",
+        "PHOTO-CONF-SEATING"
+      ],
+      "supportingVideos": [
+        "VID-16",
+        "VID-03"
+      ],
+      "uniqueContent": {
+        "headline": "BUSINESS / IN MOTION.",
+        "categoryCount": 4,
+        "capabilityCount": 6,
+        "processStages": 5
+      },
+      "animation": {
+        "namespace": "mice-detail",
+        "shared": "GSAP/SplitText/DrawSVG/ScrollTrigger; single shared Lenis",
+        "verification": "Current route lifecycle + targeted samples; prior motion evidence retained"
+      },
+      "contactPreselection": "SRV-04",
+      "relatedServices": [
+        {
+          "id": "SRV-01",
+          "route": "/services/events-live-experiences"
+        },
+        {
+          "id": "SRV-02",
+          "route": "/services/exhibitions-trade-shows-conferences"
+        },
+        {
+          "id": "SRV-03",
+          "route": "/services/experiential-marketing-brand-activations"
+        }
+      ],
+      "clientApprovalStatus": "Pending — proposed copy, detailed scope and stock publication",
+      "outstandingMedia": "Genuine client project media not established; stock/conceptual disclosure remains. Detailed media targets require client review.",
+      "outstandingVerification": "Physical mobile/Safari/Firefox/live screen reader unavailable; exhaustive accessibility and motion review remains for Phase 30.",
+      "phase25Issues": []
+    },
+    {
+      "serviceId": "SRV-05",
+      "name": "Weddings & Social Celebrations",
+      "canonicalRoute": "/services/weddings-social-celebrations",
+      "implementationStatus": "Dedicated page implemented",
+      "acceptanceStatus": "Prior phase implementation delivered; client/publication review pending",
+      "heroMedia": "VID-12",
+      "supportingPhotographs": [
+        "PHOTO-WEDDING-MANDAP",
+        "IMG-03",
+        "PHOTO-WEDDING-FLORALS",
+        "PHOTO-WEDDING-TABLE",
+        "PHOTO-WEDDING-PREP",
+        "PHOTO-BANQUET",
+        "PHOTO-CONF-HALL",
+        "PHOTO-PARTICIPATION"
+      ],
+      "supportingVideos": [
+        "VID-12",
+        "VID-03"
+      ],
+      "uniqueContent": {
+        "headline": "MOMENTS MADE / TO LAST.",
+        "categoryCount": 4,
+        "capabilityCount": 6,
+        "processStages": 5
+      },
+      "animation": {
+        "namespace": "weddings-detail",
+        "shared": "GSAP/SplitText/DrawSVG/ScrollTrigger; single shared Lenis",
+        "verification": "Current route lifecycle + targeted samples; prior motion evidence retained"
+      },
+      "contactPreselection": "SRV-05",
+      "relatedServices": [
+        {
+          "id": "SRV-01",
+          "route": "/services/events-live-experiences"
+        },
+        {
+          "id": "SRV-03",
+          "route": "/services/experiential-marketing-brand-activations"
+        }
+      ],
+      "clientApprovalStatus": "Pending — proposed copy, detailed scope and stock publication",
+      "outstandingMedia": "Genuine client project media not established; stock/conceptual disclosure remains. Detailed media targets require client review.",
+      "outstandingVerification": "Physical mobile/Safari/Firefox/live screen reader unavailable; exhaustive accessibility and motion review remains for Phase 30.",
+      "phase25Issues": []
+    },
+    {
+      "serviceId": "SRV-06",
+      "name": "Sports & Entertainment",
+      "canonicalRoute": "/services/sports-entertainment",
+      "implementationStatus": "Dedicated page implemented",
+      "acceptanceStatus": "Prior phase implementation delivered; client/publication review pending",
+      "heroMedia": "VID-19",
+      "supportingPhotographs": [
+        "PHOTO-SPORTS-STADIUM",
+        "PHOTO-CONCERT-ARENA",
+        "PHOTO-SOUND-CONSOLE",
+        "PHOTO-FESTIVAL-DUSK",
+        "PHOTO-SEMINAR",
+        "PHOTO-STAGE-SPOTS",
+        "PHOTO-STAGE-PREP",
+        "PHOTO-CONF-HALL",
+        "PHOTO-NETWORKING",
+        "PHOTO-PARTICIPATION"
+      ],
+      "supportingVideos": [
+        "VID-18",
+        "VID-11",
+        "VID-08"
+      ],
+      "uniqueContent": {
+        "headline": "BUILT FOR THE / BIG MOMENT.",
+        "categoryCount": 6,
+        "capabilityCount": 6,
+        "processStages": 5
+      },
+      "animation": {
+        "namespace": "sports-detail",
+        "shared": "GSAP/SplitText/DrawSVG/ScrollTrigger; single shared Lenis",
+        "verification": "Current route lifecycle + targeted samples; prior motion evidence retained"
+      },
+      "contactPreselection": "SRV-06",
+      "relatedServices": [
+        {
+          "id": "SRV-01",
+          "route": "/services/events-live-experiences"
+        },
+        {
+          "id": "SRV-03",
+          "route": "/services/experiential-marketing-brand-activations"
+        },
+        {
+          "id": "SRV-07",
+          "route": "/services/digital-integrated-communication"
+        }
+      ],
+      "clientApprovalStatus": "Pending — proposed copy, detailed scope and stock publication",
+      "outstandingMedia": "Genuine client project media not established; stock/conceptual disclosure remains. Detailed media targets require client review.",
+      "outstandingVerification": "Physical mobile/Safari/Firefox/live screen reader unavailable; exhaustive accessibility and motion review remains for Phase 30.",
+      "phase25Issues": []
+    },
+    {
+      "serviceId": "SRV-07",
+      "name": "Digital & Integrated Communication",
+      "canonicalRoute": "/services/digital-integrated-communication",
+      "implementationStatus": "Dedicated page implemented",
+      "acceptanceStatus": "Partially Completed — Phase 25 limitations remain",
+      "heroMedia": "VID-07",
+      "supportingPhotographs": [
+        "PHOTO-DIGITAL-WORKSPACE",
+        "IMG-01",
+        "PHOTO-VISUAL-EDITOR",
+        "PHOTO-SEMINAR",
+        "PHOTO-MEETING-CIRCLE",
+        "PHOTO-CONF-HALL",
+        "PHOTO-NETWORKING",
+        "PHOTO-CLEAN-BOOTH"
+      ],
+      "supportingVideos": [
+        "VID-07"
+      ],
+      "uniqueContent": {
+        "headline": "MAKE EVERY / MESSAGE MOVE.",
+        "categoryCount": 4,
+        "capabilityCount": 6,
+        "processStages": 5
+      },
+      "animation": {
+        "namespace": "digital-detail",
+        "shared": "GSAP/SplitText/DrawSVG/ScrollTrigger; single shared Lenis",
+        "verification": "Current route lifecycle + targeted samples; prior motion evidence retained"
+      },
+      "contactPreselection": "SRV-07",
+      "relatedServices": [
+        {
+          "id": "SRV-03",
+          "route": "/services/experiential-marketing-brand-activations"
+        },
+        {
+          "id": "SRV-02",
+          "route": "/services/exhibitions-trade-shows-conferences"
+        }
+      ],
+      "clientApprovalStatus": "Pending — proposed copy, detailed scope and stock publication",
+      "outstandingMedia": "Additional genuine digital/LED project media and unique supporting videos; missing new licence screenshot/PDF proof.",
+      "outstandingVerification": "Physical mobile/Safari/Firefox/live screen reader unavailable; exhaustive accessibility and motion review remains for Phase 30.",
+      "phase25Issues": [
+        "P25-01",
+        "P25-02",
+        "P25-03",
+        "P25-04",
+        "P25-05",
+        "P25-06",
+        "P25-07"
+      ]
+    },
+    {
+      "serviceId": "SRV-08",
+      "name": "PR & Media Engagement",
+      "canonicalRoute": "/services/pr-media-engagement",
+      "implementationStatus": "Dedicated page implemented",
+      "acceptanceStatus": "Technical implementation delivered; client review and stated test/media gaps remain",
+      "heroMedia": "VID-15",
+      "supportingPhotographs": [
+        "PHOTO-PR-INTERVIEW",
+        "PHOTO-PRESS",
+        "PHOTO-PR-CAMERA",
+        "PHOTO-PODIUM",
+        "PHOTO-SEMINAR",
+        "PHOTO-DIGITAL-WORKSPACE",
+        "PHOTO-NETWORKING",
+        "PHOTO-CONF-HALL"
+      ],
+      "supportingVideos": [
+        "VID-15"
+      ],
+      "uniqueContent": {
+        "headline": "MAKE YOUR / MESSAGE HEARD.",
+        "categoryCount": 4,
+        "capabilityCount": 6,
+        "processStages": 5
+      },
+      "animation": {
+        "namespace": "pr-media-detail",
+        "shared": "GSAP/SplitText/DrawSVG/ScrollTrigger; single shared Lenis",
+        "verification": "Current route lifecycle + targeted samples; prior motion evidence retained"
+      },
+      "contactPreselection": "SRV-08",
+      "relatedServices": [
+        {
+          "id": "SRV-07",
+          "route": "/services/digital-integrated-communication"
+        },
+        {
+          "id": "SRV-03",
+          "route": "/services/experiential-marketing-brand-activations"
+        },
+        {
+          "id": "SRV-01",
+          "route": "/services/events-live-experiences"
+        }
+      ],
+      "clientApprovalStatus": "Pending — proposed copy, detailed scope and stock publication",
+      "outstandingMedia": "Second unique interview-production video not acquired (source download 403); existing VID-15 integrated.",
+      "outstandingVerification": "Physical mobile/Safari/Firefox/live screen reader unavailable; exhaustive accessibility and motion review remains for Phase 30.",
+      "phase25Issues": []
+    }
+  ]
+}

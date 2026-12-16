@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "failures": [],
+  "summary": {
+    "chrome": {
+      "viewports": 15,
+      "responsiveIssues": 0,
+      "pillBoundsIssues": 0,
+      "routeTransitions": 110,
+      "lifecycleIssues": 0,
+      "playbackChecks": 3,
+      "playbackFailures": 0,
+      "manualWasDeferred": true,
+      "keyboardPassed": true,
+      "touchPassed": true,
+      "documentHiddenPause": {
+        "test": "document-hidden-pauses",
+        "hidden": true,
+        "paused": true
+      },
+      "contactService": "SRV-05",
+      "draftRetained": true,
+      "restoredFocus": "Plan Your Celebration — Weddings & Social Celebrations",
+      "reducedVideos": 0,
+      "unnamedAxNodes": 0,
+      "scrollSamples": 28,
+      "runtimeErrors": 0,
+      "httpErrors": 0
+    },
+    "edge": {
+      "viewports": 15,
+      "responsiveIssues": 0,
+      "pillBoundsIssues": 0,
+      "routeTransitions": 110,
+      "lifecycleIssues": 0,
+      "playbackChecks": 3,
+      "playbackFailures": 0,
+      "manualWasDeferred": true,
+      "keyboardPassed": true,
+      "touchPassed": true,
+      "documentHiddenPause": {
+        "test": "document-hidden-pauses",
+        "hidden": true,
+        "paused": true
+      },
+      "contactService": "SRV-05",
+      "draftRetained": true,
+      "restoredFocus": "Plan Your Celebration — Weddings & Social Celebrations",
+      "reducedVideos": 0,
+      "unnamedAxNodes": 0,
+      "scrollSamples": 28,
+      "runtimeErrors": 0,
+      "httpErrors": 0
+    }
+  },
+  "codeChecks": [
+    {
+      "script": "format",
+      "exit": 0
+    },
+    {
+      "script": "typecheck",
+      "exit": 0
+    },
+    {
+      "script": "lint",
+      "exit": 0
+    },
+    {
+      "script": "format:check",
+      "exit": 0
+    },
+    {
+      "script": "build",
+      "exit": 0
+    }
+  ],
+  "preservedCriticalSource": true,
+  "brand": [
+    {
+      "width": 1440,
+      "maxDockError": 0.072998046875,
+      "unlocked": true,
+      "nameRetained": true,
+      "recordingBytes": 4747720
+    },
+    {
+      "width": 390,
+      "maxDockError": 0.5948410034179688,
+      "unlocked": true,
+      "nameRetained": true,
+      "recordingBytes": 3107849
+    }
+  ],
+  "nativeZoomPassed": true,
+  "documentPackages": [
+    {
+      "file": "THE HYPE CO..docx",
+      "embeddedMedia": 0,
+      "sha256": "439E338F1F1D908F902F1B230B2563C4BBB7AE0A9579805BFD2E33BBD16AC1AD"
+    },
+    {
+      "file": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "embeddedMedia": 0,
+      "sha256": "6664B6204C33B8B2BB5D8274E5642CB24DE54483FEE32DD723CC2B974EBDC74F"
+    }
+  ]
+}

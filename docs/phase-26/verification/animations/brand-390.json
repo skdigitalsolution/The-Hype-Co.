@@ -1,0 +1,2366 @@
+[
+  {
+    "time": 305.8999999985099,
+    "stage": "formation",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 330.20000000298023,
+    "stage": "formation",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 355.80000000447035,
+    "stage": "formation",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 385.5,
+    "stage": "formation",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 417,
+    "stage": "formation",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 447.5,
+    "stage": "formation",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 477,
+    "stage": "formation",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 507.20000000298023,
+    "stage": "formation",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 537.1000000014901,
+    "stage": "formation",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 567,
+    "stage": "formation",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 598,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 626.3000000044703,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 656.3000000044703,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 686.2000000029802,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 715.8000000044703,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 748.7000000029802,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 776.5,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 805.8999999985099,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 837,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 865.8999999985099,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 896,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 926.5,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 955.5,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 986.8000000044703,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1016,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1045.6000000014901,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1075.8999999985099,
+    "stage": "assembly",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1107.1000000014901,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1136.1000000014901,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1166.5,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1197,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1226,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1257.1000000014901,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1287.2000000029802,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1316.7000000029802,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1347.1000000014901,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1377,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1405.7000000029802,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1436.1000000014901,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1466.8999999985099,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1497.3000000044703,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1525.8000000044703,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1556.7000000029802,
+    "stage": "brand-name",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1586.2000000029802,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1616.3000000044703,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1646.5,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1675.7000000029802,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1706.1000000014901,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1736.1000000014901,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1766,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1795.3000000044703,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1825.3999999985099,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1856.1000000014901,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1885.7000000029802,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1915.8000000044703,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1945.8999999985099,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 1976,
+    "stage": "identity",
+    "actor": {
+      "x": 103.078125,
+      "y": 334.25,
+      "width": 183.84375,
+      "height": 151.140625,
+      "top": 334.25,
+      "right": 286.921875,
+      "bottom": 485.390625,
+      "left": 103.078125
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2006,
+    "stage": "transformation",
+    "actor": {
+      "x": 103.07652282714844,
+      "y": 334.24591064453125,
+      "width": 183.84376525878906,
+      "height": 151.140625,
+      "top": 334.24591064453125,
+      "right": 286.9202880859375,
+      "bottom": 485.38653564453125,
+      "left": 103.07652282714844
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2035.3999999985099,
+    "stage": "transformation",
+    "actor": {
+      "x": 103.01337432861328,
+      "y": 333.98504638671875,
+      "width": 183.73345947265625,
+      "height": 151.0499267578125,
+      "top": 333.98504638671875,
+      "right": 286.74683380126953,
+      "bottom": 485.03497314453125,
+      "left": 103.01337432861328
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2067,
+    "stage": "transformation",
+    "actor": {
+      "x": 102.85708618164062,
+      "y": 333.3856201171875,
+      "width": 183.51284790039062,
+      "height": 150.86859130859375,
+      "top": 333.3856201171875,
+      "right": 286.36993408203125,
+      "bottom": 484.25421142578125,
+      "left": 102.85708618164062
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2097,
+    "stage": "transformation",
+    "actor": {
+      "x": 101.92810821533203,
+      "y": 329.77923583984375,
+      "width": 182.15240478515625,
+      "height": 149.75015258789062,
+      "top": 329.77923583984375,
+      "right": 284.0805130004883,
+      "bottom": 479.5293884277344,
+      "left": 101.92810821533203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2127,
+    "stage": "transformation",
+    "actor": {
+      "x": 99.52349090576172,
+      "y": 320.40509033203125,
+      "width": 178.5858154296875,
+      "height": 146.81802368164062,
+      "top": 320.40509033203125,
+      "right": 278.1093063354492,
+      "bottom": 467.2231140136719,
+      "left": 99.52349090576172
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2155.39999999851,
+    "stage": "transformation",
+    "actor": {
+      "x": 94.29930114746094,
+      "y": 300.0465087890625,
+      "width": 170.8459930419922,
+      "height": 140.45501708984375,
+      "top": 300.0465087890625,
+      "right": 265.1452941894531,
+      "bottom": 440.50152587890625,
+      "left": 94.29930114746094
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2186,
+    "stage": "transformation",
+    "actor": {
+      "x": 85.09330749511719,
+      "y": 264.1688232421875,
+      "width": 157.2047882080078,
+      "height": 129.2403564453125,
+      "top": 264.1688232421875,
+      "right": 242.298095703125,
+      "bottom": 393.4091796875,
+      "left": 85.09330749511719
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2217.10000000149,
+    "stage": "transformation",
+    "actor": {
+      "x": 78.20195007324219,
+      "y": 237.2864990234375,
+      "width": 146.96469116210938,
+      "height": 120.82180786132812,
+      "top": 237.2864990234375,
+      "right": 225.16664123535156,
+      "bottom": 358.1083068847656,
+      "left": 78.20195007324219
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2246,
+    "stage": "transformation",
+    "actor": {
+      "x": 59.44785690307617,
+      "y": 164.22352600097656,
+      "width": 119.20428466796875,
+      "height": 97.99958801269531,
+      "top": 164.22352600097656,
+      "right": 178.65214157104492,
+      "bottom": 262.2231140136719,
+      "left": 59.44785690307617
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2276.10000000149,
+    "stage": "transformation",
+    "actor": {
+      "x": 41.82925796508789,
+      "y": 95.54505920410156,
+      "width": 93.08009338378906,
+      "height": 76.52249145507812,
+      "top": 95.54505920410156,
+      "right": 134.90935134887695,
+      "bottom": 172.0675506591797,
+      "left": 41.82925796508789
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2306.39999999851,
+    "stage": "transformation",
+    "actor": {
+      "x": 31.213577270507812,
+      "y": 54.183929443359375,
+      "width": 77.3614501953125,
+      "height": 63.5999755859375,
+      "top": 54.183929443359375,
+      "right": 108.57502746582031,
+      "bottom": 117.78390502929688,
+      "left": 31.213577270507812
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2336.7000000029802,
+    "stage": "transformation",
+    "actor": {
+      "x": 25.014663696289062,
+      "y": 30.003204345703125,
+      "width": 68.15087890625,
+      "height": 56.02783203125,
+      "top": 30.003204345703125,
+      "right": 93.16554260253906,
+      "bottom": 86.03103637695312,
+      "left": 25.014663696289062
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2366,
+    "stage": "transformation",
+    "actor": {
+      "x": 23.271072387695312,
+      "y": 23.216583251953125,
+      "width": 65.57706451416016,
+      "height": 53.911865234375,
+      "top": 23.216583251953125,
+      "right": 88.84813690185547,
+      "bottom": 77.12844848632812,
+      "left": 23.271072387695312
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2396,
+    "stage": "transformation",
+    "actor": {
+      "x": 21.22399139404297,
+      "y": 15.25482177734375,
+      "width": 62.56202697753906,
+      "height": 51.43316650390625,
+      "top": 15.25482177734375,
+      "right": 83.78601837158203,
+      "bottom": 66.68798828125,
+      "left": 21.22399139404297
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2427,
+    "stage": "transformation",
+    "actor": {
+      "x": 20.54344940185547,
+      "y": 12.60028076171875,
+      "width": 61.55088806152344,
+      "height": 50.60186767578125,
+      "top": 12.60028076171875,
+      "right": 82.0943374633789,
+      "bottom": 63.2021484375,
+      "left": 20.54344940185547
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2456.10000000149,
+    "stage": "transformation",
+    "actor": {
+      "x": 20.413963317871094,
+      "y": 12.07025146484375,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.07025146484375,
+      "right": 81.7442398071289,
+      "bottom": 62.490753173828125,
+      "left": 20.413963317871094
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2488.39999999851,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2517.2000000029802,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2547.2000000029802,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2575.60000000149,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2606.5,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2636.60000000149,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2665.8000000044703,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2695.3000000044703,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2726.39999999851,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2757,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2785.60000000149,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2815.8000000044703,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2846.2000000029802,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2876.7000000029802,
+    "stage": "website-reveal",
+    "actor": {
+      "x": 20.40515899658203,
+      "y": 12.04754638671875,
+      "width": 61.33027648925781,
+      "height": 50.420501708984375,
+      "top": 12.04754638671875,
+      "right": 81.73543548583984,
+      "bottom": 62.468048095703125,
+      "left": 20.40515899658203
+    },
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": true,
+    "name": "The Hype Co.",
+    "headerName": "The Hype Co."
+  },
+  {
+    "time": 2950.39999999851,
+    "target": {
+      "x": 21,
+      "y": 12,
+      "width": 61.140625,
+      "height": 50.375,
+      "top": 12,
+      "right": 82.140625,
+      "bottom": 62.375,
+      "left": 21
+    },
+    "locked": false,
+    "headerName": "The Hype Co."
+  }
+]

@@ -1,4 +1,5 @@
 import { createContext, type MouseEvent } from 'react';
+import type { ContactMode } from '@/features/contact/contactTypes';
 import type { ServiceId } from '@/types/service';
 
 export type PreloaderStatus = 'pending' | 'exiting' | 'ready';
@@ -12,7 +13,18 @@ export interface ContactOrigin {
 }
 
 export interface ContactActionOptions {
+  mode?: ContactMode;
   serviceId?: ServiceId;
+  sourceRoute?: string;
+  sourceSection?: string;
+}
+
+export interface ContactRequest {
+  requestId: number;
+  mode?: ContactMode;
+  serviceId?: ServiceId;
+  sourceRoute: string;
+  sourceSection: string;
 }
 
 export interface ServicePreselectionRequest {
@@ -38,6 +50,8 @@ export interface InteractionContextValue {
   closeContact: () => void;
   getContactOrigin: () => ContactOrigin | null;
   triggerContactAction: (event?: MouseEvent<HTMLElement>, options?: ContactActionOptions) => void;
+  contactRequest: ContactRequest | null;
+  clearContactRequest: () => void;
   servicePreselection: ServicePreselectionRequest | null;
   clearServicePreselection: () => void;
   contactActionCount: number;
@@ -63,6 +77,8 @@ export const InteractionContext = createContext<InteractionContextValue>({
   closeContact: noop,
   getContactOrigin: () => null,
   triggerContactAction: noop,
+  contactRequest: null,
+  clearContactRequest: noop,
   servicePreselection: null,
   clearServicePreselection: noop,
   contactActionCount: 0,

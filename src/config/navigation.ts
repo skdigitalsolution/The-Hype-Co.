@@ -24,7 +24,7 @@ export const PRIMARY_NAV_ITEMS: ReadonlyArray<NavigationItem> = [
   {
     label: 'Work',
     to: APP_ROUTES.WORK,
-    implementedInPhase: 'Future Page Phase (Client Portfolio — Pending Real Assets)',
+    implementedInPhase: 'Phase 27 (Experience Gallery — Verified Projects Pending)',
   },
 ];
 

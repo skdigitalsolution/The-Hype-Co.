@@ -12,6 +12,7 @@ export interface ServiceDetailHeroConfig {
   media?: {
     videoId?: VideoAssetId;
     fallbackImageId?: CanonicalImageId;
+    videoVariant?: 'primary' | 'alternate';
     alt: string;
     disclosure: string;
   };
@@ -51,8 +52,11 @@ export interface ServiceGalleryTileConfig {
   layoutRole: 'wide' | 'feature' | 'tall' | 'supporting';
   caption: string;
   imageId?: CanonicalImageId;
+  upgradedPhotoId?: UpgradedPhotoId;
   videoId?: VideoAssetId;
   useVideoPlayer?: boolean;
+  autoPlay?: boolean;
+  videoVariant?: 'primary' | 'alternate';
   alt: string;
   aspectLabel: string;
 }
@@ -82,6 +86,7 @@ export interface ServiceProcessStage {
   step: string;
   title: string;
   description: string;
+  photoId?: UpgradedPhotoId;
 }
 
 export interface ServiceDetailProcessConfig {
@@ -105,6 +110,7 @@ export interface RelatedServiceReference {
   slug: ServiceSlug;
   title: string;
   reason: string;
+  photoId?: UpgradedPhotoId;
 }
 
 export interface ServiceDetailRelatedConfig {

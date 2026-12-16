@@ -1,0 +1,17 @@
+[
+  {
+    "conflict": true
+  },
+  {
+    "keep": "SRV-01",
+    "draft": "Phase 25 verification"
+  },
+  {
+    "switch": "SRV-08",
+    "draft": "Phase 25 verification"
+  },
+  {
+    "keyboardBefore": "true",
+    "keyboardAfter": "false"
+  }
+]

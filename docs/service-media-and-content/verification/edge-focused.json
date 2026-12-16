@@ -1,0 +1,2027 @@
+[
+  {
+    "slug": "events-live-experiences",
+    "test": "playback",
+    "selector": ".sdetail-hero-media-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 28.454559326171875,
+        "width": 699.53125,
+        "height": 393.4844055175781,
+        "top": 28.454559326171875,
+        "right": 720.265625,
+        "bottom": 421.93896484375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 27.385345458984375,
+        "width": 699.53125,
+        "height": 393.4844055175781,
+        "top": 27.385345458984375,
+        "right": 720.265625,
+        "bottom": 420.8697509765625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 27.34375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 27.34375,
+        "right": 720.265625,
+        "bottom": 420.828125,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 27.34375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 27.34375,
+        "right": 720.265625,
+        "bottom": 420.828125,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -10503.65625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": -10503.65625,
+        "right": 720.265625,
+        "bottom": -10110.171875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "test": "playback",
+    "selector": ".sdetail-gallery-tile:nth-child(5) .sdetail-gallery-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -22.71875,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -22.71875,
+        "right": 720.265625,
+        "bottom": 501.921875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -22.71875,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -22.71875,
+        "right": 720.265625,
+        "bottom": 501.921875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -22.71875,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -22.71875,
+        "right": 720.265625,
+        "bottom": 501.921875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -22.71875,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -22.71875,
+        "right": 720.265625,
+        "bottom": 501.921875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -5660.71875,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -5660.71875,
+        "right": 720.265625,
+        "bottom": -5136.078125,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/concert-audience-720p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "test": "playback",
+    "selector": ".sdetail-gallery-tile:nth-child(6) .sdetail-gallery-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 4.359375,
+        "width": 699.53125,
+        "height": 480,
+        "top": 4.359375,
+        "right": 720.265625,
+        "bottom": 484.359375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/concert-confetti-720p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 4.359375,
+        "width": 699.53125,
+        "height": 480,
+        "top": 4.359375,
+        "right": 720.265625,
+        "bottom": 484.359375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/concert-confetti-720p.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 4.359375,
+        "width": 699.53125,
+        "height": 480,
+        "top": 4.359375,
+        "right": 720.265625,
+        "bottom": 484.359375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/concert-confetti-720p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 4.359375,
+        "width": 699.53125,
+        "height": 480,
+        "top": 4.359375,
+        "right": 720.265625,
+        "bottom": 484.359375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/concert-confetti-720p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -5091.640625,
+        "width": 699.53125,
+        "height": 480,
+        "top": -5091.640625,
+        "right": 720.265625,
+        "bottom": -4611.640625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/concert-confetti-720p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "test": "scroll-forward-reverse",
+    "id": "events-detail-intro-prose",
+    "samples": [
+      {
+        "progress": 0.15217391304347827,
+        "colour": "rgb(86, 75, 70)",
+        "dash": "0.142797px, 1124.34px"
+      },
+      {
+        "progress": 0.8521739130434782,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "0px, 999999px"
+      },
+      {
+        "progress": 0.15217391304347827,
+        "colour": "rgb(86, 75, 70)",
+        "dash": "0px, 999999px"
+      }
+    ]
+  },
+  {
+    "slug": "events-live-experiences",
+    "test": "scroll-forward-reverse",
+    "id": "events-detail-process-path",
+    "samples": [
+      {
+        "progress": 0.14949037372593432,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "168.073px, 956.414px"
+      },
+      {
+        "progress": 0.8505096262740657,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "956.246px, 168.241px"
+      },
+      {
+        "progress": 0.14949037372593432,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "168.189px, 956.298px"
+      }
+    ]
+  },
+  {
+    "slug": "events-live-experiences",
+    "test": "preserved-pins",
+    "pins": []
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "test": "playback",
+    "selector": ".sdetail-gallery-tile:nth-child(5) .sdetail-gallery-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.484375,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.484375,
+        "right": 720.265625,
+        "bottom": 506.15625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/business-meeting.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.484375,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.484375,
+        "right": 720.265625,
+        "bottom": 506.15625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/business-meeting.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.484375,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.484375,
+        "right": 720.265625,
+        "bottom": 506.15625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/business-meeting.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.484375,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.484375,
+        "right": 720.265625,
+        "bottom": 506.15625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/business-meeting.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -5415.484375,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -5415.484375,
+        "right": 720.265625,
+        "bottom": -4890.84375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/business-meeting.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "test": "scroll-forward-reverse",
+    "id": "exhibitions-detail-intro-prose",
+    "samples": [
+      {
+        "progress": 0.14840989399293286,
+        "colour": "rgb(86, 76, 70)",
+        "dash": "0.149945px, 1199.51px"
+      },
+      {
+        "progress": 0.8515901060070671,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "0px, 999999px"
+      },
+      {
+        "progress": 0.14840989399293286,
+        "colour": "rgb(86, 76, 70)",
+        "dash": "0px, 999999px"
+      }
+    ]
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "test": "scroll-forward-reverse",
+    "id": "exhibitions-detail-process-path",
+    "samples": [
+      {
+        "progress": 0.14965986394557823,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "179.503px, 1020.15px"
+      },
+      {
+        "progress": 0.8503401360544217,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "1019.97px, 179.682px"
+      },
+      {
+        "progress": 0.14965986394557823,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "179.589px, 1020.07px"
+      }
+    ]
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "test": "preserved-pins",
+    "pins": []
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "test": "playback",
+    "selector": ".sdetail-gallery-tile:nth-child(5) .sdetail-gallery-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.53125,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.53125,
+        "right": 720.265625,
+        "bottom": 506.109375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/participation.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.53125,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.53125,
+        "right": 720.265625,
+        "bottom": 506.109375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/participation.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.53125,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.53125,
+        "right": 720.265625,
+        "bottom": 506.109375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/participation.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.53125,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.53125,
+        "right": 720.265625,
+        "bottom": 506.109375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/participation.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -5393.53125,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -5393.53125,
+        "right": 720.265625,
+        "bottom": -4868.890625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/participation.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "test": "scroll-forward-reverse",
+    "id": "experiential-detail-intro-prose",
+    "samples": [
+      {
+        "progress": 0.15217391304347827,
+        "colour": "rgb(86, 75, 70)",
+        "dash": "0.14237px, 1129.88px"
+      },
+      {
+        "progress": 0.8521739130434782,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "0px, 999999px"
+      },
+      {
+        "progress": 0.15217391304347827,
+        "colour": "rgb(86, 75, 70)",
+        "dash": "0px, 999999px"
+      }
+    ]
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "test": "scroll-forward-reverse",
+    "id": "experiential-detail-process-path",
+    "samples": [
+      {
+        "progress": 0.14949037372593432,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "168.891px, 961.128px"
+      },
+      {
+        "progress": 0.8505096262740657,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "960.949px, 169.07px"
+      },
+      {
+        "progress": 0.14949037372593432,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "169.011px, 961.009px"
+      }
+    ]
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "test": "preserved-pins",
+    "pins": []
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "test": "playback",
+    "selector": ".sdetail-gallery-tile:nth-child(5) .sdetail-gallery-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.265625,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.265625,
+        "right": 720.265625,
+        "bottom": 506.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/business-meeting.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.265625,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.265625,
+        "right": 720.265625,
+        "bottom": 506.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/business-meeting.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.265625,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.265625,
+        "right": 720.265625,
+        "bottom": 506.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/business-meeting.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.265625,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.265625,
+        "right": 720.265625,
+        "bottom": 506.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/business-meeting.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -5964.265625,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -5964.265625,
+        "right": 720.265625,
+        "bottom": -5439.625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/business-meeting.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "test": "playback",
+    "selector": ".sdetail-gallery-tile:nth-child(6) .sdetail-gallery-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 3.8125,
+        "width": 699.53125,
+        "height": 480,
+        "top": 3.8125,
+        "right": 720.265625,
+        "bottom": 483.8125,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/gala-party-720p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 3.8125,
+        "width": 699.53125,
+        "height": 480,
+        "top": 3.8125,
+        "right": 720.265625,
+        "bottom": 483.8125,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/gala-party-720p.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 3.8125,
+        "width": 699.53125,
+        "height": 480,
+        "top": 3.8125,
+        "right": 720.265625,
+        "bottom": 483.8125,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/gala-party-720p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 3.8125,
+        "width": 699.53125,
+        "height": 480,
+        "top": 3.8125,
+        "right": 720.265625,
+        "bottom": 483.8125,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/gala-party-720p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -5395.1875,
+        "width": 699.53125,
+        "height": 480,
+        "top": -5395.1875,
+        "right": 720.265625,
+        "bottom": -4915.1875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/events/gala-party-720p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "test": "scroll-forward-reverse",
+    "id": "mice-detail-intro-prose",
+    "samples": [
+      {
+        "progress": 0.1484375,
+        "colour": "rgb(86, 76, 70)",
+        "dash": "0.13785px, 1129.88px"
+      },
+      {
+        "progress": 0.8515625,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "0px, 999999px"
+      },
+      {
+        "progress": 0.1484375,
+        "colour": "rgb(86, 76, 70)",
+        "dash": "0px, 999999px"
+      }
+    ]
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "test": "scroll-forward-reverse",
+    "id": "mice-detail-process-path",
+    "samples": [
+      {
+        "progress": 0.14965986394557823,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "169.082px, 960.937px"
+      },
+      {
+        "progress": 0.8503401360544217,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "960.761px, 169.259px"
+      },
+      {
+        "progress": 0.14965986394557823,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "169.208px, 960.812px"
+      }
+    ]
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "test": "preserved-pins",
+    "pins": []
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "test": "playback",
+    "selector": ".sdetail-hero-media-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -10041.109375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": -10041.109375,
+        "right": 720.265625,
+        "bottom": -9647.625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "test": "playback",
+    "selector": ".sdetail-gallery-tile:nth-child(4) .sdetail-gallery-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 4.078125,
+        "width": 699.53125,
+        "height": 480,
+        "top": 4.078125,
+        "right": 720.265625,
+        "bottom": 484.078125,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/weddings/ornate-event-venue-720p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 4.078125,
+        "width": 699.53125,
+        "height": 480,
+        "top": 4.078125,
+        "right": 720.265625,
+        "bottom": 484.078125,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/weddings/ornate-event-venue-720p.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 4.078125,
+        "width": 699.53125,
+        "height": 480,
+        "top": 4.078125,
+        "right": 720.265625,
+        "bottom": 484.078125,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/weddings/ornate-event-venue-720p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 4.078125,
+        "width": 699.53125,
+        "height": 480,
+        "top": 4.078125,
+        "right": 720.265625,
+        "bottom": 484.078125,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/weddings/ornate-event-venue-720p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -4984.921875,
+        "width": 699.53125,
+        "height": 480,
+        "top": -4984.921875,
+        "right": 720.265625,
+        "bottom": -4504.921875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/weddings/ornate-event-venue-720p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "test": "scroll-forward-reverse",
+    "id": "weddings-social-celebrations-intro-prose",
+    "samples": [
+      {
+        "progress": 0.15217391304347827,
+        "colour": "rgb(86, 75, 70)",
+        "dash": "0.14237px, 1129.88px"
+      },
+      {
+        "progress": 0.8521739130434782,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "0px, 999999px"
+      },
+      {
+        "progress": 0.15217391304347827,
+        "colour": "rgb(86, 75, 70)",
+        "dash": "0px, 999999px"
+      }
+    ]
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "test": "scroll-forward-reverse",
+    "id": "weddings-social-celebrations-process-path",
+    "samples": [
+      {
+        "progress": 0.14965986394557823,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "169.081px, 960.939px"
+      },
+      {
+        "progress": 0.8503401360544217,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "960.711px, 169.309px"
+      },
+      {
+        "progress": 0.14965986394557823,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "169.205px, 960.814px"
+      }
+    ]
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "test": "preserved-pins",
+    "pins": []
+  },
+  {
+    "slug": "sports-entertainment",
+    "test": "playback",
+    "selector": ".sdetail-hero-media-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/festival-audience-720p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/festival-audience-720p.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/festival-audience-720p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/festival-audience-720p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -9082.109375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": -9082.109375,
+        "right": 720.265625,
+        "bottom": -8688.625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/festival-audience-720p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "test": "playback",
+    "selector": ".sdetail-gallery-tile:nth-child(3) .sdetail-gallery-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.671875,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.671875,
+        "right": 720.265625,
+        "bottom": 505.96875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/overhead-outdoor-concert-1080p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.671875,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.671875,
+        "right": 720.265625,
+        "bottom": 505.96875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/overhead-outdoor-concert-1080p.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.671875,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.671875,
+        "right": 720.265625,
+        "bottom": 505.96875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/overhead-outdoor-concert-1080p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -18.671875,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -18.671875,
+        "right": 720.265625,
+        "bottom": 505.96875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/overhead-outdoor-concert-1080p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -5154.671875,
+        "width": 699.53125,
+        "height": 524.640625,
+        "top": -5154.671875,
+        "right": 720.265625,
+        "bottom": -4630.03125,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/overhead-outdoor-concert-1080p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "test": "playback",
+    "selector": ".sdetail-gallery-tile:nth-child(4) .sdetail-gallery-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 4.40625,
+        "width": 699.53125,
+        "height": 480,
+        "top": 4.40625,
+        "right": 720.265625,
+        "bottom": 484.40625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/concert-confetti-720p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 4.40625,
+        "width": 699.53125,
+        "height": 480,
+        "top": 4.40625,
+        "right": 720.265625,
+        "bottom": 484.40625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/concert-confetti-720p.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 4.40625,
+        "width": 699.53125,
+        "height": 480,
+        "top": 4.40625,
+        "right": 720.265625,
+        "bottom": 484.40625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/concert-confetti-720p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 4.40625,
+        "width": 699.53125,
+        "height": 480,
+        "top": 4.40625,
+        "right": 720.265625,
+        "bottom": 484.40625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/concert-confetti-720p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -4585.59375,
+        "width": 699.53125,
+        "height": 480,
+        "top": -4585.59375,
+        "right": 720.265625,
+        "bottom": -4105.59375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/concerts/concert-confetti-720p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "test": "scroll-forward-reverse",
+    "id": "sports-entertainment-intro-prose",
+    "samples": [
+      {
+        "progress": 0.15217391304347827,
+        "colour": "rgb(86, 75, 70)",
+        "dash": "0.140548px, 1124.35px"
+      },
+      {
+        "progress": 0.8521739130434782,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "0px, 999999px"
+      },
+      {
+        "progress": 0.15217391304347827,
+        "colour": "rgb(86, 75, 70)",
+        "dash": "0px, 999999px"
+      }
+    ]
+  },
+  {
+    "slug": "sports-entertainment",
+    "test": "scroll-forward-reverse",
+    "id": "sports-entertainment-process-path",
+    "samples": [
+      {
+        "progress": 0.14949037372593432,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "168.072px, 956.415px"
+      },
+      {
+        "progress": 0.8505096262740657,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "956.278px, 168.209px"
+      },
+      {
+        "progress": 0.14949037372593432,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "168.186px, 956.301px"
+      }
+    ]
+  },
+  {
+    "slug": "sports-entertainment",
+    "test": "preserved-pins",
+    "pins": []
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "test": "playback",
+    "selector": ".sdetail-hero-media-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/dj-led-stage-720p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/dj-led-stage-720p.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/dj-led-stage-720p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/dj-led-stage-720p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -9750.109375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": -9750.109375,
+        "right": 720.265625,
+        "bottom": -9356.625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/dj-led-stage-720p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "test": "playback",
+    "selector": ".sdetail-gallery-tile:nth-child(1) .sdetail-gallery-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.375,
+        "right": 720.265625,
+        "bottom": 440.859375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/dj-led-stage-720p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.375,
+        "right": 720.265625,
+        "bottom": 440.859375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/dj-led-stage-720p.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.375,
+        "right": 720.265625,
+        "bottom": 440.859375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/dj-led-stage-720p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.375,
+        "right": 720.265625,
+        "bottom": 440.859375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/dj-led-stage-720p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -6441.625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": -6441.625,
+        "right": 720.265625,
+        "bottom": -6048.140625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/videos/festivals/dj-led-stage-720p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "test": "scroll-forward-reverse",
+    "id": "digital-integrated-communication-intro-prose",
+    "samples": [
+      {
+        "progress": 0.15217391304347827,
+        "colour": "rgb(86, 75, 70)",
+        "dash": "0.146346px, 1199.51px"
+      },
+      {
+        "progress": 0.8521739130434782,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "0px, 999999px"
+      },
+      {
+        "progress": 0.15217391304347827,
+        "colour": "rgb(86, 75, 70)",
+        "dash": "0px, 999999px"
+      }
+    ]
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "test": "scroll-forward-reverse",
+    "id": "digital-integrated-communication-process-path",
+    "samples": [
+      {
+        "progress": 0.14949037372593432,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "179.31px, 1020.35px"
+      },
+      {
+        "progress": 0.8505096262740657,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "1020.13px, 179.53px"
+      },
+      {
+        "progress": 0.14949037372593432,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "179.384px, 1020.27px"
+      }
+    ]
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "test": "preserved-pins",
+    "pins": []
+  },
+  {
+    "slug": "pr-media-engagement",
+    "test": "playback",
+    "selector": ".sdetail-hero-media-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/press-briefing.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/press-briefing.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/press-briefing.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.890625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.890625,
+        "right": 720.265625,
+        "bottom": 441.375,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/press-briefing.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -9066.109375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": -9066.109375,
+        "right": 720.265625,
+        "bottom": -8672.625,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/press-briefing.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "test": "playback",
+    "selector": ".sdetail-gallery-tile:nth-child(1) .sdetail-gallery-frame",
+    "loaded": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.9375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.9375,
+        "right": 720.265625,
+        "bottom": 441.421875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/press-briefing.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.9375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.9375,
+        "right": 720.265625,
+        "bottom": 441.421875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/press-briefing.mp4",
+      "playing": 0
+    },
+    "resumed": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.9375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.9375,
+        "right": 720.265625,
+        "bottom": 441.421875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": false,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/press-briefing.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": 47.9375,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": 47.9375,
+        "right": 720.265625,
+        "bottom": 441.421875,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/press-briefing.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "rect": {
+        "x": 20.734375,
+        "y": -6162.0625,
+        "width": 699.53125,
+        "height": 393.484375,
+        "top": -6162.0625,
+        "right": 720.265625,
+        "bottom": -5768.578125,
+        "left": 20.734375
+      },
+      "ready": 4,
+      "paused": true,
+      "muted": true,
+      "inline": true,
+      "url": "http://127.0.0.1:4179/assets/service-media/press-briefing.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "test": "scroll-forward-reverse",
+    "id": "pr-media-engagement-intro-prose",
+    "samples": [
+      {
+        "progress": 0.1517509727626459,
+        "colour": "rgb(86, 75, 70)",
+        "dash": "0.140548px, 1124.35px"
+      },
+      {
+        "progress": 0.8482490272373541,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "0px, 999999px"
+      },
+      {
+        "progress": 0.1517509727626459,
+        "colour": "rgb(86, 75, 70)",
+        "dash": "0px, 999999px"
+      }
+    ]
+  },
+  {
+    "slug": "pr-media-engagement",
+    "test": "scroll-forward-reverse",
+    "id": "pr-media-engagement-process-path",
+    "samples": [
+      {
+        "progress": 0.14965986394557823,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "168.263px, 956.224px"
+      },
+      {
+        "progress": 0.8503401360544217,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "956.01px, 168.477px"
+      },
+      {
+        "progress": 0.14965986394557823,
+        "colour": "rgb(0, 0, 0)",
+        "dash": "168.377px, 956.11px"
+      }
+    ]
+  },
+  {
+    "slug": "pr-media-engagement",
+    "test": "preserved-pins",
+    "pins": []
+  },
+  {
+    "test": "overview-all-eight",
+    "features": 8,
+    "links": 8,
+    "labels": [],
+    "images": [
+      "/assets/visual-upgrade/photography/photo-conference-hall-1280w.webp",
+      "/assets/service-media/exhibition-hall-1280w.webp",
+      "/assets/service-media/participation-1280w.webp",
+      "/assets/visual-upgrade/photography/photo-meeting-circle-1280w.webp",
+      "/assets/service-media/wedding-mandap-1280w.webp",
+      "/assets/posters/festival-audience-poster.webp",
+      "/assets/visual-upgrade/photography/photo-stage-lighting-1280w.webp",
+      "/assets/visual-upgrade/photography/photo-press-briefing-1280w.webp"
+    ],
+    "nav": true
+  },
+  {
+    "test": "shared-page-regression",
+    "path": "/",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "intro": false
+  },
+  {
+    "test": "shared-page-regression",
+    "path": "/about",
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "intro": false
+  }
+]

@@ -1,4 +1,5 @@
 import type { ServiceDetailProcessConfig } from '../types/serviceDetail.types';
+import { ServicePhoto } from './ServicePhoto';
 
 interface ServiceProcessSectionProps {
   process: ServiceDetailProcessConfig;
@@ -92,6 +93,7 @@ export function ServiceProcessSection({ process }: ServiceProcessSectionProps) {
           <ol className="sdetail-process-grid">
             {process.stages.map((stage) => (
               <li key={stage.step} className="sdetail-process-card" data-sdetail-process-card>
+                {stage.photoId ? <ServicePhoto id={stage.photoId} /> : null}
                 <span className="sdetail-process-step">{stage.step}</span>
                 <h3>{stage.title}</h3>
                 <p>{stage.description}</p>

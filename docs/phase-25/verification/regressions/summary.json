@@ -1,0 +1,215 @@
+{
+  "viewports": 15,
+  "overflow": [],
+  "lifecycle": {
+    "transitions": 110,
+    "duplicateIds": [],
+    "detached": [],
+    "orphanedSamples": [
+      {
+        "cycle": 1,
+        "path": "/services",
+        "h1": 1,
+        "footer": 1,
+        "intro": false,
+        "locked": false,
+        "detached": 0,
+        "duplicateIds": [],
+        "orphanedObservers": 4,
+        "lenisRoots": 1,
+        "ticker": 2,
+        "nestedSplitMasks": 0,
+        "broken": []
+      },
+      {
+        "cycle": 4,
+        "path": "/services/pr-media-engagement",
+        "h1": 1,
+        "footer": 1,
+        "intro": false,
+        "locked": false,
+        "detached": 0,
+        "duplicateIds": [],
+        "orphanedObservers": 2,
+        "lenisRoots": 1,
+        "ticker": 2,
+        "nestedSplitMasks": 0,
+        "broken": []
+      },
+      {
+        "cycle": 7,
+        "path": "/services/weddings-social-celebrations",
+        "h1": 1,
+        "footer": 1,
+        "intro": false,
+        "locked": false,
+        "detached": 0,
+        "duplicateIds": [],
+        "orphanedObservers": 2,
+        "lenisRoots": 1,
+        "ticker": 2,
+        "nestedSplitMasks": 0,
+        "broken": []
+      },
+      {
+        "cycle": 7,
+        "path": "/services/sports-entertainment",
+        "h1": 1,
+        "footer": 1,
+        "intro": false,
+        "locked": false,
+        "detached": 0,
+        "duplicateIds": [],
+        "orphanedObservers": 3,
+        "lenisRoots": 1,
+        "ticker": 2,
+        "nestedSplitMasks": 0,
+        "broken": []
+      }
+    ],
+    "broken": [],
+    "locks": [],
+    "replays": [],
+    "footerCounts": [
+      1
+    ],
+    "tickerCounts": [
+      3,
+      2
+    ]
+  },
+  "performance": [
+    {
+      "w": 1440,
+      "lcp": {
+        "min": 280,
+        "max": 424
+      },
+      "fcp": {
+        "min": 108,
+        "max": 176
+      },
+      "cls": {
+        "min": 0,
+        "max": 0.015045590448575745
+      },
+      "bytes": {
+        "min": 3617528,
+        "max": 3617528
+      },
+      "requests": {
+        "min": 25,
+        "max": 25
+      },
+      "maxPlaying": 1,
+      "missingLcp": 0
+    },
+    {
+      "w": 390,
+      "lcp": {
+        "min": 220,
+        "max": 380
+      },
+      "fcp": {
+        "min": 104,
+        "max": 212
+      },
+      "cls": {
+        "min": 0.0002172294880721803,
+        "max": 0.0002172294880721803
+      },
+      "bytes": {
+        "min": 2965914,
+        "max": 3490202
+      },
+      "requests": {
+        "min": 25,
+        "max": 25
+      },
+      "maxPlaying": 1,
+      "missingLcp": 0
+    }
+  ],
+  "interactions": [
+    {
+      "category": 0,
+      "expanded": "false"
+    },
+    {
+      "category": 1,
+      "expanded": "true"
+    },
+    {
+      "category": 2,
+      "expanded": "true"
+    },
+    {
+      "category": 3,
+      "expanded": "true"
+    },
+    {
+      "contactService": "SRV-07"
+    },
+    {
+      "focusRestored": true,
+      "locked": false
+    },
+    {
+      "playing": 1
+    },
+    {
+      "overlayPlaying": 0
+    },
+    {
+      "reducedPlaying": 0
+    },
+    {
+      "unnamed": 0
+    }
+  ],
+  "settled": [
+    {
+      "path": "/services/digital-integrated-communication",
+      "orphanedObservers": 0,
+      "detached": 0,
+      "duplicateIds": [],
+      "ticker": 2,
+      "lenisRoots": 1
+    },
+    {
+      "path": "/about",
+      "orphanedObservers": 0,
+      "detached": 0,
+      "duplicateIds": [],
+      "ticker": 2,
+      "lenisRoots": 1
+    },
+    {
+      "path": "/services/sports-entertainment",
+      "orphanedObservers": 0,
+      "detached": 0,
+      "duplicateIds": [],
+      "ticker": 2,
+      "lenisRoots": 1
+    },
+    {
+      "path": "/services/digital-integrated-communication",
+      "orphanedObservers": 0,
+      "detached": 0,
+      "duplicateIds": [],
+      "ticker": 2,
+      "lenisRoots": 1
+    }
+  ],
+  "distPrivate": [],
+  "routeChunks": [
+    {
+      "p": "dist/assets/DigitalVisualPage-2vYoYVdc.js",
+      "bytes": 9532
+    },
+    {
+      "p": "dist/assets/DigitalVisualPage-JUx9a8ml.css",
+      "bytes": 1420
+    }
+  ]
+}

@@ -13,6 +13,7 @@ export interface CompanyConfig {
     emailHref: string;
     /** Missing client data — kept undefined until confirmed. */
     streetAddress: string | undefined;
+    mapUrl: string | undefined;
     officeHours: string | undefined;
     whatsappUrl: string | undefined;
   };

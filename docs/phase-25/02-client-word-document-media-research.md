@@ -1,0 +1,3 @@
+# Client documents
+Inspected both original DOCX ZIP containers, word/document.xml and word/_rels/document.xml.rels on 2026-12-16. THE HYPE CO..docx confirms event management, exhibitions, brand activations and production; concept and design through on-ground execution. Neither document contains word/media assets or embedded videos. No original document was modified.
+The numbered stock guide explicitly lists Digital & Integrated Communication and recommends Pexels 22669860 as supporting auditorium imagery. Its own recommendation is to obtain genuine interactive-tech/LED project media. Existing IMG-01 satisfies the supporting auditorium role. The document thumbnail is a preview, not a project asset. Zero new embedded project assets extracted.

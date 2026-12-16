@@ -65,7 +65,10 @@ function Gallery() {
       alt: 'Floral decoration on a celebration stage',
     },
     { src: VIDEO_REGISTRY['VID-11'].posterUrl, alt: 'Confetti above a concert audience' },
-    { src: VIDEO_REGISTRY['VID-13'].posterUrl, alt: 'An illuminated event stage' },
+    {
+      src: UPGRADED_PHOTO_REGISTRY['PHOTO-EXHIBITION-HALL'].variants[768].url,
+      alt: 'Visitors exploring modular displays in an exhibition hall',
+    },
   ];
   return (
     <section className="about-gallery" ref={ref} aria-labelledby="gallery-title">
@@ -479,7 +482,13 @@ export function Component() {
             <li key={service.id}>{service.title}</li>
           ))}
         </ul>
-        <MagneticCTA size="lg" onClick={triggerContactAction} dialogId="global-contact" />
+        <MagneticCTA
+          size="lg"
+          onClick={(event) =>
+            triggerContactAction(event, { mode: 'contact', sourceSection: 'about-closing' })
+          }
+          dialogId="global-contact"
+        />
       </section>
       <Footer />
     </div>

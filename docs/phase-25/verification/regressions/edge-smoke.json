@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "w": 1440,
+      "title": "Digital & Integrated Communication | The Hype Co.",
+      "h1": 1,
+      "footer": 1,
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "w": 390,
+      "title": "Digital & Integrated Communication | The Hype Co.",
+      "h1": 1,
+      "footer": 1,
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "path": "/services",
+      "title": "Digital & Integrated Communication | The Hype Co.",
+      "h1": 1,
+      "footer": 1,
+      "locked": false
+    },
+    {
+      "path": "/services/digital-integrated-communication",
+      "title": "Digital & Integrated Communication | The Hype Co.",
+      "h1": 1,
+      "footer": 1,
+      "locked": false
+    },
+    {
+      "path": "/work",
+      "title": "Scheduled Future Page | The Hype Co.",
+      "h1": 1,
+      "footer": 0,
+      "locked": false
+    },
+    {
+      "path": "/work/example",
+      "title": "Scheduled Future Page | The Hype Co.",
+      "h1": 1,
+      "footer": 0,
+      "locked": false
+    },
+    {
+      "path": "/contact",
+      "title": "Scheduled Future Page | The Hype Co.",
+      "h1": 1,
+      "footer": 0,
+      "locked": false
+    },
+    {
+      "back": "/work/example"
+    },
+    {
+      "forward": "/contact"
+    }
+  ],
+  "errors": []
+}

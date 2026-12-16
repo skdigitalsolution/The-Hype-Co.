@@ -1,9 +1,10 @@
-import { useLayoutEffect, useRef, type KeyboardEvent } from 'react';
+import { useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { useLocation } from 'react-router';
 import { gsap } from '@/animations/core/gsap';
 import { MOTION_DURATION, MOTION_EASE } from '@/animations/presets/motionTokens';
 import { COMPANY_CONFIG } from '@/config/company';
 import { BRAND_LOGO } from '@/data/assets';
+import { CONTACT_MODAL_COPY } from '@/features/contact/contactModes';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { ContactForm } from './ContactForm';
@@ -20,6 +21,7 @@ export function ContactModal() {
   const { key: routeKey } = useLocation();
   const { isContactOpen, closeContact, getContactOrigin, unlockScroll } = useInteraction();
   const reduced = useReducedMotion();
+  const [directCopyStatus, setDirectCopyStatus] = useState('');
 
   useLayoutEffect(() => {
     const dialog = dialogRef.current;
@@ -34,6 +36,7 @@ export function ContactModal() {
       dialog.close();
       delete dialog.dataset.phase;
       openingRoute.current = null;
+      setDirectCopyStatus('');
 
       const target =
         trigger?.isConnected && trigger.getClientRects().length
@@ -119,7 +122,18 @@ export function ContactModal() {
     }
   }
 
-  const { contact, brandName } = COMPANY_CONFIG;
+  async function copyDirectDetails() {
+    const { brandName, proprietor, region, primaryMarket, contact } = COMPANY_CONFIG;
+    const summary = `${brandName} (${proprietor}) — ${primaryMarket}, ${region}\nEmail: ${contact.email}\nPhone: ${contact.phoneDisplay}`;
+    try {
+      await navigator.clipboard.writeText(summary);
+      setDirectCopyStatus('Contact details copied.');
+    } catch {
+      setDirectCopyStatus('Clipboard unavailable. Use Email Us or Call Us directly.');
+    }
+  }
+
+  const { contact, brandName, proprietor, region, primaryMarket } = COMPANY_CONFIG;
 
   return (
     <dialog
@@ -128,6 +142,7 @@ export function ContactModal() {
       className="contact-modal"
       aria-modal="true"
       aria-labelledby="contact-heading"
+      aria-describedby="contact-modal-description"
       onKeyDown={containTab}
       onCancel={(event) => {
         event.preventDefault();
@@ -154,15 +169,52 @@ export function ContactModal() {
           <div className="contact-layout">
             <div className="contact-intro">
               <h2 id="contact-heading">
-                <span>Let&apos;s create</span> <span>some hype.</span>
+                <span>{CONTACT_MODAL_COPY.headingLines[0]}</span>{' '}
+                <span>{CONTACT_MODAL_COPY.headingLines[1]}</span>
               </h2>
-              <p>Tell us a little about your next event.</p>
-              <div className="contact-direct">
-                <a href={contact.emailHref}>{contact.email}</a>
-                <a href={contact.phoneHref}>{contact.phoneDisplay}</a>
+              <p id="contact-modal-description">{CONTACT_MODAL_COPY.supportingCopy}</p>
+              <div className="contact-direct" aria-label="Direct company contact actions">
+                <a href={contact.emailHref} className="contact-direct-link">
+                  Email Us: {contact.email}
+                </a>
+                <a href={contact.phoneHref} className="contact-direct-link">
+                  Call Us: {contact.phoneDisplay}
+                </a>
+                {contact.whatsappUrl ? (
+                  <a
+                    href={contact.whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="contact-direct-link"
+                  >
+                    WhatsApp
+                  </a>
+                ) : null}
+                <button
+                  type="button"
+                  className="contact-copy-direct"
+                  onClick={() => void copyDirectDetails()}
+                >
+                  Copy contact info
+                </button>
               </div>
+              <p className="contact-region-meta">
+                Operating region: {primaryMarket}, {region} · Contact: {proprietor}
+              </p>
+              {contact.streetAddress && contact.mapUrl ? (
+                <p className="contact-region-meta">
+                  <a href={contact.mapUrl} target="_blank" rel="noopener noreferrer">
+                    {contact.streetAddress}
+                  </a>
+                </p>
+              ) : null}
+              {directCopyStatus ? (
+                <p className="contact-direct-status" role="status">
+                  {directCopyStatus}
+                </p>
+              ) : null}
             </div>
-            <ContactForm />
+            <ContactForm scrollContainerRef={scrollRef} />
           </div>
         </div>
       </div>

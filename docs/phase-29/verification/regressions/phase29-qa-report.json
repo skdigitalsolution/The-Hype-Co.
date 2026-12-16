@@ -1,0 +1,569 @@
+{
+  "generatedAt": "2026-12-16T08:49:07.911Z",
+  "unconfiguredDistChecks": {
+    "domAuditContact": {
+      "hasCompanyField": false,
+      "submitTextContact": "Submit Enquiry",
+      "hasReviewText": false,
+      "hasPrivacyNotice": true,
+      "hasOldDraftNotice": false,
+      "hasDirectEmailLink": true,
+      "consentCheckedDefault": false
+    },
+    "submitTextQuote": "Send Quote Request",
+    "invalidFocus": "contact-fullName",
+    "unconfiguredErrorCheck": {
+      "showsErrorMsg": true,
+      "showsFakeSuccess": false,
+      "preservedName": "आरव शर्मा",
+      "preservedEmail": "qa-visitor@example.invalid",
+      "urlHasMailto": false
+    },
+    "pastDateError": "! Choose today or a future date (on or after 16 Dec 2026), or mark Not decided yet."
+  },
+  "viewports15": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "tier": "desktop",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "tier": "desktop",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 1280,
+      "h": 800,
+      "tier": "desktop",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 1024,
+      "h": 768,
+      "tier": "tablet",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 992,
+      "h": 800,
+      "tier": "desktop",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 991,
+      "h": 800,
+      "tier": "tablet",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "tier": "tablet",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 767,
+      "h": 844,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 480,
+      "h": 844,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 479,
+      "h": 844,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 430,
+      "h": 932,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 375,
+      "h": 812,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    },
+    {
+      "w": 568,
+      "h": 320,
+      "tier": "mobile",
+      "contactVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "closeVisible": true
+      },
+      "quoteVp": {
+        "docOverflow": false,
+        "modalOverflow": false,
+        "quoteFieldsCount": 6
+      }
+    }
+  ],
+  "nativeZoomChrome": [
+    {
+      "zoomPct": 100,
+      "docOverflow": false,
+      "modalOverflow": false
+    },
+    {
+      "zoomPct": 125,
+      "docOverflow": false,
+      "modalOverflow": false
+    },
+    {
+      "zoomPct": 150,
+      "docOverflow": false,
+      "modalOverflow": false
+    },
+    {
+      "zoomPct": 200,
+      "docOverflow": false,
+      "modalOverflow": false
+    }
+  ],
+  "nativeZoomEdge": [
+    {
+      "zoomPct": 100,
+      "docOverflow": false,
+      "modalOverflow": false
+    },
+    {
+      "zoomPct": 125,
+      "docOverflow": false,
+      "modalOverflow": false
+    },
+    {
+      "zoomPct": 150,
+      "docOverflow": false,
+      "modalOverflow": false
+    },
+    {
+      "zoomPct": 200,
+      "docOverflow": false,
+      "modalOverflow": false
+    }
+  ],
+  "all8ServicesPreselection": [
+    {
+      "route": "/services/events-live-experiences",
+      "expected": "SRV-01",
+      "actualService": "SRV-01",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "expected": "SRV-02",
+      "actualService": "SRV-02",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/experiential-marketing-brand-activations",
+      "expected": "SRV-03",
+      "actualService": "SRV-03",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/mice-corporate-travel",
+      "expected": "SRV-04",
+      "actualService": "SRV-04",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/weddings-social-celebrations",
+      "expected": "SRV-05",
+      "actualService": "SRV-05",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/sports-entertainment",
+      "expected": "SRV-06",
+      "actualService": "SRV-06",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/digital-integrated-communication",
+      "expected": "SRV-07",
+      "actualService": "SRV-07",
+      "actualMode": "tab-quote"
+    },
+    {
+      "route": "/services/pr-media-engagement",
+      "expected": "SRV-08",
+      "actualService": "SRV-08",
+      "actualMode": "tab-quote"
+    }
+  ],
+  "draftConflict": {
+    "bannerShown": true,
+    "keptCurrent": "SRV-01"
+  },
+  "lightboxCoordination": {
+    "lightboxStillOpen": false,
+    "contactOpen": true,
+    "contactMode": "tab-quote",
+    "selectedService": "SRV-01"
+  },
+  "cycles12RouteChrome": [
+    {
+      "path": "/",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "path": "/about",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "path": "/services",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "path": "/work",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "path": "/services/events-live-experiences",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "path": "/services/exhibitions-trade-shows-conferences",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "path": "/services/experiential-marketing-brand-activations",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "path": "/services/mice-corporate-travel",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "path": "/services/weddings-social-celebrations",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "path": "/services/sports-entertainment",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "path": "/services/digital-integrated-communication",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    },
+    {
+      "path": "/services/pr-media-engagement",
+      "footerCount": 1,
+      "overflow": false,
+      "preloader": false
+    }
+  ],
+  "cycles12RouteEdge": [
+    {
+      "path": "/",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "path": "/about",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "path": "/services",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "path": "/work",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "path": "/services/events-live-experiences",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "path": "/services/exhibitions-trade-shows-conferences",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "path": "/services/experiential-marketing-brand-activations",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "path": "/services/mice-corporate-travel",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "path": "/services/weddings-social-celebrations",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "path": "/services/sports-entertainment",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "path": "/services/digital-integrated-communication",
+      "footerCount": 1,
+      "overflow": false
+    },
+    {
+      "path": "/services/pr-media-engagement",
+      "footerCount": 1,
+      "overflow": false
+    }
+  ],
+  "mockedEmailJsTransport": {
+    "requestsCaptured": 3,
+    "contactRequestPayload": {
+      "lib_version": "5.0.3",
+      "user_id": "pk_test_hype",
+      "service_id": "svc_test_hype",
+      "template_id": "tpl_contact_hype",
+      "template_params": {
+        "to_email": "connectjavedkshaikh@gmail.com",
+        "reply_to": "priya@example.invalid",
+        "email_subject": "New Website Enquiry | The Hype Co.",
+        "enquiry_type": "Contact Us",
+        "from_name": "Priya Nair",
+        "from_email": "priya@example.invalid",
+        "phone": "+91 9820605638",
+        "service_id": "SRV-01",
+        "service_name": "Events & Live Experiences",
+        "message": "Need live experience staging support in Mumbai.",
+        "source_route": "/",
+        "source_section": "desktop-header"
+      }
+    },
+    "quoteRequestPayload": {
+      "lib_version": "5.0.3",
+      "user_id": "pk_test_hype",
+      "service_id": "svc_test_hype",
+      "template_id": "tpl_quote_hype",
+      "template_params": {
+        "to_email": "connectjavedkshaikh@gmail.com",
+        "reply_to": "rohan@example.invalid",
+        "email_subject": "New Quote Request | The Hype Co.",
+        "enquiry_type": "Get a Quote",
+        "from_name": "Rohan Mehta",
+        "from_email": "rohan@example.invalid",
+        "phone": "+91 9820605638",
+        "service_id": "SRV-02",
+        "service_name": "Exhibitions, Trade Shows & Conferences",
+        "message": "Need a two-sided pavilion with truss lighting.",
+        "source_route": "/",
+        "source_section": "desktop-header",
+        "event_date_status": "tentative",
+        "event_date": "15 Aug 2027 (Tentative)",
+        "venue_status": "tentative",
+        "venue_location": "Bombay Exhibition Centre (Tentative)",
+        "audience_size": "501–1,000 guests",
+        "budget_range": "₹10–25 lakh"
+      }
+    },
+    "duringLoading": {
+      "btnText": "Sending Enquiry...",
+      "disabled": true
+    },
+    "contactSuccessView": {
+      "heading": "THANK YOU!",
+      "body": "Your enquiry has been submitted successfully.",
+      "cta": "Back to Website"
+    },
+    "clearedAfterSuccess": {
+      "fullName": "",
+      "email": "",
+      "message": ""
+    },
+    "quoteErrorState": {
+      "errorText": "Unable to send your enquiry. Please try again.",
+      "preservedVenue": "Bombay Exhibition Centre",
+      "preservedName": "Rohan Mehta",
+      "btnEnabled": true
+    },
+    "quoteRetrySuccess": "THANK YOU!"
+  },
+  "unconfiguredConsoleLogs": [
+    "[ContactModal] EmailJS configuration missing (VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_CONTACT_TEMPLATE_ID, VITE_EMAILJS_QUOTE_TEMPLATE_ID, VITE_EMAILJS_PUBLIC_KEY). Request to EmailJS API was not sent."
+  ],
+  "mockedErrorConsoleLogs": [
+    "[ContactModal] EmailJS request failed (status=500): EmailJS error"
+  ],
+  "consoleErrors": [],
+  "failedAssets": []
+}

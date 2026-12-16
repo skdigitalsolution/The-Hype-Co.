@@ -1,0 +1,408 @@
+[
+  {
+    "w": 1440,
+    "f": 0,
+    "reverse": false,
+    "path": "stroke-dashoffset: 0.002; stroke-dasharray: 0px, 999999px;",
+    "cards": [
+      {
+        "current": "true",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      }
+    ],
+    "trigger": 0
+  },
+  {
+    "w": 1440,
+    "f": 0.25,
+    "reverse": false,
+    "path": "stroke-dashoffset: 0.00075; stroke-dasharray: 299.52px, 900.137px;",
+    "cards": [
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "true",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      }
+    ],
+    "trigger": 0.24969249692496925
+  },
+  {
+    "w": 1440,
+    "f": 0.5,
+    "reverse": false,
+    "path": "stroke-dashoffset: 0.000499; stroke-dasharray: 600.516px, 599.14px;",
+    "cards": [
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "true",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      }
+    ],
+    "trigger": 0.5006150061500615
+  },
+  {
+    "w": 1440,
+    "f": 0.75,
+    "reverse": false,
+    "path": "stroke-dashoffset: 0.00025; stroke-dasharray: 900.037px, 299.62px;",
+    "cards": [
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "true",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      }
+    ],
+    "trigger": 0.7503075030750308
+  },
+  {
+    "w": 1440,
+    "f": 1,
+    "reverse": false,
+    "path": "stroke-dashoffset: 0; stroke-dasharray: 1199.56px, 0.1px;",
+    "cards": [
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "true",
+        "complete": "true"
+      }
+    ],
+    "trigger": 1
+  },
+  {
+    "w": 1440,
+    "f": 0.5,
+    "reverse": true,
+    "path": "stroke-dashoffset: 0.000499; stroke-dasharray: 600.516px, 599.14px;",
+    "cards": [
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "true",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      }
+    ],
+    "trigger": 0.5006150061500615
+  },
+  {
+    "w": 1440,
+    "f": 0,
+    "reverse": true,
+    "path": "stroke-dashoffset: 0.002; stroke-dasharray: 0px, 999999px;",
+    "cards": [
+      {
+        "current": "true",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      }
+    ],
+    "trigger": 0
+  },
+  {
+    "w": 390,
+    "f": 0,
+    "reverse": false,
+    "path": "stroke-dashoffset: 0.002; stroke-dasharray: 0px, 999999px;",
+    "cards": [
+      {
+        "current": "true",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      }
+    ],
+    "trigger": 0
+  },
+  {
+    "w": 390,
+    "f": 0.25,
+    "reverse": false,
+    "path": "stroke-dashoffset: 0.00075; stroke-dasharray: 299.774px, 899.882px;",
+    "cards": [
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "true",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      }
+    ],
+    "trigger": 0.24990403071017275
+  },
+  {
+    "w": 390,
+    "f": 0.5,
+    "reverse": false,
+    "path": "stroke-dashoffset: 0.0005; stroke-dasharray: 600.009px, 599.648px;",
+    "cards": [
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "true",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      }
+    ],
+    "trigger": 0.5001919385796545
+  },
+  {
+    "w": 390,
+    "f": 0.75,
+    "reverse": false,
+    "path": "stroke-dashoffset: 0.00025; stroke-dasharray: 899.782px, 299.874px;",
+    "cards": [
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "true",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      }
+    ],
+    "trigger": 0.7500959692898272
+  },
+  {
+    "w": 390,
+    "f": 1,
+    "reverse": false,
+    "path": "stroke-dashoffset: 0; stroke-dasharray: 1199.56px, 0.1px;",
+    "cards": [
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "true",
+        "complete": "true"
+      }
+    ],
+    "trigger": 1
+  },
+  {
+    "w": 390,
+    "f": 0.5,
+    "reverse": true,
+    "path": "stroke-dashoffset: 0.0005; stroke-dasharray: 600.009px, 599.648px;",
+    "cards": [
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "false",
+        "complete": "true"
+      },
+      {
+        "current": "true",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      }
+    ],
+    "trigger": 0.5001919385796545
+  },
+  {
+    "w": 390,
+    "f": 0,
+    "reverse": true,
+    "path": "stroke-dashoffset: 0.002; stroke-dasharray: 0px, 999999px;",
+    "cards": [
+      {
+        "current": "true",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      },
+      {
+        "current": "false",
+        "complete": "false"
+      }
+    ],
+    "trigger": 0
+  }
+]

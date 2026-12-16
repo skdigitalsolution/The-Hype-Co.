@@ -1,0 +1,437 @@
+{
+  "method": "Local production preview, cache disabled; mobile viewport emulation, no CPU/network throttling. Actual reload preloader included.",
+  "rows": [
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 0,
+      "lcp": [
+        {
+          "ms": 192,
+          "element": "DIV.min-h-screen bg-brand-cream p-8",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 360,
+          "element": "SPAN.work-hero-line",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 392,
+          "element": "IMG.",
+          "url": "http://127.0.0.1:4181/assets/sports-entertainment/stage-setup-prep-768w.webp",
+          "alt": "Prepared empty stage floor with access ladders, suspended curtain borders and wall-mounted production lights prior to audience entry",
+          "id": ""
+        }
+      ],
+      "cls": 0.004208133131322874,
+      "long": [
+        59
+      ],
+      "fcp": 192,
+      "requests": 23,
+      "bytes": 678978,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 1,
+      "lcp": [
+        {
+          "ms": 332,
+          "element": "DIV.min-h-screen bg-brand-cream p-8",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 568,
+          "element": "SPAN.work-hero-line",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 904,
+          "element": "IMG.",
+          "url": "http://127.0.0.1:4181/assets/sports-entertainment/stage-setup-prep-768w.webp",
+          "alt": "Prepared empty stage floor with access ladders, suspended curtain borders and wall-mounted production lights prior to audience entry",
+          "id": ""
+        }
+      ],
+      "cls": 0.004208133131322874,
+      "long": [
+        60
+      ],
+      "fcp": 332,
+      "requests": 23,
+      "bytes": 678978,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 2,
+      "lcp": [
+        {
+          "ms": 404,
+          "element": "DIV.min-h-screen bg-brand-cream p-8",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 640,
+          "element": "SPAN.work-hero-line",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 1292,
+          "element": "IMG.",
+          "url": "http://127.0.0.1:4181/assets/sports-entertainment/stage-setup-prep-768w.webp",
+          "alt": "Prepared empty stage floor with access ladders, suspended curtain borders and wall-mounted production lights prior to audience entry",
+          "id": ""
+        }
+      ],
+      "cls": 0.004208133131322874,
+      "long": [],
+      "fcp": 404,
+      "requests": 23,
+      "bytes": 678978,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 3,
+      "lcp": [
+        {
+          "ms": 484,
+          "element": "DIV.min-h-screen bg-brand-cream p-8",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 1036,
+          "element": "SPAN.work-hero-line",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 1320,
+          "element": "IMG.",
+          "url": "http://127.0.0.1:4181/assets/sports-entertainment/stage-setup-prep-768w.webp",
+          "alt": "Prepared empty stage floor with access ladders, suspended curtain borders and wall-mounted production lights prior to audience entry",
+          "id": ""
+        }
+      ],
+      "cls": 0.004208133131322874,
+      "long": [
+        78
+      ],
+      "fcp": 484,
+      "requests": 23,
+      "bytes": 678978,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 4,
+      "lcp": [
+        {
+          "ms": 560,
+          "element": "SPAN.work-hero-line",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 876,
+          "element": "IMG.",
+          "url": "http://127.0.0.1:4181/assets/sports-entertainment/stage-setup-prep-768w.webp",
+          "alt": "Prepared empty stage floor with access ladders, suspended curtain borders and wall-mounted production lights prior to audience entry",
+          "id": ""
+        }
+      ],
+      "cls": 0.004135385253236454,
+      "long": [
+        75,
+        73
+      ],
+      "fcp": 408,
+      "requests": 23,
+      "bytes": 678978,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 0,
+      "lcp": [
+        {
+          "ms": 456,
+          "element": "DIV.min-h-screen bg-brand-cream p-8",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 676,
+          "element": "P.",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 924,
+          "element": "IMG.",
+          "url": "http://127.0.0.1:4181/assets/sports-entertainment/stage-setup-prep-480w.webp",
+          "alt": "Prepared empty stage floor with access ladders, suspended curtain borders and wall-mounted production lights prior to audience entry",
+          "id": ""
+        }
+      ],
+      "cls": 0.0044601876692877285,
+      "long": [
+        66
+      ],
+      "fcp": 456,
+      "requests": 23,
+      "bytes": 632368,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 1,
+      "lcp": [
+        {
+          "ms": 436,
+          "element": "DIV.min-h-screen bg-brand-cream p-8",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 620,
+          "element": "IMG.",
+          "url": "http://127.0.0.1:4181/assets/sports-entertainment/stage-setup-prep-480w.webp",
+          "alt": "Prepared empty stage floor with access ladders, suspended curtain borders and wall-mounted production lights prior to audience entry",
+          "id": ""
+        }
+      ],
+      "cls": 0,
+      "long": [
+        80,
+        82
+      ],
+      "fcp": 436,
+      "requests": 23,
+      "bytes": 632368,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 2,
+      "lcp": [
+        {
+          "ms": 200,
+          "element": "DIV.min-h-screen bg-brand-cream p-8",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 332,
+          "element": "P.",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 468,
+          "element": "IMG.",
+          "url": "http://127.0.0.1:4181/assets/sports-entertainment/stage-setup-prep-480w.webp",
+          "alt": "Prepared empty stage floor with access ladders, suspended curtain borders and wall-mounted production lights prior to audience entry",
+          "id": ""
+        }
+      ],
+      "cls": 0,
+      "long": [
+        51
+      ],
+      "fcp": 200,
+      "requests": 23,
+      "bytes": 632368,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 3,
+      "lcp": [
+        {
+          "ms": 140,
+          "element": "DIV.min-h-screen bg-brand-cream p-8",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 256,
+          "element": "IMG.",
+          "url": "http://127.0.0.1:4181/assets/sports-entertainment/stage-setup-prep-480w.webp",
+          "alt": "Prepared empty stage floor with access ladders, suspended curtain borders and wall-mounted production lights prior to audience entry",
+          "id": ""
+        }
+      ],
+      "cls": 0,
+      "long": [],
+      "fcp": 140,
+      "requests": 23,
+      "bytes": 632368,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 4,
+      "lcp": [
+        {
+          "ms": 160,
+          "element": "DIV.min-h-screen bg-brand-cream p-8",
+          "alt": null,
+          "id": ""
+        },
+        {
+          "ms": 376,
+          "element": "IMG.",
+          "url": "http://127.0.0.1:4181/assets/sports-entertainment/stage-setup-prep-480w.webp",
+          "alt": "Prepared empty stage floor with access ladders, suspended curtain borders and wall-mounted production lights prior to audience entry",
+          "id": ""
+        }
+      ],
+      "cls": 0,
+      "long": [],
+      "fcp": 160,
+      "requests": 23,
+      "bytes": 632368,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    }
+  ]
+}

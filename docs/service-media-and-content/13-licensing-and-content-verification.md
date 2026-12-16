@@ -1,0 +1,11 @@
+# Licensing and content verification
+
+The [asset manifest](03-media-asset-manifest.json) records every selected stock asset's source, creator, license, original URL, download date where known, subject, service assignment, section and optimized path. Original new downloads remain in source-assets/service-media, separately from runtime assets/service-media. SHA-256 and byte counts identify derivatives.
+
+New selections: individual Pexels Free labels inspected on 15 December 2026 and [Pexels terms](https://www.pexels.com/license/) checked. Prior canonical media use the Phase 02 item-level records and saved license screenshots. Mixkit footage retained here is the previously verified Free License selection; the earlier Restricted candidate remains rejected. Existing Unsplash images use their prior creator/ID ledger and the [Unsplash License](https://unsplash.com/license/), rechecked this phase. Two Unsplash individual-page opens were unavailable; this phase does not claim fresh independent inspection of every historical asset page. Historical Unsplash download dates were not recorded and are null in the manifest, rather than invented.
+
+No paid downloads were purchased. Real photographs and video are the primary added material. No new generated imagery was created. Existing original conceptual 3D assets remain distinct from photography. Stock images are not offered as completed company work, and people, venues, teams and brands shown are not presented as endorsers.
+
+New photos have 480/768/1280/1920 WebP derivatives with intrinsic dimensions and responsive srcSet/sizes. New videos use 1280px H.264 MP4, yuv420p, fast-start, no audio and matching first-second WebP posters. Decorative clips retain mute, looping and inline playback, pause controls, offscreen/overlay/document visibility rules and reduced-motion posters. Offscreen gallery video is mounted on demand rather than loading every service video at startup.
+
+Source documents establish category and broad concept/design/execution scope; copy is proposed original editorial expansion within that remit. Client operational review remains appropriate for detailed formats and delivery arrangements. No invented client names, project history, scale statistics, awards, travel credentials or coverage guarantees were added.

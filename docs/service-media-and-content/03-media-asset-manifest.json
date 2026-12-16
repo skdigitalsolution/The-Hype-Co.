@@ -1,0 +1,1383 @@
+{
+  "reviewDate": "2026-12-15",
+  "assets": [
+    {
+      "assetId": "VID-05",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Mixkit",
+      "originalUrl": "https://mixkit.co/free-stock-video/audience-at-a-concert-4269/",
+      "creator": "Mixkit (Envato)",
+      "licence": "Mixkit Stock Video Free License (Commercial allowed)",
+      "licenceUrl": "https://mixkit.co/license/modal/videoFree/",
+      "licenceEvidence": "source-assets/license-proofs/vid_05_mixkit_4269_concert_audience.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "video",
+      "actualVisualSubject": "Audience at a Concert",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-01",
+          "section": "hero"
+        },
+        {
+          "service": "SRV-01",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/videos/mixkit-4269-concert-audience.mp4",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/videos/events/concert-audience-720p.mp4",
+          "bytes": 1919846,
+          "sha256": "a024c079eaf698d90d69a375ceaa2a1beb1c957452c431e549a2ee3241fa198b"
+        },
+        {
+          "path": "public/assets/posters/concert-audience-poster.webp",
+          "bytes": 49182,
+          "sha256": "ce5fd0e61fd6525cfd976277fe1a022fec3f57d8a3e8625e4925319e924b749a"
+        }
+      ]
+    },
+    {
+      "assetId": "IMG-01",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/people-sitting-at-event-22669860/",
+      "creator": "Loveleen Cherub",
+      "licence": "Pexels License (Free for commercial use, no attribution required)",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "source-assets/license-proofs/img_01_pexels_22669860.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Audience seated in a corporate event auditorium under stage lighting",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-01",
+          "section": "hero fallback"
+        },
+        {
+          "service": "SRV-07",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/images/pexels-photo-22669860.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/images/events/corporate-event-auditorium-480w.webp",
+          "bytes": 34602,
+          "sha256": "eb49c582cf79dcd208e9940dc9365ce8e7059ab60069a09739245b93366d8f7d"
+        },
+        {
+          "path": "public/assets/images/events/corporate-event-auditorium-768w.webp",
+          "bytes": 69826,
+          "sha256": "8a4d811160c77a9912726127dc2e1f78efec314b6f76b7737ef4e5013a8f9c9b"
+        },
+        {
+          "path": "public/assets/images/events/corporate-event-auditorium-1280w.webp",
+          "bytes": 147780,
+          "sha256": "1a179ddf8b11faffd5945d4ccb3ce5280ac69b8541a68176b4e4480ae5cff330"
+        },
+        {
+          "path": "public/assets/images/events/corporate-event-auditorium-1920w.webp",
+          "bytes": 263948,
+          "sha256": "6b9949914f2b4364bcecd00e3ce27ace0256471b7cdff6e44a2558e23957d366"
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-CONF-HALL",
+      "sourceDocument": null,
+      "sourceWebsite": "Unsplash",
+      "originalUrl": "https://unsplash.com/photos/F2KRf_QfCqw",
+      "creator": "Headway",
+      "licence": "Unsplash License",
+      "licenceUrl": "https://unsplash.com/license",
+      "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+      "downloadDate": null,
+      "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Delegates seated in rows facing a dimly lit conference keynote presentation",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-01",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-04",
+          "section": "introduction"
+        },
+        {
+          "service": "SRV-04",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-01",
+          "section": "services overview"
+        }
+      ],
+      "originalFile": "source-assets/visual-upgrade/real-photography/photo-conference-hall.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-hall-480w.webp",
+          "bytes": 13790,
+          "sha256": "dd0296893abe6e22ba4d15b1717445d388b8542d58b0b65cc594700c55fda94b"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-hall-768w.webp",
+          "bytes": 25976,
+          "sha256": "7d2945cf819064bd5c32d69d5376e0ade81d8bc1aad415a6ee1881f225248213"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-hall-1280w.webp",
+          "bytes": 55710,
+          "sha256": "8873c60a4ad430b239d38faddc64ef589afe788e7d5f3e235e004d031fda6678"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-hall-1920w.webp",
+          "bytes": 112852,
+          "sha256": "bcda9ba08eb6b1441136dad7f2f8fe78fa84a96128aa7c345fb0e9ffc5993917"
+        }
+      ],
+      "sourceNote": "Unsplash (Headway, photo ID F2KRf_QfCqw) — Free commercial license, unbranded crowd."
+    },
+    {
+      "assetId": "PHOTO-STAGE-RIG",
+      "sourceDocument": null,
+      "sourceWebsite": "Unsplash",
+      "originalUrl": "https://unsplash.com/photos/dadr6UMaAoA",
+      "creator": "Ambitious Studio | Rick Barrett",
+      "licence": "Unsplash License",
+      "licenceUrl": "https://unsplash.com/license",
+      "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+      "downloadDate": null,
+      "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Stage production lighting towers, folded aluminum deck risers and road cases prepared prior to showtime",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-01",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-02",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-06",
+          "section": "introduction"
+        },
+        {
+          "service": "SRV-06",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-07",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-07",
+          "section": "services overview"
+        }
+      ],
+      "originalFile": "source-assets/visual-upgrade/real-photography/photo-stage-lighting.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-stage-lighting-480w.webp",
+          "bytes": 12026,
+          "sha256": "bf8bdf78b12bbfec2362a58fa9f8066fd28bb1861bc31447c16ebeb985ff487e"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-stage-lighting-768w.webp",
+          "bytes": 25882,
+          "sha256": "0010c616ec62f9dd74312ef78538228aa23f2ae109e3a93c0cf7721d92b8ac8a"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-stage-lighting-1280w.webp",
+          "bytes": 55892,
+          "sha256": "61dbbe875a6b04f9ee0841be83002f9d75044fb704ad5e2cd43c48a7ef6a1d0f"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-stage-lighting-1920w.webp",
+          "bytes": 100964,
+          "sha256": "170696ce98cf1030e1a9cc8eb26d31e23618ece395e095f370c1c5b147ae0393"
+        }
+      ],
+      "sourceNote": "Unsplash (Ambitious Studio | Rick Barrett, photo ID dadr6UMaAoA) — Free license, unbranded rigging."
+    },
+    {
+      "assetId": "PHOTO-SEMINAR",
+      "sourceDocument": null,
+      "sourceWebsite": "Unsplash",
+      "originalUrl": "https://unsplash.com/photos/Hb6uWq0i4MI",
+      "creator": "The Climate Reality Project",
+      "licence": "Unsplash License",
+      "licenceUrl": "https://unsplash.com/license",
+      "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+      "downloadDate": null,
+      "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Close-up view of conference participants taking notes during a corporate learning session",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-01",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-03",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-08",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/visual-upgrade/real-photography/photo-seminar-notes.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-seminar-notes-480w.webp",
+          "bytes": 16052,
+          "sha256": "796caeabdbc9cbd66d6c311ec82c971ae093df3f2c725aa5c3f1e7f838d528dd"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-seminar-notes-768w.webp",
+          "bytes": 30144,
+          "sha256": "bb60b7112b22a0979c3dfbe77dfc51bc3c313c4a4a64d04c02498a598ab807e5"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-seminar-notes-1280w.webp",
+          "bytes": 63588,
+          "sha256": "9120dc2931e95fc46e8cc076abd1ed7b44d6a44cc090de6c9168f6e57c7e9865"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-seminar-notes-1920w.webp",
+          "bytes": 143918,
+          "sha256": "58c6938bd53496d0f4803391af3efed7c6b8d1a5852c35809871083d3fd92b60"
+        }
+      ],
+      "sourceNote": "Unsplash (The Climate Reality Project, photo ID Hb6uWq0i4MI) — Clean delegate focus."
+    },
+    {
+      "assetId": "PHOTO-PODIUM",
+      "sourceDocument": null,
+      "sourceWebsite": "Unsplash",
+      "originalUrl": "https://unsplash.com/photos/bWRX_obQAl8",
+      "creator": "Wesley Tingey",
+      "licence": "Unsplash License",
+      "licenceUrl": "https://unsplash.com/license",
+      "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+      "downloadDate": null,
+      "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Acrylic and aluminum presentation lectern lit from above on a warm timber conference stage",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-01",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-07",
+          "section": "introduction"
+        },
+        {
+          "service": "SRV-07",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-08",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/visual-upgrade/real-photography/photo-podium-stage.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-podium-stage-480w.webp",
+          "bytes": 11474,
+          "sha256": "1bbc7807cf3baaed14c5ff016aeed608a687d65a84d18029a8c2119af628b066"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-podium-stage-768w.webp",
+          "bytes": 21818,
+          "sha256": "e39b114e5fdd9ba07e408ff6ea525ae9db203323ef55725c95df1d299860bab7"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-podium-stage-1280w.webp",
+          "bytes": 44878,
+          "sha256": "344a875d0753f15bcea61205ff53baaf410b04b7183fdf9164158d65858bd33a"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-podium-stage-1920w.webp",
+          "bytes": 85280,
+          "sha256": "d83a31d571f45fe12c6e5d403ee31dc625bc1167a9b3e4f6b424e205a4b1bb4f"
+        }
+      ],
+      "sourceNote": "Unsplash (Wesley Tingey, photo ID bWRX_obQAl8) — Clean keynote podium."
+    },
+    {
+      "assetId": "VID-11",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/video/energetic-night-concert-with-confetti-34636825/",
+      "creator": "PresetsPix™",
+      "licence": "Pexels License (Free for commercial use)",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "source-assets/license-proofs/vid_11_pexels_34636825_concert_confetti.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "video",
+      "actualVisualSubject": "Energetic Concert with Confetti",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-01",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-06",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/videos/pexels-video-34636825-concert-confetti.mp4",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/videos/concerts/concert-confetti-720p.mp4",
+          "bytes": 2512034,
+          "sha256": "31abd67e6620de40b4f2a525d462b0e9da170ab9ccbdca21612bce937fe17b75"
+        },
+        {
+          "path": "public/assets/posters/concert-confetti-poster.webp",
+          "bytes": 190244,
+          "sha256": "60e75b96d3217d5be8dbabcf5c90a911d6374b87d60036cfe2b1164c3329c2b6"
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-EXHIBITION-HALL",
+      "sourceDocument": null,
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/modern-trade-show-exhibition-with-busy-attendees-35138560/",
+      "creator": "Tahir Xəlfəquliyev",
+      "licence": "Pexels License",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "Individual asset page opened with web tool on 2026-12-15; free label verified. Visual proof in verification/new-media-proof.png.",
+      "downloadDate": "2026-12-15",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Visitors exploring modular displays inside a bright exhibition hall",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-02",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-03",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-02",
+          "section": "services overview"
+        }
+      ],
+      "originalFile": "source-assets/service-media/exhibition-hall.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/service-media/exhibition-hall-480w.webp",
+          "bytes": 36112,
+          "sha256": "6ad768cf7e9a1c118eb05111ab4c612798f9bb5d9fc27a1895e9834a6fc659b2"
+        },
+        {
+          "path": "public/assets/service-media/exhibition-hall-768w.webp",
+          "bytes": 78262,
+          "sha256": "fb0b47487d44581af0a08e8078d0aff2a817b04702365665e97332bd680c94f2"
+        },
+        {
+          "path": "public/assets/service-media/exhibition-hall-1280w.webp",
+          "bytes": 176496,
+          "sha256": "676990b907241f40ba280344c36056f4d7a75ed7b7bd8659dd9828e9520278b9"
+        },
+        {
+          "path": "public/assets/service-media/exhibition-hall-1920w.webp",
+          "bytes": 322488,
+          "sha256": "5468fd488fec175d8dae4c3d2ef7e138d69c972c078df01066fe93965281e7c3"
+        }
+      ],
+      "sourceNote": "Pexels licensed stock; illustrative, not The Hype Co. project work. See docs/service-media-and-content/03-media-asset-manifest.json."
+    },
+    {
+      "assetId": "PHOTO-CONF-SEATING",
+      "sourceDocument": null,
+      "sourceWebsite": "Unsplash",
+      "originalUrl": "https://unsplash.com/photos/lOe0QvadnI0",
+      "creator": "Wesley Tingey",
+      "licence": "Unsplash License",
+      "licenceUrl": "https://unsplash.com/license",
+      "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+      "downloadDate": null,
+      "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Rows of upholstered woven cream and charcoal seating arranged across a plenary conference hall ahead of delegate arrival",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-02",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-04",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/visual-upgrade/real-photography/photo-conference-seating.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-seating-480w.webp",
+          "bytes": 78896,
+          "sha256": "6cc6d18f6bac57ba3d5707f079901cebb570424e3b06f723a0f81c80f176fc3a"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-seating-768w.webp",
+          "bytes": 197712,
+          "sha256": "bd5bc89d319630e904e2273a940d2dfa5aa68537330dc246dde53084e9d2761c"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-seating-1280w.webp",
+          "bytes": 570288,
+          "sha256": "4b090acef337f510b5c120818a3bedb7cf408b2cdead6916d8e1c05e43813737"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-seating-1920w.webp",
+          "bytes": 1252474,
+          "sha256": "75d6ae7f3638634b0f438c3ce7c9a083c5cbd27b412c0aff0d78a9e8cf5b1cc7"
+        }
+      ],
+      "sourceNote": "Unsplash (Wesley Tingey, photo ID lOe0QvadnI0) — Free commercial license, unbranded conference hall."
+    },
+    {
+      "assetId": "PHOTO-NETWORKING",
+      "sourceDocument": null,
+      "sourceWebsite": "Unsplash",
+      "originalUrl": "https://unsplash.com/photos/cuKJre3nyYc",
+      "creator": "Jakob Dalbjörn",
+      "licence": "Unsplash License",
+      "licenceUrl": "https://unsplash.com/license",
+      "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+      "downloadDate": null,
+      "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Delegates seated beneath a high white ceiling facing a conference presentation screen",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-02",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-03",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-04",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/visual-upgrade/real-photography/photo-networking-hall.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-networking-hall-480w.webp",
+          "bytes": 25618,
+          "sha256": "c5171f2357c34baa4a42647d4ea00ec86883ef175e549f2ccb5022e6b5076bbf"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-networking-hall-768w.webp",
+          "bytes": 55338,
+          "sha256": "532c83e02453597e41482aae1b571fd8af483ab053bdbf01d11ed0c8ae15fa13"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-networking-hall-1280w.webp",
+          "bytes": 147552,
+          "sha256": "017159e81b4712b0fdac26c920e8e66e0bb730ecc8d8a984f57903405db788dc"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-networking-hall-1920w.webp",
+          "bytes": 401910,
+          "sha256": "b488f777821cd557a0b41f1a4222e0cbab408f6586185f0c7b9cb2dd77dd7af6"
+        }
+      ],
+      "sourceNote": "Unsplash (Jakob Dalbjörn, photo ID cuKJre3nyYc) — Indoor networking & truss setup."
+    },
+    {
+      "assetId": "VID-16",
+      "sourceDocument": null,
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/video/business-people-talking-in-the-conference-room-6951400/",
+      "creator": "Werner Pfennig",
+      "licence": "Pexels License",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "Individual asset page opened with web tool on 2026-12-15; free label verified. Visual proof in verification/new-media-proof.png.",
+      "downloadDate": "2026-12-15",
+      "mediaType": "video",
+      "actualVisualSubject": "Corporate meeting",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-02",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-04",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/service-media/business-meeting.mp4",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/service-media/business-meeting.mp4",
+          "bytes": 358739,
+          "sha256": "1f91218503d0e5bcf7ecbb97fc4e23c4803403ce49a12ece5814ff0a171105b7"
+        },
+        {
+          "path": "public/assets/service-media/business-meeting-poster.webp",
+          "bytes": 22166,
+          "sha256": "bc1154b58b7fbc3c5234c74cf645013f220e433928aeb257d522bb406ae936f0"
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-PARTICIPATION",
+      "sourceDocument": null,
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/two-people-using-virtual-reality-headsets-7562280/",
+      "creator": "SHVETS production",
+      "licence": "Pexels License",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "Individual asset page opened with web tool on 2026-12-15; free label verified. Visual proof in verification/new-media-proof.png.",
+      "downloadDate": "2026-12-15",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Two participants wearing VR headsets in an interactive neon-lit experience",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-03",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-03",
+          "section": "services overview"
+        }
+      ],
+      "originalFile": "source-assets/service-media/participation.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/service-media/participation-480w.webp",
+          "bytes": 13098,
+          "sha256": "dded23dae73e71c47b767b6142f0818d365fbb7bc48ffdb5277e41d2fa2afce6"
+        },
+        {
+          "path": "public/assets/service-media/participation-768w.webp",
+          "bytes": 27010,
+          "sha256": "780c09b06d069eb2b3b4f4bc8437c52446265ab006c9249fad17d444c235c1c0"
+        },
+        {
+          "path": "public/assets/service-media/participation-1280w.webp",
+          "bytes": 59430,
+          "sha256": "e5688bf047654275ba8047af5fa1d2a1caf1fe2a822842641a459786f0e54c18"
+        },
+        {
+          "path": "public/assets/service-media/participation-1920w.webp",
+          "bytes": 112156,
+          "sha256": "75f36555dbb87f8d5f7ac9c8b14b7c7874bc91ee8983aa71eee637736f2dc695"
+        }
+      ],
+      "sourceNote": "Pexels licensed stock; illustrative, not The Hype Co. project work. See docs/service-media-and-content/03-media-asset-manifest.json."
+    },
+    {
+      "assetId": "VID-17",
+      "sourceDocument": null,
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/video/people-wearing-virtual-reality-headsets-7547010/",
+      "creator": "SHVETS production",
+      "licence": "Pexels License",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "Individual asset page opened with web tool on 2026-12-15; free label verified. Visual proof in verification/new-media-proof.png.",
+      "downloadDate": "2026-12-15",
+      "mediaType": "video",
+      "actualVisualSubject": "Interactive participation",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-03",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/service-media/participation.mp4",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/service-media/participation.mp4",
+          "bytes": 691277,
+          "sha256": "8ff80aeeea120665770d4329ad4a4f8af689cb05b3be0c468e4b2aa9076130d8"
+        },
+        {
+          "path": "public/assets/service-media/participation-poster.webp",
+          "bytes": 42856,
+          "sha256": "215122ca40ad3f600abf11c87fa8efaf4f423418cd25f3d7874ce932a5b282f5"
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-MEETING-CIRCLE",
+      "sourceDocument": null,
+      "sourceWebsite": "Unsplash",
+      "originalUrl": "https://unsplash.com/photos/Bx7nJG0x6xo",
+      "creator": "Kin Shing Lai",
+      "licence": "Unsplash License",
+      "licenceUrl": "https://unsplash.com/license",
+      "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+      "downloadDate": null,
+      "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Unbranded conference and workshop hall with timber beam ceiling lighting, projection screen and circular delegate seating prepared prior to a session",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-04",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-04",
+          "section": "services overview"
+        }
+      ],
+      "originalFile": "source-assets/visual-upgrade/real-photography/photo-meeting-circle.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-meeting-circle-480w.webp",
+          "bytes": 42306,
+          "sha256": "4d75874c8907b64e70ed2c7bd7f2649d5166ef36908ebb12c93830cfb2cdb3ce"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-meeting-circle-768w.webp",
+          "bytes": 82254,
+          "sha256": "725cdd054832dd078f9ad9bd6af5d70bb1d74c1c215685bd58ab14e8e6ae8281"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-meeting-circle-1280w.webp",
+          "bytes": 168854,
+          "sha256": "c405b7c2f808412a30ec17455ad5fdd61fccc5fa95fa11743c6ad02efeafc69e"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-meeting-circle-1920w.webp",
+          "bytes": 367286,
+          "sha256": "5c713a40b74a459f6909ee2f5a1e3c4c93e494414448b82dfb9f7d1dcae8d267"
+        }
+      ],
+      "sourceNote": "Unsplash (Kin Shing Lai, photo ID Bx7nJG0x6xo) — Free commercial license, unbranded meeting space."
+    },
+    {
+      "assetId": "VID-03",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Mixkit",
+      "originalUrl": "https://mixkit.co/free-stock-video/gala-party-seen-from-above-a-table-5227/",
+      "creator": "Mixkit (Envato)",
+      "licence": "Mixkit Stock Video Free License (Commercial allowed)",
+      "licenceUrl": "https://mixkit.co/license/modal/videoFree/",
+      "licenceEvidence": "source-assets/license-proofs/vid_03_mixkit_5227_gala_party.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "video",
+      "actualVisualSubject": "Gala Party Table Atmosphere",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-04",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/videos/mixkit-5227-gala-party.mp4",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/videos/events/gala-party-720p.mp4",
+          "bytes": 1508707,
+          "sha256": "d366fe8c24c777671ffadb31bb46b153f7b3351f911b1740aa6aefba874b9f07"
+        },
+        {
+          "path": "public/assets/posters/gala-party-poster.webp",
+          "bytes": 56800,
+          "sha256": "c445306e6ef2a7eb389cc75b4d058dc02874395bcb9a5ee6a131a76ce1fd8ac2"
+        }
+      ]
+    },
+    {
+      "assetId": "VID-12",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/video/elegant-indian-wedding-stage-decor-in-gold-29277601/",
+      "creator": "Syed Hassan",
+      "licence": "Pexels License (Free for commercial use)",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "source-assets/license-proofs/vid_12_pexels_29277601_wedding_gold.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "video",
+      "actualVisualSubject": "Indian Wedding Gold Stage Decor",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-05",
+          "section": "hero"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/videos/pexels-video-29277601-wedding-gold.mp4",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+          "bytes": 3829409,
+          "sha256": "80866d415fb4e7691ef692bf05a70cff45942d74af91ae28793d80589f4dd643"
+        },
+        {
+          "path": "public/assets/posters/indian-wedding-gold-poster.webp",
+          "bytes": 154250,
+          "sha256": "0c856dea4edf296ad362b51a54e3608f6d364898fca447e3f812d3093b77598c"
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-WEDDING-MANDAP",
+      "sourceDocument": null,
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/elegant-outdoor-indian-wedding-mandap-decor-39797465/",
+      "creator": "Uday Ahir",
+      "licence": "Pexels License",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "Individual asset page opened with web tool on 2026-12-15; free label verified. Visual proof in verification/new-media-proof.png.",
+      "downloadDate": "2026-12-15",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Indian wedding mandap with floral garlands, seating and traditional decor",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-05",
+          "section": "introduction"
+        },
+        {
+          "service": "SRV-05",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-05",
+          "section": "services overview"
+        }
+      ],
+      "originalFile": "source-assets/service-media/wedding-mandap.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/service-media/wedding-mandap-480w.webp",
+          "bytes": 47040,
+          "sha256": "c4d4563dee996fae0d7b7afa66d55c2fb6ac909217528a9467fcc52646b72090"
+        },
+        {
+          "path": "public/assets/service-media/wedding-mandap-768w.webp",
+          "bytes": 100822,
+          "sha256": "31ee5bfa19567c262f13bd92fc82ad6cf215fa5988b19f128350656c966c90f4"
+        },
+        {
+          "path": "public/assets/service-media/wedding-mandap-1280w.webp",
+          "bytes": 235600,
+          "sha256": "9eafd6cc9637aa5269792bee58bf01f3c74395108b36a905e3c2ef4c8d611984"
+        },
+        {
+          "path": "public/assets/service-media/wedding-mandap-1920w.webp",
+          "bytes": 440414,
+          "sha256": "00868037c9564d57a5872dc83bc582f48056a4d4b490377f603b9be287d5f37c"
+        }
+      ],
+      "sourceNote": "Pexels licensed stock; illustrative, not The Hype Co. project work. See docs/service-media-and-content/03-media-asset-manifest.json."
+    },
+    {
+      "assetId": "IMG-03",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/golden-columns-and-colorful-flowers-on-stage-14395559/",
+      "creator": "BANU FILM ADS",
+      "licence": "Pexels License (Free for commercial use, no attribution required)",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "source-assets/license-proofs/img_03_pexels_14395559.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Indian wedding stage decorated with golden columns and floral garlands",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-05",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/images/pexels-photo-14395559.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/images/weddings/indian-wedding-stage-480w.webp",
+          "bytes": 37768,
+          "sha256": "e22a2ac171c97e292bbb11dfbe5f2ff4786b4243510353556da8aa0c28ffae4c"
+        },
+        {
+          "path": "public/assets/images/weddings/indian-wedding-stage-768w.webp",
+          "bytes": 84736,
+          "sha256": "ea01120e9069986f291d8aab0b20f20bf14269e57ca96d846cee6f92aa926d98"
+        },
+        {
+          "path": "public/assets/images/weddings/indian-wedding-stage-1280w.webp",
+          "bytes": 197144,
+          "sha256": "b4f40381b08dcacdf0d885366ecf19788dcdde0f278131d7882bf45180a67aee"
+        },
+        {
+          "path": "public/assets/images/weddings/indian-wedding-stage-1920w.webp",
+          "bytes": 390114,
+          "sha256": "0d74aefc755e729296a7a5c32662cdeb7a6f716553a42e3744962cab883976fa"
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-BANQUET",
+      "sourceDocument": null,
+      "sourceWebsite": "Unsplash",
+      "originalUrl": "https://unsplash.com/photos/Srus1IfxzUc",
+      "creator": "Francesco Liotti",
+      "licence": "Unsplash License",
+      "licenceUrl": "https://unsplash.com/license",
+      "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+      "downloadDate": null,
+      "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Warmly illuminated evening celebration reception tables with glassware, floral accents and ambient string lighting",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-05",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/visual-upgrade/real-photography/photo-banquet-decor.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-banquet-decor-480w.webp",
+          "bytes": 62910,
+          "sha256": "4790a695be889b8eb912cb871cd5f9d8123a4f3686b667b28ac575d4d41dd289"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-banquet-decor-768w.webp",
+          "bytes": 122424,
+          "sha256": "50e0f628696fefa34f24ffb52c6699a74d13f09cd65b02d467a11c8b0c6d9a81"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-banquet-decor-1280w.webp",
+          "bytes": 244988,
+          "sha256": "c9c25d6669c9b9223cc0fb5262f94f130774f3549ea0d1c88c014e8638d0e6fe"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-banquet-decor-1920w.webp",
+          "bytes": 497988,
+          "sha256": "2008b23600542f327959e5b3de71ba24c9b1b3a452fcd67ddf829b29c8aa3e96"
+        }
+      ],
+      "sourceNote": "Unsplash (Francesco Liotti, photo ID Srus1IfxzUc) — Free license, hospitality setup."
+    },
+    {
+      "assetId": "VID-14",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/video/ornate-event-venue-with-grand-architectural-design-34975090/",
+      "creator": "Tanay kundu",
+      "licence": "Pexels License (Free for commercial use)",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "source-assets/license-proofs/vid_14_pexels_34975090_ornate_venue.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "video",
+      "actualVisualSubject": "Ornate Architectural Event Venue",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-05",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/videos/pexels-video-34975090-ornate-venue.mp4",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/videos/weddings/ornate-event-venue-720p.mp4",
+          "bytes": 2638303,
+          "sha256": "ce8431146deb9c3c8af116ee00ef970c2167ed40410467cb44f6a81a49de6bb9"
+        },
+        {
+          "path": "public/assets/posters/ornate-event-venue-poster.webp",
+          "bytes": 191212,
+          "sha256": "67e3f747ced0fe2699f0260599b61164f25d86c375d8591aa5e3daabcabd820b"
+        }
+      ]
+    },
+    {
+      "assetId": "VID-08",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Mixkit",
+      "originalUrl": "https://mixkit.co/free-stock-video/audience-of-a-music-festival-4185/",
+      "creator": "Mixkit (Envato)",
+      "licence": "Mixkit Stock Video Free License (Commercial allowed)",
+      "licenceUrl": "https://mixkit.co/license/modal/videoFree/",
+      "licenceEvidence": "source-assets/license-proofs/vid_08_mixkit_4185_festival_audience.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "video",
+      "actualVisualSubject": "Evening Music Festival Audience",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-06",
+          "section": "hero"
+        },
+        {
+          "service": "SRV-06",
+          "section": "services overview"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/videos/mixkit-4185-festival-audience.mp4",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/videos/festivals/festival-audience-720p.mp4",
+          "bytes": 1640357,
+          "sha256": "bcad103d44338ae7c0d8c010b10dbe36038898aa01477dc6178b87cd77f0fa29"
+        },
+        {
+          "path": "public/assets/posters/festival-audience-poster.webp",
+          "bytes": 69400,
+          "sha256": "1cdbdd24d25dc6acda2419c68c1155caf8c31cf2bd5a787e4123e1ed2c4e81dc"
+        }
+      ]
+    },
+    {
+      "assetId": "IMG-04",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/exciting-cricket-match-at-hyderabad-stadium-36950379/",
+      "creator": "Nihar Manyalli",
+      "licence": "Pexels License (Free for commercial use, no attribution required)",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "source-assets/license-proofs/img_04_pexels_36950379.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Packed cricket stadium stands in India during a live match",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-06",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/images/pexels-photo-36950379.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/images/sports-entertainment/hyderabad-cricket-stadium-480w.webp",
+          "bytes": 45066,
+          "sha256": "492574cca15405b59a83bbe902484282239b99a75ad6984490bdca4b764a6bd7"
+        },
+        {
+          "path": "public/assets/images/sports-entertainment/hyderabad-cricket-stadium-768w.webp",
+          "bytes": 103366,
+          "sha256": "b76999dce5e314ae893ccaa2fa3577024c042967687e8e2975955431881a3467"
+        },
+        {
+          "path": "public/assets/images/sports-entertainment/hyderabad-cricket-stadium-1280w.webp",
+          "bytes": 259778,
+          "sha256": "17885f231296e226e9750ef6ff6c87e3808dc57e5a6551bd21145a0bdca440ad"
+        },
+        {
+          "path": "public/assets/images/sports-entertainment/hyderabad-cricket-stadium-1920w.webp",
+          "bytes": 477378,
+          "sha256": "7cf912dcc3e4b3e0549af502f1b03fc93f59bce2c41cbde55c7a8bdcdf06e263"
+        }
+      ]
+    },
+    {
+      "assetId": "VID-10",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/video/overhead-shot-of-an-outdoor-concert-3941285/",
+      "creator": "Tom Fisk",
+      "licence": "Pexels License (Free for commercial use)",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "source-assets/license-proofs/vid_10_pexels_3941285_overhead_concert.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "video",
+      "actualVisualSubject": "Overhead Outdoor Concert Stage",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-06",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/videos/pexels-video-3941285-overhead-concert.mp4",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/videos/concerts/overhead-outdoor-concert-1080p.mp4",
+          "bytes": 4469741,
+          "sha256": "83a59ea175779e223bb44b83b26d1667e08b97753c40e38e0e78b54a0e95e455"
+        },
+        {
+          "path": "public/assets/posters/overhead-outdoor-concert-poster.webp",
+          "bytes": 178070,
+          "sha256": "a5b20eac01f86a2bec338fef98919ab19b0a35ba22457385885d4e6e0a883adf"
+        }
+      ]
+    },
+    {
+      "assetId": "VID-07",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Mixkit",
+      "originalUrl": "https://mixkit.co/free-stock-video/dj-playing-on-a-stage-with-led-screens-4187/",
+      "creator": "Mixkit (Envato)",
+      "licence": "Mixkit Stock Video Free License (Commercial allowed)",
+      "licenceUrl": "https://mixkit.co/license/modal/videoFree/",
+      "licenceEvidence": "source-assets/license-proofs/vid_07_mixkit_4187_dj_led_stage.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "video",
+      "actualVisualSubject": "DJ Stage with Matrix LED Screens",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-07",
+          "section": "hero"
+        },
+        {
+          "service": "SRV-07",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/videos/mixkit-4187-dj-led-stage.mp4",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 2970578,
+          "sha256": "09036ab3df9a45a27dadd26d9424d010612a75e7cd45ebd1ab8b0cd82d9e0fc5"
+        },
+        {
+          "path": "public/assets/posters/dj-led-stage-poster.webp",
+          "bytes": 38518,
+          "sha256": "a0c8c990380ee88620e69ebd5ef4991e3bebccb6f2b4f0f405cb4d3e3156daea"
+        }
+      ]
+    },
+    {
+      "assetId": "VID-15",
+      "sourceDocument": null,
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/video/woman-talking-to-the-press-6952253/",
+      "creator": "Werner Pfennig",
+      "licence": "Pexels License",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "Individual asset page opened with web tool on 2026-12-15; free label verified. Visual proof in verification/new-media-proof.png.",
+      "downloadDate": "2026-12-15",
+      "mediaType": "video",
+      "actualVisualSubject": "Press interaction",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-08",
+          "section": "hero"
+        },
+        {
+          "service": "SRV-08",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/service-media/press-briefing.mp4",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/service-media/press-briefing.mp4",
+          "bytes": 695622,
+          "sha256": "1ee9e50208b5d80164383273d95fd0913b9243412850f274c866d40ecd9f89ea"
+        },
+        {
+          "path": "public/assets/service-media/press-briefing-poster.webp",
+          "bytes": 24588,
+          "sha256": "2a5a5f3ee44bda57d2f266939ba50ffc6a72bac6cc82f6485427ea8e45d63061"
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-PRESS",
+      "sourceDocument": null,
+      "sourceWebsite": "Unsplash",
+      "originalUrl": "https://unsplash.com/photos/Wce1i00U8eM",
+      "creator": "Clint Patterson",
+      "licence": "Unsplash License",
+      "licenceUrl": "https://unsplash.com/license",
+      "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+      "downloadDate": null,
+      "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Unbranded stage briefing microphone on a sleek dark stand inside an event hall with soft bokeh lighting",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-08",
+          "section": "introduction"
+        },
+        {
+          "service": "SRV-08",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-08",
+          "section": "services overview"
+        }
+      ],
+      "originalFile": "source-assets/visual-upgrade/real-photography/photo-press-briefing.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-press-briefing-480w.webp",
+          "bytes": 7420,
+          "sha256": "73be19e04af06dba892faf2ca51bf827cc7ea09d56215d30f49ea9eb7ad6c9c4"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-press-briefing-768w.webp",
+          "bytes": 13954,
+          "sha256": "b4a518212058982c0625484c8efa790672962f3d326e1b66bfe553bbc47fca8e"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-press-briefing-1280w.webp",
+          "bytes": 29318,
+          "sha256": "fc810319697fc39a200e0f9914d34478afb2da00ba28e36bb607b1132924ac26"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-press-briefing-1920w.webp",
+          "bytes": 65806,
+          "sha256": "f2c2a7dda48eb765ab73742fec3a8ce2732d99fad8cf252adb53e4e493248927"
+        }
+      ],
+      "sourceNote": "Unsplash (Clint Patterson, photo ID Wce1i00U8eM) — Unbranded press briefing equipment."
+    }
+  ],
+  "existingConceptualAssets": [
+    {
+      "assetId": "3D-EVENTS-RIG",
+      "mediaType": "conceptual-3d-render",
+      "creator": "Prior-phase original generated studio visualization",
+      "licence": "Project-generated conceptual asset; not a client photograph",
+      "originalUrl": null,
+      "downloadDate": null,
+      "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 21.1). Not an engineering drawing.",
+      "actualVisualSubject": "Architectural 3D dark studio visualization of a box-truss spotlight grid, speaker arrays and multi-level concert stage platform",
+      "serviceAssignments": [
+        "SRV-01"
+      ],
+      "websiteSection": "Existing hero, interactive journey or capabilities; preserved",
+      "optimizedFiles": [
+        "public/assets/visual-upgrade/3d/events-stage-rig-3d-480w.webp",
+        "public/assets/visual-upgrade/3d/events-stage-rig-3d-768w.webp",
+        "public/assets/visual-upgrade/3d/events-stage-rig-3d-1280w.webp"
+      ]
+    },
+    {
+      "assetId": "3D-EXHIB-HERO",
+      "mediaType": "conceptual-3d-render",
+      "creator": "Prior-phase original generated studio visualization",
+      "licence": "Project-generated conceptual asset; not a client photograph",
+      "originalUrl": null,
+      "downloadDate": null,
+      "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 21.1). Not a completed exhibition booth.",
+      "actualVisualSubject": "Three-quarter architectural 3D model of a modern trade show pavilion with pale oak floor deck, blush acoustic slats, backlit niche and reception counter",
+      "serviceAssignments": [
+        "SRV-02"
+      ],
+      "websiteSection": "Existing hero, interactive journey or capabilities; preserved",
+      "optimizedFiles": [
+        "public/assets/visual-upgrade/3d/exhibitions-pavilion-hero-3d-480w.webp",
+        "public/assets/visual-upgrade/3d/exhibitions-pavilion-hero-3d-768w.webp",
+        "public/assets/visual-upgrade/3d/exhibitions-pavilion-hero-3d-1280w.webp"
+      ]
+    },
+    {
+      "assetId": "3D-EXHIB-STAGE-01",
+      "mediaType": "conceptual-3d-render",
+      "creator": "Prior-phase original generated studio visualization",
+      "licence": "Project-generated conceptual asset; not a client photograph",
+      "originalUrl": null,
+      "downloadDate": null,
+      "sourceNote": "Camera-locked 3D progressive render (Stage 01).",
+      "actualVisualSubject": "Raised pale oak exhibition platform with brushed aluminum perimeter trim on a seamless warm studio floor",
+      "serviceAssignments": [
+        "SRV-02"
+      ],
+      "websiteSection": "Existing hero, interactive journey or capabilities; preserved",
+      "optimizedFiles": [
+        "public/assets/visual-upgrade/3d/exhibitions-stage-01-480w.webp",
+        "public/assets/visual-upgrade/3d/exhibitions-stage-01-768w.webp",
+        "public/assets/visual-upgrade/3d/exhibitions-stage-01-1280w.webp"
+      ]
+    },
+    {
+      "assetId": "3D-EXHIB-STAGE-03",
+      "mediaType": "conceptual-3d-render",
+      "creator": "Prior-phase original generated studio visualization",
+      "licence": "Project-generated conceptual asset; not a client photograph",
+      "originalUrl": null,
+      "downloadDate": null,
+      "sourceNote": "Camera-locked 3D progressive render (Stage 03).",
+      "actualVisualSubject": "Oak floor deck with matte steel canopy frame, blush acoustic walls and recessed central wall bay added",
+      "serviceAssignments": [
+        "SRV-02"
+      ],
+      "websiteSection": "Existing hero, interactive journey or capabilities; preserved",
+      "optimizedFiles": [
+        "public/assets/visual-upgrade/3d/exhibitions-stage-03-480w.webp",
+        "public/assets/visual-upgrade/3d/exhibitions-stage-03-768w.webp",
+        "public/assets/visual-upgrade/3d/exhibitions-stage-03-1280w.webp"
+      ]
+    },
+    {
+      "assetId": "3D-EXHIB-STAGE-04",
+      "mediaType": "conceptual-3d-render",
+      "creator": "Prior-phase original generated studio visualization",
+      "licence": "Project-generated conceptual asset; not a client photograph",
+      "originalUrl": null,
+      "downloadDate": null,
+      "sourceNote": "Camera-locked 3D progressive render (Stage 04).",
+      "actualVisualSubject": "Front curved off-white reception desk placed on the front-left aisle alongside completed pavilion wall modules",
+      "serviceAssignments": [
+        "SRV-02"
+      ],
+      "websiteSection": "Existing hero, interactive journey or capabilities; preserved",
+      "optimizedFiles": [
+        "public/assets/visual-upgrade/3d/exhibitions-stage-04-480w.webp",
+        "public/assets/visual-upgrade/3d/exhibitions-stage-04-768w.webp",
+        "public/assets/visual-upgrade/3d/exhibitions-stage-04-1280w.webp"
+      ]
+    },
+    {
+      "assetId": "3D-EXHIB-STAGE-05",
+      "mediaType": "conceptual-3d-render",
+      "creator": "Prior-phase original generated studio visualization",
+      "licence": "Project-generated conceptual asset; not a client photograph",
+      "originalUrl": null,
+      "downloadDate": null,
+      "sourceNote": "Camera-locked 3D progressive render (Stage 05).",
+      "actualVisualSubject": "Reception desk finished with vermilion orange accent panel and overhead black canopy illuminated with orange trim",
+      "serviceAssignments": [
+        "SRV-02"
+      ],
+      "websiteSection": "Existing hero, interactive journey or capabilities; preserved",
+      "optimizedFiles": [
+        "public/assets/visual-upgrade/3d/exhibitions-stage-05-480w.webp",
+        "public/assets/visual-upgrade/3d/exhibitions-stage-05-768w.webp",
+        "public/assets/visual-upgrade/3d/exhibitions-stage-05-1280w.webp"
+      ]
+    },
+    {
+      "assetId": "3D-EXHIB-EXPLODED",
+      "mediaType": "conceptual-3d-render",
+      "creator": "Prior-phase original generated studio visualization",
+      "licence": "Project-generated conceptual asset; not a client photograph",
+      "originalUrl": null,
+      "downloadDate": null,
+      "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 21.1).",
+      "actualVisualSubject": "Four separated architectural exhibition components hovering vertically: overhead black fascia, backlit panel, display desk and oak plinth",
+      "serviceAssignments": [
+        "SRV-02"
+      ],
+      "websiteSection": "Existing hero, interactive journey or capabilities; preserved",
+      "optimizedFiles": [
+        "public/assets/visual-upgrade/3d/exhibitions-exploded-3d-480w.webp",
+        "public/assets/visual-upgrade/3d/exhibitions-exploded-3d-768w.webp",
+        "public/assets/visual-upgrade/3d/exhibitions-exploded-3d-1280w.webp"
+      ]
+    },
+    {
+      "assetId": "3D-EXP-HERO",
+      "mediaType": "conceptual-3d-render",
+      "creator": "Prior-phase original generated studio visualization",
+      "licence": "Project-generated conceptual asset; not a client photograph",
+      "originalUrl": null,
+      "downloadDate": null,
+      "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 21.1). Not a client activation campaign.",
+      "actualVisualSubject": "Radial architectural 3D installation showing a dark slatted cylindrical experience hub surrounded by blush and vermilion interaction stations",
+      "serviceAssignments": [
+        "SRV-03"
+      ],
+      "websiteSection": "Existing hero, interactive journey or capabilities; preserved",
+      "optimizedFiles": [
+        "public/assets/visual-upgrade/3d/experiential-hero-3d-480w.webp",
+        "public/assets/visual-upgrade/3d/experiential-hero-3d-768w.webp",
+        "public/assets/visual-upgrade/3d/experiential-hero-3d-1280w.webp"
+      ]
+    },
+    {
+      "assetId": "3D-EXP-CAPS",
+      "mediaType": "conceptual-3d-render",
+      "creator": "Prior-phase original generated studio visualization",
+      "licence": "Project-generated conceptual asset; not a client photograph",
+      "originalUrl": null,
+      "downloadDate": null,
+      "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 21.1).",
+      "actualVisualSubject": "Dark charcoal faceted pentagonal frame housing brushed vermilion aluminum cylinder and frosted vertical diffusers on studio sweep",
+      "serviceAssignments": [
+        "SRV-03"
+      ],
+      "websiteSection": "Existing hero, interactive journey or capabilities; preserved",
+      "optimizedFiles": [
+        "public/assets/visual-upgrade/3d/experiential-caps-3d-480w.webp",
+        "public/assets/visual-upgrade/3d/experiential-caps-3d-768w.webp",
+        "public/assets/visual-upgrade/3d/experiential-caps-3d-1280w.webp"
+      ]
+    },
+    {
+      "assetId": "3D-MICE-HERO",
+      "mediaType": "conceptual-3d-render",
+      "creator": "Prior-phase original generated studio visualization",
+      "licence": "Project-generated conceptual asset; not a client photograph",
+      "originalUrl": null,
+      "downloadDate": null,
+      "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 22). Not a documented client travel itinerary or airline partnership.",
+      "actualVisualSubject": "Matte obsidian metallic wireframe globe encircled by a sculptural burnt-orange orbital ribbon on a warm travertine cream stone plinth alongside an obsidian folio case against soft blush studio background",
+      "serviceAssignments": [
+        "SRV-04"
+      ],
+      "websiteSection": "Existing hero, interactive journey or capabilities; preserved",
+      "optimizedFiles": [
+        "public/assets/visual-upgrade/3d/mice-hero-3d-480w.webp",
+        "public/assets/visual-upgrade/3d/mice-hero-3d-768w.webp",
+        "public/assets/visual-upgrade/3d/mice-hero-3d-1280w.webp"
+      ]
+    },
+    {
+      "assetId": "3D-MICE-CAPS",
+      "mediaType": "conceptual-3d-render",
+      "creator": "Prior-phase original generated studio visualization",
+      "licence": "Project-generated conceptual asset; not a client photograph",
+      "originalUrl": null,
+      "downloadDate": null,
+      "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 22). Not an actual venue engineering model.",
+      "actualVisualSubject": "Three-tier architectural cutaway sculpture in pale oak and cream mineral stone crowned by a matte obsidian executive briefing mezzanine ring with subtle burnt-orange trim lighting",
+      "serviceAssignments": [
+        "SRV-04"
+      ],
+      "websiteSection": "Existing hero, interactive journey or capabilities; preserved",
+      "optimizedFiles": [
+        "public/assets/visual-upgrade/3d/mice-caps-3d-480w.webp",
+        "public/assets/visual-upgrade/3d/mice-caps-3d-768w.webp",
+        "public/assets/visual-upgrade/3d/mice-caps-3d-1280w.webp"
+      ]
+    }
+  ],
+  "rejectedOrUnavailable": [
+    {
+      "asset": "Pexels photo 7490893",
+      "reason": "Office material-sample review, not an activation. Rejected before download."
+    },
+    {
+      "asset": "Pexels video 38973697",
+      "reason": "Page is free, but attempted public HD file returned 404. No footage integrated; exhibition-specific moving-footage gap remains."
+    },
+    {
+      "asset": "Original IMG-02",
+      "reason": "Street kiosk cannot stand in for a trade-show exhibition. Removed from active exhibition media."
+    }
+  ]
+}

@@ -1,0 +1,982 @@
+[
+  {
+    "w": 1440,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 0,
+    "progress": 0,
+    "colour": "rgb(107, 94, 87)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 0.25,
+    "progress": 0.2493150684931507,
+    "colour": "rgb(72, 64, 59)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 0.5,
+    "progress": 0.5013698630136987,
+    "colour": "rgb(37, 33, 30)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 0.75,
+    "progress": 0.7506849315068493,
+    "colour": "rgb(3, 2, 2)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 1,
+    "progress": 1,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 0.5,
+    "progress": 0.5013698630136987,
+    "colour": "rgb(37, 33, 30)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 0,
+    "progress": 0,
+    "colour": "rgb(107, 94, 87)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "weddings-detail-process-path",
+    "fraction": 0,
+    "progress": 0,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "weddings-detail-process-path",
+    "fraction": 0.25,
+    "progress": 0.25,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "282.48px, 847.54px",
+    "current": [
+      {
+        "step": "01",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "02",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "weddings-detail-process-path",
+    "fraction": 0.5,
+    "progress": 0.5,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "564.96px, 565.06px",
+    "current": [
+      {
+        "step": "01",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "03",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "weddings-detail-process-path",
+    "fraction": 0.75,
+    "progress": 0.75,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "847.44px, 282.58px",
+    "current": [
+      {
+        "step": "01",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "04",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "weddings-detail-process-path",
+    "fraction": 1,
+    "progress": 1,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "1129.92px, 0.1px",
+    "current": [
+      {
+        "step": "01",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "05",
+        "active": "true",
+        "complete": "true"
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "weddings-detail-process-path",
+    "fraction": 0.5,
+    "progress": 0.5,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "564.96px, 565.06px",
+    "current": [
+      {
+        "step": "01",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "03",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "weddings-detail-process-path",
+    "fraction": 0,
+    "progress": 0,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 0,
+    "progress": 0,
+    "colour": "rgb(107, 94, 87)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 0.25,
+    "progress": 0.25064599483204136,
+    "colour": "rgb(72, 63, 59)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 0.5,
+    "progress": 0.5012919896640827,
+    "colour": "rgb(37, 33, 30)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 0.75,
+    "progress": 0.7493540051679587,
+    "colour": "rgb(3, 2, 2)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 1,
+    "progress": 1,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 0.5,
+    "progress": 0.5012919896640827,
+    "colour": "rgb(37, 33, 30)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-intro-prose",
+    "fraction": 0,
+    "progress": 0,
+    "colour": "rgb(107, 94, 87)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-process-path",
+    "fraction": 0,
+    "progress": 0,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-process-path",
+    "fraction": 0.25,
+    "progress": 0.25,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "282.48px, 847.54px",
+    "current": [
+      {
+        "step": "01",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "02",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-process-path",
+    "fraction": 0.5,
+    "progress": 0.5,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "564.96px, 565.06px",
+    "current": [
+      {
+        "step": "01",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "03",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-process-path",
+    "fraction": 0.75,
+    "progress": 0.75,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "847.44px, 282.58px",
+    "current": [
+      {
+        "step": "01",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "04",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-process-path",
+    "fraction": 1,
+    "progress": 1,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "1129.92px, 0.1px",
+    "current": [
+      {
+        "step": "01",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "05",
+        "active": "true",
+        "complete": "true"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-process-path",
+    "fraction": 0.5,
+    "progress": 0.5,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "564.96px, 565.06px",
+    "current": [
+      {
+        "step": "01",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "true"
+      },
+      {
+        "step": "03",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "weddings-detail-process-path",
+    "fraction": 0,
+    "progress": 0,
+    "colour": "rgb(0, 0, 0)",
+    "dash": "0px, 999999px",
+    "current": [
+      {
+        "step": "01",
+        "active": "true",
+        "complete": "false"
+      },
+      {
+        "step": "02",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "03",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "04",
+        "active": "false",
+        "complete": "false"
+      },
+      {
+        "step": "05",
+        "active": "false",
+        "complete": "false"
+      }
+    ]
+  }
+]

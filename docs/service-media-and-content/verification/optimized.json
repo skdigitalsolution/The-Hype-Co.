@@ -1,0 +1,125 @@
+[
+  {
+    "id": "exhibition-hall",
+    "type": "photo",
+    "original": "source-assets/service-media/exhibition-hall.jpg",
+    "width": 6000,
+    "height": 4000,
+    "variants": {
+      "480": {
+        "url": "assets/service-media/exhibition-hall-480w.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 36112
+      },
+      "768": {
+        "url": "assets/service-media/exhibition-hall-768w.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 78262
+      },
+      "1280": {
+        "url": "assets/service-media/exhibition-hall-1280w.webp",
+        "width": 1280,
+        "height": 853,
+        "bytes": 176496
+      },
+      "1920": {
+        "url": "assets/service-media/exhibition-hall-1920w.webp",
+        "width": 1920,
+        "height": 1280,
+        "bytes": 322488
+      }
+    }
+  },
+  {
+    "id": "wedding-mandap",
+    "type": "photo",
+    "original": "source-assets/service-media/wedding-mandap.jpg",
+    "width": 4160,
+    "height": 6240,
+    "variants": {
+      "480": {
+        "url": "assets/service-media/wedding-mandap-480w.webp",
+        "width": 480,
+        "height": 720,
+        "bytes": 47040
+      },
+      "768": {
+        "url": "assets/service-media/wedding-mandap-768w.webp",
+        "width": 768,
+        "height": 1152,
+        "bytes": 100822
+      },
+      "1280": {
+        "url": "assets/service-media/wedding-mandap-1280w.webp",
+        "width": 1280,
+        "height": 1920,
+        "bytes": 235600
+      },
+      "1920": {
+        "url": "assets/service-media/wedding-mandap-1920w.webp",
+        "width": 1920,
+        "height": 2880,
+        "bytes": 440414
+      }
+    }
+  },
+  {
+    "id": "participation",
+    "type": "photo",
+    "original": "source-assets/service-media/participation.jpg",
+    "width": 6053,
+    "height": 4035,
+    "variants": {
+      "480": {
+        "url": "assets/service-media/participation-480w.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 13098
+      },
+      "768": {
+        "url": "assets/service-media/participation-768w.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 27010
+      },
+      "1280": {
+        "url": "assets/service-media/participation-1280w.webp",
+        "width": 1280,
+        "height": 853,
+        "bytes": 59430
+      },
+      "1920": {
+        "url": "assets/service-media/participation-1920w.webp",
+        "width": 1920,
+        "height": 1280,
+        "bytes": 112156
+      }
+    }
+  },
+  {
+    "id": "press-briefing",
+    "type": "video",
+    "original": "source-assets/service-media/press-briefing.mp4",
+    "url": "assets/service-media/press-briefing.mp4",
+    "poster": "assets/service-media/press-briefing-poster.webp",
+    "bytes": 695622
+  },
+  {
+    "id": "business-meeting",
+    "type": "video",
+    "original": "source-assets/service-media/business-meeting.mp4",
+    "url": "assets/service-media/business-meeting.mp4",
+    "poster": "assets/service-media/business-meeting-poster.webp",
+    "bytes": 358739
+  },
+  {
+    "id": "participation",
+    "type": "video",
+    "original": "source-assets/service-media/participation.mp4",
+    "url": "assets/service-media/participation.mp4",
+    "poster": "assets/service-media/participation-poster.webp",
+    "bytes": 691277
+  }
+]

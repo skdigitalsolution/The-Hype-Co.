@@ -142,6 +142,58 @@ export const EXPERIENTIAL_CONTENT: ServiceDetailPageConfig = {
       },
     ],
   },
+  gallery: {
+    eyebrow: '(EXPERIENCE IN FOCUS)',
+    headingLines: ['INVITE PEOPLE', 'INTO THE IDEA.'],
+    lead: 'Participation, interaction and a considered environment turn a message into something people can explore.',
+    disclosure:
+      'Illustrative licensed stock photography and footage. These scenes are not completed The Hype Co. projects; no pictured organisation, person or venue endorsement is implied.',
+    tiles: [
+      {
+        id: 'photo-0',
+        layoutRole: 'wide',
+        upgradedPhotoId: 'PHOTO-PARTICIPATION',
+        alt: 'Participants exploring an interactive VR experience.',
+        caption: 'Illustrative stock — Participants exploring an interactive VR experience.',
+        aspectLabel: 'source-proportioned',
+      },
+      {
+        id: 'photo-1',
+        layoutRole: 'tall',
+        upgradedPhotoId: 'PHOTO-NETWORKING',
+        alt: 'An audience gathered for a conference presentation.',
+        caption: 'Illustrative stock — An audience gathered for a conference presentation.',
+        aspectLabel: 'source-proportioned',
+      },
+      {
+        id: 'photo-2',
+        layoutRole: 'feature',
+        upgradedPhotoId: 'PHOTO-SEMINAR',
+        alt: 'A participant taking notes during a group experience.',
+        caption: 'Illustrative stock — A participant taking notes during a group experience.',
+        aspectLabel: 'source-proportioned',
+      },
+      {
+        id: 'photo-3',
+        layoutRole: 'supporting',
+        upgradedPhotoId: 'PHOTO-EXHIBITION-HALL',
+        alt: 'Visitors exploring display environments in an exhibition hall.',
+        caption:
+          'Illustrative stock — Visitors exploring display environments in an exhibition hall.',
+        aspectLabel: 'source-proportioned',
+      },
+      {
+        id: 'clip-0',
+        layoutRole: 'feature',
+        videoId: 'VID-17',
+        useVideoPlayer: true,
+        alt: 'Participants responding to a shared interactive experience.',
+        caption:
+          'Illustrative stock footage — Participants responding to a shared interactive experience.',
+        aspectLabel: '16:9',
+      },
+    ],
+  },
   capabilities: {
     eyebrow: '(ACTIVATION EXECUTION)',
     headingLines: ['EVERY TOUCHPOINT', 'MATTERS.'],

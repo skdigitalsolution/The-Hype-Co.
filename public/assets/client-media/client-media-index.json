@@ -1,0 +1,58 @@
+{
+  "generatedFrom": [
+    "source-assets/THE HYPE CO..docx",
+    "source-assets/The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+    "source-assets/image.webp"
+  ],
+  "notes": "Canonical URLs point directly to /assets/{brand,images,videos,posters}/* to avoid duplicate bundle assets in Vite dist/.",
+  "routes": {
+    "home": [
+      { "assetId": "VID-02", "slot": "hero-desktop", "url": "/assets/videos/hero/hero-desktop-1080p.mp4" },
+      { "assetId": "VID-01", "slot": "hero-mobile", "url": "/assets/videos/hero/hero-mobile-720p.mp4" },
+      { "assetId": "VID-04", "slot": "showcase-marquee-01", "url": "/assets/posters/dj-stage-poster.webp" },
+      { "assetId": "IMG-01", "slot": "showcase-marquee-02-and-card-01", "url": "/assets/images/events/corporate-event-auditorium-1280w.webp" },
+      { "assetId": "VID-05", "slot": "showcase-card-01-hover", "url": "/assets/posters/concert-audience-poster.webp" },
+      { "assetId": "IMG-03", "slot": "showcase-marquee-03-and-card-02", "url": "/assets/images/weddings/indian-wedding-stage-1280w.webp" },
+      { "assetId": "VID-12", "slot": "showcase-card-02-hover", "url": "/assets/posters/indian-wedding-gold-poster.webp" },
+      { "assetId": "VID-09", "slot": "showcase-marquee-05-and-card-03", "url": "/assets/videos/concerts/cultural-night-event-720p.mp4" },
+      { "assetId": "VID-11", "slot": "showcase-card-03-hover", "url": "/assets/posters/concert-confetti-poster.webp" },
+      { "assetId": "VID-03", "slot": "showcase-card-04-hover", "url": "/assets/posters/gala-party-poster.webp" },
+      { "assetId": "IMG-04", "slot": "showcase-card-05", "url": "/assets/images/sports-entertainment/hyderabad-cricket-stadium-1280w.webp", "disclosureRequired": true },
+      { "assetId": "VID-08", "slot": "showcase-marquee-04-and-card-05-hover", "url": "/assets/posters/festival-audience-poster.webp" },
+      { "assetId": "VID-13", "slot": "showcase-card-06-hover", "url": "/assets/posters/illuminated-event-stage-poster.webp" },
+      { "assetId": "VID-07", "slot": "services-path-node-digital", "url": "/assets/posters/dj-led-stage-poster.webp" }
+    ],
+    "about": [
+      { "assetId": "IMG-01", "slot": "mission-vision-statement-visual", "url": "/assets/images/events/corporate-event-auditorium-1280w.webp" },
+      { "assetId": "VID-13", "slot": "process-step-04-execution", "url": "/assets/posters/illuminated-event-stage-poster.webp" },
+      { "assetId": "VID-07", "slot": "gallery-tile-01", "url": "/assets/posters/dj-led-stage-poster.webp" },
+      { "assetId": "VID-14", "slot": "gallery-tile-02", "url": "/assets/posters/ornate-event-venue-poster.webp" },
+      { "assetId": "IMG-01", "slot": "gallery-tile-03", "url": "/assets/images/events/corporate-event-auditorium-768w.webp" },
+      { "assetId": "IMG-03", "slot": "gallery-tile-04", "url": "/assets/images/weddings/indian-wedding-stage-768w.webp" },
+      { "assetId": "VID-11", "slot": "gallery-tile-05", "url": "/assets/posters/concert-confetti-poster.webp" },
+      { "assetId": "VID-13", "slot": "gallery-tile-06", "url": "/assets/posters/illuminated-event-stage-poster.webp" }
+    ],
+    "servicesOverview": {
+      "01-events": ["IMG-01", "VID-05"],
+      "02-exhibitions": ["IMG-02 excluded due to third-party signage; 3D-EXHIB-HERO used cleanly"],
+      "03-brand-activations": ["IMG-02 excluded due to third-party signage; PHOTO-NETWORKING used cleanly"],
+      "04-mice": ["VID-03"],
+      "05-weddings": ["IMG-03", "VID-12"],
+      "06-sports-entertainment": ["VID-08", "IMG-04"],
+      "07-digital-communication": ["VID-07"],
+      "08-pr-media": ["IMG-05 flagged TV logos; PHOTO-PRESS used cleanly"]
+    }
+  },
+  "pendingBuckets": {
+    "services/05-weddings": ["IMG-03", "VID-12", "VID-14"],
+    "services/06-sports-entertainment": ["IMG-04 (with stadium signage disclosure)", "VID-08", "VID-10 (with stage truss banner note)"],
+    "services/07-digital-communication": ["VID-07"],
+    "services/08-pr-media": ["IMG-05 (editorial caution only; prefer PHOTO-PRESS)"],
+    "work/corporate-events": ["IMG-01", "VID-03", "VID-04", "VID-05"],
+    "work/exhibitions": ["IMG-02 (excluded — replace with genuine client stall photos when supplied)"],
+    "work/brand-activations": ["VID-07", "VID-04"],
+    "work/weddings": ["IMG-03", "VID-12", "VID-14"],
+    "work/concerts-festivals": ["VID-01", "VID-02", "VID-08", "VID-09", "VID-11", "VID-13"],
+    "work/behind-the-scenes": ["Awaiting authentic Hype Co. crew/rigging uploads; do not fabricate"]
+  }
+}

@@ -1,0 +1,614 @@
+[
+  {
+    "id": "SRV-05",
+    "slug": "weddings-social-celebrations",
+    "file": "WeddingsSocialPage",
+    "name": "Weddings & Social Celebrations",
+    "label": "Weddings & Social",
+    "headline": [
+      "MOMENTS MADE",
+      "TO LAST."
+    ],
+    "intro": [
+      "PERSONAL IN",
+      "EVERY DETAIL."
+    ],
+    "video": "VID-12",
+    "photo": "PHOTO-WEDDING-MANDAP",
+    "pills": [
+      "Wedding Celebrations",
+      "Personal Moments"
+    ],
+    "copy": "Thoughtful spaces, joyful celebrations and attentive coordination for the people who matter most.",
+    "paragraphs": [
+      "A celebration begins with your people, traditions and the feeling you want them to remember. The setting should make room for all three.",
+      "We bring concept, design and on-ground coordination together around the occasion, keeping decor, programme transitions and guest movement connected."
+    ],
+    "categories": [
+      [
+        "Wedding Celebrations",
+        "A setting shaped around the ceremony and the families coming together.",
+        "Align the decor brief, ceremony layout and sequence of arrivals.",
+        [
+          "Ceremony setting",
+          "Mandap decor coordination",
+          "Family arrival sequence"
+        ]
+      ],
+      [
+        "Sangeet & Celebration Evenings",
+        "An evening that moves naturally between performance, conversation and celebration.",
+        "Plan stage use, lighting cues and transitions around the agreed programme.",
+        [
+          "Performance sequence",
+          "Stage presentation",
+          "Celebration lighting"
+        ]
+      ],
+      [
+        "Receptions & Social Gatherings",
+        "Welcoming spaces that let guests settle in and spend time together.",
+        "Connect seating, focal decor and the flow between reception areas.",
+        [
+          "Reception layout",
+          "Guest seating",
+          "Venue atmosphere"
+        ]
+      ],
+      [
+        "Family Milestones",
+        "Birthdays, anniversaries and personal occasions with their own character.",
+        "Build an occasion-specific concept and practical execution plan.",
+        [
+          "Birthdays",
+          "Anniversaries",
+          "Social celebrations"
+        ]
+      ]
+    ],
+    "caps": [
+      [
+        "Celebration Concept",
+        "Translate your occasion, traditions and priorities into one coherent creative direction."
+      ],
+      [
+        "Decor & Space",
+        "Coordinate floral elements, stage treatment and seating around the venue and brief."
+      ],
+      [
+        "Production Planning",
+        "Bring decor, lighting and production requirements into an agreed setup schedule."
+      ],
+      [
+        "Guest Experience",
+        "Consider arrivals, gathering spaces and movement between moments."
+      ],
+      [
+        "Programme Coordination",
+        "Keep ceremony, performance and reception transitions clear for everyone involved."
+      ],
+      [
+        "On-Ground Delivery",
+        "Coordinate setup checks and the live sequence with the agreed venue and production teams."
+      ]
+    ],
+    "process": [
+      "LISTEN TO",
+      "THE OCCASION."
+    ],
+    "steps": [
+      [
+        "Understand Your Celebration",
+        "Discuss the occasion, guest profile, traditions, venue and priorities."
+      ],
+      [
+        "Shape the Atmosphere",
+        "Develop the concept, palette and decor direction within the agreed brief."
+      ],
+      [
+        "Plan Each Moment",
+        "Connect the programme, seating and production schedule."
+      ],
+      [
+        "Prepare the Setting",
+        "Coordinate installation and venue readiness before guests arrive."
+      ],
+      [
+        "Host the Experience",
+        "Follow the agreed sequence and coordinate changes on ground."
+      ]
+    ],
+    "variant": "ribbon",
+    "galleryTitle": [
+      "THE SETTING.",
+      "THE FEELING."
+    ],
+    "galleryLead": "Ceremony spaces, warm hospitality and the details that give a celebration its atmosphere.",
+    "gallery": [
+      [
+        "PHOTO-WEDDING-MANDAP",
+        "Floral mandap and traditional ceremony setting."
+      ],
+      [
+        "IMG-03",
+        "Golden columns and garlands on an Indian wedding stage."
+      ],
+      [
+        "PHOTO-BANQUET",
+        "Table settings and decor for a celebration dinner."
+      ],
+      [
+        "VID-14",
+        "A walkthrough of an ornate celebration venue."
+      ]
+    ],
+    "cta": [
+      "YOUR OCCASION.",
+      "YOUR WAY."
+    ],
+    "ctaCopy": "Tell us about the celebration, your guest plans and the moments you want to bring together.",
+    "related": [
+      "SRV-01",
+      "SRV-07"
+    ]
+  },
+  {
+    "id": "SRV-06",
+    "slug": "sports-entertainment",
+    "file": "SportsEntertainmentPage",
+    "name": "Sports & Entertainment",
+    "label": "Sports & Concerts",
+    "headline": [
+      "BUILT FOR THE",
+      "BIG MOMENT."
+    ],
+    "intro": [
+      "ONE CROWD.",
+      "SHARED ENERGY."
+    ],
+    "video": "VID-08",
+    "photo": "PHOTO-STAGE-RIG",
+    "pills": [
+      "Sports & Live Entertainment",
+      "Audience Energy"
+    ],
+    "copy": "Live environments where programme, production and audience experience meet at the right moment.",
+    "paragraphs": [
+      "A sporting occasion and a concert create different kinds of anticipation. Both depend on a clear programme and careful coordination behind the scenes.",
+      "Our approach connects the event concept with stage presentation, production schedules and on-ground delivery, keeping the audience experience central to the brief."
+    ],
+    "categories": [
+      [
+        "Sports Events",
+        "Live sporting occasions shaped around the action and the spectators.",
+        "Coordinate event presentation and audience movement with the venue and programme.",
+        [
+          "Sports gatherings",
+          "Event presentation",
+          "Venue coordination"
+        ]
+      ],
+      [
+        "Concerts & Live Music",
+        "Stage-led experiences built around the performance.",
+        "Connect staging, sound and lighting coordination with the agreed running order.",
+        [
+          "Live concerts",
+          "Performance transitions",
+          "Technical coordination"
+        ]
+      ],
+      [
+        "Cultural Programmes",
+        "Shared celebrations with a distinct programme and audience.",
+        "Plan stage use, participant movement and transitions between acts.",
+        [
+          "Cultural events",
+          "Live entertainment",
+          "Stage coordination"
+        ]
+      ],
+      [
+        "Audience Experiences",
+        "A considered journey from arrival to the final moment.",
+        "Review entry flow, viewing areas and guest communication with the event team.",
+        [
+          "Audience arrival",
+          "Wayfinding coordination",
+          "On-ground execution"
+        ]
+      ]
+    ],
+    "caps": [
+      [
+        "Event Direction",
+        "Build a practical creative direction around the event format and audience."
+      ],
+      [
+        "Stage Presentation",
+        "Coordinate the stage environment and presentation requirements for the agreed programme."
+      ],
+      [
+        "Production Schedules",
+        "Align setup, technical readiness and performance transitions."
+      ],
+      [
+        "Audience Flow",
+        "Plan gathering and movement areas with the venue and relevant teams."
+      ],
+      [
+        "Team Coordination",
+        "Keep production, venue and event roles connected through clear communication."
+      ],
+      [
+        "Live Execution",
+        "Follow the running order and coordinate on-ground changes as the occasion unfolds."
+      ]
+    ],
+    "process": [
+      "BEFORE THE",
+      "CROWD ARRIVES."
+    ],
+    "steps": [
+      [
+        "Define the Occasion",
+        "Understand the format, audience, venue and programme."
+      ],
+      [
+        "Plan the Environment",
+        "Review stage placement, gathering areas and audience routes."
+      ],
+      [
+        "Coordinate Production",
+        "Align technical requirements and installation schedules."
+      ],
+      [
+        "Check Readiness",
+        "Walk through the programme and agreed venue arrangements."
+      ],
+      [
+        "Run the Experience",
+        "Coordinate live cues, transitions and event close."
+      ]
+    ],
+    "variant": "horizon",
+    "galleryTitle": [
+      "WHERE ENERGY",
+      "BECOMES LIVE."
+    ],
+    "galleryLead": "A study of spectators, performance spaces and the production detail behind a live occasion.",
+    "gallery": [
+      [
+        "IMG-04",
+        "Cricket spectators in a Hyderabad stadium; third-party signage is visible, with no team affiliation implied."
+      ],
+      [
+        "PHOTO-STAGE-RIG",
+        "Lighting rig and technical stage environment."
+      ],
+      [
+        "VID-10",
+        "Overhead concert audience and lighting atmosphere."
+      ],
+      [
+        "VID-11",
+        "Confetti and the shared energy of a live audience."
+      ]
+    ],
+    "cta": [
+      "READY FOR",
+      "YOUR MOMENT?"
+    ],
+    "ctaCopy": "Share the event format, expected audience and production brief so we can discuss the experience.",
+    "related": [
+      "SRV-01",
+      "SRV-07"
+    ]
+  },
+  {
+    "id": "SRV-07",
+    "slug": "digital-integrated-communication",
+    "file": "DigitalVisualPage",
+    "name": "Digital & Integrated Communication",
+    "label": "Digital & Visual",
+    "headline": [
+      "MAKE EVERY",
+      "MESSAGE MOVE."
+    ],
+    "intro": [
+      "ONE MESSAGE.",
+      "CONNECTED VISUALS."
+    ],
+    "video": "VID-07",
+    "photo": "PHOTO-PODIUM",
+    "pills": [
+      "Event Visuals",
+      "Integrated Communication"
+    ],
+    "copy": "Visual communication that brings a clear message into the live event environment.",
+    "paragraphs": [
+      "An event message travels through screens, stage presentation and the moments between them. Each touchpoint should feel connected.",
+      "Within our digital and integrated communication scope, we coordinate visual presentation and event production around the brief, audience and setting."
+    ],
+    "categories": [
+      [
+        "Event Screen Content",
+        "A visual thread that supports the live programme.",
+        "Plan presentation sequences and screen requirements alongside the event running order.",
+        [
+          "Event visuals",
+          "Presentation sequences",
+          "Screen content coordination"
+        ]
+      ],
+      [
+        "Multimedia Presentation",
+        "Sound, imagery and motion working toward one message.",
+        "Align multimedia requirements with the space and production plan.",
+        [
+          "Visual storytelling",
+          "Multimedia coordination",
+          "Programme transitions"
+        ]
+      ],
+      [
+        "Brand Communication",
+        "Consistent messaging across the physical event environment.",
+        "Connect stage presentation, supporting graphics and the agreed communication direction.",
+        [
+          "Stage graphics",
+          "Visual consistency",
+          "Brand presentation"
+        ]
+      ],
+      [
+        "Digital Experiences",
+        "Audience-facing visual moments shaped by the event brief.",
+        "Define the intended experience and coordinate the relevant production requirements.",
+        [
+          "Digital communication",
+          "Audience experiences",
+          "Integrated presentation"
+        ]
+      ]
+    ],
+    "caps": [
+      [
+        "Message Planning",
+        "Start with the audience, communication purpose and event context."
+      ],
+      [
+        "Visual Direction",
+        "Connect imagery, motion and stage presentation into a coherent direction."
+      ],
+      [
+        "Content Coordination",
+        "Organise the agreed visual assets and presentation sequence."
+      ],
+      [
+        "Production Integration",
+        "Coordinate display requirements with the venue and technical teams."
+      ],
+      [
+        "Playback Readiness",
+        "Review the presentation order and visual transitions before the programme."
+      ],
+      [
+        "Live Coordination",
+        "Keep event communication and production cues aligned on ground."
+      ]
+    ],
+    "process": [
+      "FROM MESSAGE",
+      "TO MOMENT."
+    ],
+    "steps": [
+      [
+        "Clarify the Message",
+        "Understand the audience, event purpose and communication brief."
+      ],
+      [
+        "Set the Visual Direction",
+        "Agree the look and the role of each visual touchpoint."
+      ],
+      [
+        "Coordinate the Content",
+        "Organise the agreed imagery, motion and presentation assets."
+      ],
+      [
+        "Align the Environment",
+        "Review screen placement and technical readiness with production teams."
+      ],
+      [
+        "Deliver in Sequence",
+        "Coordinate the visual programme with the live event."
+      ]
+    ],
+    "variant": "architectural",
+    "galleryTitle": [
+      "VISUALS WITH",
+      "A LIVE PURPOSE."
+    ],
+    "galleryLead": "Screen-led stages, presentation spaces and lighting that frame a message for the audience.",
+    "gallery": [
+      [
+        "VID-07",
+        "LED surfaces and moving light on a live entertainment stage."
+      ],
+      [
+        "PHOTO-PODIUM",
+        "A microphone and presentation space before a programme."
+      ],
+      [
+        "IMG-01",
+        "Auditorium sightlines and a screen-led live environment."
+      ],
+      [
+        "PHOTO-STAGE-RIG",
+        "Event lighting and the production environment."
+      ]
+    ],
+    "cta": [
+      "WHAT DOES",
+      "YOUR BRAND SAY?"
+    ],
+    "ctaCopy": "Bring us your event message, visual brief and production requirements.",
+    "related": [
+      "SRV-03",
+      "SRV-08"
+    ]
+  },
+  {
+    "id": "SRV-08",
+    "slug": "pr-media-engagement",
+    "file": "PrMediaPage",
+    "name": "PR & Media Engagement",
+    "label": "PR & Media",
+    "headline": [
+      "MAKE YOUR",
+      "MESSAGE HEARD."
+    ],
+    "intro": [
+      "CLARITY BEFORE",
+      "THE CAMERAS."
+    ],
+    "video": "VID-15",
+    "photo": "PHOTO-PRESS",
+    "pills": [
+      "Press Interactions",
+      "Communication Coordination"
+    ],
+    "copy": "Considered settings and clear coordination for conversations between organisations and the media.",
+    "paragraphs": [
+      "A media interaction works best when the setting supports the message. Access, presentation and the order of the conversation all deserve attention.",
+      "We coordinate PR and media engagement occasions within the agreed communication brief, connecting the event environment with speakers, production and on-ground activity."
+    ],
+    "categories": [
+      [
+        "Press Conferences",
+        "A focused setting for announcements and questions.",
+        "Coordinate the room, presentation sequence and media interaction arrangements.",
+        [
+          "Press interaction",
+          "Announcement setting",
+          "Question sequence"
+        ]
+      ],
+      [
+        "Media Briefings",
+        "Smaller conversations built around a clear communication purpose.",
+        "Prepare the event environment and coordinate the agreed briefing schedule.",
+        [
+          "Briefing setup",
+          "Speaker coordination",
+          "Media arrival"
+        ]
+      ],
+      [
+        "Interviews & Conversations",
+        "Space for a message to be explained with focus.",
+        "Consider camera positions, sound conditions and the order of interviews.",
+        [
+          "Interview setting",
+          "Production coordination",
+          "Conversation flow"
+        ]
+      ],
+      [
+        "Public Announcements",
+        "Event support for sharing an organisational message.",
+        "Align presentation requirements and event timing around the communication brief.",
+        [
+          "Message presentation",
+          "On-ground coordination",
+          "Media event production"
+        ]
+      ]
+    ],
+    "caps": [
+      [
+        "Communication Brief",
+        "Understand the announcement, audience and agreed objectives."
+      ],
+      [
+        "Event Setting",
+        "Coordinate seating, presentation areas and media access within the venue."
+      ],
+      [
+        "Production Coordination",
+        "Align microphones, camera positions and visual presentation requirements."
+      ],
+      [
+        "Speaker Sequence",
+        "Keep the order of announcements and interactions clear."
+      ],
+      [
+        "Media Interaction",
+        "Coordinate arrival and movement around the agreed programme."
+      ],
+      [
+        "On-Ground Delivery",
+        "Support event readiness and live coordination without promising editorial coverage."
+      ]
+    ],
+    "process": [
+      "PREPARE THE",
+      "CONVERSATION."
+    ],
+    "steps": [
+      [
+        "Understand the Brief",
+        "Discuss the message, format and intended media interaction."
+      ],
+      [
+        "Plan the Setting",
+        "Review access, seating and production requirements."
+      ],
+      [
+        "Align the Programme",
+        "Coordinate the speaker order and interaction schedule."
+      ],
+      [
+        "Check the Details",
+        "Confirm event readiness with the agreed teams."
+      ],
+      [
+        "Host the Interaction",
+        "Coordinate the briefing and event close on ground."
+      ]
+    ],
+    "variant": "horizon",
+    "galleryTitle": [
+      "FOCUS ON",
+      "THE CONVERSATION."
+    ],
+    "galleryLead": "Press equipment, interview environments and presentation detail, shown as illustrative stock.",
+    "gallery": [
+      [
+        "VID-15",
+        "A spokesperson responding to reporters with microphones."
+      ],
+      [
+        "PHOTO-PRESS",
+        "Press equipment and media-production detail."
+      ],
+      [
+        "PHOTO-PODIUM",
+        "A microphone prepared for a public address."
+      ],
+      [
+        "PHOTO-SEMINAR",
+        "Notes and preparation supporting a professional conversation."
+      ]
+    ],
+    "cta": [
+      "LET’S TALK",
+      "ABOUT YOUR NEWS."
+    ],
+    "ctaCopy": "Tell us about the announcement, event format and communication requirements.",
+    "related": [
+      "SRV-01",
+      "SRV-07"
+    ]
+  }
+]

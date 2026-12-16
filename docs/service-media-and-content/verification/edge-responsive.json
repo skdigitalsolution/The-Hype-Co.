@@ -1,0 +1,5481 @@
+[
+  {
+    "slug": "events-live-experiences",
+    "w": 1920,
+    "h": 1080,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-media-0",
+      "events-detail-media-1",
+      "events-detail-media-2",
+      "events-detail-media-3",
+      "events-detail-media-4",
+      "events-detail-media-5",
+      "events-detail-media-6",
+      "events-detail-cap-rays",
+      "events-detail-process-path",
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 1544.39501953125,
+        "right": 1782.35498046875,
+        "y": 308.5203552246094
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 162.45001220703125,
+        "right": 348.47186279296875,
+        "y": 555.458984375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000412; stroke-dasharray: 660.767px, 463.72px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 1440,
+    "h": 900,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-cap-rays",
+      "events-detail-process-path",
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 1113.1646728515625,
+        "right": 1329.5072021484375,
+        "y": 246.85610961914062
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 123.81913757324219,
+        "right": 293.89959716796875,
+        "y": 425.03997802734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000948; stroke-dasharray: 58.5041px, 1065.98px;",
+      "playing": 1
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 1280,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-process-path",
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 979.49755859375,
+        "right": 1180.45556640625,
+        "y": 223.58184814453125
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 109.68282318115234,
+        "right": 268.4265670776367,
+        "y": 378.5016174316406
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000593; stroke-dasharray: 457.215px, 667.272px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 1024,
+    "h": 768,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-process-path",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 740.88818359375,
+        "right": 941.84619140625,
+        "y": 198.08184814453125
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 87.16719055175781,
+        "right": 245.9109344482422,
+        "y": 316.1891174316406
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000692; stroke-dasharray: 346.226px, 778.261px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 992,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-process-path",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 711.07568359375,
+        "right": 912.03369140625,
+        "y": 195.86309814453125
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 84.33906555175781,
+        "right": 243.0828094482422,
+        "y": 309.3609924316406
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000648; stroke-dasharray: 396.096px, 728.391px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 991,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-process-path",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 710.15380859375,
+        "right": 911.11181640625,
+        "y": 195.80059814453125
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 84.24531555175781,
+        "right": 242.9890594482422,
+        "y": 309.1578674316406
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000633; stroke-dasharray: 413.103px, 711.384px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 768,
+    "h": 1024,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-process-path",
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 502.3100891113281,
+        "right": 703.26806640625,
+        "y": 183.84747314453125
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 64.63594055175781,
+        "right": 223.3796844482422,
+        "y": 265.1422424316406
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000358; stroke-dasharray: 721.585px, 402.902px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 767,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-process-path",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 20.013206481933594,
+        "right": 220.97115325927734,
+        "y": 306.78497314453125
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 225.9015655517578,
+        "right": 384.6452941894531,
+        "y": 309.3766174316406
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000658; stroke-dasharray: 384.544px, 739.943px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 480,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-process-path",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 14.544456481933594,
+        "right": 215.50240325927734,
+        "y": 284.90997314453125
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 220.4328155517578,
+        "right": 379.1765441894531,
+        "y": 287.5016174316406
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000667; stroke-dasharray: 374.621px, 749.866px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 479,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-process-path",
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 14.544456481933594,
+        "right": 215.50240325927734,
+        "y": 309.59747314453125
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 220.4328155517578,
+        "right": 379.1765441894531,
+        "y": 312.1891174316406
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000691; stroke-dasharray: 347.574px, 776.913px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 430,
+    "h": 932,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-process-path",
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 14.544456481933594,
+        "right": 215.50240325927734,
+        "y": 304.72247314453125
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 220.4328155517578,
+        "right": 379.1765441894531,
+        "y": 307.3141174316406
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000621; stroke-dasharray: 425.744px, 698.743px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 390,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-process-path",
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 14.544456481933594,
+        "right": 215.50240325927734,
+        "y": 294.44122314453125
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 14.385945320129395,
+        "right": 173.12968921661377,
+        "y": 345.0328674316406
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000936; stroke-dasharray: 71.5987px, 1052.89px;",
+      "playing": 1
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 375,
+    "h": 812,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-process-path",
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 14.544456481933594,
+        "right": 215.50240325927734,
+        "y": 290.56622314453125
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 14.385945320129395,
+        "right": 173.12968921661377,
+        "y": 341.1578674316406
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000699; stroke-dasharray: 338.544px, 785.943px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 320,
+    "h": 568,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-process-path",
+      "events-detail-heading-0",
+      "events-detail-heading-1",
+      "events-detail-heading-2",
+      "events-detail-heading-3",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 14.544456481933594,
+        "right": 215.50240325927734,
+        "y": 295.25372314453125
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 14.385945320129395,
+        "right": 173.12968921661377,
+        "y": 345.8453674316406
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000908; stroke-dasharray: 103.628px, 1020.86px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "events-live-experiences",
+    "w": 568,
+    "h": 320,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "events-detail-intro-prose",
+      "events-detail-process-path",
+      "events-detail-heading-4",
+      "events-detail-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 14.544456481933594,
+        "right": 215.50240325927734,
+        "y": 269.12872314453125
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 220.4328155517578,
+        "right": 379.1765441894531,
+        "y": 271.7203674316406
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000908; stroke-dasharray: 103.628px, 1020.86px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 1920,
+    "h": 1080,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-media-0",
+      "exhibitions-detail-media-1",
+      "exhibitions-detail-media-2",
+      "exhibitions-detail-media-3",
+      "exhibitions-detail-media-4",
+      "exhibitions-detail-media-5",
+      "exhibitions-detail-cap-rays",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-0",
+      "exhibitions-detail-heading-1",
+      "exhibitions-detail-heading-2",
+      "exhibitions-detail-heading-3",
+      "exhibitions-detail-heading-4",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 1691.251953125,
+        "right": 1782.904296875,
+        "y": 317.50250244140625
+      },
+      {
+        "text": "Fabrication",
+        "x": 162.22137451171875,
+        "right": 287.35675048828125,
+        "y": 559.1968994140625
+      },
+      {
+        "text": "Installation",
+        "x": 394.8676452636719,
+        "right": 516.27294921875,
+        "y": 419.54522705078125
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.00044; stroke-dasharray: 671.315px, 528.341px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 1440,
+    "h": 900,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-cap-rays",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 1243.9566650390625,
+        "right": 1329.9964599609375,
+        "y": 254.855712890625
+      },
+      {
+        "text": "Fabrication",
+        "x": 123.61549377441406,
+        "right": 239.46263122558594,
+        "y": 428.3695068359375
+      },
+      {
+        "text": "Installation",
+        "x": 352.26910400390625,
+        "right": 464.65277099609375,
+        "y": 331.4521484375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000937; stroke-dasharray: 75.4389px, 1124.22px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 1280,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-0",
+      "exhibitions-detail-heading-1",
+      "exhibitions-detail-heading-2",
+      "exhibitions-detail-heading-3",
+      "exhibitions-detail-heading-4",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 1098.8323974609375,
+        "right": 1180.9019775390625,
+        "y": 230.88070678710938
+      },
+      {
+        "text": "Fabrication",
+        "x": 109.49705505371094,
+        "right": 218.76856994628906,
+        "y": 381.538818359375
+      },
+      {
+        "text": "Installation",
+        "x": 312.5737609863281,
+        "right": 418.5356140136719,
+        "y": 298.9735412597656
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000588; stroke-dasharray: 493.671px, 705.985px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 1024,
+    "h": 768,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 860.2230224609375,
+        "right": 942.2926025390625,
+        "y": 205.38070678710938
+      },
+      {
+        "text": "Fabrication",
+        "x": 86.98143005371094,
+        "right": 196.25294494628906,
+        "y": 319.226318359375
+      },
+      {
+        "text": "Installation",
+        "x": 249.08938598632812,
+        "right": 355.0512390136719,
+        "y": 259.9110412597656
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000692; stroke-dasharray: 369.372px, 830.284px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 992,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 830.4105224609375,
+        "right": 912.4801025390625,
+        "y": 203.16195678710938
+      },
+      {
+        "text": "Fabrication",
+        "x": 84.15330505371094,
+        "right": 193.42481994628906,
+        "y": 312.398193359375
+      },
+      {
+        "text": "Installation",
+        "x": 241.15188598632812,
+        "right": 347.1137390136719,
+        "y": 255.98916625976562
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000648; stroke-dasharray: 422.335px, 777.321px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 991,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 829.4886474609375,
+        "right": 911.5582275390625,
+        "y": 203.09945678710938
+      },
+      {
+        "text": "Fabrication",
+        "x": 84.05955505371094,
+        "right": 193.33106994628906,
+        "y": 312.195068359375
+      },
+      {
+        "text": "Installation",
+        "x": 240.90188598632812,
+        "right": 346.8637390136719,
+        "y": 255.87979125976562
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000633; stroke-dasharray: 440.721px, 758.936px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 768,
+    "h": 1024,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-0",
+      "exhibitions-detail-heading-1",
+      "exhibitions-detail-heading-2",
+      "exhibitions-detail-heading-3",
+      "exhibitions-detail-heading-4",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 621.6448974609375,
+        "right": 703.7144775390625,
+        "y": 191.1463165283203
+      },
+      {
+        "text": "Fabrication",
+        "x": 64.45018005371094,
+        "right": 173.72169494628906,
+        "y": 268.179443359375
+      },
+      {
+        "text": "Installation",
+        "x": 203.94876098632812,
+        "right": 309.9106140136719,
+        "y": 232.11416625976562
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000364; stroke-dasharray: 762.702px, 436.954px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 767,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-0",
+      "exhibitions-detail-heading-1",
+      "exhibitions-detail-heading-2",
+      "exhibitions-detail-heading-3",
+      "exhibitions-detail-heading-4",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 19.566789627075195,
+        "right": 101.63633918762207,
+        "y": 328.47442626953125
+      },
+      {
+        "text": "Fabrication",
+        "x": 114.73143005371094,
+        "right": 224.00294494628906,
+        "y": 326.804443359375
+      },
+      {
+        "text": "Installation",
+        "x": 237.87063598632812,
+        "right": 343.8324890136719,
+        "y": 329.5360412597656
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000658; stroke-dasharray: 410.687px, 788.969px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 480,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 14.098039627075195,
+        "right": 96.16758918762207,
+        "y": 306.5994567871094
+      },
+      {
+        "text": "Fabrication",
+        "x": 109.26268005371094,
+        "right": 218.53419494628906,
+        "y": 304.929443359375
+      },
+      {
+        "text": "Installation",
+        "x": 232.40188598632812,
+        "right": 338.3637390136719,
+        "y": 307.6610412597656
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000665; stroke-dasharray: 401.308px, 798.348px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 479,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 14.098039627075195,
+        "right": 96.16758918762207,
+        "y": 331.28692626953125
+      },
+      {
+        "text": "Fabrication",
+        "x": 109.26268005371094,
+        "right": 218.53419494628906,
+        "y": 329.616943359375
+      },
+      {
+        "text": "Installation",
+        "x": 232.40188598632812,
+        "right": 338.3637390136719,
+        "y": 332.3485412597656
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000688; stroke-dasharray: 374.1px, 825.557px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 430,
+    "h": 932,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-0",
+      "exhibitions-detail-heading-1",
+      "exhibitions-detail-heading-3",
+      "exhibitions-detail-heading-4",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 14.098039627075195,
+        "right": 96.16758918762207,
+        "y": 345.25567626953125
+      },
+      {
+        "text": "Fabrication",
+        "x": 109.26268005371094,
+        "right": 218.53419494628906,
+        "y": 343.585693359375
+      },
+      {
+        "text": "Installation",
+        "x": 232.40188598632812,
+        "right": 338.3637390136719,
+        "y": 346.3172912597656
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000643; stroke-dasharray: 428.817px, 770.839px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 390,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-0",
+      "exhibitions-detail-heading-1",
+      "exhibitions-detail-heading-3",
+      "exhibitions-detail-heading-4",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 14.098039627075195,
+        "right": 96.16758918762207,
+        "y": 334.9744567871094
+      },
+      {
+        "text": "Fabrication",
+        "x": 109.26268005371094,
+        "right": 218.53419494628906,
+        "y": 333.304443359375
+      },
+      {
+        "text": "Installation",
+        "x": 232.40188598632812,
+        "right": 338.3637390136719,
+        "y": 336.0360412597656
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000949; stroke-dasharray: 61.62px, 1138.04px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 375,
+    "h": 812,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-0",
+      "exhibitions-detail-heading-1",
+      "exhibitions-detail-heading-3",
+      "exhibitions-detail-heading-4",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 14.098039627075195,
+        "right": 96.16758918762207,
+        "y": 331.0994567871094
+      },
+      {
+        "text": "Fabrication",
+        "x": 109.26268005371094,
+        "right": 218.53419494628906,
+        "y": 329.429443359375
+      },
+      {
+        "text": "Installation",
+        "x": 232.40188598632812,
+        "right": 338.3637390136719,
+        "y": 332.1610412597656
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000716; stroke-dasharray: 340.085px, 859.571px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 320,
+    "h": 568,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-0",
+      "exhibitions-detail-heading-1",
+      "exhibitions-detail-heading-3",
+      "exhibitions-detail-heading-4",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 14.098039627075195,
+        "right": 96.16758918762207,
+        "y": 316.9432067871094
+      },
+      {
+        "text": "Fabrication",
+        "x": 109.26268005371094,
+        "right": 218.53419494628906,
+        "y": 315.273193359375
+      },
+      {
+        "text": "Installation",
+        "x": 14.870635986328125,
+        "right": 120.83248901367188,
+        "y": 374.8016662597656
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000914; stroke-dasharray: 103.221px, 1096.44px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "w": 568,
+    "h": 320,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "exhibitions-detail-intro-prose",
+      "exhibitions-detail-process-path",
+      "exhibitions-assembly-scrub",
+      "exhibitions-detail-heading-5",
+      "exhibitions-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 14.098039627075195,
+        "right": 96.16758918762207,
+        "y": 323.25567626953125
+      },
+      {
+        "text": "Fabrication",
+        "x": 109.26268005371094,
+        "right": 218.53419494628906,
+        "y": 321.585693359375
+      },
+      {
+        "text": "Installation",
+        "x": 232.40188598632812,
+        "right": 338.3637390136719,
+        "y": 324.3172912597656
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000914; stroke-dasharray: 103.221px, 1096.44px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 1920,
+    "h": 1080,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-media-0",
+      "experiential-detail-media-1",
+      "experiential-detail-media-2",
+      "experiential-detail-media-3",
+      "experiential-detail-media-4",
+      "experiential-detail-media-5",
+      "experiential-detail-cap-rays",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 1601.7119140625,
+        "right": 1782.5693359375,
+        "y": 312.0260009765625
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 162.5384521484375,
+        "right": 372.1177978515625,
+        "y": 554.0126953125
+      },
+      {
+        "text": "Activations",
+        "x": 378.8703918457031,
+        "right": 502.5358581542969,
+        "y": 419.4661865234375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000412; stroke-dasharray: 664.019px, 466.001px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 1440,
+    "h": 900,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-cap-rays",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 1164.2237548828125,
+        "right": 1329.6981201171875,
+        "y": 249.97901916503906
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 123.8979263305664,
+        "right": 314.96146392822266,
+        "y": 423.7518005371094
+      },
+      {
+        "text": "Activations",
+        "x": 338.02154541015625,
+        "right": 452.41595458984375,
+        "y": 331.3818359375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000937; stroke-dasharray: 71.0595px, 1058.96px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 1280,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 1026.0733642578125,
+        "right": 1180.6297607421875,
+        "y": 226.43055725097656
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 109.7547378540039,
+        "right": 287.65149688720703,
+        "y": 377.32574462890625
+      },
+      {
+        "text": "Activations",
+        "x": 299.9197692871094,
+        "right": 407.7208557128906,
+        "y": 298.90924072265625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000575; stroke-dasharray: 480.714px, 649.306px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 1024,
+    "h": 768,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 787.4639892578125,
+        "right": 942.0203857421875,
+        "y": 200.93055725097656
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 87.2391128540039,
+        "right": 265.13587188720703,
+        "y": 315.01324462890625
+      },
+      {
+        "text": "Activations",
+        "x": 238.9978790283203,
+        "right": 346.7989807128906,
+        "y": 259.84674072265625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000682; stroke-dasharray: 358.76px, 771.26px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 992,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 757.6514892578125,
+        "right": 912.2078857421875,
+        "y": 198.71180725097656
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 84.4109878540039,
+        "right": 262.30774688720703,
+        "y": 308.18511962890625
+      },
+      {
+        "text": "Activations",
+        "x": 231.3728790283203,
+        "right": 339.1739807128906,
+        "y": 255.92486572265625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000636; stroke-dasharray: 411.781px, 718.239px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 991,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 756.7296142578125,
+        "right": 911.2860107421875,
+        "y": 198.64930725097656
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 84.3172378540039,
+        "right": 262.21399688720703,
+        "y": 307.98199462890625
+      },
+      {
+        "text": "Activations",
+        "x": 231.1385040283203,
+        "right": 338.9396057128906,
+        "y": 255.81549072265625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000623; stroke-dasharray: 426.516px, 703.503px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 768,
+    "h": 1024,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 548.8858642578125,
+        "right": 703.4422607421875,
+        "y": 186.69618225097656
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 64.7078628540039,
+        "right": 242.60462188720703,
+        "y": 263.96636962890625
+      },
+      {
+        "text": "Activations",
+        "x": 187.9510040283203,
+        "right": 295.7521057128906,
+        "y": 232.04986572265625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000364; stroke-dasharray: 718.426px, 411.594px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 767,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 19.838972091674805,
+        "right": 174.39539909362793,
+        "y": 324.0242919921875
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 188.02037048339844,
+        "right": 365.9171447753906,
+        "y": 322.59136962890625
+      },
+      {
+        "text": "Activations",
+        "x": 380.0447692871094,
+        "right": 487.8458557128906,
+        "y": 329.47174072265625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000653; stroke-dasharray: 392.448px, 737.571px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 480,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 14.370222091674805,
+        "right": 168.92664909362793,
+        "y": 320.9930419921875
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 182.55162048339844,
+        "right": 360.4483947753906,
+        "y": 319.56011962890625
+      },
+      {
+        "text": "Activations",
+        "x": 14.872881889343262,
+        "right": 122.67399883270264,
+        "y": 383.23736572265625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.00066; stroke-dasharray: 384.169px, 745.85px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 479,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 14.370222091674805,
+        "right": 168.92664909362793,
+        "y": 345.6805419921875
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 182.55162048339844,
+        "right": 360.4483947753906,
+        "y": 344.24761962890625
+      },
+      {
+        "text": "Activations",
+        "x": 14.872881889343262,
+        "right": 122.67399883270264,
+        "y": 407.92486572265625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000679; stroke-dasharray: 362.36px, 767.66px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 430,
+    "h": 932,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 14.370222091674805,
+        "right": 168.92664909362793,
+        "y": 340.8055419921875
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 182.55162048339844,
+        "right": 360.4483947753906,
+        "y": 339.37261962890625
+      },
+      {
+        "text": "Activations",
+        "x": 14.872881889343262,
+        "right": 122.67399883270264,
+        "y": 403.04986572265625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000624; stroke-dasharray: 424.518px, 705.502px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 390,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 14.370222091674805,
+        "right": 168.92664909362793,
+        "y": 330.5242919921875
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 182.55162048339844,
+        "right": 360.4483947753906,
+        "y": 329.09136962890625
+      },
+      {
+        "text": "Activations",
+        "x": 14.872881889343262,
+        "right": 122.67399883270264,
+        "y": 392.76861572265625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000949; stroke-dasharray: 58.0428px, 1071.98px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 375,
+    "h": 812,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 14.370222091674805,
+        "right": 168.92664909362793,
+        "y": 326.6492919921875
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 14.457863807678223,
+        "right": 192.35462284088135,
+        "y": 382.01324462890625
+      },
+      {
+        "text": "Activations",
+        "x": 206.4822540283203,
+        "right": 314.2833557128906,
+        "y": 388.89361572265625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000722; stroke-dasharray: 314.608px, 815.412px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 320,
+    "h": 568,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-0",
+      "experiential-detail-heading-1",
+      "experiential-detail-heading-2",
+      "experiential-detail-heading-3",
+      "experiential-detail-heading-4",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 14.370222091674805,
+        "right": 168.92664909362793,
+        "y": 312.4930419921875
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 14.457863807678223,
+        "right": 192.35462284088135,
+        "y": 367.85699462890625
+      },
+      {
+        "text": "Activations",
+        "x": 14.872881889343262,
+        "right": 122.67399883270264,
+        "y": 431.53424072265625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000904; stroke-dasharray: 108.89px, 1021.13px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "w": 568,
+    "h": 320,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "experiential-detail-intro-prose",
+      "experiential-detail-process-path",
+      "experiential-journey-frame",
+      "experiential-journey-stages",
+      "experiential-detail-heading-5",
+      "experiential-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 14.370222091674805,
+        "right": 168.92664909362793,
+        "y": 318.8055419921875
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 182.55162048339844,
+        "right": 360.4483947753906,
+        "y": 317.37261962890625
+      },
+      {
+        "text": "Activations",
+        "x": 374.5760192871094,
+        "right": 482.3771057128906,
+        "y": 324.25299072265625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000904; stroke-dasharray: 108.89px, 1021.13px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 1920,
+    "h": 1080,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-media-0",
+      "mice-detail-media-1",
+      "mice-detail-media-2",
+      "mice-detail-media-3",
+      "mice-detail-media-4",
+      "mice-detail-media-5",
+      "mice-detail-media-6",
+      "mice-detail-media-7",
+      "mice-detail-cap-rays",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 1609.66796875,
+        "right": 1718.39453125,
+        "y": 274.90606689453125
+      },
+      {
+        "text": "Incentives",
+        "x": 114.86170196533203,
+        "right": 231.4039306640625,
+        "y": 401.68402099609375
+      },
+      {
+        "text": "Conferences",
+        "x": 434.65728759765625,
+        "right": 570.5145874023438,
+        "y": 560.73486328125
+      },
+      {
+        "text": "Exhibitions",
+        "x": 1680.4305419921875,
+        "right": 1802.1319580078125,
+        "y": 563.1442260742188
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000438; stroke-dasharray: 634.901px, 495.119px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 1440,
+    "h": 900,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-cap-rays",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 1171.3526611328125,
+        "right": 1272.4910888671875,
+        "y": 223.15634155273438
+      },
+      {
+        "text": "Incentives",
+        "x": 102.7637939453125,
+        "right": 210.7987060546875,
+        "y": 318.11981201171875
+      },
+      {
+        "text": "Conferences",
+        "x": 394.8050842285156,
+        "right": 520.1011962890625,
+        "y": 429.8026428222656
+      },
+      {
+        "text": "Exhibitions",
+        "x": 1230.8319091796875,
+        "right": 1343.4805908203125,
+        "y": 432.06787109375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000949; stroke-dasharray: 57.3027px, 1072.72px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 1280,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 1034.0455322265625,
+        "right": 1129.7982177734375,
+        "y": 202.81381225585938
+      },
+      {
+        "text": "Incentives",
+        "x": 91.19392395019531,
+        "right": 193.1967010498047,
+        "y": 287.1432189941406
+      },
+      {
+        "text": "Conferences",
+        "x": 350.3063659667969,
+        "right": 468.099853515625,
+        "y": 382.896484375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 1086.5740966796875,
+        "right": 1192.7852783203125,
+        "y": 385.0585632324219
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000594; stroke-dasharray: 458.933px, 671.087px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 1024,
+    "h": 768,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 805.6705322265625,
+        "right": 901.4232177734375,
+        "y": 183.12631225585938
+      },
+      {
+        "text": "Incentives",
+        "x": 72.50642395019531,
+        "right": 174.5092010498047,
+        "y": 250.5026092529297
+      },
+      {
+        "text": "Conferences",
+        "x": 279.1501159667969,
+        "right": 396.943603515625,
+        "y": 320.583984375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 845.4021606445312,
+        "right": 951.6134033203125,
+        "y": 322.7460632324219
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000691; stroke-dasharray: 349.503px, 780.516px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 992,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 777.1392822265625,
+        "right": 872.8919677734375,
+        "y": 181.62631225585938
+      },
+      {
+        "text": "Incentives",
+        "x": 70.16267395019531,
+        "right": 172.1654510498047,
+        "y": 246.8932342529297
+      },
+      {
+        "text": "Conferences",
+        "x": 270.2438659667969,
+        "right": 388.037353515625,
+        "y": 313.755859375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 815.2771606445312,
+        "right": 921.4884033203125,
+        "y": 315.9179382324219
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000645; stroke-dasharray: 401.533px, 728.487px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 991,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 776.2486572265625,
+        "right": 872.0013427734375,
+        "y": 181.59506225585938
+      },
+      {
+        "text": "Incentives",
+        "x": 70.08454895019531,
+        "right": 172.0873260498047,
+        "y": 246.7838592529297
+      },
+      {
+        "text": "Conferences",
+        "x": 269.9626159667969,
+        "right": 387.756103515625,
+        "y": 313.552734375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 814.3396606445312,
+        "right": 920.5509033203125,
+        "y": 315.7148132324219
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000633; stroke-dasharray: 415.136px, 714.884px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 768,
+    "h": 1024,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 577.3267822265625,
+        "right": 673.0794677734375,
+        "y": 174.70443725585938
+      },
+      {
+        "text": "Incentives",
+        "x": 53.81892776489258,
+        "right": 155.82170486450195,
+        "y": 225.1276092529297
+      },
+      {
+        "text": "Conferences",
+        "x": 207.97825622558594,
+        "right": 325.771728515625,
+        "y": 269.537109375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 604.2615356445312,
+        "right": 710.4727783203125,
+        "y": 271.6991882324219
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000376; stroke-dasharray: 705.047px, 424.972px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 767,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 20.076780319213867,
+        "right": 115.82946586608887,
+        "y": 313.9231872558594
+      },
+      {
+        "text": "Incentives",
+        "x": 120.49079895019531,
+        "right": 222.4935760498047,
+        "y": 314.4713439941406
+      },
+      {
+        "text": "Conferences",
+        "x": 227.19700622558594,
+        "right": 344.990478515625,
+        "y": 312.958984375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 349.6990661621094,
+        "right": 455.9103088378906,
+        "y": 314.3241882324219
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000652; stroke-dasharray: 393.045px, 736.975px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 480,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 14.608030319213867,
+        "right": 110.36071586608887,
+        "y": 292.0481872558594
+      },
+      {
+        "text": "Incentives",
+        "x": 115.02204895019531,
+        "right": 217.0248260498047,
+        "y": 292.5963439941406
+      },
+      {
+        "text": "Conferences",
+        "x": 221.72825622558594,
+        "right": 339.521728515625,
+        "y": 291.083984375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 344.2303161621094,
+        "right": 450.4415588378906,
+        "y": 292.4491882324219
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000691; stroke-dasharray: 349.521px, 780.498px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 479,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 14.608030319213867,
+        "right": 110.36071586608887,
+        "y": 316.7356872558594
+      },
+      {
+        "text": "Incentives",
+        "x": 115.02204895019531,
+        "right": 217.0248260498047,
+        "y": 317.2838439941406
+      },
+      {
+        "text": "Conferences",
+        "x": 221.72825622558594,
+        "right": 339.521728515625,
+        "y": 315.771484375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 344.2303161621094,
+        "right": 450.4415588378906,
+        "y": 317.1366882324219
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000713; stroke-dasharray: 324.067px, 805.953px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 430,
+    "h": 932,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 14.608030319213867,
+        "right": 110.36071586608887,
+        "y": 311.8606872558594
+      },
+      {
+        "text": "Incentives",
+        "x": 115.02204895019531,
+        "right": 217.0248260498047,
+        "y": 312.4088439941406
+      },
+      {
+        "text": "Conferences",
+        "x": 221.72825622558594,
+        "right": 339.521728515625,
+        "y": 310.896484375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 14.870941162109375,
+        "right": 121.08218383789062,
+        "y": 359.4491882324219
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000686; stroke-dasharray: 354.93px, 775.089px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 390,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 14.608030319213867,
+        "right": 110.36071586608887,
+        "y": 301.5794372558594
+      },
+      {
+        "text": "Incentives",
+        "x": 115.02204895019531,
+        "right": 217.0248260498047,
+        "y": 302.1275939941406
+      },
+      {
+        "text": "Conferences",
+        "x": 221.72825622558594,
+        "right": 339.521728515625,
+        "y": 300.615234375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 14.870941162109375,
+        "right": 121.08218383789062,
+        "y": 349.1679382324219
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000937; stroke-dasharray: 71.0595px, 1058.96px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 375,
+    "h": 812,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-2",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 14.608030319213867,
+        "right": 110.36071586608887,
+        "y": 297.7044372558594
+      },
+      {
+        "text": "Incentives",
+        "x": 115.02204895019531,
+        "right": 217.0248260498047,
+        "y": 298.2525939941406
+      },
+      {
+        "text": "Conferences",
+        "x": 221.72825622558594,
+        "right": 339.521728515625,
+        "y": 296.740234375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 14.870941162109375,
+        "right": 121.08218383789062,
+        "y": 345.2929382324219
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000769; stroke-dasharray: 260.652px, 869.368px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 320,
+    "h": 568,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-0",
+      "mice-detail-heading-1",
+      "mice-detail-heading-3",
+      "mice-detail-heading-4",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 14.608030319213867,
+        "right": 110.36071586608887,
+        "y": 302.3919372558594
+      },
+      {
+        "text": "Incentives",
+        "x": 115.02204895019531,
+        "right": 217.0248260498047,
+        "y": 302.9400939941406
+      },
+      {
+        "text": "Conferences",
+        "x": 14.650130271911621,
+        "right": 132.44361782073975,
+        "y": 348.615234375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 137.15219116210938,
+        "right": 243.36343383789062,
+        "y": 349.9804382324219
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000964; stroke-dasharray: 40.4161px, 1089.6px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "w": 568,
+    "h": 320,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "mice-detail-intro-prose",
+      "mice-detail-process-path",
+      "mice-journey-frame",
+      "mice-journey-stages",
+      "mice-detail-heading-5",
+      "mice-detail-heading-6"
+    ],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 14.608030319213867,
+        "right": 110.36071586608887,
+        "y": 276.2669372558594
+      },
+      {
+        "text": "Incentives",
+        "x": 115.02204895019531,
+        "right": 217.0248260498047,
+        "y": 276.8150939941406
+      },
+      {
+        "text": "Conferences",
+        "x": 221.72825622558594,
+        "right": 339.521728515625,
+        "y": 275.302734375
+      },
+      {
+        "text": "Exhibitions",
+        "x": 344.2303161621094,
+        "right": 450.4415588378906,
+        "y": 276.6679382324219
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000964; stroke-dasharray: 40.7799px, 1089.24px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 1920,
+    "h": 1080,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-media-0",
+      "weddings-social-celebrations-media-1",
+      "weddings-social-celebrations-media-2",
+      "weddings-social-celebrations-media-3",
+      "weddings-social-celebrations-media-4",
+      "weddings-social-celebrations-media-5",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 1575.0615234375,
+        "right": 1782.4697265625,
+        "y": 310.39599609375
+      },
+      {
+        "text": "Personal Moments",
+        "x": 162.42501831054688,
+        "right": 341.7937316894531,
+        "y": 555.867431640625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000394; stroke-dasharray: 685.105px, 444.914px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 1440,
+    "h": 900,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 1140.484375,
+        "right": 1329.609375,
+        "y": 248.52706909179688
+      },
+      {
+        "text": "Personal Moments",
+        "x": 123.79689025878906,
+        "right": 287.953125,
+        "y": 425.4036865234375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000949; stroke-dasharray: 58.0428px, 1071.98px;",
+      "playing": 1
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 1280,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 1004.4199829101562,
+        "right": 1180.548828125,
+        "y": 225.10617065429688
+      },
+      {
+        "text": "Personal Moments",
+        "x": 109.66255187988281,
+        "right": 263.00933837890625,
+        "y": 378.83294677734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000523; stroke-dasharray: 538.412px, 591.607px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 1024,
+    "h": 768,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 765.8106079101562,
+        "right": 941.9393920898438,
+        "y": 199.60617065429688
+      },
+      {
+        "text": "Personal Moments",
+        "x": 87.14692687988281,
+        "right": 240.4936981201172,
+        "y": 316.52044677734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.00065; stroke-dasharray: 395.195px, 734.825px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 992,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 735.9981079101562,
+        "right": 912.1268920898438,
+        "y": 197.38742065429688
+      },
+      {
+        "text": "Personal Moments",
+        "x": 84.31880187988281,
+        "right": 237.6655731201172,
+        "y": 309.69232177734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000613; stroke-dasharray: 437.558px, 692.462px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 991,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 735.0762329101562,
+        "right": 911.2050170898438,
+        "y": 197.32492065429688
+      },
+      {
+        "text": "Personal Moments",
+        "x": 84.22505187988281,
+        "right": 237.5718231201172,
+        "y": 309.48919677734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000601; stroke-dasharray: 451.083px, 678.937px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 768,
+    "h": 1024,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 527.2324829101562,
+        "right": 703.3612670898438,
+        "y": 185.37179565429688
+      },
+      {
+        "text": "Personal Moments",
+        "x": 64.61567687988281,
+        "right": 217.9624481201172,
+        "y": 265.47357177734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000327; stroke-dasharray: 760.014px, 370.005px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 767,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 19.91997528076172,
+        "right": 196.04878997802734,
+        "y": 308.3092956542969
+      },
+      {
+        "text": "Personal Moments",
+        "x": 200.8656768798828,
+        "right": 354.2124328613281,
+        "y": 309.70794677734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000631; stroke-dasharray: 417.276px, 712.744px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 480,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 14.451225280761719,
+        "right": 190.58003997802734,
+        "y": 286.4342956542969
+      },
+      {
+        "text": "Personal Moments",
+        "x": 195.3969268798828,
+        "right": 348.7436828613281,
+        "y": 287.83294677734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000657; stroke-dasharray: 387.114px, 742.906px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 479,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 14.451225280761719,
+        "right": 190.58003997802734,
+        "y": 311.1217956542969
+      },
+      {
+        "text": "Personal Moments",
+        "x": 195.3969268798828,
+        "right": 348.7436828613281,
+        "y": 312.52044677734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000684; stroke-dasharray: 356.754px, 773.266px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 430,
+    "h": 932,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 14.451225280761719,
+        "right": 190.58003997802734,
+        "y": 306.2467956542969
+      },
+      {
+        "text": "Personal Moments",
+        "x": 195.3969268798828,
+        "right": 348.7436828613281,
+        "y": 307.64544677734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.00062; stroke-dasharray: 429.243px, 700.777px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 390,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 14.451225280761719,
+        "right": 190.58003997802734,
+        "y": 295.9655456542969
+      },
+      {
+        "text": "Personal Moments",
+        "x": 195.3969268798828,
+        "right": 348.7436828613281,
+        "y": 297.36419677734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000948; stroke-dasharray: 58.792px, 1071.23px;",
+      "playing": 1
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 375,
+    "h": 812,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 14.451225280761719,
+        "right": 190.58003997802734,
+        "y": 292.0905456542969
+      },
+      {
+        "text": "Personal Moments",
+        "x": 195.3969268798828,
+        "right": 348.7436828613281,
+        "y": 293.48919677734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000697; stroke-dasharray: 342.057px, 787.962px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 320,
+    "h": 568,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-0",
+      "weddings-social-celebrations-heading-1",
+      "weddings-social-celebrations-heading-2",
+      "weddings-social-celebrations-heading-3",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 14.451225280761719,
+        "right": 190.58003997802734,
+        "y": 277.9342956542969
+      },
+      {
+        "text": "Personal Moments",
+        "x": 14.365679740905762,
+        "right": 167.71245098114014,
+        "y": 327.33294677734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000882; stroke-dasharray: 133.499px, 996.521px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "w": 568,
+    "h": 320,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "weddings-social-celebrations-intro-prose",
+      "weddings-social-celebrations-process-path",
+      "weddings-social-celebrations-heading-4",
+      "weddings-social-celebrations-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 14.451225280761719,
+        "right": 190.58003997802734,
+        "y": 270.6530456542969
+      },
+      {
+        "text": "Personal Moments",
+        "x": 195.3969268798828,
+        "right": 348.7436828613281,
+        "y": 272.05169677734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000604; stroke-dasharray: 447.987px, 682.033px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 1920,
+    "h": 1080,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-media-0",
+      "sports-entertainment-media-1",
+      "sports-entertainment-media-2",
+      "sports-entertainment-media-3",
+      "sports-entertainment-media-4",
+      "sports-entertainment-media-5",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-0",
+      "sports-entertainment-heading-1",
+      "sports-entertainment-heading-2",
+      "sports-entertainment-heading-3",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 1530.0579833984375,
+        "right": 1782.3013916015625,
+        "y": 307.6434631347656
+      },
+      {
+        "text": "Audience Energy",
+        "x": 162.38082885742188,
+        "right": 329.9785461425781,
+        "y": 556.590087890625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.00036; stroke-dasharray: 719.683px, 404.804px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 1440,
+    "h": 900,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 1100.4000244140625,
+        "right": 1329.4593505859375,
+        "y": 246.0753936767578
+      },
+      {
+        "text": "Audience Energy",
+        "x": 123.75753021240234,
+        "right": 277.4299850463867,
+        "y": 426.0473327636719
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000949; stroke-dasharray: 57.7586px, 1066.73px;",
+      "playing": 1
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 1280,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-0",
+      "sports-entertainment-heading-1",
+      "sports-entertainment-heading-2",
+      "sports-entertainment-heading-3",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 967.8536376953125,
+        "right": 1180.4119873046875,
+        "y": 222.86968994140625
+      },
+      {
+        "text": "Audience Energy",
+        "x": 109.62662506103516,
+        "right": 253.40460968017578,
+        "y": 379.42041015625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000522; stroke-dasharray: 537.185px, 587.302px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 1024,
+    "h": 768,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 729.2442626953125,
+        "right": 941.8026123046875,
+        "y": 197.36968994140625
+      },
+      {
+        "text": "Audience Energy",
+        "x": 87.11100006103516,
+        "right": 230.88898468017578,
+        "y": 317.10791015625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000624; stroke-dasharray: 422.721px, 701.766px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 992,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 699.4317626953125,
+        "right": 911.9901123046875,
+        "y": 195.1509246826172
+      },
+      {
+        "text": "Audience Energy",
+        "x": 84.28287506103516,
+        "right": 228.06085968017578,
+        "y": 310.27978515625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000605; stroke-dasharray: 444.479px, 680.008px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 991,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 698.5098876953125,
+        "right": 911.0682373046875,
+        "y": 195.0884246826172
+      },
+      {
+        "text": "Audience Energy",
+        "x": 84.18912506103516,
+        "right": 227.96710968017578,
+        "y": 310.07666015625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000587; stroke-dasharray: 463.83px, 660.657px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 768,
+    "h": 1024,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-0",
+      "sports-entertainment-heading-1",
+      "sports-entertainment-heading-2",
+      "sports-entertainment-heading-3",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 490.6661376953125,
+        "right": 703.2244873046875,
+        "y": 183.1352996826172
+      },
+      {
+        "text": "Audience Energy",
+        "x": 64.57975006103516,
+        "right": 208.35773468017578,
+        "y": 266.06103515625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000333; stroke-dasharray: 750.424px, 374.063px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 767,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-0",
+      "sports-entertainment-heading-1",
+      "sports-entertainment-heading-2",
+      "sports-entertainment-heading-3",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 20.056764602661133,
+        "right": 232.61511421203613,
+        "y": 306.07281494140625
+      },
+      {
+        "text": "Audience Energy",
+        "x": 237.5328826904297,
+        "right": 381.3108825683594,
+        "y": 310.2953796386719
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000634; stroke-dasharray: 411.775px, 712.712px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 480,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 14.588014602661133,
+        "right": 227.14636421203613,
+        "y": 284.19781494140625
+      },
+      {
+        "text": "Audience Energy",
+        "x": 232.0641326904297,
+        "right": 375.8421325683594,
+        "y": 288.4203796386719
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000643; stroke-dasharray: 401.483px, 723.004px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 479,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 14.588014602661133,
+        "right": 227.14636421203613,
+        "y": 308.88531494140625
+      },
+      {
+        "text": "Audience Energy",
+        "x": 232.0641326904297,
+        "right": 375.8421325683594,
+        "y": 313.1078796386719
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000671; stroke-dasharray: 369.857px, 754.63px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 430,
+    "h": 932,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-0",
+      "sports-entertainment-heading-1",
+      "sports-entertainment-heading-2",
+      "sports-entertainment-heading-3",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 14.588014602661133,
+        "right": 227.14636421203613,
+        "y": 304.01031494140625
+      },
+      {
+        "text": "Audience Energy",
+        "x": 232.0641326904297,
+        "right": 375.8421325683594,
+        "y": 308.2328796386719
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000617; stroke-dasharray: 430.565px, 693.922px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 390,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-0",
+      "sports-entertainment-heading-1",
+      "sports-entertainment-heading-2",
+      "sports-entertainment-heading-3",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 14.588014602661133,
+        "right": 227.14636421203613,
+        "y": 293.72906494140625
+      },
+      {
+        "text": "Audience Energy",
+        "x": 14.329750061035156,
+        "right": 158.10773468017578,
+        "y": 345.95166015625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000947; stroke-dasharray: 59.2563px, 1065.23px;",
+      "playing": 1
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 375,
+    "h": 812,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-0",
+      "sports-entertainment-heading-1",
+      "sports-entertainment-heading-2",
+      "sports-entertainment-heading-3",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 14.588014602661133,
+        "right": 227.14636421203613,
+        "y": 289.85406494140625
+      },
+      {
+        "text": "Audience Energy",
+        "x": 14.329750061035156,
+        "right": 158.10773468017578,
+        "y": 342.07666015625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000699; stroke-dasharray: 338.528px, 785.959px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 320,
+    "h": 568,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-0",
+      "sports-entertainment-heading-1",
+      "sports-entertainment-heading-2",
+      "sports-entertainment-heading-3",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 14.588014602661133,
+        "right": 227.14636421203613,
+        "y": 275.69781494140625
+      },
+      {
+        "text": "Audience Energy",
+        "x": 14.329750061035156,
+        "right": 158.10773468017578,
+        "y": 327.92041015625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000879; stroke-dasharray: 136.361px, 988.126px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "sports-entertainment",
+    "w": 568,
+    "h": 320,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "sports-entertainment-intro-prose",
+      "sports-entertainment-process-path",
+      "sports-entertainment-heading-4",
+      "sports-entertainment-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 14.588014602661133,
+        "right": 227.14636421203613,
+        "y": 268.41656494140625
+      },
+      {
+        "text": "Audience Energy",
+        "x": 232.0641326904297,
+        "right": 375.8421325683594,
+        "y": 272.6391296386719
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000809; stroke-dasharray: 214.572px, 909.915px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 1920,
+    "h": 1080,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-media-0",
+      "digital-integrated-communication-media-1",
+      "digital-integrated-communication-media-2",
+      "digital-integrated-communication-media-3",
+      "digital-integrated-communication-media-4",
+      "digital-integrated-communication-media-5",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 1642.55908203125,
+        "right": 1782.72216796875,
+        "y": 314.5243225097656
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 162.66197204589844,
+        "right": 405.1349182128906,
+        "y": 551.9932861328125
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000354; stroke-dasharray: 775.493px, 424.164px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 1440,
+    "h": 900,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 1200.587646484375,
+        "right": 1329.834228515625,
+        "y": 252.20314025878906
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 124.0079345703125,
+        "right": 344.3670654296875,
+        "y": 421.9532775878906
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000958; stroke-dasharray: 50.0443px, 1149.61px;",
+      "playing": 1
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 1280,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 1059.26171875,
+        "right": 1180.75390625,
+        "y": 228.46044921875
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 109.85507202148438,
+        "right": 314.4730529785156,
+        "y": 375.685302734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000521; stroke-dasharray: 574.318px, 625.339px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 1024,
+    "h": 768,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 820.65234375,
+        "right": 942.14453125,
+        "y": 202.96044921875
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 87.33944702148438,
+        "right": 291.9574279785156,
+        "y": 313.372802734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000647; stroke-dasharray: 422.914px, 776.742px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 992,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 790.83984375,
+        "right": 912.33203125,
+        "y": 200.74169921875
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 84.51132202148438,
+        "right": 289.1293029785156,
+        "y": 306.544677734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000603; stroke-dasharray: 476.752px, 722.905px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 991,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 789.91796875,
+        "right": 911.41015625,
+        "y": 200.67919921875
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 84.41757202148438,
+        "right": 289.0355529785156,
+        "y": 306.341552734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000588; stroke-dasharray: 494.782px, 704.874px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 768,
+    "h": 1024,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 582.07421875,
+        "right": 703.56640625,
+        "y": 188.72607421875
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 64.80819702148438,
+        "right": 269.4261779785156,
+        "y": 262.325927734375
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000333; stroke-dasharray: 800.135px, 399.521px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 767,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 19.714818954467773,
+        "right": 141.2070598602295,
+        "y": 311.66357421875
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 146.01132202148438,
+        "right": 350.6293029785156,
+        "y": 306.5602722167969
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.00063; stroke-dasharray: 443.673px, 755.984px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 480,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 14.246068954467773,
+        "right": 135.7383098602295,
+        "y": 289.78857421875
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 140.54257202148438,
+        "right": 345.1605529785156,
+        "y": 284.6852722167969
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000653; stroke-dasharray: 416.739px, 782.917px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 479,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 14.246068954467773,
+        "right": 135.7383098602295,
+        "y": 314.47607421875
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 140.54257202148438,
+        "right": 345.1605529785156,
+        "y": 309.3727722167969
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000678; stroke-dasharray: 385.908px, 813.748px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 430,
+    "h": 932,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 14.246068954467773,
+        "right": 135.7383098602295,
+        "y": 309.60107421875
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 140.54257202148438,
+        "right": 345.1605529785156,
+        "y": 304.4977722167969
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000608; stroke-dasharray: 470.255px, 729.402px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 390,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 14.246068954467773,
+        "right": 135.7383098602295,
+        "y": 299.31982421875
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 140.54257202148438,
+        "right": 345.1605529785156,
+        "y": 294.2165222167969
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000938; stroke-dasharray: 74.5032px, 1125.15px;",
+      "playing": 1
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 375,
+    "h": 812,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 14.246068954467773,
+        "right": 135.7383098602295,
+        "y": 295.44482421875
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 140.54257202148438,
+        "right": 345.1605529785156,
+        "y": 290.3415222167969
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000697; stroke-dasharray: 362.934px, 836.722px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 320,
+    "h": 568,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-0",
+      "digital-integrated-communication-heading-1",
+      "digital-integrated-communication-heading-2",
+      "digital-integrated-communication-heading-3",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 14.246068954467773,
+        "right": 135.7383098602295,
+        "y": 281.28857421875
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 14.558199882507324,
+        "right": 219.17618083953857,
+        "y": 324.1852722167969
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000881; stroke-dasharray: 142.526px, 1057.13px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "w": 568,
+    "h": 320,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "digital-integrated-communication-intro-prose",
+      "digital-integrated-communication-process-path",
+      "digital-integrated-communication-heading-4",
+      "digital-integrated-communication-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 14.246068954467773,
+        "right": 135.7383098602295,
+        "y": 274.00732421875
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 140.54257202148438,
+        "right": 345.1605529785156,
+        "y": 268.9040222167969
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000591; stroke-dasharray: 490.022px, 709.634px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 1920,
+    "h": 1080,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-media-0",
+      "pr-media-engagement-media-1",
+      "pr-media-engagement-media-2",
+      "pr-media-engagement-media-3",
+      "pr-media-engagement-media-4",
+      "pr-media-engagement-media-5",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 1606.9422607421875,
+        "right": 1782.5889892578125,
+        "y": 312.3459167480469
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 162.736328125,
+        "right": 425.013671875,
+        "y": 550.7774658203125
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000353; stroke-dasharray: 727.394px, 397.093px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 1440,
+    "h": 900,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 1168.878173828125,
+        "right": 1329.715576171875,
+        "y": 250.26370239257812
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 124.07414245605469,
+        "right": 362.06646728515625,
+        "y": 420.8707275390625
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000936; stroke-dasharray: 72.4949px, 1051.99px;",
+      "playing": 1
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 1280,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 1030.322998046875,
+        "right": 1180.6456298828125,
+        "y": 226.6904754638672
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 109.91546630859375,
+        "right": 330.61578369140625,
+        "y": 374.69793701171875
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000521; stroke-dasharray: 538.798px, 585.689px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 1024,
+    "h": 768,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 791.7136840820312,
+        "right": 942.0363159179688,
+        "y": 201.1904754638672
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 87.39984130859375,
+        "right": 308.10015869140625,
+        "y": 312.38543701171875
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000631; stroke-dasharray: 414.35px, 710.137px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 992,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 761.9011840820312,
+        "right": 912.2238159179688,
+        "y": 198.9717254638672
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 84.57171630859375,
+        "right": 305.27203369140625,
+        "y": 305.55731201171875
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000577; stroke-dasharray: 475.766px, 648.721px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 991,
+    "h": 800,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 760.9793090820312,
+        "right": 911.3019409179688,
+        "y": 198.9092254638672
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 84.47796630859375,
+        "right": 305.17828369140625,
+        "y": 305.35418701171875
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000561; stroke-dasharray: 493.993px, 630.494px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 768,
+    "h": 1024,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 553.1355590820312,
+        "right": 703.4581909179688,
+        "y": 186.9561004638672
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 64.86859130859375,
+        "right": 285.56890869140625,
+        "y": 261.33856201171875
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000334; stroke-dasharray: 749.124px, 375.363px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 767,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 19.823074340820312,
+        "right": 170.1456756591797,
+        "y": 309.89361572265625
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 175.11859130859375,
+        "right": 395.81890869140625,
+        "y": 305.57293701171875
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000633; stroke-dasharray: 412.682px, 711.805px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 480,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 14.354324340820312,
+        "right": 164.6769256591797,
+        "y": 255.5811004638672
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 169.64984130859375,
+        "right": 390.35015869140625,
+        "y": 251.2604522705078
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000627; stroke-dasharray: 418.862px, 705.625px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 479,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 14.354324340820312,
+        "right": 164.6769256591797,
+        "y": 280.26861572265625
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 169.64984130859375,
+        "right": 390.35015869140625,
+        "y": 275.94793701171875
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.00066; stroke-dasharray: 382.433px, 742.054px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 430,
+    "h": 932,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 14.354324340820312,
+        "right": 164.6769256591797,
+        "y": 307.83111572265625
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 169.64984130859375,
+        "right": 390.35015869140625,
+        "y": 303.51043701171875
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000599; stroke-dasharray: 450.339px, 674.148px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 390,
+    "h": 844,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 14.354324340820312,
+        "right": 164.6769256591797,
+        "y": 297.54986572265625
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 14.618587493896484,
+        "right": 235.31890487670898,
+        "y": 341.22918701171875
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000948; stroke-dasharray: 58.5041px, 1065.98px;",
+      "playing": 1
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 375,
+    "h": 812,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 14.354324340820312,
+        "right": 164.6769256591797,
+        "y": 293.67486572265625
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 14.618587493896484,
+        "right": 235.31890487670898,
+        "y": 337.35418701171875
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000696; stroke-dasharray: 342.375px, 782.112px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 320,
+    "h": 568,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-0",
+      "pr-media-engagement-heading-1",
+      "pr-media-engagement-heading-2",
+      "pr-media-engagement-heading-3",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 14.354324340820312,
+        "right": 164.6769256591797,
+        "y": 320.67486572265625
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 14.618587493896484,
+        "right": 235.31890487670898,
+        "y": 364.35418701171875
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000877; stroke-dasharray: 138.699px, 985.788px;",
+      "playing": 0
+    }
+  },
+  {
+    "slug": "pr-media-engagement",
+    "w": 568,
+    "h": 320,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [
+      "pr-media-engagement-intro-prose",
+      "pr-media-engagement-process-path",
+      "pr-media-engagement-heading-4",
+      "pr-media-engagement-heading-5"
+    ],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 14.354324340820312,
+        "right": 164.6769256591797,
+        "y": 272.23736572265625
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 169.64984130859375,
+        "right": 390.35015869140625,
+        "y": 267.91668701171875
+      }
+    ],
+    "scroll": {
+      "overflow": false,
+      "broken": [],
+      "processDash": "stroke-dashoffset: 0.000822; stroke-dasharray: 199.94px, 924.547px;",
+      "playing": 0
+    }
+  }
+]

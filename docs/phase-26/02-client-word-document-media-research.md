@@ -1,0 +1,3 @@
+# Original DOCX audit
+Inspected THE HYPE CO..docx and The_Hype_Co_Stock_Visual_Asset_Guide (1).docx via ZIP/XML on 2026-12-16. Neither contains word/media photographs or embedded videos. The numbered stock guide is the available version. No original was changed. Machine-readable audit: verification/regressions/docx-audit.json.
+The company letter supports event management, exhibitions, brand activations and production work, from concept and design to on-ground execution. The stock guide names PR & Media Engagement, recommends the Ahmedabad media image (35743103 / IMG-05), and warns about third-party rights. IMG-05 remains excluded because recognizable media branding was flagged previously. No genuine PR project media extracted or invented.

@@ -1,0 +1,5 @@
+import fs from'node:fs';import{createRequire}from'node:module';import{spawnSync}from'node:child_process';
+const require=createRequire(import.meta.url),ffprobe=require('./media-processing/node_modules/ffprobe-static').path;
+const manifest=JSON.parse(fs.readFileSync('docs/phase-27/asset-manifest.json'));const results=[];
+for(const asset of manifest.assets.filter(a=>a.classification==='licensed-illustrative-video')){const path='public'+asset.media.primary.url;const result=spawnSync(ffprobe,['-v','quiet','-show_streams','-show_format','-of','json',path],{encoding:'utf8',windowsHide:true});const bytes=fs.readFileSync(path);results.push({assetId:asset.assetId,path,probe:JSON.parse(result.stdout),fastStart:bytes.indexOf(Buffer.from('moov'))<bytes.indexOf(Buffer.from('mdat')),bytes:bytes.length});}
+fs.writeFileSync('docs/phase-27/verification/regressions/video-probes.json',JSON.stringify(results,null,2));console.log(results.map(r=>({id:r.assetId,audio:r.probe.streams.some(s=>s.codec_type==='audio'),fastStart:r.fastStart})));

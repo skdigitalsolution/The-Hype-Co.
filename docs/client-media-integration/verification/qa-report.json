@@ -1,0 +1,385 @@
+{
+  "generatedAt": "2026-12-15T10:58:22.794Z",
+  "routes7": [
+    {
+      "route": "/",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brandLockup": "The Hype Co.",
+      "imgCount": 41,
+      "brokenImgs": [],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:4188/assets/videos/hero/hero-desktop-720p.mp4",
+          "poster": "/assets/posters/hero-desktop-poster.webp",
+          "readyState": 4
+        },
+        {
+          "src": "http://127.0.0.1:4188/assets/videos/concerts/cultural-night-event-720p.mp4",
+          "poster": "/assets/posters/cultural-night-event-poster.webp",
+          "readyState": 4
+        }
+      ]
+    },
+    {
+      "route": "/about",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brandLockup": "The Hype Co.",
+      "imgCount": 39,
+      "brokenImgs": [],
+      "videos": []
+    },
+    {
+      "route": "/services",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brandLockup": "The Hype Co.",
+      "imgCount": 20,
+      "brokenImgs": [],
+      "videos": []
+    },
+    {
+      "route": "/services/events-live-experiences",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brandLockup": "The Hype Co.",
+      "imgCount": 9,
+      "brokenImgs": [],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:4188/assets/videos/events/concert-audience-720p.mp4",
+          "poster": "/assets/posters/concert-audience-poster.webp",
+          "readyState": 4
+        }
+      ]
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brandLockup": "The Hype Co.",
+      "imgCount": 10,
+      "brokenImgs": [],
+      "videos": []
+    },
+    {
+      "route": "/services/experiential-marketing-brand-activations",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brandLockup": "The Hype Co.",
+      "imgCount": 5,
+      "brokenImgs": [],
+      "videos": []
+    },
+    {
+      "route": "/services/mice-corporate-travel",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brandLockup": "The Hype Co.",
+      "imgCount": 15,
+      "brokenImgs": [],
+      "videos": []
+    }
+  ],
+  "viewports15": {
+    "about": [
+      {
+        "w": 1920,
+        "h": 1080,
+        "tier": "desktop",
+        "clientWidth": 1905,
+        "scrollWidth": 1905,
+        "overflow": false
+      },
+      {
+        "w": 1440,
+        "h": 900,
+        "tier": "desktop",
+        "clientWidth": 1425,
+        "scrollWidth": 1425,
+        "overflow": false
+      },
+      {
+        "w": 1280,
+        "h": 800,
+        "tier": "desktop",
+        "clientWidth": 1265,
+        "scrollWidth": 1265,
+        "overflow": false
+      },
+      {
+        "w": 1024,
+        "h": 768,
+        "tier": "tablet",
+        "clientWidth": 1009,
+        "scrollWidth": 1009,
+        "overflow": false
+      },
+      {
+        "w": 992,
+        "h": 800,
+        "tier": "desktop",
+        "clientWidth": 977,
+        "scrollWidth": 977,
+        "overflow": false
+      },
+      {
+        "w": 991,
+        "h": 800,
+        "tier": "tablet",
+        "clientWidth": 976,
+        "scrollWidth": 976,
+        "overflow": false
+      },
+      {
+        "w": 768,
+        "h": 1024,
+        "tier": "tablet",
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      {
+        "w": 767,
+        "h": 844,
+        "tier": "mobile",
+        "clientWidth": 767,
+        "scrollWidth": 767,
+        "overflow": false
+      },
+      {
+        "w": 480,
+        "h": 844,
+        "tier": "mobile",
+        "clientWidth": 480,
+        "scrollWidth": 480,
+        "overflow": false
+      },
+      {
+        "w": 479,
+        "h": 844,
+        "tier": "mobile",
+        "clientWidth": 479,
+        "scrollWidth": 479,
+        "overflow": false
+      },
+      {
+        "w": 430,
+        "h": 932,
+        "tier": "mobile",
+        "clientWidth": 430,
+        "scrollWidth": 430,
+        "overflow": false
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "tier": "mobile",
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      {
+        "w": 375,
+        "h": 812,
+        "tier": "mobile",
+        "clientWidth": 375,
+        "scrollWidth": 375,
+        "overflow": false
+      },
+      {
+        "w": 320,
+        "h": 568,
+        "tier": "mobile",
+        "clientWidth": 320,
+        "scrollWidth": 320,
+        "overflow": false
+      },
+      {
+        "w": 568,
+        "h": 320,
+        "tier": "mobile",
+        "clientWidth": 568,
+        "scrollWidth": 568,
+        "overflow": false
+      }
+    ],
+    "services": [
+      {
+        "w": 1920,
+        "h": 1080,
+        "tier": "desktop",
+        "clientWidth": 1905,
+        "scrollWidth": 1905,
+        "overflow": false
+      },
+      {
+        "w": 1440,
+        "h": 900,
+        "tier": "desktop",
+        "clientWidth": 1425,
+        "scrollWidth": 1425,
+        "overflow": false
+      },
+      {
+        "w": 1280,
+        "h": 800,
+        "tier": "desktop",
+        "clientWidth": 1265,
+        "scrollWidth": 1265,
+        "overflow": false
+      },
+      {
+        "w": 1024,
+        "h": 768,
+        "tier": "tablet",
+        "clientWidth": 1009,
+        "scrollWidth": 1009,
+        "overflow": false
+      },
+      {
+        "w": 992,
+        "h": 800,
+        "tier": "desktop",
+        "clientWidth": 977,
+        "scrollWidth": 977,
+        "overflow": false
+      },
+      {
+        "w": 991,
+        "h": 800,
+        "tier": "tablet",
+        "clientWidth": 976,
+        "scrollWidth": 976,
+        "overflow": false
+      },
+      {
+        "w": 768,
+        "h": 1024,
+        "tier": "tablet",
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "overflow": false
+      },
+      {
+        "w": 767,
+        "h": 844,
+        "tier": "mobile",
+        "clientWidth": 767,
+        "scrollWidth": 767,
+        "overflow": false
+      },
+      {
+        "w": 480,
+        "h": 844,
+        "tier": "mobile",
+        "clientWidth": 480,
+        "scrollWidth": 480,
+        "overflow": false
+      },
+      {
+        "w": 479,
+        "h": 844,
+        "tier": "mobile",
+        "clientWidth": 479,
+        "scrollWidth": 479,
+        "overflow": false
+      },
+      {
+        "w": 430,
+        "h": 932,
+        "tier": "mobile",
+        "clientWidth": 430,
+        "scrollWidth": 430,
+        "overflow": false
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "tier": "mobile",
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "overflow": false
+      },
+      {
+        "w": 375,
+        "h": 812,
+        "tier": "mobile",
+        "clientWidth": 375,
+        "scrollWidth": 375,
+        "overflow": false
+      },
+      {
+        "w": 320,
+        "h": 568,
+        "tier": "mobile",
+        "clientWidth": 320,
+        "scrollWidth": 320,
+        "overflow": false
+      },
+      {
+        "w": 568,
+        "h": 320,
+        "tier": "mobile",
+        "clientWidth": 568,
+        "scrollWidth": 568,
+        "overflow": false
+      }
+    ]
+  },
+  "preloaderReplay": {
+    "atReload": {
+      "brandIntro": "active",
+      "brandStage": "formation",
+      "scrollLocked": false
+    },
+    "afterComplete": {
+      "brandIntro": null,
+      "scrollLocked": false
+    },
+    "onSpaNav": {
+      "brandIntro": null,
+      "path": "/services"
+    },
+    "onPageReload": {
+      "brandIntro": null,
+      "brandStage": null
+    }
+  },
+  "edgeCheck": {
+    "overflow": false,
+    "h1Count": 1,
+    "footerCount": 1,
+    "brandText": "The Hype Co."
+  },
+  "performance": {
+    "/": {
+      "lcp": 240,
+      "fcp": 240,
+      "cls": 0.000037,
+      "transferredKB": 2823
+    },
+    "/about": {
+      "lcp": 252,
+      "fcp": 100,
+      "cls": 0,
+      "transferredKB": 591
+    },
+    "/services": {
+      "lcp": 268,
+      "fcp": 92,
+      "cls": 0,
+      "transferredKB": 623
+    }
+  },
+  "consoleErrors": [],
+  "failedAssets": []
+}

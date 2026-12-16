@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8456858,
+    "name": "outdoor-interview",
+    "original": "source-assets/phase-26/outdoor-interview.jpg",
+    "width": 6240,
+    "height": 4159,
+    "variants": {
+      "480": {
+        "path": "public/assets/pr-media/outdoor-interview-480w.webp",
+        "width": 480,
+        "height": 319,
+        "bytes": 17686
+      },
+      "768": {
+        "path": "public/assets/pr-media/outdoor-interview-768w.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 30670
+      },
+      "1280": {
+        "path": "public/assets/pr-media/outdoor-interview-1280w.webp",
+        "width": 1280,
+        "height": 853,
+        "bytes": 56716
+      },
+      "1920": {
+        "path": "public/assets/pr-media/outdoor-interview-1920w.webp",
+        "width": 1920,
+        "height": 1279,
+        "bytes": 100392
+      }
+    }
+  },
+  {
+    "id": 13812424,
+    "name": "camera-production",
+    "original": "source-assets/phase-26/camera-production.jpg",
+    "width": 2500,
+    "height": 1667,
+    "variants": {
+      "480": {
+        "path": "public/assets/pr-media/camera-production-480w.webp",
+        "width": 480,
+        "height": 319,
+        "bytes": 14974
+      },
+      "768": {
+        "path": "public/assets/pr-media/camera-production-768w.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 26944
+      },
+      "1280": {
+        "path": "public/assets/pr-media/camera-production-1280w.webp",
+        "width": 1280,
+        "height": 854,
+        "bytes": 53520
+      },
+      "1920": {
+        "path": "public/assets/pr-media/camera-production-1920w.webp",
+        "width": 1920,
+        "height": 1280,
+        "bytes": 95118
+      }
+    }
+  }
+]

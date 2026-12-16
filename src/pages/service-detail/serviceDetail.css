@@ -695,6 +695,11 @@
 }
 
 .sdetail-contact-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
   margin-top: 2rem;
 }
 
@@ -942,4 +947,17 @@
 .sdetail-hero-canonical {
   min-width: 0;
   overflow-wrap: anywhere;
+}
+.sdetail-service-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+}
+
+.sdetail-category-emblem .sdetail-service-photo {
+  height: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
 }

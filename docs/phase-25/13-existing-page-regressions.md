@@ -1,0 +1,3 @@
+# Regressions
+Existing route registry reviewed: Home, About, Services, eight service destinations plus Work/Work-detail/Contact fallbacks. SRV-01 through SRV-06 modules remain untouched. Ten cycles of the eleven main/service routes are recorded in chrome-lifecycle.json; metrics include one Footer/H1, detached ScrollTriggers, duplicate IDs/masks, observer targets, Lenis roots, ticker count and broken loaded images. This records observed counts rather than claiming proof of zero memory leaks.
+Shared Header/Footer/ContactModal sources unchanged in this phase. Prior working-tree changes preserved. SRV-08 and Work were not developed. Dedicated exhibition/activation/sports interactions are inherited and are not all exhaustively retested by generic route smoke checks.

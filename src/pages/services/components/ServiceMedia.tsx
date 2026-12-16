@@ -39,8 +39,8 @@ export function ServiceMedia({
   const videoRef = useRef<HTMLVideoElement>(null);
   const reducedMotion = useReducedMotion();
   const docVisible = useDocumentVisible();
-  const { isMobileMenuOpen, isContactOpen } = useInteraction();
-  const overlayOpen = isMobileMenuOpen || isContactOpen;
+  const { isMobileMenuOpen, isContactOpen, isPreloaderActive } = useInteraction();
+  const overlayOpen = isMobileMenuOpen || isContactOpen || isPreloaderActive;
 
   const hasVideo =
     Boolean(media.videoId) && media.kind !== 'vector-exhibition' && media.kind !== 'photo';
@@ -90,7 +90,7 @@ export function ServiceMedia({
     !overlayOpen &&
     !userPaused &&
     inView &&
-    (activeVideoId === serviceId || userPlayRequested);
+    activeVideoId === serviceId;
 
   useEffect(() => {
     const videoEl = videoRef.current;
@@ -207,7 +207,13 @@ export function ServiceMedia({
         )}
       </div>
       <figcaption className="services-media-caption">
-        <span>Illustrative stock &amp; conceptual visual — {media.assetLabel}.</span>
+        <span>
+          {serviceId === 'SRV-07' || serviceId === 'SRV-08'
+            ? 'Licensed illustrative stock'
+            : 'Illustrative stock & conceptual visual'}
+          {' — '}
+          {media.assetLabel}.
+        </span>
         {media.hasThirdPartySignage ? (
           <span> Third-party signage visible in context only.</span>
         ) : null}

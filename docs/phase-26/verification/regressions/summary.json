@@ -1,0 +1,148 @@
+{
+  "viewports": 15,
+  "sectionSamples": 120,
+  "overflow": [],
+  "broken": [],
+  "maxPlaying": 1,
+  "lifecycle": {
+    "chrome": {
+      "transitions": 110,
+      "duplicateIds": [],
+      "detached": [],
+      "orphanedSamples": [],
+      "broken": [],
+      "locks": [],
+      "replays": [],
+      "footerCounts": [
+        1
+      ],
+      "lenisRoots": [
+        1
+      ]
+    },
+    "edge": {
+      "transitions": 110,
+      "duplicateIds": [],
+      "detached": [],
+      "orphanedSamples": [],
+      "broken": [],
+      "locks": [],
+      "replays": [],
+      "footerCounts": [
+        1
+      ],
+      "lenisRoots": [
+        1
+      ]
+    }
+  },
+  "performance": [
+    {
+      "w": 1440,
+      "runs": 5,
+      "lcp": {
+        "min": 328,
+        "max": 640
+      },
+      "fcp": {
+        "min": 112,
+        "max": 372
+      },
+      "cls": {
+        "min": 0,
+        "max": 0.015238934460131066
+      },
+      "bytes": {
+        "min": 642377,
+        "max": 1264969
+      },
+      "requests": {
+        "min": 25,
+        "max": 25
+      },
+      "maxPlaying": 1,
+      "missingLcp": 0
+    },
+    {
+      "w": 390,
+      "runs": 5,
+      "lcp": {
+        "min": 232,
+        "max": 404
+      },
+      "fcp": {
+        "min": 132,
+        "max": 188
+      },
+      "cls": {
+        "min": 0.0002172294880721803,
+        "max": 0.0002172294880721803
+      },
+      "bytes": {
+        "min": 1196889,
+        "max": 1196889
+      },
+      "requests": {
+        "min": 25,
+        "max": 25
+      },
+      "maxPlaying": 1,
+      "missingLcp": 0
+    }
+  ],
+  "preserved": [
+    {
+      "path": "src/pages/service-detail/pr-media-engagement/content.ts",
+      "sha256": "9ccb1637a483f78d71c0e65959aa68db055f69c80b24cead35bea9d8c3bd4665",
+      "after": "819d750ed753d7b45112d614a71ddaa5a0e22136fde1bc91eeb5c520defe2c27",
+      "unchanged": false
+    },
+    {
+      "path": "src/pages/service-detail/pr-media-engagement/PrMediaPage.tsx",
+      "sha256": "24458f58077467f22e9cba5c9e66d370892895ebbc7d6c1f4dd6afe34972b6dc",
+      "after": "f37d29e6ba69a50c2af1ed7926de24517adf958ea6dfeea5b46dc6790eea9d3d",
+      "unchanged": false
+    },
+    {
+      "path": "src/config/routes.ts",
+      "sha256": "dc4bbf0380ae365377d64ab46684afacb2f2503f444ca1bda18bad5c8c066e44",
+      "after": "9b8f2519ab87433057a197cfad8804f5ab7ae97c441ae8382b495bdf6c89b761",
+      "unchanged": false
+    },
+    {
+      "path": "src/components/layout/Preloader/Preloader.tsx",
+      "sha256": "eb4cea6840be0323798ba496b9c2a0b7c7c980f3e6a999b2aaaf761d48261a93",
+      "after": "eb4cea6840be0323798ba496b9c2a0b7c7c980f3e6a999b2aaaf761d48261a93",
+      "unchanged": true
+    },
+    {
+      "path": "src/components/contact/ContactModal.tsx",
+      "sha256": "7a669cb7f4e8e241a009ef79c15b75a17254c4604969174c69ceb614844c9633",
+      "after": "7a669cb7f4e8e241a009ef79c15b75a17254c4604969174c69ceb614844c9633",
+      "unchanged": true
+    },
+    {
+      "path": "src/pages/service-detail/digital-integrated-communication/content.ts",
+      "sha256": "b708c5f85aaf57ce1f1cddf0da2dd38dbb18addbc1d824a443f146f93819a478",
+      "after": "b708c5f85aaf57ce1f1cddf0da2dd38dbb18addbc1d824a443f146f93819a478",
+      "unchanged": true
+    },
+    {
+      "path": "src/pages/service-detail/digital-integrated-communication/DigitalVisualPage.tsx",
+      "sha256": "da5982a89dada177b7d73f46195af939a0f18c55d43c28265539fe9dc3824ec9",
+      "after": "da5982a89dada177b7d73f46195af939a0f18c55d43c28265539fe9dc3824ec9",
+      "unchanged": true
+    }
+  ],
+  "routeChunks": [
+    {
+      "path": "dist/assets/PrMediaPage-CAPMGWXl.js",
+      "bytes": 10359
+    },
+    {
+      "path": "dist/assets/PrMediaPage-CdNR9Xo5.css",
+      "bytes": 1252
+    }
+  ],
+  "distPrivate": []
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "file": "index-BS9Ek7-z.js",
+    "bytes": 124019,
+    "gzip": 36419
+  },
+  {
+    "file": "index-COPMYVdI.css",
+    "bytes": 69448,
+    "gzip": 14239
+  },
+  {
+    "file": "ServiceDetailLayout-Blp6qAxo.js",
+    "bytes": 19919,
+    "gzip": 4953
+  },
+  {
+    "file": "ServiceDetailLayout-sX7TK96V.css",
+    "bytes": 16038,
+    "gzip": 3031
+  },
+  {
+    "file": "vendor-gsap-DUMqESBb.js",
+    "bytes": 158470,
+    "gzip": 62643
+  },
+  {
+    "file": "WeddingsSocialPage-CgeJ24D1.js",
+    "bytes": 10084,
+    "gzip": 3781
+  },
+  {
+    "file": "WeddingsSocialPage-uuUbmCMN.css",
+    "bytes": 1743,
+    "gzip": 476
+  }
+]

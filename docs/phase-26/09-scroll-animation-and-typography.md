@@ -1,0 +1,3 @@
+# Motion and type
+Unique namespace pr-media-detail. Shared useGSAP drives hero/section SplitText masks, scrubbed editorial color, media mask/perspective and DrawSVG process/capability paths. PR milestone emphasis adapts the proven existing pattern with local cleanup and reverse progress; no global killAll, extra engine or dependency.
+Barlow Condensed/DM Sans and global proportions remain. Floating positioning belongs to outer anchors; GSAP scale/opacity belongs to inner labels. Existing mobile relative flow avoids heading obstruction. No global font shrink or content clipping introduced. Actual 0/25/50/75/100% and reverse samples/recordings are retained under verification/animations.

@@ -34,8 +34,8 @@ export function ServiceDetailHero({
   const videoRef = useRef<HTMLVideoElement>(null);
   const reducedMotion = useReducedMotion();
   const docVisible = useDocumentVisible();
-  const { isMobileMenuOpen, isContactOpen } = useInteraction();
-  const overlayOpen = isMobileMenuOpen || isContactOpen;
+  const { isMobileMenuOpen, isContactOpen, isPreloaderActive } = useInteraction();
+  const overlayOpen = isMobileMenuOpen || isContactOpen || isPreloaderActive;
 
   const videoAsset = hero.media?.videoId ? VIDEO_REGISTRY[hero.media.videoId] : undefined;
   const fallbackImage = hero.media?.fallbackImageId
@@ -84,7 +84,7 @@ export function ServiceDetailHero({
     !overlayOpen &&
     !userPaused &&
     inView &&
-    (activeVideoSlot === HERO_SLOT_ID || userPlayRequested);
+    activeVideoSlot === HERO_SLOT_ID;
 
   useEffect(() => {
     const videoEl = videoRef.current;
@@ -195,7 +195,12 @@ export function ServiceDetailHero({
                   <video
                     ref={videoRef}
                     className={`sdetail-hero-video${isPlaying ? ' is-playing' : ''}`}
-                    src={videoAsset.primary.url}
+                    src={
+                      (hero.media?.videoVariant === 'alternate'
+                        ? (videoAsset.alternate ?? videoAsset.primary)
+                        : videoAsset.primary
+                      ).url
+                    }
                     poster={videoAsset.posterUrl}
                     muted
                     loop

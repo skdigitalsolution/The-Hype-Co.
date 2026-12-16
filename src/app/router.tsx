@@ -23,6 +23,10 @@ export const appRouter = createBrowserRouter(
       element: <RootLayout />,
       children: [
         {
+          path: 'work',
+          lazy: () => import('@/pages/work/WorkPage'),
+        },
+        {
           path: 'about',
           lazy: () => import('@/pages/about/AboutPage'),
         },
@@ -49,6 +53,24 @@ export const appRouter = createBrowserRouter(
           path: 'services/mice-corporate-travel',
           lazy: () =>
             import('@/pages/service-detail/mice-corporate-travel/MiceCorporateTravelPage'),
+        },
+        {
+          path: 'services/weddings-social-celebrations',
+          lazy: () =>
+            import('@/pages/service-detail/weddings-social-celebrations/WeddingsSocialPage'),
+        },
+        {
+          path: 'services/sports-entertainment',
+          lazy: () => import('@/pages/service-detail/sports-entertainment/SportsEntertainmentPage'),
+        },
+        {
+          path: 'services/digital-integrated-communication',
+          lazy: () =>
+            import('@/pages/service-detail/digital-integrated-communication/DigitalVisualPage'),
+        },
+        {
+          path: 'services/pr-media-engagement',
+          lazy: () => import('@/pages/service-detail/pr-media-engagement/PrMediaPage'),
         },
         {
           index: true,

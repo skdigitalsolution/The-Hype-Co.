@@ -22,7 +22,11 @@ export function ServicesShowcaseSection() {
 
   const handleEnquire = useCallback(
     (event: MouseEvent<HTMLButtonElement>, serviceId: ServiceId) => {
-      triggerContactAction(event, { serviceId });
+      triggerContactAction(event, {
+        mode: 'quote',
+        serviceId,
+        sourceSection: `services-overview-${serviceId.toLowerCase()}`,
+      });
     },
     [triggerContactAction],
   );

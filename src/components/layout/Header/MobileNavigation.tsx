@@ -234,7 +234,9 @@ export function MobileNavigation({ triggerRef }: MobileNavigationProps) {
               label={HEADER_META_TEXT.ctaLabel}
               size="lg"
               dialogId="global-contact"
-              onClick={triggerContactAction}
+              onClick={(event) =>
+                triggerContactAction(event, { mode: 'contact', sourceSection: 'mobile-menu' })
+              }
             />
           </div>
         </nav>

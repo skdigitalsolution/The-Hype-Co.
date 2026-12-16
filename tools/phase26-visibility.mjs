@@ -1,0 +1,9 @@
+import fs from'node:fs';import{browser,wait}from'./phase213-browser.mjs';
+const url='http://127.0.0.1:4181/services/pr-media-engagement?visibility26';const b=await browser(url);await b.send('Page.bringToFront');await wait(300);await b.until('!!document.querySelector("footer")&&!document.querySelector(".hype-preloader")');await b.size(1440,900);
+await b.js(`document.querySelector('.sdetail-gallery-frame').scrollIntoView({block:'center'});true`);await wait(900);const read=()=>b.js(`({hidden:document.hidden,playing:[...document.querySelectorAll('video')].filter(v=>!v.paused).length})`);const rows=[{test:'visible',...await read()}];
+const other=await browser('about:blank');await other.send('Page.bringToFront');await wait(500);rows.push({test:'document-hidden',...await read()});await b.send('Page.bringToFront');await wait(500);rows.push({test:'visible-again',...await read()});
+await b.js('scrollTo(0,document.documentElement.scrollHeight);true');await wait(600);rows.push({test:'offscreen',...await read()});
+await b.size(390,844);await b.js(`document.querySelector('.sdetail-gallery-frame').scrollIntoView({block:'center'});true`);await wait(700);rows.push({test:'mobile-visible',...await read()});
+const buttons=await b.js(`[...document.querySelectorAll('header button')].map(b=>({label:b.getAttribute('aria-label'),controls:b.getAttribute('aria-controls')}))`);rows.push({headerButtons:buttons});
+await b.js(`document.querySelector('header button[aria-controls="mobile-navigation-drawer"]').click();true`);await wait(400);rows.push({test:'mobile-menu-open',...await read()});await b.js(`document.querySelector('header button[aria-controls="mobile-navigation-drawer"]').click();true`);await wait(700);rows.push({test:'mobile-menu-closed',...await read()});
+fs.writeFileSync('docs/phase-26/verification/regressions/visibility.json',JSON.stringify(rows,null,2));b.ws.close();other.ws.close();

@@ -1,0 +1,3 @@
+# Capabilities and process
+Six practical coordination topics reuse the established capability composition. Real editor photography is primary, with two functional DrawSVG communication paths. No generated image or essential text embedded in imagery.
+Five stages: clarify the message, set visual direction, coordinate content, prepare the experience and deliver in sequence. Each has a relevant existing/new photo; finished-event images illustrate final context, not backstage preparation. Architectural path animation is reused. digitalMotion.ts adapts the established reversible milestone state and sequential entrance under digital-detail; cleanup removes its own triggers and state. Reduced motion presents completed stages statically.

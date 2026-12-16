@@ -1,0 +1,3 @@
+# Categories and gallery
+Four expandable rows use ServiceCategorySection, with distinct meeting-room, editor, exhibition and workspace photographs. Existing native button and aria-expanded controls remain. The asymmetric gallery pairs VID-07 with multimedia workspace, client-guide auditorium and visual-editor stills.
+Four gallery slots were chosen for relevance. The flexible target of 5–8 photographs and 2–3 additional videos is partially met: two new stills plus existing contextual imagery, one reused video in hero/gallery. Lighting equipment is not relabelled digital production. Stock disclosures prevent portfolio or facility claims. Shared single-active-video arbitration and overlay/document visibility/reduced-motion guards remain unchanged.

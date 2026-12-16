@@ -1,0 +1,7 @@
+# Online source and licence research
+Individually opened these source pages and https://www.pexels.com/license/ on 2026-12-16:
+- https://www.pexels.com/photo/operator-filming-interview-on-camera-outdoors-8456858/ — Luis Quintero, Free, 6240×4159; downloaded original, visually inspected camera crew filming a seated outdoor interview.
+- https://www.pexels.com/photo/cameraman-operating-a-professional-camera-13812424/ — Maksim Romashkin, Free, 2500×1667; downloaded original, visually inspected crew and camera rig on set.
+- https://www.pexels.com/video/woman-talking-to-the-press-6952253/ — Werner Pfennig, Free; reused existing VID-15 and its original/proof records instead of redownloading.
+- https://www.pexels.com/video/professional-studio-interview-behind-the-scenes-40923830/ — Ali Jafar; source tool listed Free, 9:16, 8 seconds. Download-page request returned 403, retained in source-assets/phase-26/interview-source.html and verification/regressions/video-candidates.json. Not downloaded or integrated; no rights/proof file fabricated.
+Pexels allows website use/modification, prohibits implied endorsement and standalone stock redistribution. Incidental equipment/apparel markings remain in the new photos; no media affiliation, employment or owned-equipment claim. Publication remains subject to client approval. Two new photos, eight WebPs; zero new video downloads. Existing Unsplash sources/provenance carried forward in the asset manifest.

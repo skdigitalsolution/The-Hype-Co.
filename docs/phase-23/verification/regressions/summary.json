@@ -1,0 +1,52 @@
+{
+  "chrome": {
+    "viewports": 15,
+    "responsiveIssues": 0,
+    "pillBoundsIssues": 0,
+    "routeTransitions": 110,
+    "lifecycleIssues": 0,
+    "playbackChecks": 3,
+    "playbackFailures": 0,
+    "manualWasDeferred": true,
+    "keyboardPassed": true,
+    "touchPassed": true,
+    "documentHiddenPause": {
+      "test": "document-hidden-pauses",
+      "hidden": true,
+      "paused": true
+    },
+    "contactService": "SRV-05",
+    "draftRetained": true,
+    "restoredFocus": "Plan Your Celebration — Weddings & Social Celebrations",
+    "reducedVideos": 0,
+    "unnamedAxNodes": 0,
+    "scrollSamples": 28,
+    "runtimeErrors": 0,
+    "httpErrors": 0
+  },
+  "edge": {
+    "viewports": 15,
+    "responsiveIssues": 0,
+    "pillBoundsIssues": 0,
+    "routeTransitions": 110,
+    "lifecycleIssues": 0,
+    "playbackChecks": 3,
+    "playbackFailures": 0,
+    "manualWasDeferred": true,
+    "keyboardPassed": true,
+    "touchPassed": true,
+    "documentHiddenPause": {
+      "test": "document-hidden-pauses",
+      "hidden": true,
+      "paused": true
+    },
+    "contactService": "SRV-05",
+    "draftRetained": true,
+    "restoredFocus": "Plan Your Celebration — Weddings & Social Celebrations",
+    "reducedVideos": 0,
+    "unnamedAxNodes": 0,
+    "scrollSamples": 28,
+    "runtimeErrors": 0,
+    "httpErrors": 0
+  }
+}

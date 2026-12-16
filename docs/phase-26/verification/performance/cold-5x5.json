@@ -1,0 +1,429 @@
+{
+  "method": "Local production preview, cache disabled, mobile viewport emulation; no CPU/network throttling. Includes actual reload preloader.",
+  "rows": [
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 0,
+      "lcp": [
+        {
+          "ms": 372,
+          "element": "DIV.min-h-screen bg-brand-cream p-8"
+        },
+        {
+          "ms": 640,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0,
+      "long": [
+        109,
+        69
+      ],
+      "fcp": 372,
+      "requests": 25,
+      "bytes": 1264969,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CAPMGWXl.js",
+          "bytes": 4198
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CdNR9Xo5.css",
+          "bytes": 724
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 630386
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 1,
+      "lcp": [
+        {
+          "ms": 272,
+          "element": "DIV.min-h-screen bg-brand-cream p-8"
+        },
+        {
+          "ms": 520,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0,
+      "long": [
+        91,
+        66
+      ],
+      "fcp": 272,
+      "requests": 25,
+      "bytes": 1264969,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CAPMGWXl.js",
+          "bytes": 4198
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CdNR9Xo5.css",
+          "bytes": 724
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 630386
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 2,
+      "lcp": [
+        {
+          "ms": 184,
+          "element": "DIV.min-h-screen bg-brand-cream p-8"
+        },
+        {
+          "ms": 384,
+          "element": "SPAN.sdetail-hero-line sdetail-hero-line-end"
+        },
+        {
+          "ms": 452,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0.009506629539876972,
+      "long": [
+        68,
+        67
+      ],
+      "fcp": 184,
+      "requests": 25,
+      "bytes": 642377,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CAPMGWXl.js",
+          "bytes": 4198
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CdNR9Xo5.css",
+          "bytes": 724
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 7794
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 3,
+      "lcp": [
+        {
+          "ms": 112,
+          "element": "DIV.min-h-screen bg-brand-cream p-8"
+        },
+        {
+          "ms": 328,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0,
+      "long": [
+        86,
+        62
+      ],
+      "fcp": 112,
+      "requests": 25,
+      "bytes": 1264969,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CAPMGWXl.js",
+          "bytes": 4198
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CdNR9Xo5.css",
+          "bytes": 724
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 630386
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 4,
+      "lcp": [
+        {
+          "ms": 160,
+          "element": "DIV.min-h-screen bg-brand-cream p-8"
+        },
+        {
+          "ms": 360,
+          "element": "SPAN.sdetail-hero-line sdetail-hero-line-end"
+        },
+        {
+          "ms": 392,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0.015238934460131066,
+      "long": [
+        64,
+        53
+      ],
+      "fcp": 160,
+      "requests": 25,
+      "bytes": 1264969,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CAPMGWXl.js",
+          "bytes": 4198
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CdNR9Xo5.css",
+          "bytes": 724
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 630386
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 0,
+      "lcp": [
+        {
+          "ms": 188,
+          "element": "DIV.min-h-screen bg-brand-cream p-8"
+        },
+        {
+          "ms": 404,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0.0002172294880721803,
+      "long": [
+        105
+      ],
+      "fcp": 188,
+      "requests": 25,
+      "bytes": 1196889,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CAPMGWXl.js",
+          "bytes": 4198
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CdNR9Xo5.css",
+          "bytes": 724
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 630386
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 1,
+      "lcp": [
+        {
+          "ms": 176,
+          "element": "undefined.undefined"
+        },
+        {
+          "ms": 344,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0.0002172294880721803,
+      "long": [
+        68,
+        55
+      ],
+      "fcp": 176,
+      "requests": 25,
+      "bytes": 1196889,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CAPMGWXl.js",
+          "bytes": 4198
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CdNR9Xo5.css",
+          "bytes": 724
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 630386
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 2,
+      "lcp": [
+        {
+          "ms": 160,
+          "element": "undefined.undefined"
+        },
+        {
+          "ms": 312,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0.0002172294880721803,
+      "long": [
+        74
+      ],
+      "fcp": 160,
+      "requests": 25,
+      "bytes": 1196889,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CAPMGWXl.js",
+          "bytes": 4198
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CdNR9Xo5.css",
+          "bytes": 724
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 630386
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 3,
+      "lcp": [
+        {
+          "ms": 232,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0.0002172294880721803,
+      "long": [
+        56
+      ],
+      "fcp": 132,
+      "requests": 25,
+      "bytes": 1196889,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CAPMGWXl.js",
+          "bytes": 4198
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CdNR9Xo5.css",
+          "bytes": 724
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 630386
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 4,
+      "lcp": [
+        {
+          "ms": 176,
+          "element": "DIV.min-h-screen bg-brand-cream p-8"
+        },
+        {
+          "ms": 360,
+          "element": "FIGCAPTION.sdetail-caption"
+        },
+        {
+          "ms": 396,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0.0002172294880721803,
+      "long": [
+        61
+      ],
+      "fcp": 176,
+      "requests": 25,
+      "bytes": 1196889,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CAPMGWXl.js",
+          "bytes": 4198
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/PrMediaPage-CdNR9Xo5.css",
+          "bytes": 724
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/service-media/press-briefing.mp4",
+          "bytes": 630386
+        }
+      ]
+    }
+  ]
+}

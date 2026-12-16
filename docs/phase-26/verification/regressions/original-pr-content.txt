@@ -1,0 +1,225 @@
+import type { ServiceDetailPageConfig } from '../types/serviceDetail.types';
+export const CONTENT: ServiceDetailPageConfig = {
+  serviceId: 'SRV-08',
+  slug: 'pr-media-engagement',
+  motionNamespace: 'pr-media-engagement',
+  hero: {
+    eyebrow: '(SERVICE 08 — PR & MEDIA)',
+    canonicalTitle: 'PR & Media Engagement',
+    headlineLines: ['MAKE YOUR', 'MESSAGE HEARD.'],
+    pills: ['Press Interactions', 'Communication Coordination'],
+    supportingCopy:
+      'Considered settings and clear coordination for conversations between organisations and the media.',
+    backLinkLabel: 'Back to All Services',
+    media: {
+      videoId: 'VID-15',
+      alt: 'A spokesperson responding to journalists holding microphones at a press briefing',
+      disclosure:
+        'Illustrative licensed stock footage. Not a completed The Hype Co. project or an endorsement.',
+    },
+  },
+  intro: {
+    eyebrow: '(THE PURPOSE)',
+    asideLabel: 'PR & Media',
+    asideDetail: 'Concept, design and execution shaped around your brief.',
+    headingLines: ['CLARITY BEFORE', 'THE CAMERAS.'],
+    paragraphs: [
+      'A media interaction works best when the setting supports the message. Access, presentation and the order of the conversation all deserve attention.',
+      'We coordinate PR and media engagement occasions within the agreed communication brief, connecting the event environment with speakers, production and on-ground activity.',
+    ],
+    scopeTags: [
+      'Press Conferences',
+      'Media Briefings',
+      'Interviews & Conversations',
+      'Public Announcements',
+    ],
+    media: {
+      upgradedPhotoId: 'PHOTO-PRESS',
+      caption: 'Illustrative licensed stock photography, not client project work.',
+    },
+  },
+  categories: {
+    eyebrow: '(SERVICE FORMATS)',
+    headingLines: ['ROOM FOR', 'YOUR MESSAGE.'],
+    lead: 'Considered settings and clear coordination for conversations between organisations and the media.',
+    items: [
+      {
+        id: 'pr-media-engagement-0',
+        number: '01',
+        title: 'Press Conferences',
+        summary: 'A focused setting for announcements and questions.',
+        coordinationFocus:
+          'Coordinate the room, presentation sequence and media interaction arrangements.',
+        examples: ['Press interaction', 'Announcement setting', 'Question sequence'],
+      },
+      {
+        id: 'pr-media-engagement-1',
+        number: '02',
+        title: 'Media Briefings',
+        summary: 'Smaller conversations built around a clear communication purpose.',
+        coordinationFocus:
+          'Prepare the event environment and coordinate the agreed briefing schedule.',
+        examples: ['Briefing setup', 'Speaker coordination', 'Media arrival'],
+      },
+      {
+        id: 'pr-media-engagement-2',
+        number: '03',
+        title: 'Interviews & Conversations',
+        summary: 'Space for a message to be explained with focus.',
+        coordinationFocus:
+          'Consider camera positions, sound conditions and the order of interviews.',
+        examples: ['Interview setting', 'Production coordination', 'Conversation flow'],
+      },
+      {
+        id: 'pr-media-engagement-3',
+        number: '04',
+        title: 'Public Announcements',
+        summary: 'Event support for sharing an organisational message.',
+        coordinationFocus:
+          'Align presentation requirements and event timing around the communication brief.',
+        examples: ['Message presentation', 'On-ground coordination', 'Media event production'],
+      },
+    ],
+  },
+  gallery: {
+    eyebrow: '(EXPERIENCE IN FOCUS)',
+    headingLines: ['FOCUS ON', 'THE CONVERSATION.'],
+    lead: 'Press equipment, interview environments and presentation detail, shown as illustrative stock.',
+    disclosure:
+      'Licensed stock imagery and footage illustrate service contexts. They are not The Hype Co. portfolio projects; no pictured venue, person or brand endorsement is implied.',
+    tiles: [
+      {
+        id: 'scene-0',
+        layoutRole: 'wide',
+        videoId: 'VID-15',
+        useVideoPlayer: true,
+        alt: 'A spokesperson responding to reporters with microphones.',
+        caption:
+          'Illustrative licensed stock — A spokesperson responding to reporters with microphones.',
+        aspectLabel: 'source-proportioned',
+      },
+      {
+        id: 'scene-1',
+        layoutRole: 'tall',
+        upgradedPhotoId: 'PHOTO-PRESS',
+        alt: 'Press equipment and media-production detail.',
+        caption: 'Illustrative licensed stock — Press equipment and media-production detail.',
+        aspectLabel: 'source-proportioned',
+      },
+      {
+        id: 'scene-2',
+        layoutRole: 'feature',
+        upgradedPhotoId: 'PHOTO-PODIUM',
+        alt: 'A microphone prepared for a public address.',
+        caption: 'Illustrative licensed stock — A microphone prepared for a public address.',
+        aspectLabel: 'source-proportioned',
+      },
+      {
+        id: 'scene-3',
+        layoutRole: 'supporting',
+        upgradedPhotoId: 'PHOTO-SEMINAR',
+        alt: 'Notes and preparation supporting a professional conversation.',
+        caption:
+          'Illustrative licensed stock — Notes and preparation supporting a professional conversation.',
+        aspectLabel: 'source-proportioned',
+      },
+    ],
+  },
+  capabilities: {
+    eyebrow: '(COORDINATED DETAILS)',
+    headingLines: ['BEHIND EVERY', 'CLEAR MESSAGE.'],
+    lead: 'Practical coordination disciplines, agreed to suit the scope of your event.',
+    items: [
+      {
+        number: '01',
+        title: 'Communication Brief',
+        description: 'Understand the announcement, audience and agreed objectives.',
+      },
+      {
+        number: '02',
+        title: 'Event Setting',
+        description: 'Coordinate seating, presentation areas and media access within the venue.',
+      },
+      {
+        number: '03',
+        title: 'Production Coordination',
+        description: 'Align microphones, camera positions and visual presentation requirements.',
+      },
+      {
+        number: '04',
+        title: 'Speaker Sequence',
+        description: 'Keep the order of announcements and interactions clear.',
+      },
+      {
+        number: '05',
+        title: 'Media Interaction',
+        description: 'Coordinate arrival and movement around the agreed programme.',
+      },
+      {
+        number: '06',
+        title: 'On-Ground Delivery',
+        description:
+          'Support event readiness and live coordination without promising editorial coverage.',
+      },
+    ],
+  },
+  process: {
+    eyebrow: '(EXECUTION PROCESS)',
+    headingLines: ['PREPARE THE', 'CONVERSATION.'],
+    lead: 'A clear sequence from the first conversation to on-ground delivery.',
+    variant: 'horizon',
+    stages: [
+      {
+        step: '01',
+        title: 'Understand the Brief',
+        description: 'Discuss the message, format and intended media interaction.',
+      },
+      {
+        step: '02',
+        title: 'Plan the Setting',
+        description: 'Review access, seating and production requirements.',
+      },
+      {
+        step: '03',
+        title: 'Align the Programme',
+        description: 'Coordinate the speaker order and interaction schedule.',
+      },
+      {
+        step: '04',
+        title: 'Check the Details',
+        description: 'Confirm event readiness with the agreed teams.',
+      },
+      {
+        step: '05',
+        title: 'Host the Interaction',
+        description: 'Coordinate the briefing and event close on ground.',
+      },
+    ],
+  },
+  contact: {
+    eyebrow: '(YOUR NEXT BRIEF)',
+    headingLines: ['LET’S TALK', 'ABOUT YOUR NEWS.'],
+    copy: 'Tell us about the announcement, event format and communication requirements.',
+    ctaLabel: 'Plan Your Media Event',
+    serviceId: 'SRV-08',
+  },
+  related: {
+    eyebrow: '(CONNECTED SERVICES)',
+    heading: 'Explore the possibilities.',
+    backLabel: 'All Services',
+    items: [
+      {
+        id: 'SRV-01',
+        slug: 'events-live-experiences',
+        title: 'Events & Live Experiences',
+        reason: 'Explore coordinated live event production.',
+      },
+      {
+        id: 'SRV-07',
+        slug: 'digital-integrated-communication',
+        title: 'Digital & Integrated Communication',
+        reason: 'Connect the occasion with visual communication.',
+      },
+    ],
+  },
+};

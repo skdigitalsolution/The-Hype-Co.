@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-16",
+  "assets": [
+    {
+      "assetId": "VID-07",
+      "serviceAssignment": "SRV-07",
+      "publicationApprovalStatus": "Pending client approval; illustrative stock only",
+      "existingEvidence": {
+        "assetId": "VID-07",
+        "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+        "sourceWebsite": "Mixkit",
+        "originalUrl": "https://mixkit.co/free-stock-video/dj-playing-on-a-stage-with-led-screens-4187/",
+        "creator": "Mixkit (Envato)",
+        "licence": "Mixkit Stock Video Free License (Commercial allowed)",
+        "licenceUrl": "https://mixkit.co/license/modal/videoFree/",
+        "licenceEvidence": "source-assets/license-proofs/vid_07_mixkit_4187_dj_led_stage.png",
+        "downloadDate": "2026-12-10",
+        "mediaType": "video",
+        "actualVisualSubject": "DJ Stage with Matrix LED Screens",
+        "authenticity": "licensed illustrative stock; not client project media",
+        "serviceAssignments": [
+          {
+            "service": "SRV-07",
+            "section": "hero"
+          },
+          {
+            "service": "SRV-07",
+            "section": "experience gallery"
+          }
+        ],
+        "originalFile": "source-assets/media-originals/videos/mixkit-4187-dj-led-stage.mp4",
+        "optimizedFiles": [
+          {
+            "path": "public/assets/videos/festivals/dj-led-stage-720p.mp4",
+            "bytes": 2970578,
+            "sha256": "09036ab3df9a45a27dadd26d9424d010612a75e7cd45ebd1ab8b0cd82d9e0fc5"
+          },
+          {
+            "path": "public/assets/posters/dj-led-stage-poster.webp",
+            "bytes": 38518,
+            "sha256": "a0c8c990380ee88620e69ebd5ef4991e3bebccb6f2b4f0f405cb4d3e3156daea"
+          }
+        ]
+      },
+      "registry": "src/data/assets.ts",
+      "note": "Reuse existing local derivatives and source evidence; not a new download."
+    },
+    {
+      "assetId": "IMG-01",
+      "serviceAssignment": "SRV-07",
+      "publicationApprovalStatus": "Pending client approval; illustrative stock only",
+      "existingEvidence": {
+        "assetId": "IMG-01",
+        "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+        "sourceWebsite": "Pexels",
+        "originalUrl": "https://www.pexels.com/photo/people-sitting-at-event-22669860/",
+        "creator": "Loveleen Cherub",
+        "licence": "Pexels License (Free for commercial use, no attribution required)",
+        "licenceUrl": "https://www.pexels.com/license/",
+        "licenceEvidence": "source-assets/license-proofs/img_01_pexels_22669860.png",
+        "downloadDate": "2026-12-10",
+        "mediaType": "photograph",
+        "actualVisualSubject": "Audience seated in a corporate event auditorium under stage lighting",
+        "authenticity": "licensed illustrative stock; not client project media",
+        "serviceAssignments": [
+          {
+            "service": "SRV-01",
+            "section": "hero fallback"
+          },
+          {
+            "service": "SRV-07",
+            "section": "experience gallery"
+          }
+        ],
+        "originalFile": "source-assets/media-originals/images/pexels-photo-22669860.jpg",
+        "optimizedFiles": [
+          {
+            "path": "public/assets/images/events/corporate-event-auditorium-480w.webp",
+            "bytes": 34602,
+            "sha256": "eb49c582cf79dcd208e9940dc9365ce8e7059ab60069a09739245b93366d8f7d"
+          },
+          {
+            "path": "public/assets/images/events/corporate-event-auditorium-768w.webp",
+            "bytes": 69826,
+            "sha256": "8a4d811160c77a9912726127dc2e1f78efec314b6f76b7737ef4e5013a8f9c9b"
+          },
+          {
+            "path": "public/assets/images/events/corporate-event-auditorium-1280w.webp",
+            "bytes": 147780,
+            "sha256": "1a179ddf8b11faffd5945d4ccb3ce5280ac69b8541a68176b4e4480ae5cff330"
+          },
+          {
+            "path": "public/assets/images/events/corporate-event-auditorium-1920w.webp",
+            "bytes": 263948,
+            "sha256": "6b9949914f2b4364bcecd00e3ce27ace0256471b7cdff6e44a2558e23957d366"
+          }
+        ]
+      },
+      "registry": "src/data/assets.ts",
+      "note": "Reuse existing local derivatives and source evidence; not a new download."
+    },
+    {
+      "assetId": "PHOTO-MEETING-CIRCLE",
+      "serviceAssignment": "SRV-07",
+      "publicationApprovalStatus": "Pending client approval; illustrative stock only",
+      "existingEvidence": {
+        "assetId": "PHOTO-MEETING-CIRCLE",
+        "sourceDocument": null,
+        "sourceWebsite": "Unsplash",
+        "originalUrl": "https://unsplash.com/photos/Bx7nJG0x6xo",
+        "creator": "Kin Shing Lai",
+        "licence": "Unsplash License",
+        "licenceUrl": "https://unsplash.com/license",
+        "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+        "downloadDate": null,
+        "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+        "mediaType": "photograph",
+        "actualVisualSubject": "Unbranded conference and workshop hall with timber beam ceiling lighting, projection screen and circular delegate seating prepared prior to a session",
+        "authenticity": "licensed illustrative stock; not client project media",
+        "serviceAssignments": [
+          {
+            "service": "SRV-04",
+            "section": "experience gallery"
+          },
+          {
+            "service": "SRV-04",
+            "section": "services overview"
+          }
+        ],
+        "originalFile": "source-assets/visual-upgrade/real-photography/photo-meeting-circle.jpg",
+        "optimizedFiles": [
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-meeting-circle-480w.webp",
+            "bytes": 42306,
+            "sha256": "4d75874c8907b64e70ed2c7bd7f2649d5166ef36908ebb12c93830cfb2cdb3ce"
+          },
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-meeting-circle-768w.webp",
+            "bytes": 82254,
+            "sha256": "725cdd054832dd078f9ad9bd6af5d70bb1d74c1c215685bd58ab14e8e6ae8281"
+          },
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-meeting-circle-1280w.webp",
+            "bytes": 168854,
+            "sha256": "c405b7c2f808412a30ec17455ad5fdd61fccc5fa95fa11743c6ad02efeafc69e"
+          },
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-meeting-circle-1920w.webp",
+            "bytes": 367286,
+            "sha256": "5c713a40b74a459f6909ee2f5a1e3c4c93e494414448b82dfb9f7d1dcae8d267"
+          }
+        ],
+        "sourceNote": "Unsplash (Kin Shing Lai, photo ID Bx7nJG0x6xo) — Free commercial license, unbranded meeting space."
+      },
+      "registry": "src/data/assets.ts",
+      "note": "Reuse existing local derivatives and source evidence; not a new download."
+    },
+    {
+      "assetId": "PHOTO-CLEAN-BOOTH",
+      "serviceAssignment": "SRV-07",
+      "publicationApprovalStatus": "Pending client approval; illustrative stock only",
+      "existingEvidence": {
+        "sourceWebsite": "Unsplash",
+        "originalUrl": "https://unsplash.com/photos/ZwUi6HyUVlQ",
+        "creator": "Mockaps",
+        "licence": "Unsplash License (prior-phase ledger)",
+        "licenceUrl": "https://unsplash.com/license",
+        "downloadDate": null,
+        "downloadDateNote": "Original download date not preserved; reused without a new download.",
+        "actualVisualSubject": "Clean exhibition booth and timber display wall",
+        "originalSourcePath": "source-assets/visual-upgrade/real-photography/photo-clean-booth.jpg",
+        "optimizedVariants": {
+          "480": {
+            "width": 480,
+            "height": 320,
+            "bytes": 5398,
+            "url": "assets/visual-upgrade/photography/photo-clean-booth-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 512,
+            "bytes": 10282,
+            "url": "assets/visual-upgrade/photography/photo-clean-booth-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 853,
+            "bytes": 20372,
+            "url": "assets/visual-upgrade/photography/photo-clean-booth-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 1280,
+            "bytes": 37256,
+            "url": "assets/visual-upgrade/photography/photo-clean-booth-1920w.webp"
+          }
+        },
+        "thirdPartyBrandingConcerns": "Existing illustrative display environment; no completed-project or exhibitor endorsement implied.",
+        "evidence": "docs/phase-21-visual-upgrade/03-real-photography-research-and-licensing.md"
+      },
+      "registry": "src/data/assets.ts",
+      "note": "Reuse existing local derivatives and source evidence; not a new download."
+    },
+    {
+      "assetId": "PHOTO-SEMINAR",
+      "serviceAssignment": "SRV-07",
+      "publicationApprovalStatus": "Pending client approval; illustrative stock only",
+      "existingEvidence": {
+        "assetId": "PHOTO-SEMINAR",
+        "sourceDocument": null,
+        "sourceWebsite": "Unsplash",
+        "originalUrl": "https://unsplash.com/photos/Hb6uWq0i4MI",
+        "creator": "The Climate Reality Project",
+        "licence": "Unsplash License",
+        "licenceUrl": "https://unsplash.com/license",
+        "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+        "downloadDate": null,
+        "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+        "mediaType": "photograph",
+        "actualVisualSubject": "Close-up view of conference participants taking notes during a corporate learning session",
+        "authenticity": "licensed illustrative stock; not client project media",
+        "serviceAssignments": [
+          {
+            "service": "SRV-01",
+            "section": "experience gallery"
+          },
+          {
+            "service": "SRV-03",
+            "section": "experience gallery"
+          },
+          {
+            "service": "SRV-08",
+            "section": "experience gallery"
+          }
+        ],
+        "originalFile": "source-assets/visual-upgrade/real-photography/photo-seminar-notes.jpg",
+        "optimizedFiles": [
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-seminar-notes-480w.webp",
+            "bytes": 16052,
+            "sha256": "796caeabdbc9cbd66d6c311ec82c971ae093df3f2c725aa5c3f1e7f838d528dd"
+          },
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-seminar-notes-768w.webp",
+            "bytes": 30144,
+            "sha256": "bb60b7112b22a0979c3dfbe77dfc51bc3c313c4a4a64d04c02498a598ab807e5"
+          },
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-seminar-notes-1280w.webp",
+            "bytes": 63588,
+            "sha256": "9120dc2931e95fc46e8cc076abd1ed7b44d6a44cc090de6c9168f6e57c7e9865"
+          },
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-seminar-notes-1920w.webp",
+            "bytes": 143918,
+            "sha256": "58c6938bd53496d0f4803391af3efed7c6b8d1a5852c35809871083d3fd92b60"
+          }
+        ],
+        "sourceNote": "Unsplash (The Climate Reality Project, photo ID Hb6uWq0i4MI) — Clean delegate focus."
+      },
+      "registry": "src/data/assets.ts",
+      "note": "Reuse existing local derivatives and source evidence; not a new download."
+    },
+    {
+      "assetId": "PHOTO-CONF-HALL",
+      "serviceAssignment": "SRV-07",
+      "publicationApprovalStatus": "Pending client approval; illustrative stock only",
+      "existingEvidence": {
+        "assetId": "PHOTO-CONF-HALL",
+        "sourceDocument": null,
+        "sourceWebsite": "Unsplash",
+        "originalUrl": "https://unsplash.com/photos/F2KRf_QfCqw",
+        "creator": "Headway",
+        "licence": "Unsplash License",
+        "licenceUrl": "https://unsplash.com/license",
+        "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+        "downloadDate": null,
+        "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+        "mediaType": "photograph",
+        "actualVisualSubject": "Delegates seated in rows facing a dimly lit conference keynote presentation",
+        "authenticity": "licensed illustrative stock; not client project media",
+        "serviceAssignments": [
+          {
+            "service": "SRV-01",
+            "section": "experience gallery"
+          },
+          {
+            "service": "SRV-04",
+            "section": "introduction"
+          },
+          {
+            "service": "SRV-04",
+            "section": "experience gallery"
+          },
+          {
+            "service": "SRV-01",
+            "section": "services overview"
+          }
+        ],
+        "originalFile": "source-assets/visual-upgrade/real-photography/photo-conference-hall.jpg",
+        "optimizedFiles": [
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-conference-hall-480w.webp",
+            "bytes": 13790,
+            "sha256": "dd0296893abe6e22ba4d15b1717445d388b8542d58b0b65cc594700c55fda94b"
+          },
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-conference-hall-768w.webp",
+            "bytes": 25976,
+            "sha256": "7d2945cf819064bd5c32d69d5376e0ade81d8bc1aad415a6ee1881f225248213"
+          },
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-conference-hall-1280w.webp",
+            "bytes": 55710,
+            "sha256": "8873c60a4ad430b239d38faddc64ef589afe788e7d5f3e235e004d031fda6678"
+          },
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-conference-hall-1920w.webp",
+            "bytes": 112852,
+            "sha256": "bcda9ba08eb6b1441136dad7f2f8fe78fa84a96128aa7c345fb0e9ffc5993917"
+          }
+        ],
+        "sourceNote": "Unsplash (Headway, photo ID F2KRf_QfCqw) — Free commercial license, unbranded crowd."
+      },
+      "registry": "src/data/assets.ts",
+      "note": "Reuse existing local derivatives and source evidence; not a new download."
+    },
+    {
+      "assetId": "PHOTO-NETWORKING",
+      "serviceAssignment": "SRV-07",
+      "publicationApprovalStatus": "Pending client approval; illustrative stock only",
+      "existingEvidence": {
+        "assetId": "PHOTO-NETWORKING",
+        "sourceDocument": null,
+        "sourceWebsite": "Unsplash",
+        "originalUrl": "https://unsplash.com/photos/cuKJre3nyYc",
+        "creator": "Jakob Dalbjörn",
+        "licence": "Unsplash License",
+        "licenceUrl": "https://unsplash.com/license",
+        "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+        "downloadDate": null,
+        "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+        "mediaType": "photograph",
+        "actualVisualSubject": "Delegates seated beneath a high white ceiling facing a conference presentation screen",
+        "authenticity": "licensed illustrative stock; not client project media",
+        "serviceAssignments": [
+          {
+            "service": "SRV-02",
+            "section": "experience gallery"
+          },
+          {
+            "service": "SRV-03",
+            "section": "experience gallery"
+          },
+          {
+            "service": "SRV-04",
+            "section": "experience gallery"
+          }
+        ],
+        "originalFile": "source-assets/visual-upgrade/real-photography/photo-networking-hall.jpg",
+        "optimizedFiles": [
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-networking-hall-480w.webp",
+            "bytes": 25618,
+            "sha256": "c5171f2357c34baa4a42647d4ea00ec86883ef175e549f2ccb5022e6b5076bbf"
+          },
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-networking-hall-768w.webp",
+            "bytes": 55338,
+            "sha256": "532c83e02453597e41482aae1b571fd8af483ab053bdbf01d11ed0c8ae15fa13"
+          },
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-networking-hall-1280w.webp",
+            "bytes": 147552,
+            "sha256": "017159e81b4712b0fdac26c920e8e66e0bb730ecc8d8a984f57903405db788dc"
+          },
+          {
+            "path": "public/assets/visual-upgrade/photography/photo-networking-hall-1920w.webp",
+            "bytes": 401910,
+            "sha256": "b488f777821cd557a0b41f1a4222e0cbab408f6586185f0c7b9cb2dd77dd7af6"
+          }
+        ],
+        "sourceNote": "Unsplash (Jakob Dalbjörn, photo ID cuKJre3nyYc) — Indoor networking & truss setup."
+      },
+      "registry": "src/data/assets.ts",
+      "note": "Reuse existing local derivatives and source evidence; not a new download."
+    },
+    {
+      "assetId": "PHOTO-DIGITAL-WORKSPACE",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/computer-and-a-laptop-with-editing-software-11063289/",
+      "downloadUrl": "https://images.pexels.com/photos/11063289/pexels-photo-11063289.jpeg",
+      "creator": "Amar Preciado",
+      "licence": "Pexels Free License",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "downloadDate": "2026-12-16",
+      "actualSubject": "Monitors, microphone and keyboard on an editing desk",
+      "serviceAssignment": "SRV-07",
+      "websiteSections": [
+        "Editorial intro",
+        "Category thumbnail",
+        "Gallery",
+        "Capabilities/process",
+        "Services overview (workspace only)"
+      ],
+      "originalSourcePath": "source-assets/phase-25/multimedia-workspace.jpg",
+      "optimizedVariants": [
+        "public/assets/digital/multimedia-workspace-480w.webp",
+        "public/assets/digital/multimedia-workspace-768w.webp",
+        "public/assets/digital/multimedia-workspace-1280w.webp",
+        "public/assets/digital/multimedia-workspace-1920w.webp"
+      ],
+      "thirdPartyBrandingConcerns": "Editing software, screen content and visible interface details; no affiliation/owned-facility claim. Client publication review pending.",
+      "publicationApprovalStatus": "Pending client approval; illustrative stock only"
+    },
+    {
+      "assetId": "PHOTO-VISUAL-EDITOR",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/editor-working-on-a-computer-8100060/",
+      "downloadUrl": "https://images.pexels.com/photos/8100060/pexels-photo-8100060.jpeg",
+      "creator": "Ron Lach",
+      "licence": "Pexels Free License",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "downloadDate": "2026-12-16",
+      "actualSubject": "Editor reviewing imagery across dual monitors",
+      "serviceAssignment": "SRV-07",
+      "websiteSections": [
+        "Editorial intro",
+        "Category thumbnail",
+        "Gallery",
+        "Capabilities/process",
+        "Services overview (workspace only)"
+      ],
+      "originalSourcePath": "source-assets/phase-25/visual-editor.jpg",
+      "optimizedVariants": [
+        "public/assets/digital/visual-editor-480w.webp",
+        "public/assets/digital/visual-editor-768w.webp",
+        "public/assets/digital/visual-editor-1280w.webp",
+        "public/assets/digital/visual-editor-1920w.webp"
+      ],
+      "thirdPartyBrandingConcerns": "Editing software, screen content and visible interface details; no affiliation/owned-facility claim. Client publication review pending.",
+      "publicationApprovalStatus": "Pending client approval; illustrative stock only"
+    }
+  ]
+}

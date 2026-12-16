@@ -1,0 +1,44 @@
+[
+  {
+    "file": "public/assets/service-media/press-briefing.mp4",
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "duration": "10.440000",
+    "bytes": 695622,
+    "fastStart": true
+  },
+  {
+    "file": "public/assets/service-media/business-meeting.mp4",
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "duration": "12.000000",
+    "bytes": 358739,
+    "fastStart": true
+  },
+  {
+    "file": "public/assets/service-media/participation.mp4",
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "duration": "6.960000",
+    "bytes": 691277,
+    "fastStart": true
+  }
+]

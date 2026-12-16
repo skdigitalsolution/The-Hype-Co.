@@ -141,6 +141,59 @@ export const EXHIBITIONS_CONTENT: ServiceDetailPageConfig = {
       },
     ],
   },
+  gallery: {
+    eyebrow: '(EXPERIENCE IN FOCUS)',
+    headingLines: ['SPACE TO', 'MAKE CONNECTIONS.'],
+    lead: 'Real exhibition displays and conference environments complement the conceptual pavilion assembly above.',
+    disclosure:
+      'Illustrative licensed stock photography and footage. These scenes are not completed The Hype Co. projects; no pictured organisation, person or venue endorsement is implied.',
+    tiles: [
+      {
+        id: 'photo-0',
+        layoutRole: 'wide',
+        upgradedPhotoId: 'PHOTO-EXHIBITION-HALL',
+        alt: 'Modular displays and visitors inside a real exhibition hall.',
+        caption:
+          'Illustrative stock — Modular displays and visitors inside a real exhibition hall.',
+        aspectLabel: 'source-proportioned',
+      },
+      {
+        id: 'photo-1',
+        layoutRole: 'tall',
+        upgradedPhotoId: 'PHOTO-CONF-SEATING',
+        alt: 'Seating and circulation in a conference setting.',
+        caption: 'Illustrative stock — Seating and circulation in a conference setting.',
+        aspectLabel: 'source-proportioned',
+      },
+      {
+        id: 'photo-2',
+        layoutRole: 'feature',
+        upgradedPhotoId: 'PHOTO-NETWORKING',
+        alt: 'Delegates seated in a bright conference hall.',
+        caption: 'Illustrative stock — Delegates seated in a bright conference hall.',
+        aspectLabel: 'source-proportioned',
+      },
+      {
+        id: 'photo-3',
+        layoutRole: 'supporting',
+        upgradedPhotoId: 'PHOTO-STAGE-RIG',
+        alt: 'Lighting and production detail supporting a presentation environment.',
+        caption:
+          'Illustrative stock — Lighting and production detail supporting a presentation environment.',
+        aspectLabel: 'source-proportioned',
+      },
+      {
+        id: 'clip-0',
+        layoutRole: 'feature',
+        videoId: 'VID-16',
+        useVideoPlayer: true,
+        alt: 'A corporate meeting, illustrating the conference side of this service.',
+        caption:
+          'Illustrative stock footage — A corporate meeting, illustrating the conference side of this service.',
+        aspectLabel: '16:9',
+      },
+    ],
+  },
   capabilities: {
     eyebrow: '(TECHNICAL EXECUTION)',
     headingLines: ['EVERY DETAIL', 'ON DISPLAY.'],

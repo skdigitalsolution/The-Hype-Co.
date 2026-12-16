@@ -1,0 +1,2345 @@
+[
+  {
+    "serviceId": "SRV-01",
+    "slug": "events-live-experiences",
+    "motionNamespace": "events-detail",
+    "hero": {
+      "eyebrow": "(SERVICE 01 — EVENTS & LIVE EXPERIENCES)",
+      "canonicalTitle": "Events & Live Experiences",
+      "headlineLines": [
+        "MADE TO BE",
+        "EXPERIENCED."
+      ],
+      "pills": [
+        "Corporate & Public Events",
+        "Concept to Ground"
+      ],
+      "supportingCopy": "From the first concept to the final moment, bringing people, production and live experiences together across Maharashtra.",
+      "backLinkLabel": "Back to All Services",
+      "media": {
+        "videoId": "VID-05",
+        "fallbackImageId": "IMG-01",
+        "alt": "Audience gathered before a brightly lit live concert stage in an auditorium atmosphere",
+        "disclosure": "Illustrative stock video and poster imagery (Mixkit audience footage & Pexels auditorium visual). Shows live event atmosphere, not completed The Hype Co. client work."
+      }
+    },
+    "intro": {
+      "eyebrow": "(THE PURPOSE)",
+      "asideLabel": "Service 01 · Live Coordination",
+      "asideDetail": "Structured for corporate clients, brands and institutions seeking unified concept, design and on-site delivery.",
+      "headingLines": [
+        "MORE THAN",
+        "JUST AN EVENT."
+      ],
+      "paragraphs": [
+        "An event is more than a room or a schedule. It is a shared environment where corporate teams, partners, customers and communities connect directly.",
+        "We approach every brief with creative planning, coordinated production and attentive on-ground supervision so staging, guest flow and timing stay aligned."
+      ],
+      "scopeTags": [
+        "Corporate Events",
+        "Product Launches",
+        "Conferences & Seminars",
+        "Annual & Dealer Meets",
+        "Award Functions",
+        "Public Gatherings"
+      ]
+    },
+    "categories": {
+      "eyebrow": "(EVENT FORMATS)",
+      "headingLines": [
+        "EXPERIENCES",
+        "WE CREATE."
+      ],
+      "lead": "Each gathering asks for a distinct atmosphere, pacing and floor setup. Below are the core formats supported within our Services scope.",
+      "items": [
+        {
+          "id": "corporate-events",
+          "number": "01",
+          "title": "Corporate Events",
+          "summary": "Purpose-built internal town halls, executive leadership meets and company milestones.",
+          "coordinationFocus": "Coordinating venue selection, stage presentation, seating sightlines and programme transitions tailored around formal business schedules.",
+          "examples": [
+            "Town halls",
+            "Milestone gatherings",
+            "Leadership sessions",
+            "Hospitality coordination"
+          ]
+        },
+        {
+          "id": "product-launches",
+          "number": "02",
+          "title": "Product Launches",
+          "summary": "Reveal moments structured around live storytelling, staging and audience focus.",
+          "coordinationFocus": "Aligning visual reveal cues, stage backdrop presentation, lighting coordination and guest arrival timing for impactful launch announcements.",
+          "examples": [
+            "Brand unveils",
+            "Reveal staging",
+            "Venue preparation",
+            "Guest seating & flow"
+          ]
+        },
+        {
+          "id": "conferences-seminars",
+          "number": "03",
+          "title": "Conferences & Seminars",
+          "summary": "Multi-session knowledge programmes requiring clear transitions and delegate comfort.",
+          "coordinationFocus": "Planning delegate registration flow, auditorium seating geometry, speaker transitions and on-site timekeeping across sessions.",
+          "examples": [
+            "Keynote stages",
+            "Panel sessions",
+            "Delegate movement",
+            "Programme cueing"
+          ]
+        },
+        {
+          "id": "annual-dealer-meets",
+          "number": "04",
+          "title": "Annual & Dealer Meets",
+          "summary": "Channel partner, distributor and team conventions combining recognition and celebration.",
+          "coordinationFocus": "Balancing daytime business briefings with evening networking dinners, recognition moments and coordinated guest hospitality.",
+          "examples": [
+            "Partner conventions",
+            "Annual retreats",
+            "Networking dinners",
+            "On-site hospitality"
+          ]
+        },
+        {
+          "id": "award-functions",
+          "number": "05",
+          "title": "Award Functions",
+          "summary": "Ceremonial recognition evenings built around stage pacing, audio-visual cues and honouring recipients.",
+          "coordinationFocus": "Managing winner flow behind stage, trophy presentation sequence, spotlight timing and formal dinner coordination.",
+          "examples": [
+            "Award ceremonies",
+            "Stage scripting cues",
+            "Backstage calling",
+            "Evening galas"
+          ]
+        },
+        {
+          "id": "public-institutional",
+          "number": "06",
+          "title": "Public & Institutional Events",
+          "summary": "Inauguration ceremonies, civic awareness gatherings and cultural programmes for public audiences.",
+          "coordinationFocus": "Supporting permission coordination, ceremonial setup, stage operations, safety readiness and public arrival routes.",
+          "examples": [
+            "Inaugurations",
+            "Awareness drives",
+            "Cultural shows",
+            "Public crowd flow"
+          ]
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "(EXPERIENCE IN FOCUS)",
+      "headingLines": [
+        "MADE FOR",
+        "A LIVE AUDIENCE."
+      ],
+      "lead": "Corporate gatherings, presentation environments and live production detail.",
+      "disclosure": "Illustrative licensed stock photography and footage. These scenes are not completed The Hype Co. projects; no pictured organisation, person or venue endorsement is implied.",
+      "tiles": [
+        {
+          "id": "photo-0",
+          "layoutRole": "wide",
+          "upgradedPhotoId": "PHOTO-CONF-HALL",
+          "alt": "Conference audience facing a presentation stage.",
+          "caption": "Illustrative stock — Conference audience facing a presentation stage.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "photo-1",
+          "layoutRole": "tall",
+          "upgradedPhotoId": "PHOTO-STAGE-RIG",
+          "alt": "Stage lighting and technical production detail.",
+          "caption": "Illustrative stock — Stage lighting and technical production detail.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "photo-2",
+          "layoutRole": "feature",
+          "upgradedPhotoId": "PHOTO-SEMINAR",
+          "alt": "Notes and discussion during a professional gathering.",
+          "caption": "Illustrative stock — Notes and discussion during a professional gathering.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "photo-3",
+          "layoutRole": "supporting",
+          "upgradedPhotoId": "PHOTO-PODIUM",
+          "alt": "Microphone and public-speaking environment.",
+          "caption": "Illustrative stock — Microphone and public-speaking environment.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "clip-0",
+          "layoutRole": "feature",
+          "videoId": "VID-05",
+          "useVideoPlayer": true,
+          "alt": "Live audience gathered in front of a performance stage.",
+          "caption": "Illustrative stock footage — Live audience gathered in front of a performance stage.",
+          "aspectLabel": "16:9"
+        },
+        {
+          "id": "clip-1",
+          "layoutRole": "supporting",
+          "videoId": "VID-11",
+          "useVideoPlayer": true,
+          "alt": "Celebratory confetti above a live crowd.",
+          "caption": "Illustrative stock footage — Celebratory confetti above a live crowd.",
+          "aspectLabel": "16:9"
+        }
+      ]
+    },
+    "capabilities": {
+      "eyebrow": "(PRODUCTION CAPABILITIES)",
+      "headingLines": [
+        "BEHIND EVERY",
+        "EXPERIENCE."
+      ],
+      "lead": "Practical coordination disciplines that carry an event brief from initial outline through on-ground close.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Creative Concept & Planning",
+          "description": "Shaping an event format, thematic tone and realistic running order aligned with your brief and budget outline."
+        },
+        {
+          "number": "02",
+          "title": "Venue Identification & Layout",
+          "description": "Matching spaces across Maharashtra and the Mumbai Metropolitan Region with seating sightlines and smooth entry routes."
+        },
+        {
+          "number": "03",
+          "title": "Stage & Production Coordination",
+          "description": "Coordinating staging fabrication, lighting aesthetics and sound partners under clear technical load-in schedules."
+        },
+        {
+          "number": "04",
+          "title": "Branding & Visual Presentation",
+          "description": "Organising entrance arches, backdrops, wayfinding signage and focal stage graphics for cohesive guest orientation."
+        },
+        {
+          "number": "05",
+          "title": "Permission & Liaison Assistance",
+          "description": "Coordinating administrative documentation timelines and venue compliance checks ahead of live setup."
+        },
+        {
+          "number": "06",
+          "title": "Guest Hospitality & Execution",
+          "description": "Managing check-in desks, speaker movement, safety checks and live show calling until guest departure."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "(EXECUTION SEQUENCE)",
+      "headingLines": [
+        "FROM IDEA",
+        "TO APPLAUSE."
+      ],
+      "lead": "Five practical coordination steps built around clarity, quality, safety and timely delivery.",
+      "stages": [
+        {
+          "step": "01",
+          "title": "Understand the Brief",
+          "description": "Review event goals, audience profile, target dates and practical constraints."
+        },
+        {
+          "step": "02",
+          "title": "Shape the Concept",
+          "description": "Develop stage mood, visual look and experiential flow tailored to guests."
+        },
+        {
+          "step": "03",
+          "title": "Plan the Details",
+          "description": "Structure venue requirements, budgets, vendor briefs and compliance steps."
+        },
+        {
+          "step": "04",
+          "title": "Bring It Together",
+          "description": "Coordinate fabrication, branding assets, staging setup and pre-show checks."
+        },
+        {
+          "step": "05",
+          "title": "Deliver the Experience",
+          "description": "Supervise on-ground transitions, live timing and safety until event close."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "(START PLANNING)",
+      "headingLines": [
+        "LET'S MAKE",
+        "IT HAPPEN."
+      ],
+      "copy": "Planning a corporate event, product launch or live experience? Tell us what you have in mind.",
+      "ctaLabel": "Discuss Your Event",
+      "serviceId": "SRV-01"
+    },
+    "related": {
+      "eyebrow": "(COMPLEMENTARY SERVICES)",
+      "heading": "MORE WAYS WE CAN HELP",
+      "backLabel": "Back to All Services",
+      "items": [
+        {
+          "id": "SRV-02",
+          "slug": "exhibitions-trade-shows-conferences",
+          "title": "Exhibitions, Trade Shows & Conferences",
+          "reason": "Pair live summits with custom stall architecture, sponsor pavilions and directional trade-show signage."
+        },
+        {
+          "id": "SRV-03",
+          "slug": "experiential-marketing-brand-activations",
+          "title": "Experiential Marketing & Brand Activations",
+          "reason": "Extend product launches into public interactive installations, roadshows and hands-on consumer engagement."
+        },
+        {
+          "id": "SRV-06",
+          "slug": "sports-entertainment",
+          "title": "Sports & Entertainment",
+          "reason": "Coordinate concert programming, cultural evenings and large public-crowd entertainment formats."
+        }
+      ]
+    }
+  },
+  {
+    "serviceId": "SRV-02",
+    "slug": "exhibitions-trade-shows-conferences",
+    "motionNamespace": "exhibitions-detail",
+    "hero": {
+      "eyebrow": "(SERVICE 02 — EXHIBITIONS, TRADE SHOWS & CONFERENCES)",
+      "canonicalTitle": "Exhibitions, Trade Shows & Conferences",
+      "headlineLines": [
+        "BUILT TO",
+        "STAND OUT."
+      ],
+      "pills": [
+        "Design",
+        "Fabrication",
+        "Installation"
+      ],
+      "supportingCopy": "Custom and modular exhibition stalls, brand pavilions, display counters and show-floor coordination shaped around hall visibility and practical assembly.",
+      "backLinkLabel": "Back to All Services",
+      "illustrationDisclosure": "Conceptual axonometric pavilion diagram illustrated in-house. Represents spatial stall layout and zones, not a completed client exhibition or engineering drawing."
+    },
+    "intro": {
+      "eyebrow": "(EXHIBITION PRESENCE)",
+      "asideLabel": "Service 02 · Exhibition Architecture",
+      "asideDetail": "Coordinated from spatial floor planning and stall fabrication briefs through organizer liaison and on-site installation across trade fairs.",
+      "headingLines": [
+        "SPACE WITH",
+        "A PURPOSE."
+      ],
+      "paragraphs": [
+        "A trade fair floor gives your brand only a brief corridor moment to draw a decision-maker inward. Clear sightlines, purposeful product placement and welcoming reception zones turn bare hall space into active business conversation.",
+        "We plan, design, fabricate and install custom and modular stalls alongside branded display counters, signage and conference support so technical build details stay disciplined from load-in to dismantling."
+      ],
+      "scopeTags": [
+        "Custom Exhibition Stalls",
+        "Modular Systems",
+        "Brand Pavilions",
+        "Reception Counters",
+        "Trade Fair Coordination",
+        "Conferences & Seminars",
+        "Branding & Signage",
+        "On-Site Installation"
+      ]
+    },
+    "categories": {
+      "eyebrow": "(EXHIBITION FORMATS)",
+      "headingLines": [
+        "STRUCTURES",
+        "WE DELIVER."
+      ],
+      "lead": "Every hall bay imposes unique corner clearances, visitor sightlines and assembly timelines. Explore our six exhibition and trade-show formats.",
+      "items": [
+        {
+          "id": "custom-exhibition-stalls",
+          "number": "01",
+          "title": "Custom Exhibition Stalls",
+          "summary": "Bespoke open-bay and corner exhibition booths tailored to product demonstrations and brand identity.",
+          "coordinationFocus": "Translating brand visual guidelines into custom backdrop elevations, lighting accents, meeting zones and cohesive material finishes.",
+          "examples": [
+            "Corner & island bays",
+            "Custom feature walls",
+            "Product plinths",
+            "Private lounge corners"
+          ]
+        },
+        {
+          "id": "modular-exhibition-systems",
+          "number": "02",
+          "title": "Modular Exhibition Systems",
+          "summary": "Flexible reconfigurable booth frameworks engineered for efficient transport, multi-city fairs and rapid setup.",
+          "coordinationFocus": "Specifying reusable structural kits and replaceable printed graphic skins suited to repeating domestic trade-show calendars.",
+          "examples": [
+            "Scalable hall booths",
+            "Swap-ready graphic frames",
+            "Compact storage kits",
+            "Multi-show rollouts"
+          ]
+        },
+        {
+          "id": "pavilions-reception-counters",
+          "number": "03",
+          "title": "Pavilions & Reception Counters",
+          "summary": "Multi-brand pavilions, welcome counters and interactive information desks built for organized visitor intake.",
+          "coordinationFocus": "Separating high-footfall inquiry counters at aisle edges from deeper consultative zones inside unified pavilion layouts.",
+          "examples": [
+            "Sector pavilions",
+            "Front reception desks",
+            "Brochure & scan stations",
+            "Information kiosks"
+          ]
+        },
+        {
+          "id": "trade-fair-conference-coordination",
+          "number": "04",
+          "title": "Trade Fair & Conference Coordination",
+          "summary": "Synchronized exhibitor stall build-up alongside parallel seminar tracks, networking zones and delegate sessions.",
+          "coordinationFocus": "Managing organizer technical submissions, exhibitor badge access, stage signage and smooth schedule transitions across multi-hall programmes.",
+          "examples": [
+            "B2B expo booths",
+            "Conference breakout zones",
+            "Sponsor exhibition bays",
+            "Delegate wayfinding"
+          ]
+        },
+        {
+          "id": "display-backlit-signage",
+          "number": "05",
+          "title": "Display, Backlit & Signage Systems",
+          "summary": "High-visibility header fascias, backlit graphic panels and floor directional graphics that anchor corridor legibility.",
+          "coordinationFocus": "Preparing print-ready artwork proportions, balanced surface illumination and crisp directional signage across entrance and stall interiors.",
+          "examples": [
+            "Backlit brand panels",
+            "Overhead fascia branding",
+            "Directional totems",
+            "Product spec graphics"
+          ]
+        },
+        {
+          "id": "venue-setup-onsite-logistics",
+          "number": "06",
+          "title": "Venue Setup & On-Site Logistics",
+          "summary": "Hands-on supervision across load-in windows, electrical hookups, carpet laying and structured post-show dismantling.",
+          "coordinationFocus": "Assigning dedicated ground coordinators from hall possession through exhibitor handover so deadlines and finishing checks hold steady.",
+          "examples": [
+            "Hall load-in supervision",
+            "Electrical & light placement",
+            "Show-day touchups",
+            "Clean dismantling"
+          ]
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "(EXPERIENCE IN FOCUS)",
+      "headingLines": [
+        "SPACE TO",
+        "MAKE CONNECTIONS."
+      ],
+      "lead": "Real exhibition displays and conference environments complement the conceptual pavilion assembly above.",
+      "disclosure": "Illustrative licensed stock photography and footage. These scenes are not completed The Hype Co. projects; no pictured organisation, person or venue endorsement is implied.",
+      "tiles": [
+        {
+          "id": "photo-0",
+          "layoutRole": "wide",
+          "upgradedPhotoId": "PHOTO-EXHIBITION-HALL",
+          "alt": "Modular displays and visitors inside a real exhibition hall.",
+          "caption": "Illustrative stock — Modular displays and visitors inside a real exhibition hall.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "photo-1",
+          "layoutRole": "tall",
+          "upgradedPhotoId": "PHOTO-CONF-SEATING",
+          "alt": "Seating and circulation in a conference setting.",
+          "caption": "Illustrative stock — Seating and circulation in a conference setting.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "photo-2",
+          "layoutRole": "feature",
+          "upgradedPhotoId": "PHOTO-NETWORKING",
+          "alt": "Delegates seated in a bright conference hall.",
+          "caption": "Illustrative stock — Delegates seated in a bright conference hall.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "photo-3",
+          "layoutRole": "supporting",
+          "upgradedPhotoId": "PHOTO-STAGE-RIG",
+          "alt": "Lighting and production detail supporting a presentation environment.",
+          "caption": "Illustrative stock — Lighting and production detail supporting a presentation environment.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "clip-0",
+          "layoutRole": "feature",
+          "videoId": "VID-16",
+          "useVideoPlayer": true,
+          "alt": "A corporate meeting, illustrating the conference side of this service.",
+          "caption": "Illustrative stock footage — A corporate meeting, illustrating the conference side of this service.",
+          "aspectLabel": "16:9"
+        }
+      ]
+    },
+    "capabilities": {
+      "eyebrow": "(TECHNICAL EXECUTION)",
+      "headingLines": [
+        "EVERY DETAIL",
+        "ON DISPLAY."
+      ],
+      "lead": "Practical design coordination, fabrication partner management and disciplined floor installation under strict hall possession hours.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Space Planning & Flow",
+          "description": "Mapping open aisle entry points, traffic circulation and sightline hierarchy based on your assigned floor bay."
+        },
+        {
+          "number": "02",
+          "title": "Fabrication & Production Coordination",
+          "description": "Briefing specialist fabrication partners across carpentry, modular aluminum, graphic printing and lighting assembly."
+        },
+        {
+          "number": "03",
+          "title": "Graphic Sizing & Signage Setup",
+          "description": "Aligning fascia panels, backlit vinyl prints, wall messaging and wayfinding graphics for uniform corridor visibility."
+        },
+        {
+          "number": "04",
+          "title": "Hall Organizer Liaison",
+          "description": "Tracking exhibition manual drawings, power load requests and contractor pass timelines ahead of hall entry."
+        },
+        {
+          "number": "05",
+          "title": "Lighting & Finish Supervision",
+          "description": "Checking display spotlight angles, surface clean-up, seam alignment and concealed cabling prior to exhibitor handover."
+        },
+        {
+          "number": "06",
+          "title": "Dismantling & Clearance",
+          "description": "Supervising orderly pack-down, reusable modular recovery and timely bay clearance when exhibition hours conclude."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "(EXHIBITION WORKFLOW)",
+      "headingLines": [
+        "FROM CONCEPT",
+        "TO SHOW FLOOR."
+      ],
+      "lead": "Five focused coordination milestones taking your exhibition brief from stall concept through on-ground handover.",
+      "variant": "architectural",
+      "stages": [
+        {
+          "step": "01",
+          "title": "Understand the Brief",
+          "description": "Review hall dimensions, booth openness, display goals and exhibitor schedules."
+        },
+        {
+          "step": "02",
+          "title": "Concept & Stall Layout",
+          "description": "Define booth zoning, structural mood, counter placement and branding surfaces."
+        },
+        {
+          "step": "03",
+          "title": "Production & Print Prep",
+          "description": "Coordinate fabrication drawings, material specs, graphic proofs and hall submissions."
+        },
+        {
+          "step": "04",
+          "title": "On-Site Fabrication & Fit-Out",
+          "description": "Erect structure, fit backlit graphics, mount reception counters and align lighting."
+        },
+        {
+          "step": "05",
+          "title": "Bring the Space to Life",
+          "description": "Inspect final finishes, hand over ready floor space and stay available through close."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "(PLAN YOUR EXHIBITION)",
+      "headingLines": [
+        "LET'S BUILD",
+        "SOMETHING."
+      ],
+      "copy": "Preparing for an upcoming exhibition, trade fair or conference pavilion? Share your stall dimensions and dates.",
+      "ctaLabel": "Discuss Your Exhibition",
+      "serviceId": "SRV-02"
+    },
+    "related": {
+      "eyebrow": "(COMPLEMENTARY SERVICES)",
+      "heading": "MORE WAYS WE CAN HELP",
+      "backLabel": "Back to All Services",
+      "items": [
+        {
+          "id": "SRV-01",
+          "slug": "events-live-experiences",
+          "title": "Events & Live Experiences",
+          "reason": "Combine exhibition floor presence with keynote conferences, dealer conventions and structured launch programmes."
+        },
+        {
+          "id": "SRV-03",
+          "slug": "experiential-marketing-brand-activations",
+          "title": "Experiential Marketing & Brand Activations",
+          "reason": "Turn static exhibition footfall into hands-on product trials, interactive installations and live visitor engagement."
+        },
+        {
+          "id": "SRV-04",
+          "slug": "mice-corporate-travel",
+          "title": "MICE & Corporate Travel",
+          "reason": "Coordinate conference delegate stays, dealer itineraries and executive travel alongside your exhibition presence."
+        }
+      ]
+    }
+  },
+  {
+    "serviceId": "SRV-03",
+    "slug": "experiential-marketing-brand-activations",
+    "motionNamespace": "experiential-detail",
+    "hero": {
+      "eyebrow": "(SERVICE 03 — EXPERIENTIAL MARKETING & BRAND ACTIVATIONS)",
+      "canonicalTitle": "Experiential Marketing & Brand Activations",
+      "headlineLines": [
+        "DON'T JUST",
+        "BE SEEN."
+      ],
+      "pills": [
+        "Brand Experiences",
+        "Audience Engagement",
+        "Activations"
+      ],
+      "supportingCopy": "Be experienced. Bringing brands and audiences together through grounded promotional activations, product zones and participatory live spaces.",
+      "backLinkLabel": "Back to All Services",
+      "illustrationDisclosure": "Conceptual brand-experience hub diagram illustrated in-house. Depicts spatial touchpoint relationships, not a completed client campaign or campaign outcome."
+    },
+    "intro": {
+      "eyebrow": "(SHARED BRAND PRESENCE)",
+      "asideLabel": "Service 03 · Brand Activations",
+      "asideDetail": "Built around creative concept planning, branded production coordination and attentive on-ground supervision.",
+      "headingLines": [
+        "MAKE THE",
+        "CONNECTION."
+      ],
+      "paragraphs": [
+        "A brand experience creates an opportunity for people to interact with a message, product or idea in person rather than scrolling past it.",
+        "We bring creative planning, relevant production and on-ground coordination together around the practical goals and venue conditions of each activation."
+      ],
+      "scopeTags": [
+        "Brand Activations",
+        "Experiential Installations",
+        "Consumer Engagement",
+        "Promotional Activities",
+        "Roadshows",
+        "Product Experiences",
+        "Interactive Spaces",
+        "On-Ground Execution"
+      ]
+    },
+    "categories": {
+      "eyebrow": "(ACTIVATION FORMATS)",
+      "headingLines": [
+        "EXPERIENCES",
+        "THAT ENGAGE."
+      ],
+      "lead": "Each brief balances venue footprint, brand tone and audience comfort differently. Explore the six documented formats we coordinate.",
+      "items": [
+        {
+          "id": "brand-activations",
+          "number": "01",
+          "title": "Brand Activations",
+          "summary": "Focused promotional experiences built around a clear campaign objective, visual hook and local audience.",
+          "coordinationFocus": "Translating brand messaging into inviting physical activity zones, welcome backdrops and smooth on-ground crew execution.",
+          "examples": [
+            "Launch activations",
+            "Mall & venue zones",
+            "Branded activity kiosks",
+            "Live brand storytelling"
+          ]
+        },
+        {
+          "id": "experiential-installations",
+          "number": "02",
+          "title": "Experiential Installations",
+          "summary": "Physical experience environments shaped around tactile graphics, lighting mood and clear spatial identity.",
+          "coordinationFocus": "Coordinating custom carpentry, printed brand surfaces and safe structural finishes tailored to public event footprints.",
+          "examples": [
+            "Walk-in photo spots",
+            "Branded arch installations",
+            "Sensory showcase corners",
+            "Custom prop builds"
+          ]
+        },
+        {
+          "id": "consumer-engagement",
+          "number": "03",
+          "title": "Consumer Engagement",
+          "summary": "Participatory public-facing activities hosted directly where everyday audiences naturally gather.",
+          "coordinationFocus": "Structuring queue discipline, trained promoter briefings and accessible participation mechanics suited to live crowds.",
+          "examples": [
+            "Hosted engagement desks",
+            "Crowd-friendly games",
+            "Audience Q&A zones",
+            "Guided booth activities"
+          ]
+        },
+        {
+          "id": "product-experiences",
+          "number": "04",
+          "title": "Product Experiences",
+          "summary": "Structured environments giving visitors time to see, handle and understand a featured product or offering.",
+          "coordinationFocus": "Designing intuitive product plinths, lighting highlights and calm demonstration tables supported by knowledgeable staff.",
+          "examples": [
+            "Hands-on demo tables",
+            "Product feature showcases",
+            "Guided showcase walks",
+            "Comparison counters"
+          ]
+        },
+        {
+          "id": "roadshows-promotions",
+          "number": "05",
+          "title": "Roadshows & Promotions",
+          "summary": "Multi-stop promotional activities coordinated smoothly across local venues and public hubs.",
+          "coordinationFocus": "Planning transportable branding fixtures, schedule handovers, site liaison and consistent setup quality from stop to stop.",
+          "examples": [
+            "Multi-venue rollouts",
+            "Portable branding setups",
+            "Local promotional stops",
+            "Crew schedule coordination"
+          ]
+        },
+        {
+          "id": "interactive-brand-spaces",
+          "number": "06",
+          "title": "Interactive Brand Spaces",
+          "summary": "Experience environments pairing clear visual presentation with inviting conversation and floor flow.",
+          "coordinationFocus": "Integrating signage, ambient lighting and open seating or demo pockets so guests feel welcomed across every touchpoint.",
+          "examples": [
+            "Open lounge footprints",
+            "Signage & narrative walls",
+            "Coordinated hosting desks",
+            "Flexible event overlays"
+          ]
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "(EXPERIENCE IN FOCUS)",
+      "headingLines": [
+        "INVITE PEOPLE",
+        "INTO THE IDEA."
+      ],
+      "lead": "Participation, interaction and a considered environment turn a message into something people can explore.",
+      "disclosure": "Illustrative licensed stock photography and footage. These scenes are not completed The Hype Co. projects; no pictured organisation, person or venue endorsement is implied.",
+      "tiles": [
+        {
+          "id": "photo-0",
+          "layoutRole": "wide",
+          "upgradedPhotoId": "PHOTO-PARTICIPATION",
+          "alt": "Participants exploring an interactive VR experience.",
+          "caption": "Illustrative stock — Participants exploring an interactive VR experience.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "photo-1",
+          "layoutRole": "tall",
+          "upgradedPhotoId": "PHOTO-NETWORKING",
+          "alt": "An audience gathered for a conference presentation.",
+          "caption": "Illustrative stock — An audience gathered for a conference presentation.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "photo-2",
+          "layoutRole": "feature",
+          "upgradedPhotoId": "PHOTO-SEMINAR",
+          "alt": "A participant taking notes during a group experience.",
+          "caption": "Illustrative stock — A participant taking notes during a group experience.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "photo-3",
+          "layoutRole": "supporting",
+          "upgradedPhotoId": "PHOTO-EXHIBITION-HALL",
+          "alt": "Visitors exploring display environments in an exhibition hall.",
+          "caption": "Illustrative stock — Visitors exploring display environments in an exhibition hall.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "clip-0",
+          "layoutRole": "feature",
+          "videoId": "VID-17",
+          "useVideoPlayer": true,
+          "alt": "Participants responding to a shared interactive experience.",
+          "caption": "Illustrative stock footage — Participants responding to a shared interactive experience.",
+          "aspectLabel": "16:9"
+        }
+      ]
+    },
+    "capabilities": {
+      "eyebrow": "(ACTIVATION EXECUTION)",
+      "headingLines": [
+        "EVERY TOUCHPOINT",
+        "MATTERS."
+      ],
+      "lead": "End-to-end coordination across creative direction, branding fabrication and steady on-ground crew management.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Creative Concept Development",
+          "description": "Framing relevant themes, visitor flow ideas and clear visual cues aligned with your brand brief."
+        },
+        {
+          "number": "02",
+          "title": "Promotional Space Design",
+          "description": "Arranging entry sightlines, demo counters and open activity footprints to fit real venue clearances."
+        },
+        {
+          "number": "03",
+          "title": "Branding & Visual Production",
+          "description": "Coordinating fabricated backdrops, dimensional emblems, fascia graphics and clean on-site finishes."
+        },
+        {
+          "number": "04",
+          "title": "Prop & Production Support",
+          "description": "Sourcing bespoke display pieces, printed collateral frames and lighting highlights with specialist vendors."
+        },
+        {
+          "number": "05",
+          "title": "Promoter & Host Briefing",
+          "description": "Aligning on-ground staff roles, talking points, crowd courtesy and transition timing before doors open."
+        },
+        {
+          "number": "06",
+          "title": "On-Ground Supervision",
+          "description": "Managing setup inspections, safety checks, maintenance and pack-down discipline across active hours."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "(ACTIVATION WORKFLOW)",
+      "headingLines": [
+        "FROM BRIEF TO",
+        "BRAND EXPERIENCE."
+      ],
+      "lead": "Five practical stages keeping brand voice, production readiness and venue execution aligned.",
+      "variant": "ribbon",
+      "stages": [
+        {
+          "step": "01",
+          "title": "Understand the Brand",
+          "description": "Discuss the message, target audience, venues and practical timeline."
+        },
+        {
+          "step": "02",
+          "title": "Shape the Experience",
+          "description": "Develop an approachable creative theme around your activation brief."
+        },
+        {
+          "step": "03",
+          "title": "Plan the Touchpoints",
+          "description": "Define visual elements, interaction stations and staffing flow cleanly."
+        },
+        {
+          "step": "04",
+          "title": "Bring It Together",
+          "description": "Coordinate fabrication, print quality, logistics and venue readiness."
+        },
+        {
+          "step": "05",
+          "title": "Activate the Experience",
+          "description": "Supervise live public flow, hospitality and safe site close."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "(PLAN AN ACTIVATION)",
+      "headingLines": [
+        "LET'S ACTIVATE",
+        "YOUR BRAND."
+      ],
+      "copy": "Planning a brand activation, promotional roadshow or experiential zone? Share your brief and target dates.",
+      "ctaLabel": "Discuss Your Activation",
+      "serviceId": "SRV-03"
+    },
+    "related": {
+      "eyebrow": "(COMPLEMENTARY SERVICES)",
+      "heading": "MORE WAYS WE CAN HELP",
+      "backLabel": "Back to All Services",
+      "items": [
+        {
+          "id": "SRV-01",
+          "slug": "events-live-experiences",
+          "title": "Events & Live Experiences",
+          "reason": "Anchor brand activations inside corporate product launches, milestone gatherings and public live programmes."
+        },
+        {
+          "id": "SRV-02",
+          "slug": "exhibitions-trade-shows-conferences",
+          "title": "Exhibitions, Trade Shows & Conferences",
+          "reason": "Pair participatory activation zones with custom or modular exhibition booths across trade fair floors."
+        },
+        {
+          "id": "SRV-07",
+          "slug": "digital-integrated-communication",
+          "title": "Digital & Integrated Communication",
+          "reason": "Align event signage, stage LED visuals and cohesive on-ground brand presentation across launch campaigns."
+        }
+      ]
+    }
+  },
+  {
+    "serviceId": "SRV-04",
+    "slug": "mice-corporate-travel",
+    "motionNamespace": "mice-detail",
+    "hero": {
+      "eyebrow": "(SERVICE 04 — MICE & CORPORATE TRAVEL)",
+      "canonicalTitle": "MICE & Corporate Travel",
+      "headlineLines": [
+        "BUSINESS",
+        "IN MOTION."
+      ],
+      "pills": [
+        "Meetings",
+        "Incentives",
+        "Conferences",
+        "Exhibitions"
+      ],
+      "supportingCopy": "Bringing business gatherings, professional experiences and corporate travel coordination together.",
+      "backLinkLabel": "Back to All Services",
+      "illustrationDisclosure": "Conceptual 3D corporate journey globe studio render. Represents programme and coordination relationships, not an airline route map or completed travel itinerary."
+    },
+    "intro": {
+      "eyebrow": "(CORPORATE GATHERINGS)",
+      "asideLabel": "Service 04 · MICE & Corporate Travel",
+      "asideDetail": "Structured planning, hospitable guest flow and disciplined on-ground coordination built for business occasions.",
+      "headingLines": [
+        "BRING BUSINESS",
+        "TOGETHER."
+      ],
+      "paragraphs": [
+        "A well-coordinated corporate programme brings leadership teams, dealers, partners and guests together without friction around schedules, venues or room readiness.",
+        "We approach Meetings, Incentives, Conferences and Exhibitions with practical end-to-end event coordination, pairing clear venue logistics, corporate travel coordination alongside client requirements and attentive on-site execution."
+      ],
+      "media": {
+        "upgradedPhotoId": "PHOTO-CONF-HALL",
+        "caption": "Illustrative licensed corporate conference audience photography."
+      },
+      "scopeTags": [
+        "Meetings",
+        "Incentives",
+        "Conferences",
+        "Exhibitions",
+        "Corporate Travel Coordination",
+        "Dealer Gatherings",
+        "Venue Arrangements",
+        "On-Ground Execution"
+      ]
+    },
+    "categories": {
+      "eyebrow": "(MICE FORMATS)",
+      "headingLines": [
+        "FOUR WAYS",
+        "TO CONNECT."
+      ],
+      "lead": "MICE spans focused boardroom meetings through structured dealer incentives, conferences and show-floor exhibitions. Explore each confirmed pillar below.",
+      "items": [
+        {
+          "id": "mice-meetings",
+          "number": "M",
+          "title": "Meetings",
+          "summary": "Focused corporate meetings, annual gatherings and dealer meets structured for clarity and calm room flow.",
+          "coordinationFocus": "Coordinating seating configuration, stage and audio-visual readiness, presentation cueing and welcoming guest reception.",
+          "examples": [
+            "Corporate leadership meetings",
+            "Annual company meets",
+            "Dealer & partner meets",
+            "Executive townhalls"
+          ]
+        },
+        {
+          "id": "mice-incentives",
+          "number": "I",
+          "title": "Incentives",
+          "summary": "Curated business reward gatherings and celebratory corporate programmes honoring teams and channel partners.",
+          "coordinationFocus": "Shaping cohesive gala evenings, awards staging, hospitable arrival touches and reliable group movement timelines.",
+          "examples": [
+            "Channel recognition evenings",
+            "Milestone award dinners",
+            "Hosted corporate gatherings",
+            "Hospitality experience flow"
+          ]
+        },
+        {
+          "id": "mice-conferences",
+          "number": "C",
+          "title": "Conferences",
+          "summary": "Structured multi-session business conferences uniting plenary keynotes, breakout formats and delegate comfort.",
+          "coordinationFocus": "Managing main-hall sightlines, speaker pacing, registration desk readiness, signage wayfinding and schedule handoffs.",
+          "examples": [
+            "Business conferences",
+            "Multi-speaker symposiums",
+            "Delegate desk support",
+            "Plenary hall coordination"
+          ]
+        },
+        {
+          "id": "mice-exhibitions",
+          "number": "E",
+          "title": "Exhibitions",
+          "summary": "Exhibition participation and trade-floor presence coordinated smoothly alongside broader corporate conference schedules.",
+          "coordinationFocus": "Integrating stall branding, compact showcase counters, display visibility and on-site management within corporate events.",
+          "examples": [
+            "Corporate exhibition booths",
+            "Trade-floor display zones",
+            "Modular conference counters",
+            "On-site floor coordination"
+          ]
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "(EXPERIENCE IN FOCUS)",
+      "headingLines": [
+        "BUSINESS HAS",
+        "A HUMAN SIDE."
+      ],
+      "lead": "Meeting spaces, delegate conversations and conference environments support the corporate journey above.",
+      "disclosure": "Illustrative licensed stock photography and footage. These scenes are not completed The Hype Co. projects; no pictured organisation, person or venue endorsement is implied.",
+      "tiles": [
+        {
+          "id": "photo-0",
+          "layoutRole": "wide",
+          "upgradedPhotoId": "PHOTO-MEETING-CIRCLE",
+          "alt": "An empty meeting room with chairs arranged in a circle.",
+          "caption": "Illustrative stock — An empty meeting room with chairs arranged in a circle.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "photo-1",
+          "layoutRole": "tall",
+          "upgradedPhotoId": "PHOTO-CONF-HALL",
+          "alt": "Delegates seated for a conference presentation.",
+          "caption": "Illustrative stock — Delegates seated for a conference presentation.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "photo-2",
+          "layoutRole": "feature",
+          "upgradedPhotoId": "PHOTO-NETWORKING",
+          "alt": "Delegates listening to a conference presentation.",
+          "caption": "Illustrative stock — Delegates listening to a conference presentation.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "photo-3",
+          "layoutRole": "supporting",
+          "upgradedPhotoId": "PHOTO-CONF-SEATING",
+          "alt": "Conference seating and room arrangement.",
+          "caption": "Illustrative stock — Conference seating and room arrangement.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "clip-0",
+          "layoutRole": "feature",
+          "videoId": "VID-16",
+          "useVideoPlayer": true,
+          "alt": "Executives in a focused corporate meeting.",
+          "caption": "Illustrative stock footage — Executives in a focused corporate meeting.",
+          "aspectLabel": "16:9"
+        },
+        {
+          "id": "clip-1",
+          "layoutRole": "supporting",
+          "videoId": "VID-03",
+          "useVideoPlayer": true,
+          "alt": "Hospitality and an evening gala setting.",
+          "caption": "Illustrative stock footage — Hospitality and an evening gala setting.",
+          "aspectLabel": "16:9"
+        }
+      ]
+    },
+    "capabilities": {
+      "eyebrow": "(PROGRAMME EXECUTION)",
+      "headingLines": [
+        "BEYOND THE",
+        "BOARDROOM."
+      ],
+      "lead": "Grounded end-to-end event and travel coordination disciplines structured for corporate teams and visiting delegates.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Programme Planning",
+          "description": "Mapping realistic session schedules, running orders and team responsibilities aligned with your corporate objective."
+        },
+        {
+          "number": "02",
+          "title": "Meeting & Conference Coordination",
+          "description": "Structuring plenary staging, keynote cueing, breakout sessions and clean hall circulation for focused participation."
+        },
+        {
+          "number": "03",
+          "title": "Venue & Technical Arrangements",
+          "description": "Aligning auditoriums, hall layouts, lighting, sound systems and branded signage for dependable presentation quality."
+        },
+        {
+          "number": "04",
+          "title": "Delegate & Guest Hospitality",
+          "description": "Supporting welcome desks, registration orientation, seating coordination and courteous on-site guest assistance."
+        },
+        {
+          "number": "05",
+          "title": "Corporate Travel Coordination",
+          "description": "Coordinating group schedule alignment, arrival-to-venue movement planning and event logistics with your appointed teams."
+        },
+        {
+          "number": "06",
+          "title": "On-Ground Supervision",
+          "description": "Overseeing pre-event checks, safety readiness, vendor timing and smooth programme closure from start to finish."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "(CORPORATE WORKFLOW)",
+      "headingLines": [
+        "FROM BRIEF TO",
+        "BUSINESS EXPERIENCE."
+      ],
+      "lead": "Five focused coordination stages taking corporate MICE briefs cleanly from initial scoping through active on-ground delivery.",
+      "variant": "ribbon",
+      "stages": [
+        {
+          "step": "01",
+          "title": "Understand the Objective",
+          "description": "Clarify audience profile, business goals, schedule window and operational boundaries."
+        },
+        {
+          "step": "02",
+          "title": "Shape the Programme",
+          "description": "Structure meeting formats, conference sessions, stage visual themes and guest touchpoints."
+        },
+        {
+          "step": "03",
+          "title": "Coordinate the Details",
+          "description": "Align venue layout, technical requirements, travel timing notes and fabrication cues."
+        },
+        {
+          "step": "04",
+          "title": "Prepare the Experience",
+          "description": "Supervise on-site setup, signage checks, AV rehearsals and hospitality desk readiness."
+        },
+        {
+          "step": "05",
+          "title": "Deliver the Programme",
+          "description": "Guide live session flow, delegate support and orderly wrap-up through final departure."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "(PLAN YOUR CORPORATE PROGRAMME)",
+      "headingLines": [
+        "LET'S PLAN YOUR",
+        "NEXT MOVE."
+      ],
+      "copy": "Planning a corporate meeting, conference or business experience? Share your requirements and programme ideas with us.",
+      "ctaLabel": "Plan Your MICE Event",
+      "serviceId": "SRV-04"
+    },
+    "related": {
+      "eyebrow": "(COMPLEMENTARY SERVICES)",
+      "heading": "MORE WAYS WE CAN HELP",
+      "backLabel": "Back to All Services",
+      "items": [
+        {
+          "id": "SRV-01",
+          "slug": "events-live-experiences",
+          "title": "Events & Live Experiences",
+          "reason": "Expand corporate conferences and dealer meets with high-energy product launches, milestone galas and award evenings."
+        },
+        {
+          "id": "SRV-02",
+          "slug": "exhibitions-trade-shows-conferences",
+          "title": "Exhibitions, Trade Shows & Conferences",
+          "reason": "Support trade-show participation with bespoke pavilions, modular stalls and display counters engineered for hall floors."
+        },
+        {
+          "id": "SRV-03",
+          "slug": "experiential-marketing-brand-activations",
+          "title": "Experiential Marketing & Brand Activations",
+          "reason": "Add interactive product showcase zones and participatory brand spaces alongside delegate conference areas."
+        }
+      ]
+    }
+  },
+  {
+    "serviceId": "SRV-05",
+    "slug": "weddings-social-celebrations",
+    "motionNamespace": "weddings-detail",
+    "hero": {
+      "eyebrow": "(05 — WEDDINGS & SOCIAL CELEBRATIONS)",
+      "canonicalTitle": "Weddings & Social Celebrations",
+      "headlineLines": [
+        "MOMENTS MADE",
+        "TO LAST."
+      ],
+      "pills": [
+        "Weddings",
+        "Celebrations",
+        "Experiences"
+      ],
+      "supportingCopy": "Thoughtfully designed celebrations. Beautifully coordinated experiences.",
+      "backLinkLabel": "Back to All Services",
+      "media": {
+        "videoId": "VID-12",
+        "videoVariant": "alternate",
+        "alt": "Indian wedding stage decorated with gold details and floral garlands",
+        "disclosure": "Illustrative licensed stock footage. Not a completed The Hype Co. project or an endorsement."
+      }
+    },
+    "intro": {
+      "eyebrow": "(THE PURPOSE)",
+      "asideLabel": "Weddings & Social",
+      "asideDetail": "Concept, design and execution shaped around your brief.",
+      "headingLines": [
+        "EVERY CELEBRATION",
+        "TELLS A STORY."
+      ],
+      "paragraphs": [
+        "Every celebration begins with a vision: the people, traditions and atmosphere you want to bring together.",
+        "From creative concepts and visual details to planning and on-ground coordination, The Hype Co. connects the elements of a celebration into one considered experience."
+      ],
+      "scopeTags": [
+        "Wedding Celebrations",
+        "Social Celebrations",
+        "Creative Concepts",
+        "Design & Production",
+        "On-Ground Coordination"
+      ],
+      "media": {
+        "upgradedPhotoId": "PHOTO-WEDDING-MANDAP",
+        "caption": "Illustrative licensed stock photography, not client project work."
+      }
+    },
+    "categories": {
+      "eyebrow": "(SERVICE FORMATS)",
+      "headingLines": [
+        "MADE FOR",
+        "YOUR MOMENT."
+      ],
+      "lead": "Celebration formats and coordination disciplines shaped around the occasion and the agreed brief.",
+      "items": [
+        {
+          "id": "wedding-celebrations",
+          "number": "01",
+          "title": "Wedding Celebrations",
+          "summary": "A considered setting for the occasion and the people coming together.",
+          "coordinationFocus": "Bring the concept, visual direction and on-ground plan together around the wedding brief.",
+          "examples": [
+            "Celebration concept",
+            "Visual presentation",
+            "Event coordination"
+          ]
+        },
+        {
+          "id": "social-celebrations",
+          "number": "02",
+          "title": "Social Celebrations",
+          "summary": "Personal gatherings with their own atmosphere and priorities.",
+          "coordinationFocus": "Shape the setting and execution plan around the type of social occasion agreed with you.",
+          "examples": [
+            "Occasion planning",
+            "Guest setting",
+            "Programme coordination"
+          ]
+        },
+        {
+          "id": "celebration-design",
+          "number": "03",
+          "title": "Celebration Design",
+          "summary": "Creative concepts and visual details that feel part of one idea.",
+          "coordinationFocus": "Coordinate the design brief, presentation and production requirements without separating the look from the practical plan.",
+          "examples": [
+            "Creative concepts",
+            "Decor direction",
+            "Stage presentation"
+          ]
+        },
+        {
+          "id": "celebration-production",
+          "number": "04",
+          "title": "Production & Coordination",
+          "summary": "The practical detail behind a setting that is ready for guests.",
+          "coordinationFocus": "Align the agreed setup requirements and on-ground activity with the venue and production teams.",
+          "examples": [
+            "Production planning",
+            "Setup coordination",
+            "On-ground execution"
+          ]
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "(EXPERIENCE IN FOCUS)",
+      "headingLines": [
+        "CELEBRATIONS",
+        "IN MOTION."
+      ],
+      "lead": "Ceremony settings, reception details and a glimpse of the preparation behind them.",
+      "disclosure": "Licensed stock imagery and footage illustrate service contexts. They are not The Hype Co. portfolio projects; no pictured venue, person or brand endorsement is implied.",
+      "tiles": [
+        {
+          "id": "indian-stage",
+          "layoutRole": "wide",
+          "imageId": "IMG-03",
+          "alt": "Golden columns and floral garlands on an Indian wedding stage",
+          "caption": "Illustrative wedding stage — gold details and floral garlands.",
+          "aspectLabel": "3:2"
+        },
+        {
+          "id": "mandap",
+          "layoutRole": "tall",
+          "upgradedPhotoId": "PHOTO-WEDDING-MANDAP",
+          "alt": "Indian mandap decorated with hanging floral garlands",
+          "caption": "Illustrative ceremony setting — an Indian floral mandap.",
+          "aspectLabel": "2:3"
+        },
+        {
+          "id": "wedding-stage-film",
+          "layoutRole": "feature",
+          "videoId": "VID-12",
+          "videoVariant": "alternate",
+          "useVideoPlayer": true,
+          "alt": "Floral and gold details on an Indian wedding stage",
+          "caption": "Illustrative wedding-stage film; the same licensed footage also introduces this page.",
+          "aspectLabel": "16:9"
+        },
+        {
+          "id": "reception-detail",
+          "layoutRole": "supporting",
+          "upgradedPhotoId": "PHOTO-WEDDING-FLORALS",
+          "alt": "Wedding reception table with colorful floral centerpieces and glassware",
+          "caption": "Illustrative finished reception table — floral detail and glassware.",
+          "aspectLabel": "2:3"
+        },
+        {
+          "id": "table-setting",
+          "layoutRole": "feature",
+          "upgradedPhotoId": "PHOTO-WEDDING-TABLE",
+          "alt": "Finished wedding table setting with floral arrangements and pastel details",
+          "caption": "Illustrative finished table setting — flowers and place settings.",
+          "aspectLabel": "2:3"
+        },
+        {
+          "id": "preparation",
+          "layoutRole": "tall",
+          "upgradedPhotoId": "PHOTO-WEDDING-PREP",
+          "alt": "A decorator arranging flowers beneath a chandelier during wedding preparation",
+          "caption": "Illustrative preparation — a decorator arranging flowers before the event.",
+          "aspectLabel": "2:3"
+        },
+        {
+          "id": "banquet",
+          "layoutRole": "wide",
+          "upgradedPhotoId": "PHOTO-BANQUET",
+          "alt": "Outdoor banquet tables with glassware, candles and warm decorative lighting",
+          "caption": "Illustrative social celebration setting — an outdoor banquet.",
+          "aspectLabel": "4:5"
+        },
+        {
+          "id": "social-film",
+          "layoutRole": "supporting",
+          "videoId": "VID-03",
+          "useVideoPlayer": true,
+          "autoPlay": false,
+          "alt": "Guests and table settings at an evening gala celebration",
+          "caption": "Illustrative social celebration footage. Select Play clip to watch.",
+          "aspectLabel": "16:9"
+        }
+      ]
+    },
+    "capabilities": {
+      "eyebrow": "(COORDINATED DETAILS)",
+      "headingLines": [
+        "BEAUTY IN",
+        "EVERY DETAIL."
+      ],
+      "lead": "Practical coordination disciplines, agreed to suit the scope of your event.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Creative Concepts",
+          "description": "Connect the occasion, visual direction and practical brief in one considered concept."
+        },
+        {
+          "number": "02",
+          "title": "Design Coordination",
+          "description": "Bring the agreed decor direction and presentation details into a coherent setting."
+        },
+        {
+          "number": "03",
+          "title": "Production Planning",
+          "description": "Translate the creative brief into coordinated preparation and setup requirements."
+        },
+        {
+          "number": "04",
+          "title": "Experience Planning",
+          "description": "Consider how the setting and programme support the people attending."
+        },
+        {
+          "number": "05",
+          "title": "Detail Coordination",
+          "description": "Keep the agreed visual, venue and production details connected through preparation."
+        },
+        {
+          "number": "06",
+          "title": "On-Ground Execution",
+          "description": "Coordinate setup readiness and live activity with the agreed event teams."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "(EXECUTION PROCESS)",
+      "headingLines": [
+        "FROM FIRST IDEA",
+        "TO FINAL CELEBRATION."
+      ],
+      "lead": "A clear sequence from the first conversation to on-ground delivery.",
+      "variant": "ribbon",
+      "stages": [
+        {
+          "step": "01",
+          "title": "Understand the Vision",
+          "description": "Discuss the occasion, priorities and practical event brief.",
+          "photoId": "PHOTO-WEDDING-TABLE"
+        },
+        {
+          "step": "02",
+          "title": "Shape the Celebration",
+          "description": "Connect the concept and visual direction with the setting.",
+          "photoId": "PHOTO-WEDDING-MANDAP"
+        },
+        {
+          "step": "03",
+          "title": "Coordinate the Details",
+          "description": "Align the agreed design and production requirements.",
+          "photoId": "PHOTO-WEDDING-FLORALS"
+        },
+        {
+          "step": "04",
+          "title": "Prepare the Experience",
+          "description": "Coordinate preparation and check the setting before guests arrive.",
+          "photoId": "PHOTO-WEDDING-PREP"
+        },
+        {
+          "step": "05",
+          "title": "Bring It Together",
+          "description": "Coordinate the live occasion and its planned transitions.",
+          "photoId": "PHOTO-BANQUET"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "(YOUR NEXT BRIEF)",
+      "headingLines": [
+        "LET’S CELEBRATE",
+        "SOMETHING."
+      ],
+      "copy": "Planning a wedding or a special celebration? Share your ideas and event requirements with us.",
+      "ctaLabel": "Plan Your Celebration",
+      "serviceId": "SRV-05"
+    },
+    "related": {
+      "eyebrow": "(CONNECTED SERVICES)",
+      "heading": "Explore the possibilities.",
+      "backLabel": "All Services",
+      "items": [
+        {
+          "id": "SRV-01",
+          "slug": "events-live-experiences",
+          "title": "Events & Live Experiences",
+          "reason": "Explore coordinated planning and production for live occasions.",
+          "photoId": "PHOTO-CONF-HALL"
+        },
+        {
+          "id": "SRV-03",
+          "slug": "experiential-marketing-brand-activations",
+          "title": "Experiential Marketing & Brand Activations",
+          "reason": "Bring people into an audience-focused experience.",
+          "photoId": "PHOTO-PARTICIPATION"
+        }
+      ]
+    }
+  },
+  {
+    "serviceId": "SRV-06",
+    "slug": "sports-entertainment",
+    "motionNamespace": "sports-detail",
+    "hero": {
+      "eyebrow": "(06 — SPORTS & ENTERTAINMENT)",
+      "canonicalTitle": "Sports & Entertainment",
+      "headlineLines": [
+        "BUILT FOR THE",
+        "BIG MOMENT."
+      ],
+      "pills": [
+        "Sports",
+        "Concerts",
+        "Entertainment"
+      ],
+      "supportingCopy": "Big stages. Electric atmospheres. Experiences that bring people together.",
+      "backLinkLabel": "Back to All Services",
+      "media": {
+        "videoId": "VID-19",
+        "alt": "Packed live concert crowd beneath warm amber and spotlights framing a festival stage",
+        "disclosure": "Illustrative stock video and WebP poster (Mixkit Stock Video Free ID 4188). Represents live performance energy, not a completed The Hype Co. production or venue endorsement."
+      }
+    },
+    "intro": {
+      "eyebrow": "(THE PURPOSE)",
+      "asideLabel": "Sports, Concerts & Cultural Programmes",
+      "asideDetail": "Creative direction, scheduling and on-ground coordination built around live spectator and audience flow.",
+      "headingLines": [
+        "FEEL THE",
+        "ENERGY."
+      ],
+      "paragraphs": [
+        "From the atmosphere of a sporting event to the excitement of live entertainment, powerful experiences bring people together. The Hype Co. combines creative thinking, event planning and coordinated execution to shape experiences around the energy of the occasion.",
+        "Across corporate sporting tournaments, live concerts, cultural programmes and public gatherings in Maharashtra, every brief is planned end-to-end so venue readiness, stage cues and audience comfort remain synchronized."
+      ],
+      "scopeTags": [
+        "Sports Events",
+        "Live Concerts",
+        "Entertainment Events",
+        "Cultural Programmes",
+        "Festivals",
+        "Stage & Production"
+      ],
+      "media": {
+        "upgradedPhotoId": "PHOTO-SPORTS-STADIUM",
+        "caption": "Illustrative sports stadium seating under daylight flood (Pexels Free ID 40317576); no sporting league or stadium partnership is implied."
+      }
+    },
+    "categories": {
+      "eyebrow": "(EVENT FORMATS)",
+      "headingLines": [
+        "EXPERIENCES THAT",
+        "MOVE PEOPLE."
+      ],
+      "lead": "Six documented live formats spanning sporting occasions, concert stages, cultural gatherings and public programmes.",
+      "items": [
+        {
+          "id": "sports-events",
+          "number": "01",
+          "title": "Sports Events",
+          "summary": "Structured planning, ceremony coordination and spectator flow tailored to sporting occasions.",
+          "coordinationFocus": "Coordinating opening moments, venue presentation areas, sponsor-zone layout briefs and clear spectator wayfinding routes with venue hosts.",
+          "examples": [
+            "Sports tournaments & meets",
+            "Opening & presentation stages",
+            "Spectator arrival zones",
+            "On-ground schedule cueing"
+          ]
+        },
+        {
+          "id": "live-concerts",
+          "number": "02",
+          "title": "Live Concerts",
+          "summary": "Stage-centric concert environments aligned across sound checks, lighting atmosphere and show flow.",
+          "coordinationFocus": "Structuring artist changeovers, lighting mood transitions, audio desk coordination and crowd viewing comfort for live music formats.",
+          "examples": [
+            "Ticketed & corporate concerts",
+            "Live stage presentation",
+            "Run-of-show cueing",
+            "Backstage readiness"
+          ]
+        },
+        {
+          "id": "entertainment-events",
+          "number": "03",
+          "title": "Entertainment Events",
+          "summary": "High-energy live showcases designed around audience engagement, visual focus and seamless pacing.",
+          "coordinationFocus": "Connecting performer entrances, stage visuals, audience seating zones and hospitality flow inside a unified timeline.",
+          "examples": [
+            "Live variety showcases",
+            "Audience engagement sets",
+            "Special occasion evenings",
+            "Coordinated show calling"
+          ]
+        },
+        {
+          "id": "cultural-programmes",
+          "number": "04",
+          "title": "Cultural Programmes",
+          "summary": "Community festivals, seasonal celebrations and cultural nights rooted in shared traditions.",
+          "coordinationFocus": "Planning traditional stage layouts, participant preparation areas, lighting ambience and family-friendly gathering routes.",
+          "examples": [
+            "Festive cultural evenings",
+            "Community celebrations",
+            "Participant stage flow",
+            "Site preparation & lighting"
+          ]
+        },
+        {
+          "id": "festivals",
+          "number": "05",
+          "title": "Festivals",
+          "summary": "Multi-zone outdoor and open-ground gatherings balancing stage programming with audience exploration.",
+          "coordinationFocus": "Mapping open-air staging orientation, evening lighting setups, entry queue flow and multi-hour programme coordination.",
+          "examples": [
+            "Open-air festival formats",
+            "Multi-zone site planning",
+            "Entry & wayfinding signage",
+            "Dusk-to-night transitions"
+          ]
+        },
+        {
+          "id": "stage-production",
+          "number": "06",
+          "title": "Stage & Event Production",
+          "summary": "Coordinated staging builds, backdrop visuals, audio-visual partner scheduling and load-in discipline.",
+          "coordinationFocus": "Bridging creative stage direction with technical vendors, lighting plots, truss setups and pre-show technical checks.",
+          "examples": [
+            "Stage backdrops & signage",
+            "Lighting & sound coordination",
+            "Technical rehearsal timing",
+            "Pre-show site checks"
+          ]
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "(CINEMATIC SHOWCASE)",
+      "headingLines": [
+        "LIVE. LOUD.",
+        "UNFORGETTABLE."
+      ],
+      "lead": "Atmospheric photography and motion studies spanning aerial sports arenas, festival mainstages, confetti peaks and sound-desk precision.",
+      "disclosure": "Licensed Pexels photography and Mixkit Commercial Free clips shown solely for mood and format context; they do not depict completed The Hype Co. events or implied team/artist endorsements.",
+      "tiles": [
+        {
+          "id": "stadium-aerial",
+          "layoutRole": "wide",
+          "videoId": "VID-18",
+          "useVideoPlayer": true,
+          "alt": "Aerial camera view sweeping over an open sports stadium bowl and athletics track",
+          "caption": "Aerial sports arena & stadium architecture overview (Mixkit Free ID 4262 — illustrative venue scale)",
+          "aspectLabel": "16:9"
+        },
+        {
+          "id": "concert-confetti",
+          "layoutRole": "tall",
+          "videoId": "VID-11",
+          "useVideoPlayer": true,
+          "alt": "Vertical concert crowd celebrating beneath falling confetti under warm spotlights",
+          "caption": "Live performance celebration highlight (VID-11, Pexels Commercial Stock — vertical 9:16)",
+          "aspectLabel": "4:5"
+        },
+        {
+          "id": "arena-stage-glow",
+          "layoutRole": "feature",
+          "upgradedPhotoId": "PHOTO-CONCERT-ARENA",
+          "alt": "Full indoor concert arena audience illuminated by golden warm stage light",
+          "caption": "Main arena sightlines & warm concert lighting atmosphere (Pexels Free ID 17718209)",
+          "aspectLabel": "16:10"
+        },
+        {
+          "id": "sound-desk",
+          "layoutRole": "tall",
+          "upgradedPhotoId": "PHOTO-SOUND-CONSOLE",
+          "alt": "Hands adjusting illuminated channels on an event audio mixing console",
+          "caption": "Front-of-house sound coordination & cue monitoring (Pexels Free ID 4889280)",
+          "aspectLabel": "4:5"
+        },
+        {
+          "id": "festival-audience",
+          "layoutRole": "feature",
+          "videoId": "VID-08",
+          "useVideoPlayer": true,
+          "alt": "Evening outdoor festival audience facing an illuminated stage across the grounds",
+          "caption": "Evening festival crowd energy & open-air sightlines (VID-08, Mixkit Free ID 4185)",
+          "aspectLabel": "16:10"
+        },
+        {
+          "id": "dusk-festival",
+          "layoutRole": "supporting",
+          "upgradedPhotoId": "PHOTO-FESTIVAL-DUSK",
+          "alt": "Outdoor festival attendees silhouetted against warm stage haze at dusk",
+          "caption": "Dusk open-air festival horizon & stage scale (Pexels Free ID 15203359)",
+          "aspectLabel": "21:9"
+        }
+      ]
+    },
+    "capabilities": {
+      "eyebrow": "(PRODUCTION CAPABILITIES)",
+      "headingLines": [
+        "BEHIND THE",
+        "BIG STAGE."
+      ],
+      "lead": "Practical planning and multi-team coordination disciplines carrying sporting occasions, concerts and cultural events smoothly from brief to curtain close.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Creative Event Concepts",
+          "description": "Shaping stage look, opening atmosphere and thematic direction aligned with audience expectations and programme tone."
+        },
+        {
+          "number": "02",
+          "title": "Event Production Planning",
+          "description": "Organising venue layouts, technical load-in windows, schedule sheets and vendor responsibilities before site build begins."
+        },
+        {
+          "number": "03",
+          "title": "Stage Coordination",
+          "description": "Aligning stage platforms, entry routes, presentation desks and seamless act-to-act transitions behind the scenes."
+        },
+        {
+          "number": "04",
+          "title": "Lighting & Visual Presentation",
+          "description": "Working alongside lighting and screen partners to maintain clean visibility, stage focus and energetic crowd ambience."
+        },
+        {
+          "number": "05",
+          "title": "Entertainment Experience Flow",
+          "description": "Balancing headline performances, ceremonial moments and interval timing so spectators stay engaged throughout."
+        },
+        {
+          "number": "06",
+          "title": "On-Ground Execution",
+          "description": "Overseeing admission entry flow, vendor timing and live show-calling coordination on event day until safe dispersal."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "(EXECUTION SEQUENCE)",
+      "headingLines": [
+        "FROM FIRST PLAN",
+        "TO FINAL CHEER."
+      ],
+      "lead": "Five practical coordination stages built around safety awareness, production clarity, timely delivery and memorable crowd moments.",
+      "variant": "architectural",
+      "stages": [
+        {
+          "step": "01",
+          "title": "Understand the Occasion",
+          "description": "Identify the event purpose, audience scale, venue nature and agreed scope.",
+          "photoId": "PHOTO-SEMINAR"
+        },
+        {
+          "step": "02",
+          "title": "Shape the Experience",
+          "description": "Develop creative concepts, visual atmosphere and audience flow concepts.",
+          "photoId": "PHOTO-STAGE-SPOTS"
+        },
+        {
+          "step": "03",
+          "title": "Coordinate Production",
+          "description": "Coordinate confirmed staging, audio-visual partners and programme schedules.",
+          "photoId": "PHOTO-SOUND-CONSOLE"
+        },
+        {
+          "step": "04",
+          "title": "Prepare for Showtime",
+          "description": "Prepare empty venue staging, lighting readiness and on-ground checks.",
+          "photoId": "PHOTO-STAGE-PREP"
+        },
+        {
+          "step": "05",
+          "title": "Bring It to Life",
+          "description": "Coordinate live show transitions, spectators and final moments calmly.",
+          "photoId": "PHOTO-SPORTS-STADIUM"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "(PLAN YOUR EVENT)",
+      "headingLines": [
+        "LET'S MAKE",
+        "SOME NOISE."
+      ],
+      "copy": "Planning a sporting event, concert or live entertainment experience? Share your event requirements and ideas with us.",
+      "ctaLabel": "Plan Your Live Experience",
+      "serviceId": "SRV-06"
+    },
+    "related": {
+      "eyebrow": "(COMPLEMENTARY SERVICES)",
+      "heading": "MORE WAYS WE CAN HELP",
+      "backLabel": "Back to All Services",
+      "items": [
+        {
+          "id": "SRV-01",
+          "slug": "events-live-experiences",
+          "title": "Events & Live Experiences",
+          "reason": "Extend high-impact staging and run-of-show discipline to corporate conferences, product unveils and award nights.",
+          "photoId": "PHOTO-CONF-HALL"
+        },
+        {
+          "id": "SRV-03",
+          "slug": "experiential-marketing-brand-activations",
+          "title": "Experiential Marketing & Brand Activations",
+          "reason": "Pair stadium fan zones or festival concourses with interactive public brand installations and roadshow touchpoints.",
+          "photoId": "PHOTO-NETWORKING"
+        },
+        {
+          "id": "SRV-07",
+          "slug": "digital-integrated-communication",
+          "title": "Digital & Integrated Communication",
+          "reason": "Align live venue screens, event communication visuals and launch messaging around public crowd moments.",
+          "photoId": "PHOTO-PARTICIPATION"
+        }
+      ]
+    }
+  },
+  {
+    "serviceId": "SRV-07",
+    "slug": "digital-integrated-communication",
+    "motionNamespace": "digital-detail",
+    "hero": {
+      "eyebrow": "(07 — DIGITAL & INTEGRATED COMMUNICATION)",
+      "canonicalTitle": "Digital & Integrated Communication",
+      "headlineLines": [
+        "MAKE EVERY",
+        "MESSAGE MOVE."
+      ],
+      "pills": [
+        "Digital",
+        "Visual",
+        "Communication"
+      ],
+      "supportingCopy": "Visual communication that brings a clear message into the live event environment.",
+      "backLinkLabel": "Back to All Services",
+      "media": {
+        "videoId": "VID-07",
+        "alt": "LED screens and moving light behind a live event stage",
+        "disclosure": "Illustrative licensed stock footage. Not a completed The Hype Co. project or an endorsement."
+      }
+    },
+    "intro": {
+      "eyebrow": "(THE PURPOSE)",
+      "asideLabel": "Digital & Visual",
+      "asideDetail": "Concept, design and execution shaped around your brief.",
+      "headingLines": [
+        "IDEAS BEYOND",
+        "THE SCREEN."
+      ],
+      "paragraphs": [
+        "An event message travels through screens, stage presentation and the moments between them. Each touchpoint should feel connected.",
+        "Within our digital and integrated communication scope, we coordinate visual presentation and event production around the brief, audience and setting."
+      ],
+      "scopeTags": [
+        "Digital Communication",
+        "Visual Direction",
+        "Brand Presentation",
+        "Creative Execution"
+      ],
+      "media": {
+        "upgradedPhotoId": "PHOTO-DIGITAL-WORKSPACE",
+        "caption": "Illustrative licensed stock photography, not client project work."
+      }
+    },
+    "categories": {
+      "eyebrow": "(SERVICE FORMATS)",
+      "headingLines": [
+        "A MESSAGE.",
+        "MANY FORMATS."
+      ],
+      "lead": "Visual communication that brings a clear message into the live event environment.",
+      "items": [
+        {
+          "id": "digital-integrated-communication-0",
+          "number": "01",
+          "title": "Digital Communication",
+          "summary": "A visual thread that supports the live programme.",
+          "coordinationFocus": "Discuss how your message should appear within the agreed event and production brief.",
+          "examples": [
+            "Communication brief",
+            "Audience context",
+            "Agreed visual requirements"
+          ]
+        },
+        {
+          "id": "digital-integrated-communication-1",
+          "number": "02",
+          "title": "Visual Communication",
+          "summary": "Creative concepts and imagery shaped around one message.",
+          "coordinationFocus": "Develop a visual direction around the concept, audience and agreed setting.",
+          "examples": [
+            "Creative concept",
+            "Visual direction",
+            "Presentation context"
+          ]
+        },
+        {
+          "id": "digital-integrated-communication-2",
+          "number": "03",
+          "title": "Integrated Brand Presentation",
+          "summary": "Consistent messaging across the physical event environment.",
+          "coordinationFocus": "Connect stage presentation, supporting graphics and the agreed communication direction.",
+          "examples": [
+            "Brand context",
+            "Visual consistency",
+            "Agreed presentation"
+          ]
+        },
+        {
+          "id": "digital-integrated-communication-3",
+          "number": "04",
+          "title": "Creative Direction",
+          "summary": "Audience-facing visual moments shaped by the event brief.",
+          "coordinationFocus": "Define the intended experience and coordinate the relevant production requirements.",
+          "examples": [
+            "Concept development",
+            "Design coordination",
+            "On-ground execution"
+          ]
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "(EXPERIENCE IN FOCUS)",
+      "headingLines": [
+        "VISUALS",
+        "IN MOTION."
+      ],
+      "lead": "A study of screen presentation, visual preparation and the spaces where messages meet an audience.",
+      "disclosure": "Licensed stock imagery and footage illustrate service contexts. They are not The Hype Co. portfolio projects; no pictured venue, person or brand endorsement is implied.",
+      "tiles": [
+        {
+          "id": "scene-0",
+          "layoutRole": "wide",
+          "videoId": "VID-07",
+          "useVideoPlayer": true,
+          "alt": "LED surfaces and moving light on a live entertainment stage.",
+          "caption": "Illustrative licensed stock — LED surfaces and moving light on a live entertainment stage.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "scene-1",
+          "layoutRole": "tall",
+          "upgradedPhotoId": "PHOTO-DIGITAL-WORKSPACE",
+          "alt": "Monitors, microphone and keyboard in a multimedia editing workspace.",
+          "caption": "Illustrative licensed stock — Multimedia workspace; illustrative stock, not an owned facility.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "scene-2",
+          "layoutRole": "feature",
+          "imageId": "IMG-01",
+          "alt": "Auditorium sightlines and a screen-led live environment.",
+          "caption": "Illustrative licensed stock — Auditorium sightlines and a screen-led live environment.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "scene-3",
+          "layoutRole": "supporting",
+          "upgradedPhotoId": "PHOTO-VISUAL-EDITOR",
+          "alt": "An editor reviewing visual content on two monitors.",
+          "caption": "Illustrative licensed stock — Visual preparation in progress; illustrative stock, not our team or studio.",
+          "aspectLabel": "source-proportioned"
+        }
+      ]
+    },
+    "capabilities": {
+      "eyebrow": "(COORDINATED DETAILS)",
+      "headingLines": [
+        "CREATIVE IDEAS.",
+        "CONNECTED DETAILS."
+      ],
+      "lead": "Practical coordination disciplines, agreed to suit the scope of your event.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Message Planning",
+          "description": "Start with the audience, communication purpose and event context."
+        },
+        {
+          "number": "02",
+          "title": "Visual Direction",
+          "description": "Connect imagery, motion and stage presentation into a coherent direction."
+        },
+        {
+          "number": "03",
+          "title": "Content Coordination",
+          "description": "Organise the agreed visual assets and presentation sequence."
+        },
+        {
+          "number": "04",
+          "title": "Production Coordination",
+          "description": "Connect the agreed creative direction with the wider production brief."
+        },
+        {
+          "number": "05",
+          "title": "Presentation Review",
+          "description": "Review the agreed presentation details with the project team before delivery."
+        },
+        {
+          "number": "06",
+          "title": "On-Ground Execution",
+          "description": "Bring the agreed concept and design together within the event environment."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "(EXECUTION PROCESS)",
+      "headingLines": [
+        "FROM MESSAGE",
+        "TO EXPERIENCE."
+      ],
+      "lead": "A clear sequence from the first conversation to on-ground delivery.",
+      "variant": "architectural",
+      "stages": [
+        {
+          "step": "01",
+          "photoId": "PHOTO-SEMINAR",
+          "title": "Clarify the Message",
+          "description": "Understand the audience, event purpose and communication brief."
+        },
+        {
+          "step": "02",
+          "photoId": "PHOTO-DIGITAL-WORKSPACE",
+          "title": "Set the Visual Direction",
+          "description": "Agree the look and the role of each visual touchpoint."
+        },
+        {
+          "step": "03",
+          "photoId": "PHOTO-VISUAL-EDITOR",
+          "title": "Coordinate the Content",
+          "description": "Organise the agreed imagery, motion and presentation assets."
+        },
+        {
+          "step": "04",
+          "photoId": "PHOTO-MEETING-CIRCLE",
+          "title": "Prepare the Experience",
+          "description": "Review agreed presentation details and preparation with the project team."
+        },
+        {
+          "step": "05",
+          "photoId": "PHOTO-CONF-HALL",
+          "title": "Deliver in Sequence",
+          "description": "Coordinate the visual programme with the live event."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "(YOUR NEXT BRIEF)",
+      "headingLines": [
+        "LET’S MAKE YOUR",
+        "MESSAGE MOVE."
+      ],
+      "copy": "Bring us your event message, visual brief and production requirements.",
+      "ctaLabel": "Discuss Your Digital Experience",
+      "serviceId": "SRV-07"
+    },
+    "related": {
+      "eyebrow": "(CONNECTED SERVICES)",
+      "heading": "Explore the possibilities.",
+      "backLabel": "All Services",
+      "items": [
+        {
+          "id": "SRV-03",
+          "slug": "experiential-marketing-brand-activations",
+          "title": "Experiential Marketing & Brand Activations",
+          "reason": "Bring the audience into the experience.",
+          "photoId": "PHOTO-NETWORKING"
+        },
+        {
+          "id": "SRV-02",
+          "slug": "exhibitions-trade-shows-conferences",
+          "title": "Exhibitions, Trade Shows & Conferences",
+          "reason": "Carry your message into a considered exhibition environment.",
+          "photoId": "PHOTO-CLEAN-BOOTH"
+        }
+      ]
+    }
+  },
+  {
+    "serviceId": "SRV-08",
+    "slug": "pr-media-engagement",
+    "motionNamespace": "pr-media-detail",
+    "hero": {
+      "eyebrow": "(08 — PR & MEDIA ENGAGEMENT)",
+      "canonicalTitle": "PR & Media Engagement",
+      "headlineLines": [
+        "MAKE YOUR",
+        "MESSAGE HEARD."
+      ],
+      "pills": [
+        "PR",
+        "Media",
+        "Engagement"
+      ],
+      "supportingCopy": "Creative planning and coordinated event production for a clear message and a considered conversation.",
+      "backLinkLabel": "Back to All Services",
+      "media": {
+        "videoId": "VID-15",
+        "alt": "A spokesperson answering questions while reporters hold microphones and a photographer records the interaction",
+        "disclosure": "Illustrative Pexels stock footage by Werner Pfennig. Not a completed The Hype Co. event, client spokesperson or media partnership. Silent visual study; no spoken message is conveyed."
+      }
+    },
+    "intro": {
+      "eyebrow": "(THE PURPOSE)",
+      "asideLabel": "PR & Media Engagement",
+      "asideDetail": "Concept, design and on-ground execution, shaped around the agreed brief.",
+      "headingLines": [
+        "EVERY MESSAGE",
+        "MATTERS."
+      ],
+      "paragraphs": [
+        "A clear message deserves a setting that helps people listen. The presentation, the space and the sequence of an occasion all shape the conversation.",
+        "The Hype Co. brings its concept, design and production approach to agreed PR and media engagement briefs. We connect the creative direction with the event environment and on-ground execution."
+      ],
+      "scopeTags": [
+        "Creative Concepts",
+        "Visual Presentation",
+        "Production Coordination",
+        "On-Ground Execution"
+      ],
+      "media": {
+        "upgradedPhotoId": "PHOTO-PR-INTERVIEW",
+        "caption": "Outdoor interview production — licensed illustrative stock by Luis Quintero. Not a Hype Co. project or team."
+      }
+    },
+    "categories": {
+      "eyebrow": "(COORDINATION FOCUS)",
+      "headingLines": [
+        "CONNECT.",
+        "COMMUNICATE."
+      ],
+      "lead": "Four connected disciplines, applied to your agreed communication-event brief.",
+      "items": [
+        {
+          "id": "creative-concepts",
+          "number": "01",
+          "title": "Creative Concepts",
+          "summary": "Start with the message and the occasion.",
+          "coordinationFocus": "Shape an event concept around the agreed objective, audience and setting.",
+          "examples": [
+            "Communication brief",
+            "Audience context",
+            "Creative direction"
+          ]
+        },
+        {
+          "id": "visual-presentation",
+          "number": "02",
+          "title": "Visual Presentation",
+          "summary": "Give the conversation a considered setting.",
+          "coordinationFocus": "Connect the agreed design direction with the presentation environment.",
+          "examples": [
+            "Design direction",
+            "Presentation setting",
+            "Visual consistency"
+          ]
+        },
+        {
+          "id": "production-coordination",
+          "number": "03",
+          "title": "Production Coordination",
+          "summary": "Bring the practical details into one plan.",
+          "coordinationFocus": "Coordinate confirmed production requirements with the wider event brief.",
+          "examples": [
+            "Agreed production scope",
+            "Presentation requirements",
+            "Team coordination"
+          ]
+        },
+        {
+          "id": "on-ground-execution",
+          "number": "04",
+          "title": "On-Ground Execution",
+          "summary": "Carry the agreed plan into the live occasion.",
+          "coordinationFocus": "Bring concept, design and production together through on-ground event coordination.",
+          "examples": [
+            "Event readiness",
+            "Agreed sequence",
+            "On-ground delivery"
+          ]
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "(CINEMATIC MEDIA STUDY)",
+      "headingLines": [
+        "IN THE",
+        "SPOTLIGHT."
+      ],
+      "lead": "Interview settings, microphones and camera preparation: a closer look at the environments around a conversation.",
+      "disclosure": "Licensed illustrative stock photography and footage. These scenes are not completed The Hype Co. projects, owned equipment, staff or media partnerships. No pictured person, venue or brand endorsement is implied.",
+      "tiles": [
+        {
+          "id": "press-interaction",
+          "layoutRole": "wide",
+          "videoId": "VID-15",
+          "useVideoPlayer": true,
+          "alt": "A spokesperson speaking to reporters holding unbranded microphones",
+          "caption": "Press interaction — silent illustrative Pexels stock by Werner Pfennig, not a company event.",
+          "aspectLabel": "16:9"
+        },
+        {
+          "id": "microphone",
+          "layoutRole": "tall",
+          "upgradedPhotoId": "PHOTO-PRESS",
+          "alt": "An unbranded microphone in a presentation environment",
+          "caption": "Microphone detail — illustrative Unsplash stock by Clint Patterson.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "interview",
+          "layoutRole": "feature",
+          "upgradedPhotoId": "PHOTO-PR-INTERVIEW",
+          "alt": "Camera operators recording two seated participants in an outdoor interview",
+          "caption": "Outdoor interview setup — illustrative Pexels stock by Luis Quintero; not our team.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "camera-production",
+          "layoutRole": "tall",
+          "upgradedPhotoId": "PHOTO-PR-CAMERA",
+          "alt": "Crew operating a professional camera rig on a filming set",
+          "caption": "Behind the scenes on a filming set — illustrative Pexels stock by Maksim Romashkin. Not owned equipment.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "podium",
+          "layoutRole": "feature",
+          "upgradedPhotoId": "PHOTO-PODIUM",
+          "alt": "A lectern prepared on a timber presentation stage",
+          "caption": "Presentation platform — illustrative Unsplash stock by Wesley Tingey; not an interview.",
+          "aspectLabel": "source-proportioned"
+        },
+        {
+          "id": "seminar-notes",
+          "layoutRole": "supporting",
+          "upgradedPhotoId": "PHOTO-SEMINAR",
+          "alt": "Participants taking notes during a professional seminar",
+          "caption": "Listening and note-taking — illustrative seminar stock, not a press briefing or planning meeting.",
+          "aspectLabel": "source-proportioned"
+        }
+      ]
+    },
+    "capabilities": {
+      "eyebrow": "(COORDINATED DETAILS)",
+      "headingLines": [
+        "BEHIND EVERY",
+        "CONVERSATION."
+      ],
+      "lead": "Concept-to-execution disciplines, with the scope agreed around your occasion.",
+      "items": [
+        {
+          "number": "01",
+          "title": "The Communication Brief",
+          "description": "Understand the purpose, audience and agreed requirements before shaping the occasion."
+        },
+        {
+          "number": "02",
+          "title": "Creative Concept",
+          "description": "Develop a considered direction for the message and event setting."
+        },
+        {
+          "number": "03",
+          "title": "Presentation Design",
+          "description": "Connect the agreed design with the environment in which the conversation takes place."
+        },
+        {
+          "number": "04",
+          "title": "Production Coordination",
+          "description": "Bring confirmed production requirements into the event plan."
+        },
+        {
+          "number": "05",
+          "title": "Event Preparation",
+          "description": "Review the agreed details with the project team ahead of delivery."
+        },
+        {
+          "number": "06",
+          "title": "On-Ground Execution",
+          "description": "Coordinate the agreed event scope as the occasion comes together."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "(EXECUTION PROCESS)",
+      "headingLines": [
+        "FROM MESSAGE",
+        "TO MOMENT."
+      ],
+      "lead": "A proposed planning sequence for bringing an agreed communication-event brief to life.",
+      "variant": "horizon",
+      "stages": [
+        {
+          "step": "01",
+          "title": "Understand the Objective",
+          "description": "Discuss the message, audience and agreed communication requirements.",
+          "photoId": "PHOTO-SEMINAR"
+        },
+        {
+          "step": "02",
+          "title": "Shape the Direction",
+          "description": "Develop the creative concept and presentation direction.",
+          "photoId": "PHOTO-DIGITAL-WORKSPACE"
+        },
+        {
+          "step": "03",
+          "title": "Coordinate the Details",
+          "description": "Connect confirmed design, presentation and production requirements.",
+          "photoId": "PHOTO-PR-CAMERA"
+        },
+        {
+          "step": "04",
+          "title": "Prepare the Platform",
+          "description": "Review the agreed event environment and presentation details.",
+          "photoId": "PHOTO-PODIUM"
+        },
+        {
+          "step": "05",
+          "title": "Deliver the Experience",
+          "description": "Coordinate the agreed event activities on ground.",
+          "photoId": "PHOTO-PR-INTERVIEW"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "(YOUR NEXT CONVERSATION)",
+      "headingLines": [
+        "LET’S START",
+        "THE CONVERSATION."
+      ],
+      "copy": "Planning a communication event? Share your objectives, intended format and requirements with us.",
+      "ctaLabel": "Discuss Your Media Experience",
+      "serviceId": "SRV-08"
+    },
+    "related": {
+      "eyebrow": "(CONNECTED SERVICES)",
+      "heading": "MORE WAYS TO CONNECT",
+      "backLabel": "All Services",
+      "items": [
+        {
+          "id": "SRV-07",
+          "slug": "digital-integrated-communication",
+          "title": "Digital & Integrated Communication",
+          "reason": "Connect the event environment with a considered visual direction.",
+          "photoId": "PHOTO-DIGITAL-WORKSPACE"
+        },
+        {
+          "id": "SRV-03",
+          "slug": "experiential-marketing-brand-activations",
+          "title": "Experiential Marketing & Brand Activations",
+          "reason": "Shape a physical setting for audience interaction.",
+          "photoId": "PHOTO-NETWORKING"
+        },
+        {
+          "id": "SRV-01",
+          "slug": "events-live-experiences",
+          "title": "Events & Live Experiences",
+          "reason": "Bring creative planning and production into a live occasion.",
+          "photoId": "PHOTO-CONF-HALL"
+        }
+      ]
+    }
+  }
+]

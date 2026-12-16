@@ -59,13 +59,17 @@ export function ServiceFeature({
         <p className="services-feature-summary">{service.summary}</p>
 
         <div className="services-feature-scope">
-          <p className="services-scope-label">Confirmed Scope</p>
+          <p className="services-scope-label">Service Focus</p>
           <ServiceScopeList items={service.highlights} serviceTitle={service.category.title} />
         </div>
 
         <div className="services-feature-actions">
           {isServiceDetailImplemented(service.slug) ? (
-            <Link to={service.category.route} className="services-explore-link">
+            <Link
+              to={service.category.route}
+              className="services-explore-link"
+              aria-label={`Explore Service — ${service.category.title}`}
+            >
               <span>Explore Service</span>
               <span className="services-explore-arrow" aria-hidden="true">
                 <ArrowIcon direction="up-right" size="sm" />
@@ -75,6 +79,7 @@ export function ServiceFeature({
           <button
             type="button"
             className="services-enquire-btn"
+            aria-label={`Enquire about ${service.shortTitle} — ${service.category.title}`}
             aria-haspopup="dialog"
             aria-controls="global-contact"
             onClick={(event) => onEnquire(event, service.id)}

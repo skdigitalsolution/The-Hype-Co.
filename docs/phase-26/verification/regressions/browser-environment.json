@@ -1,0 +1,16 @@
+[
+  {
+    "engine": "Chrome",
+    "version": "Chrome/159.0.8154.58",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "protocol": "1.3",
+    "mode": "Headless installed browser; native settings zoom, viewport emulation for mobile; no physical device."
+  },
+  {
+    "engine": "Edge",
+    "version": "Edg/156.0.4314.58",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36 Edg/156.0.0.0",
+    "protocol": "1.3",
+    "mode": "Headless installed browser; native settings zoom, viewport emulation for mobile; no physical device."
+  }
+]

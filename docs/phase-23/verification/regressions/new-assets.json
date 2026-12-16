@@ -1,0 +1,98 @@
+[
+  {
+    "name": "wedding-preparation",
+    "original": "source-assets/phase-23/wedding-preparation.jpg",
+    "width": 4480,
+    "height": 6720,
+    "variants": {
+      "480": {
+        "url": "assets/weddings/wedding-preparation-480w.webp",
+        "width": 480,
+        "height": 720,
+        "bytes": 27924
+      },
+      "768": {
+        "url": "assets/weddings/wedding-preparation-768w.webp",
+        "width": 768,
+        "height": 1152,
+        "bytes": 54758
+      },
+      "1280": {
+        "url": "assets/weddings/wedding-preparation-1280w.webp",
+        "width": 1280,
+        "height": 1920,
+        "bytes": 116220
+      },
+      "1920": {
+        "url": "assets/weddings/wedding-preparation-1920w.webp",
+        "width": 1920,
+        "height": 2880,
+        "bytes": 210934
+      }
+    }
+  },
+  {
+    "name": "wedding-table",
+    "original": "source-assets/phase-23/wedding-table.jpg",
+    "width": 3120,
+    "height": 4680,
+    "variants": {
+      "480": {
+        "url": "assets/weddings/wedding-table-480w.webp",
+        "width": 480,
+        "height": 720,
+        "bytes": 26458
+      },
+      "768": {
+        "url": "assets/weddings/wedding-table-768w.webp",
+        "width": 768,
+        "height": 1152,
+        "bytes": 49182
+      },
+      "1280": {
+        "url": "assets/weddings/wedding-table-1280w.webp",
+        "width": 1280,
+        "height": 1920,
+        "bytes": 95068
+      },
+      "1920": {
+        "url": "assets/weddings/wedding-table-1920w.webp",
+        "width": 1920,
+        "height": 2880,
+        "bytes": 159604
+      }
+    }
+  },
+  {
+    "name": "wedding-florals",
+    "original": "source-assets/phase-23/wedding-florals.jpg",
+    "width": 4459,
+    "height": 6689,
+    "variants": {
+      "480": {
+        "url": "assets/weddings/wedding-florals-480w.webp",
+        "width": 480,
+        "height": 720,
+        "bytes": 30296
+      },
+      "768": {
+        "url": "assets/weddings/wedding-florals-768w.webp",
+        "width": 768,
+        "height": 1153,
+        "bytes": 54988
+      },
+      "1280": {
+        "url": "assets/weddings/wedding-florals-1280w.webp",
+        "width": 1280,
+        "height": 1920,
+        "bytes": 102388
+      },
+      "1920": {
+        "url": "assets/weddings/wedding-florals-1920w.webp",
+        "width": 1920,
+        "height": 2880,
+        "bytes": 175088
+      }
+    }
+  }
+]

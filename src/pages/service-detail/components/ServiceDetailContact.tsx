@@ -1,4 +1,5 @@
 import { MagneticCTA } from '@/components/ui/MagneticCTA';
+import { SERVICE_CATEGORIES } from '@/data/services';
 import { useInteraction } from '@/hooks/useInteraction';
 import type { ServiceDetailContactConfig } from '../types/serviceDetail.types';
 
@@ -31,9 +32,32 @@ export function ServiceDetailContact({ contact }: ServiceDetailContactProps) {
           <MagneticCTA
             size="lg"
             label={contact.ctaLabel}
-            onClick={(event) => triggerContactAction(event, { serviceId: contact.serviceId })}
+            ariaLabel={`${contact.ctaLabel} — ${SERVICE_CATEGORIES.find((service) => service.id === contact.serviceId)?.title ?? ''}`}
+            onClick={(event) =>
+              triggerContactAction(event, {
+                mode: 'contact',
+                serviceId: contact.serviceId,
+                sourceSection: `detail-contact-${contact.serviceId.toLowerCase()}`,
+              })
+            }
             dialogId="global-contact"
           />
+          <button
+            type="button"
+            className="sdetail-quote-pill"
+            aria-haspopup="dialog"
+            aria-controls="global-contact"
+            aria-label={`Get a Quote — ${SERVICE_CATEGORIES.find((service) => service.id === contact.serviceId)?.title ?? ''}`}
+            onClick={(event) =>
+              triggerContactAction(event, {
+                mode: 'quote',
+                serviceId: contact.serviceId,
+                sourceSection: `detail-quote-${contact.serviceId.toLowerCase()}`,
+              })
+            }
+          >
+            Get a Quote <span aria-hidden="true">↗</span>
+          </button>
         </div>
       </div>
     </section>

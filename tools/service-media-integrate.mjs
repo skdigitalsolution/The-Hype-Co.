@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+const read=p=>fs.readFileSync(p,'utf8'),write=(p,s)=>fs.writeFileSync(p,s);
+let s=read('src/types/media.ts').replace("  | 'PHOTO-CONF-HALL'","  | 'PHOTO-EXHIBITION-HALL'\n  | 'PHOTO-WEDDING-MANDAP'\n  | 'PHOTO-PARTICIPATION'\n  | 'PHOTO-CONF-HALL'").replace("  | 'VID-14';","  | 'VID-14'\n  | 'VID-15'\n  | 'VID-16'\n  | 'VID-17';");write('src/types/media.ts',s);
+const optimized=JSON.parse(read('docs/service-media-and-content/verification/optimized.json'));
+const photoIds=['PHOTO-EXHIBITION-HALL','PHOTO-WEDDING-MANDAP','PHOTO-PARTICIPATION'];
+const alts=['Visitors exploring modular displays inside a bright exhibition hall','Indian wedding mandap with floral garlands, seating and traditional decor','Two participants wearing VR headsets in an interactive neon-lit experience'];
+s=read('src/data/assets.ts');const photoEntries=optimized.filter(r=>r.type==='photo').map((r,i)=>`  '${photoIds[i]}': ${JSON.stringify({id:photoIds[i],title:r.id,alt:alts[i],aspectRatio:r.width+':'+r.height,naturalWidth:r.width,naturalHeight:r.height,variants:r.variants,category:'stock-photo',sourceNote:'Pexels licensed stock; illustrative, not The Hype Co. project work. See docs/service-media-and-content/03-media-asset-manifest.json.'})},`).join('\n');
+s=s.replace(/(export const UPGRADED_PHOTO_REGISTRY[^=]+=\s*\{)/,'$1\n'+photoEntries);
+const videoNames=['Press interaction','Corporate meeting','Interactive participation'];
+const videos=optimized.filter(r=>r.type==='video').map((r,i)=>`  'VID-${i+15}': ${JSON.stringify({id:'VID-'+(i+15),title:videoNames[i],orientation:'landscape',aspectRatio:'16:9',posterUrl:'/'+r.poster,posterWidth:1280,posterHeight:720,primary:{url:'/'+r.url,width:1280,height:720,durationSeconds:[10,12,7][i],codec:'h264',hasAudio:false},isStockVisual:true})},`).join('\n');
+s=s.replace(/(export const VIDEO_REGISTRY[^=]+=\s*\{)/,'$1\n'+videos);write('src/data/assets.ts',s);
+console.log('Registered three photographs and three videos');

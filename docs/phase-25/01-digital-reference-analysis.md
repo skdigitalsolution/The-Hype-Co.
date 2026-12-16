@@ -1,0 +1,3 @@
+# Reference analysis
+Read docs/GLOBAL-DESIGN-LOCK.md and inspected the current SRV-07, Phase 22/23/24 reports, Phase 21 motion corrections, archived Two26 footer screenshot and sports desktop composition. Opened https://two26.studio/work/heygluco . Reused ServiceDetailLayout without changing Header, Footer, fonts, colors or global layout. The separate cinematic frame remains below the editorial heading.
+Comparison captures labelled before are intermediate content captures taken before the dedicated module/anchor refinement, not a pristine original-stub baseline. Original-stub screenshot evidence is incomplete. Existing Phase 24 captures provide shared-system context. Mobile labels follow the existing sports relative-flow pattern to keep the heading readable.

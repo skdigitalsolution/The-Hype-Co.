@@ -1,0 +1,406 @@
+{
+  "method": "Local production preview, cache disabled, mobile viewport emulation; no CPU/network throttling. Includes actual reload preloader.",
+  "rows": [
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 0,
+      "lcp": [
+        {
+          "ms": 160,
+          "element": "DIV.min-h-screen bg-brand-cream p-8"
+        },
+        {
+          "ms": 380,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0,
+      "long": [
+        90
+      ],
+      "fcp": 160,
+      "requests": 25,
+      "bytes": 3617528,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-B0YhbPvG.js",
+          "bytes": 3912
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-JUx9a8ml.css",
+          "bytes": 735
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 2905342
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 1,
+      "lcp": [
+        {
+          "ms": 124,
+          "element": "DIV.min-h-screen bg-brand-cream p-8"
+        },
+        {
+          "ms": 392,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0,
+      "long": [
+        104
+      ],
+      "fcp": 124,
+      "requests": 25,
+      "bytes": 3617528,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-B0YhbPvG.js",
+          "bytes": 3912
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-JUx9a8ml.css",
+          "bytes": 735
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 2905342
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 2,
+      "lcp": [
+        {
+          "ms": 108,
+          "element": "DIV.min-h-screen bg-brand-cream p-8"
+        },
+        {
+          "ms": 376,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0,
+      "long": [
+        84
+      ],
+      "fcp": 108,
+      "requests": 25,
+      "bytes": 3617528,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-B0YhbPvG.js",
+          "bytes": 3912
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-JUx9a8ml.css",
+          "bytes": 735
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 2905342
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 3,
+      "lcp": [
+        {
+          "ms": 280,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0,
+      "long": [
+        77,
+        66
+      ],
+      "fcp": 112,
+      "requests": 25,
+      "bytes": 3617528,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-B0YhbPvG.js",
+          "bytes": 3912
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-JUx9a8ml.css",
+          "bytes": 735
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 2905342
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 4,
+      "lcp": [
+        {
+          "ms": 176,
+          "element": "DIV.min-h-screen bg-brand-cream p-8"
+        },
+        {
+          "ms": 376,
+          "element": "SPAN.sdetail-hero-line sdetail-hero-line-end"
+        },
+        {
+          "ms": 424,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0.015045590448575745,
+      "long": [
+        68,
+        63
+      ],
+      "fcp": 176,
+      "requests": 25,
+      "bytes": 3617528,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-B0YhbPvG.js",
+          "bytes": 3912
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-JUx9a8ml.css",
+          "bytes": 735
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 2905342
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 0,
+      "lcp": [
+        {
+          "ms": 212,
+          "element": "DIV.min-h-screen bg-brand-cream p-8"
+        },
+        {
+          "ms": 364,
+          "element": "SPAN.sdetail-hero-line sdetail-hero-line-end"
+        },
+        {
+          "ms": 380,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0.0002172294880721803,
+      "long": [
+        64
+      ],
+      "fcp": 212,
+      "requests": 25,
+      "bytes": 3490202,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-B0YhbPvG.js",
+          "bytes": 3912
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-JUx9a8ml.css",
+          "bytes": 735
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 2905342
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 1,
+      "lcp": [
+        {
+          "ms": 280,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0.0002172294880721803,
+      "long": [
+        73
+      ],
+      "fcp": 128,
+      "requests": 25,
+      "bytes": 2965914,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-B0YhbPvG.js",
+          "bytes": 3912
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-JUx9a8ml.css",
+          "bytes": 735
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 2381054
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 2,
+      "lcp": [
+        {
+          "ms": 300,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0.0002172294880721803,
+      "long": [
+        89
+      ],
+      "fcp": 116,
+      "requests": 25,
+      "bytes": 3490202,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-B0YhbPvG.js",
+          "bytes": 3912
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-JUx9a8ml.css",
+          "bytes": 735
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 2905342
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 3,
+      "lcp": [
+        {
+          "ms": 220,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0.0002172294880721803,
+      "long": [
+        59,
+        69
+      ],
+      "fcp": 104,
+      "requests": 25,
+      "bytes": 3490202,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-B0YhbPvG.js",
+          "bytes": 3912
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-JUx9a8ml.css",
+          "bytes": 735
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 2905342
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 4,
+      "lcp": [
+        {
+          "ms": 240,
+          "element": "IMG.sdetail-hero-poster"
+        }
+      ],
+      "cls": 0.0002172294880721803,
+      "long": [
+        68
+      ],
+      "fcp": 104,
+      "requests": 25,
+      "bytes": 3490202,
+      "playing": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-B0YhbPvG.js",
+          "bytes": 3912
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/DigitalVisualPage-JUx9a8ml.css",
+          "bytes": 735
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 300
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "bytes": 2905342
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,8 @@
 import { Link } from 'react-router';
-import { APP_ROUTES, getServiceRoute, isServiceDetailImplemented } from '@/config/routes';
+import { APP_ROUTES, getServiceRoute, isServiceDetailComplete } from '@/config/routes';
 import { useInteraction } from '@/hooks/useInteraction';
 import type { ServiceDetailRelatedConfig } from '../types/serviceDetail.types';
+import { ServicePhoto } from './ServicePhoto';
 
 interface RelatedServicesProps {
   related: ServiceDetailRelatedConfig;
@@ -33,9 +34,14 @@ export function RelatedServices({ related }: RelatedServicesProps) {
 
         <ul className="sdetail-related-grid">
           {related.items.map((item) => {
-            const detailReady = isServiceDetailImplemented(item.slug);
+            const detailReady = isServiceDetailComplete(item.slug);
             return (
               <li key={item.id} className="sdetail-related-card">
+                {item.photoId ? (
+                  <div className="sdetail-related-thumbnail">
+                    <ServicePhoto id={item.photoId} />
+                  </div>
+                ) : null}
                 <span className="sdetail-related-id">{item.id}</span>
                 <h3>{item.title}</h3>
                 <p>{item.reason}</p>
@@ -57,7 +63,13 @@ export function RelatedServices({ related }: RelatedServicesProps) {
                         className="sdetail-related-enquire"
                         aria-haspopup="dialog"
                         aria-controls="global-contact"
-                        onClick={(event) => triggerContactAction(event, { serviceId: item.id })}
+                        onClick={(event) =>
+                          triggerContactAction(event, {
+                            mode: 'quote',
+                            serviceId: item.id,
+                            sourceSection: `related-${item.id.toLowerCase()}`,
+                          })
+                        }
                       >
                         Enquire
                       </button>

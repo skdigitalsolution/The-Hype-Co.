@@ -5,6 +5,7 @@ import {
   InteractionContext,
   type ContactActionOptions,
   type ContactOrigin,
+  type ContactRequest,
   type InteractionContextValue,
   type PreloaderStatus,
   type ServicePreselectionRequest,
@@ -46,6 +47,7 @@ export function InteractionProvider({ children }: InteractionProviderProps) {
   const [activeScrollLocks, setActiveScrollLocks] = useState<ReadonlyArray<string>>([]);
   const [contactActionCount, setContactActionCount] = useState(0);
   const [isContactOpen, setContactOpen] = useState(false);
+  const [contactRequest, setContactRequest] = useState<ContactRequest | null>(null);
   const [servicePreselection, setServicePreselection] = useState<ServicePreselectionRequest | null>(
     null,
   );
@@ -137,6 +139,7 @@ export function InteractionProvider({ children }: InteractionProviderProps) {
   }, []);
 
   const closeContact = useCallback(() => setContactOpen(false), []);
+  const clearContactRequest = useCallback(() => setContactRequest(null), []);
   const clearServicePreselection = useCallback(() => setServicePreselection(null), []);
   const getContactOrigin = useCallback(() => contactOrigin.current, []);
 
@@ -144,12 +147,24 @@ export function InteractionProvider({ children }: InteractionProviderProps) {
     (event?: MouseEvent<HTMLElement>, options?: ContactActionOptions) => {
       if (preloaderStatus !== 'ready') return;
 
+      preselectNonceRef.current += 1;
+      const reqId = preselectNonceRef.current;
+      const resolvedRoute =
+        options?.sourceRoute ?? (typeof window !== 'undefined' ? window.location.pathname : '/');
+      const resolvedSection = options?.sourceSection ?? 'global-cta';
+
+      setContactRequest({
+        requestId: reqId,
+        mode: options?.mode,
+        serviceId: options?.serviceId,
+        sourceRoute: resolvedRoute,
+        sourceSection: resolvedSection,
+      });
+
       if (options?.serviceId) {
-        const nextId = options.serviceId;
-        preselectNonceRef.current += 1;
         setServicePreselection({
-          serviceId: nextId,
-          nonce: preselectNonceRef.current,
+          serviceId: options.serviceId,
+          nonce: reqId,
         });
       }
 
@@ -194,15 +209,19 @@ export function InteractionProvider({ children }: InteractionProviderProps) {
       closeContact,
       getContactOrigin,
       triggerContactAction,
+      contactRequest,
+      clearContactRequest,
       servicePreselection,
       clearServicePreselection,
       contactActionCount,
     }),
     [
       activeScrollLocks,
+      clearContactRequest,
       clearServicePreselection,
       completePreloader,
       contactActionCount,
+      contactRequest,
       closeContact,
       getContactOrigin,
       isContactOpen,

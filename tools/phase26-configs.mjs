@@ -1,0 +1,7 @@
+import fs from'node:fs';import ts from'typescript';
+function evaluate(path,args,returnName){const source=fs.readFileSync(path,'utf8').replace(/^import[\s\S]*?;\s*/gm,'').replaceAll('export ','');const js=ts.transpileModule(source,{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ESNext}}).outputText;return new Function(...Object.keys(args),js+`\nreturn ${returnName};`)(...Object.values(args));}
+const categories=evaluate('src/data/services.ts',{getServiceRoute:s=>'/services/'+s},'SERVICE_CATEGORIES');
+const files=[['events-live-experiences/eventsLiveContent.ts','EVENTS_LIVE_CONTENT'],['exhibitions-trade-shows-conferences/exhibitionsContent.ts','EXHIBITIONS_CONTENT'],['experiential-marketing-brand-activations/experientialContent.ts','EXPERIENTIAL_CONTENT'],['mice-corporate-travel/miceContent.ts','MICE_CONTENT'],['weddings-social-celebrations/content.ts','CONTENT'],['sports-entertainment/sportsContent.ts','SPORTS_ENTERTAINMENT_CONTENT'],['digital-integrated-communication/content.ts','CONTENT'],['pr-media-engagement/content.ts','CONTENT']];
+const configs=files.map(([path,name])=>evaluate('src/pages/service-detail/'+path,{SERVICE_CATEGORIES:categories},name));
+fs.writeFileSync('docs/phase-26/verification/regressions/all-eight-configs.json',JSON.stringify(configs,null,2));
+console.log(configs.map(c=>[c.serviceId,c.hero.canonicalTitle,c.hero.media?.videoId,c.motionNamespace]));

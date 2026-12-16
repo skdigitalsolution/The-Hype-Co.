@@ -1,0 +1,41 @@
+[
+  {
+    "id": "PHOTO-STAGE-PREP",
+    "fields": [
+      {
+        "record": 2,
+        "dataset": 80,
+        "value": "martindearriba"
+      },
+      {
+        "record": 1,
+        "dataset": 90,
+        "value": "\u001b%G"
+      }
+    ]
+  },
+  {
+    "id": "PHOTO-CONCERT-ARENA",
+    "fields": [
+      {
+        "record": 1,
+        "dataset": 90,
+        "value": "\u001b%G"
+      }
+    ]
+  },
+  {
+    "id": "PHOTO-SPORTS-STADIUM",
+    "fields": []
+  },
+  {
+    "id": "PHOTO-SOUND-CONSOLE",
+    "fields": [
+      {
+        "record": 1,
+        "dataset": 90,
+        "value": "\u001b%G"
+      }
+    ]
+  }
+]

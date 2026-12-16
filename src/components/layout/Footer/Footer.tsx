@@ -1,4 +1,4 @@
-﻿import { Link } from 'react-router';
+import { Link } from 'react-router';
 import { COMPANY_CONFIG } from '@/config/company';
 import { HEADER_META_TEXT, PRIMARY_NAV_ITEMS } from '@/config/navigation';
 import { MagneticCTA } from '@/components/ui/MagneticCTA';
@@ -31,7 +31,9 @@ export function Footer() {
           </h2>
           <MagneticCTA
             label={HEADER_META_TEXT.ctaLabel}
-            onClick={triggerContactAction}
+            onClick={(event) =>
+              triggerContactAction(event, { mode: 'contact', sourceSection: 'footer' })
+            }
             dialogId="global-contact"
             size="md"
           />

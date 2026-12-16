@@ -1,0 +1,4 @@
+import fs from 'node:fs';import{browser,wait}from './phase213-browser.mjs';
+const b=await browser('http://127.0.0.1:4181/services/pr-media-engagement');const rows=[];
+for(const path of ['/services/digital-integrated-communication','/about','/services/sports-entertainment','/services/digital-integrated-communication']){await b.js(`history.pushState({},'',${JSON.stringify(path)});dispatchEvent(new PopStateEvent('popstate'));true`);await wait(2000);rows.push({path,...await b.js(`({orphanedObservers:__observers.reduce((n,o)=>n+[...o.targets].filter(t=>!t.isConnected).length,0),detached:__st.getAll().filter(t=>t.trigger&&!t.trigger.isConnected).length,duplicateIds:__st.getAll().map(t=>t.vars.id).filter(Boolean).filter((v,i,a)=>a.indexOf(v)!==i),ticker:__gs.ticker._listeners.length,lenisRoots:document.querySelectorAll('.lenis').length})`)});}
+fs.writeFileSync('docs/phase-25/verification/regressions/settled-observers.json',JSON.stringify(rows,null,2));b.ws.close();

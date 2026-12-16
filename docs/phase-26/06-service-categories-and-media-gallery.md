@@ -1,0 +1,3 @@
+# Formats and gallery
+Four numbered expandable rows reuse ServiceCategorySection and native controls. Thumbnails show seminar notes, podium, camera preparation and outdoor interview context, with actual registry alternative text.
+Six asymmetric gallery slots: press-interaction video; microphone photograph; outdoor interview photograph; camera-set behind-the-scenes photograph; podium photograph; seminar note-taking photograph. Five distinct real supporting photo subjects meet the flexible still target. One unique video is reused in Hero/gallery; no second unique interview clip was acquired. Captions correctly distinguish seminar listening from planning and podium presentation from an interview. Stock is never presented as portfolio work.

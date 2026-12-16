@@ -1,0 +1,921 @@
+{
+  "generatedAt": "2026-12-15T12:30:17.088Z",
+  "viewports15": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "tier": "desktop",
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 1656,
+          "right": 1747,
+          "top": 274,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 176,
+          "right": 287,
+          "top": 559,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 663,
+          "right": 811,
+          "top": 447,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "tier": "desktop",
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 1221,
+          "right": 1306,
+          "top": 223,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 132,
+          "right": 235,
+          "top": 428,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 496,
+          "right": 632,
+          "top": 352,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 1280,
+      "h": 800,
+      "tier": "desktop",
+      "clientWidth": 1265,
+      "scrollWidth": 1265,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 1079,
+          "right": 1160,
+          "top": 202,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 117,
+          "right": 214,
+          "top": 381,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 440,
+          "right": 568,
+          "top": 317,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 1024,
+      "h": 768,
+      "tier": "tablet",
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 844,
+          "right": 926,
+          "top": 183,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 93,
+          "right": 190,
+          "top": 319,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 351,
+          "right": 478,
+          "top": 274,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 992,
+      "h": 800,
+      "tier": "desktop",
+      "clientWidth": 977,
+      "scrollWidth": 977,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 815,
+          "right": 896,
+          "top": 181,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 90,
+          "right": 187,
+          "top": 312,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 340,
+          "right": 467,
+          "top": 270,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 991,
+      "h": 800,
+      "tier": "tablet",
+      "clientWidth": 976,
+      "scrollWidth": 976,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 814,
+          "right": 895,
+          "top": 181,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 90,
+          "right": 187,
+          "top": 312,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 339,
+          "right": 467,
+          "top": 270,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "tier": "tablet",
+      "clientWidth": 768,
+      "scrollWidth": 768,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 624,
+          "right": 705,
+          "top": 174,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 70,
+          "right": 168,
+          "top": 271,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 267,
+          "right": 394,
+          "top": 244,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 767,
+      "h": 844,
+      "tier": "mobile",
+      "clientWidth": 767,
+      "scrollWidth": 767,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 20,
+          "right": 101,
+          "top": 316,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 105,
+          "right": 202,
+          "top": 315,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 207,
+          "right": 335,
+          "top": 316,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 480,
+      "h": 844,
+      "tier": "mobile",
+      "clientWidth": 480,
+      "scrollWidth": 480,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 14,
+          "right": 95,
+          "top": 294,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 99,
+          "right": 197,
+          "top": 293,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 202,
+          "right": 329,
+          "top": 294,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 479,
+      "h": 844,
+      "tier": "mobile",
+      "clientWidth": 479,
+      "scrollWidth": 479,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 14,
+          "right": 95,
+          "top": 319,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 99,
+          "right": 197,
+          "top": 318,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 202,
+          "right": 329,
+          "top": 319,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 430,
+      "h": 932,
+      "tier": "mobile",
+      "clientWidth": 430,
+      "scrollWidth": 430,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 14,
+          "right": 95,
+          "top": 314,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 99,
+          "right": 197,
+          "top": 313,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 202,
+          "right": 329,
+          "top": 314,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "tier": "mobile",
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 14,
+          "right": 95,
+          "top": 303,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 99,
+          "right": 197,
+          "top": 302,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 202,
+          "right": 329,
+          "top": 304,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 375,
+      "h": 812,
+      "tier": "mobile",
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 14,
+          "right": 95,
+          "top": 300,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 99,
+          "right": 197,
+          "top": 299,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 202,
+          "right": 329,
+          "top": 300,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "tier": "mobile",
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 14,
+          "right": 95,
+          "top": 285,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 99,
+          "right": 197,
+          "top": 284,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 15,
+          "right": 142,
+          "top": 335,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    },
+    {
+      "w": 568,
+      "h": 320,
+      "tier": "mobile",
+      "clientWidth": 568,
+      "scrollWidth": 568,
+      "overflow": false,
+      "pills": [
+        {
+          "text": "Sports",
+          "left": 14,
+          "right": 95,
+          "top": 278,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Concerts",
+          "left": 99,
+          "right": 197,
+          "top": 277,
+          "clippedX": false,
+          "overlapsHeader": false
+        },
+        {
+          "text": "Entertainment",
+          "left": 202,
+          "right": 329,
+          "top": 278,
+          "clippedX": false,
+          "overlapsHeader": false
+        }
+      ]
+    }
+  ],
+  "nativeZoom": [
+    {
+      "zoomPct": 100,
+      "effWidth": 1440,
+      "scrollWidth": 1425,
+      "clientWidth": 1425,
+      "overflow": false
+    },
+    {
+      "zoomPct": 125,
+      "effWidth": 1152,
+      "scrollWidth": 1137,
+      "clientWidth": 1137,
+      "overflow": false
+    },
+    {
+      "zoomPct": 150,
+      "effWidth": 960,
+      "scrollWidth": 945,
+      "clientWidth": 945,
+      "overflow": false
+    },
+    {
+      "zoomPct": 200,
+      "effWidth": 720,
+      "scrollWidth": 705,
+      "clientWidth": 705,
+      "overflow": false
+    }
+  ],
+  "scrollStates": [
+    {
+      "pct": 0,
+      "currentStep": "01",
+      "heroOp": "1"
+    },
+    {
+      "pct": 0.25,
+      "currentStep": "01",
+      "heroOp": "1"
+    },
+    {
+      "pct": 0.5,
+      "currentStep": "01",
+      "heroOp": "1"
+    },
+    {
+      "pct": 0.75,
+      "currentStep": "01",
+      "heroOp": "1"
+    },
+    {
+      "pct": 1,
+      "currentStep": "05",
+      "heroOp": "1"
+    },
+    {
+      "pct": 0.25,
+      "currentStep": "01",
+      "heroOp": "1"
+    }
+  ],
+  "interactions": {
+    "expandedCountBefore": 1,
+    "expandedSecondTitle": "true",
+    "selectedService": "SRV-06",
+    "modalOpen": true,
+    "focusRestoredToCta": false
+  },
+  "brandAnimation": {
+    "w1440": {
+      "sawPreloader": true,
+      "stages": [
+        "formation",
+        "assembly",
+        "brand-name",
+        "identity",
+        "transformation",
+        "website-reveal",
+        "done"
+      ],
+      "endsClean": true
+    },
+    "w390": {
+      "sawPreloader": true,
+      "stages": [
+        "formation",
+        "assembly",
+        "brand-name",
+        "identity",
+        "transformation",
+        "website-reveal",
+        "done"
+      ],
+      "endsClean": true
+    }
+  },
+  "reducedMotion": {
+    "heroPlaying": false,
+    "videoToggleCount": 0,
+    "processAllComplete": true
+  },
+  "accessibility": {
+    "h1Count": 1,
+    "h1Text": "BUILT FOR THEBIG MOMENT.",
+    "footerCount": 1,
+    "totalImgs": 26,
+    "brokenImgs": [],
+    "videoCount": 0,
+    "smallButtons": 0
+  },
+  "seo": {
+    "title": "Sports & Entertainment | The Hype Co.",
+    "description": "Explore The Hype Co.'s sports and entertainment services, including live events, concert experiences, creative production and on-ground event coordination.",
+    "robots": "noindex, nofollow",
+    "canonical": null
+  },
+  "all11Routes": [
+    {
+      "route": "/",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brokenImgs": 0,
+      "brandName": "The Hype Co."
+    },
+    {
+      "route": "/about",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brokenImgs": 0,
+      "brandName": "The Hype Co."
+    },
+    {
+      "route": "/services",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brokenImgs": 0,
+      "brandName": "The Hype Co."
+    },
+    {
+      "route": "/services/events-live-experiences",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brokenImgs": 0,
+      "brandName": "The Hype Co."
+    },
+    {
+      "route": "/services/exhibitions-trade-shows-conferences",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brokenImgs": 0,
+      "brandName": "The Hype Co."
+    },
+    {
+      "route": "/services/experiential-marketing-brand-activations",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brokenImgs": 0,
+      "brandName": "The Hype Co."
+    },
+    {
+      "route": "/services/mice-corporate-travel",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brokenImgs": 0,
+      "brandName": "The Hype Co."
+    },
+    {
+      "route": "/services/weddings-social-celebrations",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brokenImgs": 0,
+      "brandName": "The Hype Co."
+    },
+    {
+      "route": "/services/sports-entertainment",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brokenImgs": 0,
+      "brandName": "The Hype Co."
+    },
+    {
+      "route": "/services/digital-integrated-communication",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brokenImgs": 0,
+      "brandName": "The Hype Co."
+    },
+    {
+      "route": "/services/pr-media-engagement",
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brokenImgs": 0,
+      "brandName": "The Hype Co."
+    }
+  ],
+  "cycles10": [
+    {
+      "cycle": 1,
+      "path": "/services",
+      "preloaderReplayed": false,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 2,
+      "path": "/services/sports-entertainment",
+      "preloaderReplayed": false,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 3,
+      "path": "/services",
+      "preloaderReplayed": false,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 4,
+      "path": "/services/sports-entertainment",
+      "preloaderReplayed": false,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 5,
+      "path": "/services",
+      "preloaderReplayed": false,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 6,
+      "path": "/services/sports-entertainment",
+      "preloaderReplayed": false,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 7,
+      "path": "/services",
+      "preloaderReplayed": false,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 8,
+      "path": "/services/sports-entertainment",
+      "preloaderReplayed": false,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 9,
+      "path": "/services",
+      "preloaderReplayed": false,
+      "overflow": false,
+      "footerCount": 1
+    },
+    {
+      "cycle": 10,
+      "path": "/services/sports-entertainment",
+      "preloaderReplayed": false,
+      "overflow": false,
+      "footerCount": 1
+    }
+  ],
+  "performance5x5": {
+    "desktop": [
+      {
+        "run": 1,
+        "lcp": 260,
+        "lcpEl": "IMG",
+        "fcp": 112,
+        "cls": 0,
+        "longTasks": 15,
+        "requests": 25,
+        "transferredKB": 4811
+      },
+      {
+        "run": 2,
+        "lcp": 340,
+        "lcpEl": "IMG",
+        "fcp": 112,
+        "cls": 0,
+        "longTasks": 59,
+        "requests": 25,
+        "transferredKB": 4491
+      },
+      {
+        "run": 3,
+        "lcp": 240,
+        "lcpEl": "IMG",
+        "fcp": 96,
+        "cls": 0,
+        "longTasks": 16,
+        "requests": 25,
+        "transferredKB": 4875
+      },
+      {
+        "run": 4,
+        "lcp": 252,
+        "lcpEl": "IMG",
+        "fcp": 108,
+        "cls": 0,
+        "longTasks": 32,
+        "requests": 25,
+        "transferredKB": 3979
+      },
+      {
+        "run": 5,
+        "lcp": 284,
+        "lcpEl": "IMG",
+        "fcp": 168,
+        "cls": 0,
+        "longTasks": 36,
+        "requests": 25,
+        "transferredKB": 4555
+      }
+    ],
+    "mobile": [
+      {
+        "run": 1,
+        "lcp": 224,
+        "lcpEl": "IMG",
+        "fcp": 100,
+        "cls": 0.000217,
+        "longTasks": 35,
+        "requests": 25,
+        "transferredKB": 4018
+      },
+      {
+        "run": 2,
+        "lcp": 224,
+        "lcpEl": "IMG",
+        "fcp": 108,
+        "cls": 0.000217,
+        "longTasks": 18,
+        "requests": 25,
+        "transferredKB": 4274
+      },
+      {
+        "run": 3,
+        "lcp": 220,
+        "lcpEl": "IMG",
+        "fcp": 104,
+        "cls": 0.000217,
+        "longTasks": 12,
+        "requests": 25,
+        "transferredKB": 4658
+      },
+      {
+        "run": 4,
+        "lcp": 212,
+        "lcpEl": "IMG",
+        "fcp": 96,
+        "cls": 0.000217,
+        "longTasks": 34,
+        "requests": 25,
+        "transferredKB": 3954
+      },
+      {
+        "run": 5,
+        "lcp": 220,
+        "lcpEl": "IMG",
+        "fcp": 100,
+        "cls": 0.000217,
+        "longTasks": 15,
+        "requests": 25,
+        "transferredKB": 4274
+      }
+    ]
+  },
+  "edgeCheck": {
+    "desk": {
+      "overflow": false,
+      "h1Count": 1,
+      "footerCount": 1,
+      "brandText": "The Hype Co."
+    },
+    "mob": {
+      "overflow": false
+    }
+  },
+  "consoleErrors": [],
+  "failedAssets": [],
+  "modalVerification": {
+    "openService": "SRV-06",
+    "focusInfo": {
+      "activeTag": "BUTTON",
+      "inCta": true,
+      "modalHidden": null
+    }
+  }
+}

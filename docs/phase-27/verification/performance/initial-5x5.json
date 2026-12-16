@@ -1,0 +1,308 @@
+{
+  "method": "Local production preview, cache disabled; mobile viewport emulation, no CPU/network throttling. Actual reload preloader included.",
+  "rows": [
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 0,
+      "lcp": [
+        {
+          "ms": 372,
+          "element": "IMG."
+        }
+      ],
+      "cls": 0,
+      "long": [
+        149
+      ],
+      "fcp": 104,
+      "requests": 23,
+      "bytes": 678978,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 1,
+      "lcp": [
+        {
+          "ms": 236,
+          "element": "IMG."
+        }
+      ],
+      "cls": 0,
+      "long": [],
+      "fcp": 104,
+      "requests": 23,
+      "bytes": 678978,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 2,
+      "lcp": [
+        {
+          "ms": 212,
+          "element": "IMG."
+        }
+      ],
+      "cls": 0,
+      "long": [
+        52
+      ],
+      "fcp": 96,
+      "requests": 23,
+      "bytes": 678978,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 3,
+      "lcp": [
+        {
+          "ms": 308,
+          "element": "IMG."
+        }
+      ],
+      "cls": 0,
+      "long": [
+        67,
+        50
+      ],
+      "fcp": 140,
+      "requests": 23,
+      "bytes": 678978,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "run": 4,
+      "lcp": [
+        {
+          "ms": 204,
+          "element": "IMG."
+        }
+      ],
+      "cls": 0,
+      "long": [
+        53
+      ],
+      "fcp": 88,
+      "requests": 23,
+      "bytes": 678978,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 0,
+      "lcp": [
+        {
+          "ms": 212,
+          "element": "IMG."
+        }
+      ],
+      "cls": 0,
+      "long": [],
+      "fcp": 112,
+      "requests": 23,
+      "bytes": 632368,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 1,
+      "lcp": [
+        {
+          "ms": 192,
+          "element": "IMG."
+        }
+      ],
+      "cls": 0,
+      "long": [],
+      "fcp": 92,
+      "requests": 23,
+      "bytes": 632368,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 2,
+      "lcp": [
+        {
+          "ms": 172,
+          "element": "IMG."
+        }
+      ],
+      "cls": 0,
+      "long": [
+        55
+      ],
+      "fcp": 88,
+      "requests": 23,
+      "bytes": 632368,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 3,
+      "lcp": [
+        {
+          "ms": 232,
+          "element": "IMG."
+        }
+      ],
+      "cls": 0,
+      "long": [
+        51
+      ],
+      "fcp": 112,
+      "requests": 23,
+      "bytes": 632368,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "run": 4,
+      "lcp": [
+        {
+          "ms": 180,
+          "element": "IMG."
+        }
+      ],
+      "cls": 0,
+      "long": [],
+      "fcp": 96,
+      "requests": 23,
+      "bytes": 632368,
+      "imageRequests": 9,
+      "videoRequests": 0,
+      "playing": 0,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-cp_1Z8sF.js",
+          "bytes": 6244
+        },
+        {
+          "url": "http://127.0.0.1:4181/assets/WorkPage-Dva0zJ72.css",
+          "bytes": 2296
+        }
+      ]
+    }
+  ]
+}

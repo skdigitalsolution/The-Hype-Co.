@@ -1,0 +1,653 @@
+[
+  {
+    "slug": "events-live-experiences",
+    "test": "document-entry-intro",
+    "present": true
+  },
+  {
+    "slug": "events-live-experiences",
+    "test": "category-expand",
+    "open": "true"
+  },
+  {
+    "slug": "events-live-experiences",
+    "test": "gallery-loaded",
+    "images": [
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-conference-hall-1920w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-stage-lighting-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-seminar-notes-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-podium-stage-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/posters/concert-audience-poster.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/posters/concert-confetti-poster.webp",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "slug": "events-live-experiences",
+    "test": "contact-preselection",
+    "expected": "SRV-01",
+    "selected": "SRV-01",
+    "overlayVideosPaused": true
+  },
+  {
+    "slug": "events-live-experiences",
+    "test": "ax-tree",
+    "unnamedButtons": 0,
+    "missingImageNames": 0
+  },
+  {
+    "slug": "events-live-experiences",
+    "test": "reduced-motion",
+    "videos": 0,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [],
+    "pills": [
+      {
+        "text": "Corporate & Public Events",
+        "x": 1113.1646728515625,
+        "right": 1329.5072021484375,
+        "y": 246.85614013671875
+      },
+      {
+        "text": "Concept to Ground",
+        "x": 123.81913757324219,
+        "right": 293.89959716796875,
+        "y": 425.0400085449219
+      }
+    ]
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "test": "document-entry-intro",
+    "present": true
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "test": "category-expand",
+    "open": "true"
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "test": "exhib-manual-stage",
+    "selected": "true"
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "test": "gallery-loaded",
+    "images": [
+      {
+        "url": "http://127.0.0.1:4179/assets/service-media/exhibition-hall-1920w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-conference-seating-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-networking-hall-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-stage-lighting-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/service-media/business-meeting-poster.webp",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "test": "contact-preselection",
+    "expected": "SRV-02",
+    "selected": "SRV-02",
+    "overlayVideosPaused": true
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "test": "ax-tree",
+    "unnamedButtons": 0,
+    "missingImageNames": 0
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "test": "reduced-motion",
+    "videos": 0,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [],
+    "pills": [
+      {
+        "text": "Design",
+        "x": 1243.9566650390625,
+        "right": 1329.9964599609375,
+        "y": 254.855712890625
+      },
+      {
+        "text": "Fabrication",
+        "x": 123.6155014038086,
+        "right": 239.46263122558594,
+        "y": 428.3695068359375
+      },
+      {
+        "text": "Installation",
+        "x": 352.2691650390625,
+        "right": 464.6527099609375,
+        "y": 331.45233154296875
+      }
+    ]
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "test": "document-entry-intro",
+    "present": true
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "test": "category-expand",
+    "open": "true"
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "test": "exp-manual-stage",
+    "selected": "true"
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "test": "gallery-loaded",
+    "images": [
+      {
+        "url": "http://127.0.0.1:4179/assets/service-media/participation-1920w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-networking-hall-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-seminar-notes-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/service-media/exhibition-hall-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/service-media/participation-poster.webp",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "test": "contact-preselection",
+    "expected": "SRV-03",
+    "selected": "SRV-03",
+    "overlayVideosPaused": true
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "test": "ax-tree",
+    "unnamedButtons": 0,
+    "missingImageNames": 0
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "test": "reduced-motion",
+    "videos": 0,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [],
+    "pills": [
+      {
+        "text": "Brand Experiences",
+        "x": 1164.2237548828125,
+        "right": 1329.6981201171875,
+        "y": 249.97903442382812
+      },
+      {
+        "text": "Audience Engagement",
+        "x": 123.8979263305664,
+        "right": 314.96146392822266,
+        "y": 423.7518310546875
+      },
+      {
+        "text": "Activations",
+        "x": 338.0216064453125,
+        "right": 452.4158935546875,
+        "y": 331.38201904296875
+      }
+    ]
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "test": "document-entry-intro",
+    "present": true
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "test": "category-expand",
+    "open": "true"
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "test": "mice-manual-stage",
+    "selected": "true"
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "test": "gallery-loaded",
+    "images": [
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-meeting-circle-1920w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-conference-hall-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-networking-hall-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-conference-seating-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/service-media/business-meeting-poster.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/posters/gala-party-poster.webp",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "test": "contact-preselection",
+    "expected": "SRV-04",
+    "selected": "SRV-04",
+    "overlayVideosPaused": true
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "test": "ax-tree",
+    "unnamedButtons": 0,
+    "missingImageNames": 0
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "test": "reduced-motion",
+    "videos": 0,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [],
+    "pills": [
+      {
+        "text": "Meetings",
+        "x": 1171.352783203125,
+        "right": 1272.490966796875,
+        "y": 223.15652465820312
+      },
+      {
+        "text": "Incentives",
+        "x": 102.76384735107422,
+        "right": 210.79864501953125,
+        "y": 318.1199951171875
+      },
+      {
+        "text": "Conferences",
+        "x": 394.8051452636719,
+        "right": 520.1011352539062,
+        "y": 429.8028869628906
+      },
+      {
+        "text": "Exhibitions",
+        "x": 1230.83203125,
+        "right": 1343.48046875,
+        "y": 432.0680847167969
+      }
+    ]
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "test": "document-entry-intro",
+    "present": true
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "test": "category-expand",
+    "open": "true"
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "test": "gallery-loaded",
+    "images": [
+      {
+        "url": "http://127.0.0.1:4179/assets/service-media/wedding-mandap-1920w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/images/weddings/indian-wedding-stage-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-banquet-decor-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/posters/ornate-event-venue-poster.webp",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "test": "contact-preselection",
+    "expected": "SRV-05",
+    "selected": "SRV-05",
+    "overlayVideosPaused": true
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "test": "ax-tree",
+    "unnamedButtons": 0,
+    "missingImageNames": 0
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "test": "reduced-motion",
+    "videos": 0,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [],
+    "pills": [
+      {
+        "text": "Wedding Celebrations",
+        "x": 1140.484375,
+        "right": 1329.609375,
+        "y": 248.52706909179688
+      },
+      {
+        "text": "Personal Moments",
+        "x": 123.7968978881836,
+        "right": 287.95311737060547,
+        "y": 425.4037170410156
+      }
+    ]
+  },
+  {
+    "slug": "sports-entertainment",
+    "test": "document-entry-intro",
+    "present": true
+  },
+  {
+    "slug": "sports-entertainment",
+    "test": "category-expand",
+    "open": "true"
+  },
+  {
+    "slug": "sports-entertainment",
+    "test": "gallery-loaded",
+    "images": [
+      {
+        "url": "http://127.0.0.1:4179/assets/images/sports-entertainment/hyderabad-cricket-stadium-1920w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-stage-lighting-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/posters/overhead-outdoor-concert-poster.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/posters/concert-confetti-poster.webp",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "slug": "sports-entertainment",
+    "test": "contact-preselection",
+    "expected": "SRV-06",
+    "selected": "SRV-06",
+    "overlayVideosPaused": true
+  },
+  {
+    "slug": "sports-entertainment",
+    "test": "ax-tree",
+    "unnamedButtons": 0,
+    "missingImageNames": 0
+  },
+  {
+    "slug": "sports-entertainment",
+    "test": "reduced-motion",
+    "videos": 0,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [],
+    "pills": [
+      {
+        "text": "Sports & Live Entertainment",
+        "x": 1100.4000244140625,
+        "right": 1329.4593505859375,
+        "y": 246.07540893554688
+      },
+      {
+        "text": "Audience Energy",
+        "x": 123.75753021240234,
+        "right": 277.4299850463867,
+        "y": 426.0473327636719
+      }
+    ]
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "test": "document-entry-intro",
+    "present": true
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "test": "category-expand",
+    "open": "true"
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "test": "gallery-loaded",
+    "images": [
+      {
+        "url": "http://127.0.0.1:4179/assets/posters/dj-led-stage-poster.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-podium-stage-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/images/events/corporate-event-auditorium-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-stage-lighting-1280w.webp",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "test": "contact-preselection",
+    "expected": "SRV-07",
+    "selected": "SRV-07",
+    "overlayVideosPaused": true
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "test": "ax-tree",
+    "unnamedButtons": 0,
+    "missingImageNames": 0
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "test": "reduced-motion",
+    "videos": 0,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [],
+    "pills": [
+      {
+        "text": "Event Visuals",
+        "x": 1200.587646484375,
+        "right": 1329.834228515625,
+        "y": 252.20315551757812
+      },
+      {
+        "text": "Integrated Communication",
+        "x": 124.0079345703125,
+        "right": 344.3670654296875,
+        "y": 421.95330810546875
+      }
+    ]
+  },
+  {
+    "slug": "pr-media-engagement",
+    "test": "document-entry-intro",
+    "present": true
+  },
+  {
+    "slug": "pr-media-engagement",
+    "test": "category-expand",
+    "open": "true"
+  },
+  {
+    "slug": "pr-media-engagement",
+    "test": "gallery-loaded",
+    "images": [
+      {
+        "url": "http://127.0.0.1:4179/assets/service-media/press-briefing-poster.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-press-briefing-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-podium-stage-1280w.webp",
+        "loaded": true
+      },
+      {
+        "url": "http://127.0.0.1:4179/assets/visual-upgrade/photography/photo-seminar-notes-1280w.webp",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "slug": "pr-media-engagement",
+    "test": "contact-preselection",
+    "expected": "SRV-08",
+    "selected": "SRV-08",
+    "overlayVideosPaused": true
+  },
+  {
+    "slug": "pr-media-engagement",
+    "test": "ax-tree",
+    "unnamedButtons": 0,
+    "missingImageNames": 0
+  },
+  {
+    "slug": "pr-media-engagement",
+    "test": "reduced-motion",
+    "videos": 0,
+    "h1": 1,
+    "footer": 1,
+    "overflow": false,
+    "locked": false,
+    "intro": false,
+    "detached": 0,
+    "duplicates": [],
+    "orphanedObservers": 0,
+    "triggers": [],
+    "pills": [
+      {
+        "text": "Press Interactions",
+        "x": 1168.878173828125,
+        "right": 1329.715576171875,
+        "y": 250.2637176513672
+      },
+      {
+        "text": "Communication Coordination",
+        "x": 124.07414245605469,
+        "right": 362.06646728515625,
+        "y": 420.8707275390625
+      }
+    ]
+  },
+  {
+    "test": "actual-refresh-replays",
+    "present": true
+  }
+]

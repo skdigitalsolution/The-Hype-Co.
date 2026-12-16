@@ -1,0 +1,130 @@
+{
+  "codeChecks": true,
+  "viewports": {
+    "chrome": {
+      "sizes": 15,
+      "samples": 75,
+      "noOverflow": true,
+      "noBrokenLoadedImages": true
+    },
+    "edge": {
+      "sizes": 15,
+      "samples": 75,
+      "noOverflow": true,
+      "noBrokenLoadedImages": true
+    }
+  },
+  "workInteractions": {
+    "chrome": {
+      "failures": [],
+      "errors": 0,
+      "repeatedAllVisible": 1
+    },
+    "edge": {
+      "failures": [],
+      "errors": 0,
+      "repeatedAllVisible": 1
+    }
+  },
+  "routeCycles": {
+    "chrome": {
+      "transitions": 120,
+      "noDuplicateTriggers": true,
+      "noDetachedTriggers": true,
+      "noOrphanedObservers": true,
+      "noStaleLocks": true,
+      "noReplay": true,
+      "footers": [
+        1
+      ],
+      "lenis": [
+        1
+      ]
+    },
+    "edge": {
+      "transitions": 120,
+      "noDuplicateTriggers": true,
+      "noDetachedTriggers": true,
+      "noOrphanedObservers": true,
+      "noStaleLocks": true,
+      "noReplay": true,
+      "footers": [
+        1
+      ],
+      "lenis": [
+        1
+      ]
+    }
+  },
+  "allEightEnquiries": true,
+  "priorJourneyControls": true,
+  "noInitialVideoDownloads": true,
+  "noPrivateDistFiles": true,
+  "criticalSourcesPreserved": true,
+  "galleryPhotos": 16,
+  "galleryVideos": 5,
+  "heroAdditionalPhoto": 1,
+  "verifiedPortfolio": "Blocked — Client Content Required",
+  "phase25PartialPreserved": true,
+  "historicalMetadataGaps": [
+    {
+      "assetId": "PHOTO-STAGE-PREP",
+      "missing": [
+        "downloadDate"
+      ]
+    },
+    {
+      "assetId": "PHOTO-CONF-HALL",
+      "missing": [
+        "downloadDate"
+      ]
+    },
+    {
+      "assetId": "PHOTO-CONCERT-ARENA",
+      "missing": [
+        "creator",
+        "downloadDate"
+      ]
+    },
+    {
+      "assetId": "PHOTO-SPORTS-STADIUM",
+      "missing": [
+        "creator",
+        "downloadDate"
+      ]
+    },
+    {
+      "assetId": "PHOTO-MEETING-CIRCLE",
+      "missing": [
+        "downloadDate"
+      ]
+    },
+    {
+      "assetId": "VID-19",
+      "missing": [
+        "creator",
+        "downloadDate"
+      ]
+    },
+    {
+      "assetId": "PHOTO-PRESS",
+      "missing": [
+        "downloadDate"
+      ]
+    },
+    {
+      "assetId": "PHOTO-STAGE-RIG",
+      "missing": [
+        "downloadDate"
+      ]
+    },
+    {
+      "assetId": "PHOTO-SOUND-CONSOLE",
+      "missing": [
+        "creator",
+        "downloadDate"
+      ]
+    }
+  ],
+  "documentsPresent": true
+}

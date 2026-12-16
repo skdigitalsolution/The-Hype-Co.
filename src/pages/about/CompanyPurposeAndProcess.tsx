@@ -1,49 +1,110 @@
-﻿import { useRef } from 'react';
+import { useRef } from 'react';
 import { gsap, useGSAP } from '@/animations/core/gsap';
-import { UPGRADED_PHOTO_REGISTRY, getUpgradedPhotoSrcSet } from '@/data/assets';
-import type { UpgradedPhotoId } from '@/types/media';
+import {
+  IMAGE_REGISTRY,
+  UPGRADED_PHOTO_REGISTRY,
+  VIDEO_REGISTRY,
+  getImageSrcSet,
+  getUpgradedPhotoSrcSet,
+} from '@/data/assets';
+import type { CanonicalImageId, UpgradedPhotoId, VideoAssetId } from '@/types/media';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { useInteraction } from '@/hooks/useInteraction';
 
-const stages: readonly { title: string; copy: string; photo: UpgradedPhotoId }[] = [
+type ProcessMediaRef =
+  | { kind: 'upgraded'; id: UpgradedPhotoId }
+  | { kind: 'client-image'; id: CanonicalImageId; alt?: string }
+  | { kind: 'client-poster'; id: VideoAssetId; alt: string };
+
+const stages: readonly {
+  title: string;
+  copy: string;
+  caption: string;
+  media: ProcessMediaRef;
+}[] = [
   {
     title: 'Concept Planning',
     copy: 'Understand the event purpose, audience, requirements and agreed scope.',
-    photo: 'PHOTO-SEMINAR',
+    caption: 'Illustrative planning seminar environment.',
+    media: { kind: 'upgraded', id: 'PHOTO-SEMINAR' },
   },
   {
     title: 'Designing',
     copy: 'Develop creative concepts, layouts and a visual direction suited to the brief.',
-    photo: 'PHOTO-CLEAN-BOOTH',
+    caption: 'Illustrative modular booth and layout environment.',
+    media: { kind: 'upgraded', id: 'PHOTO-CLEAN-BOOTH' },
   },
   {
     title: 'Production',
     copy: 'Coordinate confirmed fabrication, branding, media and production requirements.',
-    photo: 'PHOTO-STAGE-RIG',
+    caption: 'Illustrative production rigging and stage lighting equipment.',
+    media: { kind: 'upgraded', id: 'PHOTO-STAGE-RIG' },
   },
   {
     title: 'Execution',
     copy: 'Coordinate agreed event activities and on-ground operations.',
-    photo: 'PHOTO-CONF-HALL',
+    caption: 'Illustrative illuminated live stage environment (client-referenced stock visual).',
+    media: {
+      kind: 'client-poster',
+      id: 'VID-13',
+      alt: 'Illuminated event stage lighting and scenic venue ceiling architecture',
+    },
   },
   {
     title: 'Final Delivery',
     copy: 'Complete the agreed event scope and remaining coordination requirements.',
-    photo: 'PHOTO-NETWORKING',
+    caption: 'Illustrative guest networking and close-out environment.',
+    media: { kind: 'upgraded', id: 'PHOTO-NETWORKING' },
   },
 ];
 
-function Photo({ id, sizes }: { id: UpgradedPhotoId; sizes: string }) {
-  const photo = UPGRADED_PHOTO_REGISTRY[id];
+function ProcessMedia({
+  media,
+  sizes,
+  eager = false,
+}: {
+  media: ProcessMediaRef;
+  sizes: string;
+  eager?: boolean;
+}) {
+  if (media.kind === 'client-image') {
+    const img = IMAGE_REGISTRY[media.id];
+    return (
+      <img
+        src={img.variants[768].url}
+        srcSet={getImageSrcSet(media.id)}
+        sizes={sizes}
+        width={img.variants[768].width}
+        height={img.variants[768].height}
+        alt={media.alt ?? img.altTemplate}
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
+      />
+    );
+  }
+  if (media.kind === 'client-poster') {
+    const vid = VIDEO_REGISTRY[media.id];
+    return (
+      <img
+        src={vid.posterUrl}
+        width={vid.posterWidth}
+        height={vid.posterHeight}
+        alt={media.alt}
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
+      />
+    );
+  }
+  const photo = UPGRADED_PHOTO_REGISTRY[media.id];
   return (
     <img
       src={photo.variants[768].url}
-      srcSet={getUpgradedPhotoSrcSet(id)}
+      srcSet={getUpgradedPhotoSrcSet(media.id)}
       sizes={sizes}
       width={photo.variants[768].width}
       height={photo.variants[768].height}
       alt={photo.alt}
-      loading="lazy"
+      loading={eager ? 'eager' : 'lazy'}
       decoding="async"
     />
   );
@@ -99,10 +160,17 @@ export function CompanyPurposeAndProcess() {
         </h2>
         <div className="about-purpose-grid">
           <figure data-company-panel>
-            <Photo id="PHOTO-STAGE-RIG" sizes="(max-width: 767px) 90vw, 45vw" />
+            <ProcessMedia
+              media={{
+                kind: 'client-image',
+                id: 'IMG-01',
+                alt: 'Corporate auditorium audience seated beneath blue stage lighting',
+              }}
+              sizes="(max-width: 767px) 90vw, 45vw"
+            />
             <figcaption className="about-caption">
-              Production equipment and stage lighting. Licensed illustrative photography, not a Hype
-              Co. project or team.
+              Corporate auditorium setting illustrating large-scale live coordination.
+              Client-referenced licensed stock photography, not a Hype Co. project or team.
             </figcaption>
           </figure>
           <div>
@@ -163,10 +231,8 @@ export function CompanyPurposeAndProcess() {
                 </div>
               </div>
               <figure>
-                <Photo id={stage.photo} sizes="(max-width: 767px) 88vw, 34vw" />
-                <figcaption className="about-caption">
-                  Illustrative {i === 2 ? 'production equipment' : 'event environment'}.
-                </figcaption>
+                <ProcessMedia media={stage.media} sizes="(max-width: 767px) 88vw, 34vw" />
+                <figcaption className="about-caption">{stage.caption}</figcaption>
               </figure>
             </li>
           ))}

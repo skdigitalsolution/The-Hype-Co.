@@ -1,0 +1,1561 @@
+{
+  "lifecycle": {
+    "chrome": {
+      "transitions": 120,
+      "duplicateIds": [],
+      "detached": [],
+      "orphaned": [],
+      "locks": [],
+      "replays": [],
+      "broken": [],
+      "footers": [
+        1
+      ],
+      "lenis": [
+        1
+      ],
+      "nestedMasks": []
+    },
+    "edge": {
+      "transitions": 120,
+      "duplicateIds": [],
+      "detached": [],
+      "orphaned": [],
+      "locks": [],
+      "replays": [],
+      "broken": [],
+      "footers": [
+        1
+      ],
+      "lenis": [
+        1
+      ],
+      "nestedMasks": []
+    }
+  },
+  "viewports": {
+    "chrome": {
+      "samples": 75,
+      "viewports": 15,
+      "overflow": [],
+      "broken": []
+    },
+    "edge": {
+      "samples": 75,
+      "viewports": 15,
+      "overflow": [],
+      "broken": []
+    }
+  },
+  "interactions": {
+    "chrome": {
+      "rows": [
+        {
+          "name": "initial-videos-not-mounted",
+          "actual": 0,
+          "expected": 0
+        },
+        {
+          "name": "filter-all-all",
+          "actual": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "business-motion",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-motion",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "concert-motion",
+            "media-interview",
+            "floral-detail",
+            "led-motion",
+            "microphone",
+            "rigging",
+            "sound",
+            "press-motion",
+            "wedding-preparation",
+            "camera-crew"
+          ],
+          "expected": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "business-motion",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-motion",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "concert-motion",
+            "media-interview",
+            "floral-detail",
+            "led-motion",
+            "microphone",
+            "rigging",
+            "sound",
+            "press-motion",
+            "wedding-preparation",
+            "camera-crew"
+          ]
+        },
+        {
+          "name": "filter-all-photo",
+          "actual": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "media-interview",
+            "floral-detail",
+            "microphone",
+            "rigging",
+            "sound",
+            "wedding-preparation",
+            "camera-crew"
+          ],
+          "expected": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "media-interview",
+            "floral-detail",
+            "microphone",
+            "rigging",
+            "sound",
+            "wedding-preparation",
+            "camera-crew"
+          ]
+        },
+        {
+          "name": "filter-all-video",
+          "actual": [
+            "business-motion",
+            "wedding-motion",
+            "concert-motion",
+            "led-motion",
+            "press-motion"
+          ],
+          "expected": [
+            "business-motion",
+            "wedding-motion",
+            "concert-motion",
+            "led-motion",
+            "press-motion"
+          ]
+        },
+        {
+          "name": "filter-corporate-events-all",
+          "actual": [
+            "conference",
+            "business-motion"
+          ],
+          "expected": [
+            "conference",
+            "business-motion"
+          ]
+        },
+        {
+          "name": "filter-corporate-events-photo",
+          "actual": [
+            "conference"
+          ],
+          "expected": [
+            "conference"
+          ]
+        },
+        {
+          "name": "filter-corporate-events-video",
+          "actual": [
+            "business-motion"
+          ],
+          "expected": [
+            "business-motion"
+          ]
+        },
+        {
+          "name": "filter-exhibitions-all",
+          "actual": [
+            "exhibition"
+          ],
+          "expected": [
+            "exhibition"
+          ]
+        },
+        {
+          "name": "filter-exhibitions-photo",
+          "actual": [
+            "exhibition"
+          ],
+          "expected": [
+            "exhibition"
+          ]
+        },
+        {
+          "name": "filter-exhibitions-video",
+          "actual": [],
+          "expected": []
+        },
+        {
+          "name": "filter-weddings-all",
+          "actual": [
+            "mandap",
+            "wedding-motion",
+            "wedding-table",
+            "floral-detail"
+          ],
+          "expected": [
+            "mandap",
+            "wedding-motion",
+            "wedding-table",
+            "floral-detail"
+          ]
+        },
+        {
+          "name": "filter-weddings-photo",
+          "actual": [
+            "mandap",
+            "wedding-table",
+            "floral-detail"
+          ],
+          "expected": [
+            "mandap",
+            "wedding-table",
+            "floral-detail"
+          ]
+        },
+        {
+          "name": "filter-weddings-video",
+          "actual": [
+            "wedding-motion"
+          ],
+          "expected": [
+            "wedding-motion"
+          ]
+        },
+        {
+          "name": "filter-brand-activations-all",
+          "actual": [
+            "participation"
+          ],
+          "expected": [
+            "participation"
+          ]
+        },
+        {
+          "name": "filter-brand-activations-photo",
+          "actual": [
+            "participation"
+          ],
+          "expected": [
+            "participation"
+          ]
+        },
+        {
+          "name": "filter-brand-activations-video",
+          "actual": [],
+          "expected": []
+        },
+        {
+          "name": "filter-concerts-all",
+          "actual": [
+            "concert-arena",
+            "concert-motion"
+          ],
+          "expected": [
+            "concert-arena",
+            "concert-motion"
+          ]
+        },
+        {
+          "name": "filter-concerts-photo",
+          "actual": [
+            "concert-arena"
+          ],
+          "expected": [
+            "concert-arena"
+          ]
+        },
+        {
+          "name": "filter-concerts-video",
+          "actual": [
+            "concert-motion"
+          ],
+          "expected": [
+            "concert-motion"
+          ]
+        },
+        {
+          "name": "filter-sports-all",
+          "actual": [
+            "stadium"
+          ],
+          "expected": [
+            "stadium"
+          ]
+        },
+        {
+          "name": "filter-sports-photo",
+          "actual": [
+            "stadium"
+          ],
+          "expected": [
+            "stadium"
+          ]
+        },
+        {
+          "name": "filter-sports-video",
+          "actual": [],
+          "expected": []
+        },
+        {
+          "name": "filter-mice-all",
+          "actual": [
+            "meeting-room"
+          ],
+          "expected": [
+            "meeting-room"
+          ]
+        },
+        {
+          "name": "filter-mice-photo",
+          "actual": [
+            "meeting-room"
+          ],
+          "expected": [
+            "meeting-room"
+          ]
+        },
+        {
+          "name": "filter-mice-video",
+          "actual": [],
+          "expected": []
+        },
+        {
+          "name": "filter-digital-all",
+          "actual": [
+            "multimedia",
+            "led-motion"
+          ],
+          "expected": [
+            "multimedia",
+            "led-motion"
+          ]
+        },
+        {
+          "name": "filter-digital-photo",
+          "actual": [
+            "multimedia"
+          ],
+          "expected": [
+            "multimedia"
+          ]
+        },
+        {
+          "name": "filter-digital-video",
+          "actual": [
+            "led-motion"
+          ],
+          "expected": [
+            "led-motion"
+          ]
+        },
+        {
+          "name": "filter-pr-all",
+          "actual": [
+            "media-interview",
+            "microphone",
+            "press-motion"
+          ],
+          "expected": [
+            "media-interview",
+            "microphone",
+            "press-motion"
+          ]
+        },
+        {
+          "name": "filter-pr-photo",
+          "actual": [
+            "media-interview",
+            "microphone"
+          ],
+          "expected": [
+            "media-interview",
+            "microphone"
+          ]
+        },
+        {
+          "name": "filter-pr-video",
+          "actual": [
+            "press-motion"
+          ],
+          "expected": [
+            "press-motion"
+          ]
+        },
+        {
+          "name": "filter-behind-the-scenes-all",
+          "actual": [
+            "rigging",
+            "sound",
+            "wedding-preparation",
+            "camera-crew"
+          ],
+          "expected": [
+            "rigging",
+            "sound",
+            "wedding-preparation",
+            "camera-crew"
+          ]
+        },
+        {
+          "name": "filter-behind-the-scenes-photo",
+          "actual": [
+            "rigging",
+            "sound",
+            "wedding-preparation",
+            "camera-crew"
+          ],
+          "expected": [
+            "rigging",
+            "sound",
+            "wedding-preparation",
+            "camera-crew"
+          ]
+        },
+        {
+          "name": "filter-behind-the-scenes-video",
+          "actual": [],
+          "expected": []
+        },
+        {
+          "name": "rapid-final",
+          "actual": [],
+          "expected": []
+        },
+        {
+          "name": "repeated-all",
+          "actual": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "business-motion",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-motion",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "concert-motion",
+            "media-interview",
+            "floral-detail",
+            "led-motion",
+            "microphone",
+            "rigging",
+            "sound",
+            "press-motion",
+            "wedding-preparation",
+            "camera-crew"
+          ],
+          "expected": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "business-motion",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-motion",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "concert-motion",
+            "media-interview",
+            "floral-detail",
+            "led-motion",
+            "microphone",
+            "rigging",
+            "sound",
+            "press-motion",
+            "wedding-preparation",
+            "camera-crew"
+          ]
+        },
+        {
+          "name": "repeated-all-visible",
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "focus-on-open",
+          "actual": "Close media preview",
+          "expected": "Close media preview"
+        },
+        {
+          "name": "lightbox-lock",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "arrow-next",
+          "actual": "Spaces to discover",
+          "expected": "Spaces to discover"
+        },
+        {
+          "name": "previous",
+          "actual": "A room for ideas",
+          "expected": "A room for ideas"
+        },
+        {
+          "name": "trap-back",
+          "actual": "Next media",
+          "expected": "Next media"
+        },
+        {
+          "name": "trap-forward",
+          "actual": "Close media preview",
+          "expected": "Close media preview"
+        },
+        {
+          "name": "restored-focus",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "unlocked-after-close",
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "videos-still-deferred",
+          "actual": 0,
+          "expected": 0
+        },
+        {
+          "name": "video-single-0",
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "video-name-0",
+          "actual": "Conversations in motion",
+          "expected": "Conversations in motion"
+        },
+        {
+          "name": "video-single-1",
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "video-name-1",
+          "actual": "Celebration in motion",
+          "expected": "Celebration in motion"
+        },
+        {
+          "name": "video-single-2",
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "video-name-2",
+          "actual": "Energy after dark",
+          "expected": "Energy after dark"
+        },
+        {
+          "name": "video-single-3",
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "video-name-3",
+          "actual": "A visual rhythm",
+          "expected": "A visual rhythm"
+        },
+        {
+          "name": "video-single-4",
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "video-name-4",
+          "actual": "In conversation",
+          "expected": "In conversation"
+        },
+        {
+          "name": "hidden-paused",
+          "actual": {
+            "hidden": true,
+            "playing": 0
+          },
+          "expected": {
+            "hidden": true,
+            "playing": 0
+          }
+        },
+        {
+          "name": "pause-preference-retained",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "contact-service",
+          "actual": "SRV-08",
+          "expected": "SRV-08"
+        },
+        {
+          "name": "handoff-lock-owned",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "handoff-focus-restored",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "route-close",
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "route-unlocked",
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "history-back",
+          "actual": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "business-motion",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-motion",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "concert-motion",
+            "media-interview",
+            "floral-detail",
+            "led-motion",
+            "microphone",
+            "rigging",
+            "sound",
+            "press-motion",
+            "wedding-preparation",
+            "camera-crew"
+          ],
+          "expected": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "business-motion",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-motion",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "concert-motion",
+            "media-interview",
+            "floral-detail",
+            "led-motion",
+            "microphone",
+            "rigging",
+            "sound",
+            "press-motion",
+            "wedding-preparation",
+            "camera-crew"
+          ]
+        },
+        {
+          "name": "resize-open",
+          "actual": {
+            "width": 545.265625,
+            "height": 307.1875,
+            "viewport": [
+              568,
+              320
+            ],
+            "overflow": false
+          }
+        },
+        {
+          "name": "touch-filter",
+          "actual": [
+            "exhibition"
+          ],
+          "expected": [
+            "exhibition"
+          ]
+        },
+        {
+          "name": "keyboard-filter",
+          "actual": [
+            "conference",
+            "business-motion"
+          ],
+          "expected": [
+            "conference",
+            "business-motion"
+          ]
+        },
+        {
+          "name": "reduced-poster",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "ax-unnamed",
+          "actual": 0
+        }
+      ],
+      "failures": [],
+      "errors": []
+    },
+    "edge": {
+      "rows": [
+        {
+          "name": "initial-videos-not-mounted",
+          "actual": 0,
+          "expected": 0
+        },
+        {
+          "name": "filter-all-all",
+          "actual": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "business-motion",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-motion",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "concert-motion",
+            "media-interview",
+            "floral-detail",
+            "led-motion",
+            "microphone",
+            "rigging",
+            "sound",
+            "press-motion",
+            "wedding-preparation",
+            "camera-crew"
+          ],
+          "expected": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "business-motion",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-motion",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "concert-motion",
+            "media-interview",
+            "floral-detail",
+            "led-motion",
+            "microphone",
+            "rigging",
+            "sound",
+            "press-motion",
+            "wedding-preparation",
+            "camera-crew"
+          ]
+        },
+        {
+          "name": "filter-all-photo",
+          "actual": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "media-interview",
+            "floral-detail",
+            "microphone",
+            "rigging",
+            "sound",
+            "wedding-preparation",
+            "camera-crew"
+          ],
+          "expected": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "media-interview",
+            "floral-detail",
+            "microphone",
+            "rigging",
+            "sound",
+            "wedding-preparation",
+            "camera-crew"
+          ]
+        },
+        {
+          "name": "filter-all-video",
+          "actual": [
+            "business-motion",
+            "wedding-motion",
+            "concert-motion",
+            "led-motion",
+            "press-motion"
+          ],
+          "expected": [
+            "business-motion",
+            "wedding-motion",
+            "concert-motion",
+            "led-motion",
+            "press-motion"
+          ]
+        },
+        {
+          "name": "filter-corporate-events-all",
+          "actual": [
+            "conference",
+            "business-motion"
+          ],
+          "expected": [
+            "conference",
+            "business-motion"
+          ]
+        },
+        {
+          "name": "filter-corporate-events-photo",
+          "actual": [
+            "conference"
+          ],
+          "expected": [
+            "conference"
+          ]
+        },
+        {
+          "name": "filter-corporate-events-video",
+          "actual": [
+            "business-motion"
+          ],
+          "expected": [
+            "business-motion"
+          ]
+        },
+        {
+          "name": "filter-exhibitions-all",
+          "actual": [
+            "exhibition"
+          ],
+          "expected": [
+            "exhibition"
+          ]
+        },
+        {
+          "name": "filter-exhibitions-photo",
+          "actual": [
+            "exhibition"
+          ],
+          "expected": [
+            "exhibition"
+          ]
+        },
+        {
+          "name": "filter-exhibitions-video",
+          "actual": [],
+          "expected": []
+        },
+        {
+          "name": "filter-weddings-all",
+          "actual": [
+            "mandap",
+            "wedding-motion",
+            "wedding-table",
+            "floral-detail"
+          ],
+          "expected": [
+            "mandap",
+            "wedding-motion",
+            "wedding-table",
+            "floral-detail"
+          ]
+        },
+        {
+          "name": "filter-weddings-photo",
+          "actual": [
+            "mandap",
+            "wedding-table",
+            "floral-detail"
+          ],
+          "expected": [
+            "mandap",
+            "wedding-table",
+            "floral-detail"
+          ]
+        },
+        {
+          "name": "filter-weddings-video",
+          "actual": [
+            "wedding-motion"
+          ],
+          "expected": [
+            "wedding-motion"
+          ]
+        },
+        {
+          "name": "filter-brand-activations-all",
+          "actual": [
+            "participation"
+          ],
+          "expected": [
+            "participation"
+          ]
+        },
+        {
+          "name": "filter-brand-activations-photo",
+          "actual": [
+            "participation"
+          ],
+          "expected": [
+            "participation"
+          ]
+        },
+        {
+          "name": "filter-brand-activations-video",
+          "actual": [],
+          "expected": []
+        },
+        {
+          "name": "filter-concerts-all",
+          "actual": [
+            "concert-arena",
+            "concert-motion"
+          ],
+          "expected": [
+            "concert-arena",
+            "concert-motion"
+          ]
+        },
+        {
+          "name": "filter-concerts-photo",
+          "actual": [
+            "concert-arena"
+          ],
+          "expected": [
+            "concert-arena"
+          ]
+        },
+        {
+          "name": "filter-concerts-video",
+          "actual": [
+            "concert-motion"
+          ],
+          "expected": [
+            "concert-motion"
+          ]
+        },
+        {
+          "name": "filter-sports-all",
+          "actual": [
+            "stadium"
+          ],
+          "expected": [
+            "stadium"
+          ]
+        },
+        {
+          "name": "filter-sports-photo",
+          "actual": [
+            "stadium"
+          ],
+          "expected": [
+            "stadium"
+          ]
+        },
+        {
+          "name": "filter-sports-video",
+          "actual": [],
+          "expected": []
+        },
+        {
+          "name": "filter-mice-all",
+          "actual": [
+            "meeting-room"
+          ],
+          "expected": [
+            "meeting-room"
+          ]
+        },
+        {
+          "name": "filter-mice-photo",
+          "actual": [
+            "meeting-room"
+          ],
+          "expected": [
+            "meeting-room"
+          ]
+        },
+        {
+          "name": "filter-mice-video",
+          "actual": [],
+          "expected": []
+        },
+        {
+          "name": "filter-digital-all",
+          "actual": [
+            "multimedia",
+            "led-motion"
+          ],
+          "expected": [
+            "multimedia",
+            "led-motion"
+          ]
+        },
+        {
+          "name": "filter-digital-photo",
+          "actual": [
+            "multimedia"
+          ],
+          "expected": [
+            "multimedia"
+          ]
+        },
+        {
+          "name": "filter-digital-video",
+          "actual": [
+            "led-motion"
+          ],
+          "expected": [
+            "led-motion"
+          ]
+        },
+        {
+          "name": "filter-pr-all",
+          "actual": [
+            "media-interview",
+            "microphone",
+            "press-motion"
+          ],
+          "expected": [
+            "media-interview",
+            "microphone",
+            "press-motion"
+          ]
+        },
+        {
+          "name": "filter-pr-photo",
+          "actual": [
+            "media-interview",
+            "microphone"
+          ],
+          "expected": [
+            "media-interview",
+            "microphone"
+          ]
+        },
+        {
+          "name": "filter-pr-video",
+          "actual": [
+            "press-motion"
+          ],
+          "expected": [
+            "press-motion"
+          ]
+        },
+        {
+          "name": "filter-behind-the-scenes-all",
+          "actual": [
+            "rigging",
+            "sound",
+            "wedding-preparation",
+            "camera-crew"
+          ],
+          "expected": [
+            "rigging",
+            "sound",
+            "wedding-preparation",
+            "camera-crew"
+          ]
+        },
+        {
+          "name": "filter-behind-the-scenes-photo",
+          "actual": [
+            "rigging",
+            "sound",
+            "wedding-preparation",
+            "camera-crew"
+          ],
+          "expected": [
+            "rigging",
+            "sound",
+            "wedding-preparation",
+            "camera-crew"
+          ]
+        },
+        {
+          "name": "filter-behind-the-scenes-video",
+          "actual": [],
+          "expected": []
+        },
+        {
+          "name": "rapid-final",
+          "actual": [],
+          "expected": []
+        },
+        {
+          "name": "repeated-all",
+          "actual": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "business-motion",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-motion",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "concert-motion",
+            "media-interview",
+            "floral-detail",
+            "led-motion",
+            "microphone",
+            "rigging",
+            "sound",
+            "press-motion",
+            "wedding-preparation",
+            "camera-crew"
+          ],
+          "expected": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "business-motion",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-motion",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "concert-motion",
+            "media-interview",
+            "floral-detail",
+            "led-motion",
+            "microphone",
+            "rigging",
+            "sound",
+            "press-motion",
+            "wedding-preparation",
+            "camera-crew"
+          ]
+        },
+        {
+          "name": "repeated-all-visible",
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "focus-on-open",
+          "actual": "Close media preview",
+          "expected": "Close media preview"
+        },
+        {
+          "name": "lightbox-lock",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "arrow-next",
+          "actual": "Spaces to discover",
+          "expected": "Spaces to discover"
+        },
+        {
+          "name": "previous",
+          "actual": "A room for ideas",
+          "expected": "A room for ideas"
+        },
+        {
+          "name": "trap-back",
+          "actual": "Next media",
+          "expected": "Next media"
+        },
+        {
+          "name": "trap-forward",
+          "actual": "Close media preview",
+          "expected": "Close media preview"
+        },
+        {
+          "name": "restored-focus",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "unlocked-after-close",
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "videos-still-deferred",
+          "actual": 0,
+          "expected": 0
+        },
+        {
+          "name": "video-single-0",
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "video-name-0",
+          "actual": "Conversations in motion",
+          "expected": "Conversations in motion"
+        },
+        {
+          "name": "video-single-1",
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "video-name-1",
+          "actual": "Celebration in motion",
+          "expected": "Celebration in motion"
+        },
+        {
+          "name": "video-single-2",
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "video-name-2",
+          "actual": "Energy after dark",
+          "expected": "Energy after dark"
+        },
+        {
+          "name": "video-single-3",
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "video-name-3",
+          "actual": "A visual rhythm",
+          "expected": "A visual rhythm"
+        },
+        {
+          "name": "video-single-4",
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "video-name-4",
+          "actual": "In conversation",
+          "expected": "In conversation"
+        },
+        {
+          "name": "hidden-paused",
+          "actual": {
+            "hidden": true,
+            "playing": 0
+          },
+          "expected": {
+            "hidden": true,
+            "playing": 0
+          }
+        },
+        {
+          "name": "pause-preference-retained",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "contact-service",
+          "actual": "SRV-08",
+          "expected": "SRV-08"
+        },
+        {
+          "name": "handoff-lock-owned",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "handoff-focus-restored",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "route-close",
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "route-unlocked",
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "history-back",
+          "actual": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "business-motion",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-motion",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "concert-motion",
+            "media-interview",
+            "floral-detail",
+            "led-motion",
+            "microphone",
+            "rigging",
+            "sound",
+            "press-motion",
+            "wedding-preparation",
+            "camera-crew"
+          ],
+          "expected": [
+            "conference",
+            "exhibition",
+            "mandap",
+            "business-motion",
+            "participation",
+            "concert-arena",
+            "stadium",
+            "wedding-motion",
+            "wedding-table",
+            "meeting-room",
+            "multimedia",
+            "concert-motion",
+            "media-interview",
+            "floral-detail",
+            "led-motion",
+            "microphone",
+            "rigging",
+            "sound",
+            "press-motion",
+            "wedding-preparation",
+            "camera-crew"
+          ]
+        },
+        {
+          "name": "resize-open",
+          "actual": {
+            "width": 545.265625,
+            "height": 307.1875,
+            "viewport": [
+              568,
+              320
+            ],
+            "overflow": false
+          }
+        },
+        {
+          "name": "touch-filter",
+          "actual": [
+            "exhibition"
+          ],
+          "expected": [
+            "exhibition"
+          ]
+        },
+        {
+          "name": "keyboard-filter",
+          "actual": [
+            "conference",
+            "business-motion"
+          ],
+          "expected": [
+            "conference",
+            "business-motion"
+          ]
+        },
+        {
+          "name": "reduced-poster",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "ax-unnamed",
+          "actual": 0
+        }
+      ],
+      "failures": [],
+      "errors": []
+    }
+  },
+  "performance": [
+    {
+      "w": 1440,
+      "runs": 5,
+      "lcp": {
+        "min": 192,
+        "max": 392
+      },
+      "fcp": {
+        "min": 92,
+        "max": 192
+      },
+      "cls": {
+        "min": 0,
+        "max": 0.004208133131322874
+      },
+      "bytes": {
+        "min": 679181,
+        "max": 679181
+      },
+      "requests": {
+        "min": 23,
+        "max": 23
+      },
+      "images": {
+        "min": 9,
+        "max": 9
+      },
+      "videoRequests": {
+        "min": 0,
+        "max": 0
+      },
+      "playing": {
+        "min": 0,
+        "max": 0
+      },
+      "missingLcp": 0
+    },
+    {
+      "w": 390,
+      "runs": 5,
+      "lcp": {
+        "min": 172,
+        "max": 204
+      },
+      "fcp": {
+        "min": 88,
+        "max": 104
+      },
+      "cls": {
+        "min": 0,
+        "max": 0
+      },
+      "bytes": {
+        "min": 632571,
+        "max": 632571
+      },
+      "requests": {
+        "min": 23,
+        "max": 23
+      },
+      "images": {
+        "min": 9,
+        "max": 9
+      },
+      "videoRequests": {
+        "min": 0,
+        "max": 0
+      },
+      "playing": {
+        "min": 0,
+        "max": 0
+      },
+      "missingLcp": 0
+    }
+  ],
+  "sources": [
+    {
+      "path": "src/app/router.tsx",
+      "sha256": "f3ee1d8ec613e3f0e5ffe63a581a2d165aa8d3fcdf781f490acd38dfc6fc152d",
+      "unchanged": false
+    },
+    {
+      "path": "src/config/seo.ts",
+      "sha256": "e02d196b92753915fa61fa6e4c4b65f87b4116c599e18746ed7a15ccc0c973fd",
+      "unchanged": false
+    },
+    {
+      "path": "src/components/contact/ContactModal.tsx",
+      "sha256": "7a669cb7f4e8e241a009ef79c15b75a17254c4604969174c69ceb614844c9633",
+      "unchanged": true
+    },
+    {
+      "path": "src/components/layout/Header/Header.tsx",
+      "sha256": "5a1390b33e7ea7cf730e8a12cd9fe5f34f93db0af125252e7084d27533e2cd3a",
+      "unchanged": true
+    },
+    {
+      "path": "src/components/layout/Footer/Footer.tsx",
+      "sha256": "785e7d5890e5dee9226a8aa5e8fe9a81ccee268a37edca64a7f7f9393c9ac981",
+      "unchanged": true
+    },
+    {
+      "path": "src/components/layout/Preloader/Preloader.tsx",
+      "sha256": "eb4cea6840be0323798ba496b9c2a0b7c7c980f3e6a999b2aaaf761d48261a93",
+      "unchanged": true
+    },
+    {
+      "path": "src/providers/InteractionProvider.tsx",
+      "sha256": "0159ce38d6d3677d87bb779a29298461bc747c0403f890a313a4d54b1757de54",
+      "unchanged": true
+    },
+    {
+      "path": "src/pages/service-detail/digital-integrated-communication/content.ts",
+      "sha256": "b708c5f85aaf57ce1f1cddf0da2dd38dbb18addbc1d824a443f146f93819a478",
+      "unchanged": true
+    },
+    {
+      "path": "src/pages/service-detail/pr-media-engagement/content.ts",
+      "sha256": "819d750ed753d7b45112d614a71ddaa5a0e22136fde1bc91eeb5c520defe2c27",
+      "unchanged": true
+    },
+    {
+      "path": "src/data/clientProof.ts",
+      "sha256": "b86df0a8bbc618b52c917af8978d513c83e83a3eb97308bf713ec9c2043143bc",
+      "unchanged": true
+    }
+  ],
+  "routeChunks": [
+    {
+      "path": "dist/assets/WorkPage-C0HhvhE7.js",
+      "bytes": 17143
+    },
+    {
+      "path": "dist/assets/WorkPage-Dva0zJ72.css",
+      "bytes": 6695
+    }
+  ],
+  "privateDist": []
+}

@@ -1,0 +1,74 @@
+/* Keep coordinate anchors independent from the shared GSAP pill entrance. */
+.sdetail-theme-weddings-social-celebrations .sdetail-hero-pill-anchor {
+  position: absolute;
+  z-index: 2;
+  display: inline-flex;
+}
+.sdetail-theme-weddings-social-celebrations .sdetail-hero-pill-anchor-a {
+  top: 13%;
+  right: 6%;
+}
+.sdetail-theme-weddings-social-celebrations .sdetail-hero-pill-anchor-b {
+  bottom: -0.3rem;
+  left: 7%;
+}
+.sdetail-theme-weddings-social-celebrations .sdetail-hero-pill-anchor-c {
+  top: 62%;
+  left: 34%;
+}
+.sdetail-theme-weddings-social-celebrations .sdetail-hero-pill {
+  position: static;
+  margin: 0;
+}
+.sdetail-theme-weddings-social-celebrations .sdetail-hero-pill-a {
+  transform: rotate(7deg);
+}
+.sdetail-theme-weddings-social-celebrations .sdetail-hero-pill-b {
+  transform: rotate(-7deg);
+}
+.sdetail-theme-weddings-social-celebrations .sdetail-hero-pill-c {
+  transform: rotate(-4deg);
+}
+.weddings-detail-photo {
+  margin: 0;
+}
+.weddings-detail-photo > img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+.weddings-detail-photo svg {
+  width: 100%;
+  height: auto;
+  stroke: var(--color-brand-primary);
+  stroke-width: 3;
+}
+.sdetail-theme-weddings-social-celebrations .sdetail-process-card > img {
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: cover;
+}
+.sdetail-theme-weddings-social-celebrations .sdetail-process-card[data-process-current='true'] {
+  border-color: var(--color-brand-primary);
+}
+.sdetail-theme-weddings-social-celebrations
+  .sdetail-process-card[data-process-complete='true']
+  .sdetail-process-step {
+  color: var(--color-brand-black);
+}
+.sdetail-theme-weddings-social-celebrations .sdetail-related-thumbnail {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+}
+.sdetail-theme-weddings-social-celebrations .sdetail-related-thumbnail img {
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 767px) {
+  .sdetail-theme-weddings-social-celebrations .sdetail-hero-pill-anchor {
+    position: relative;
+    inset: auto;
+    display: inline-flex;
+    margin: 0.85rem 0.5rem 0 0;
+  }
+}

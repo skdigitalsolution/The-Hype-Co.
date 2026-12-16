@@ -1,0 +1,104 @@
+﻿[
+    {
+        "thumbnail":  [
+
+                      ],
+        "bytes":  14052,
+        "externalRelationships":  [
+
+                                  ],
+        "sha256":  "439E338F1F1D908F902F1B230B2563C4BBB7AE0A9579805BFD2E33BBD16AC1AD",
+        "embeddedMedia":  [
+
+                          ],
+        "file":  "THE HYPE CO..docx"
+    },
+    {
+        "thumbnail":  [
+                          "docProps/thumbnail.jpeg"
+                      ],
+        "bytes":  39711,
+        "externalRelationships":  [
+                                      {
+                                          "url":  "https://www.pexels.com/photo/people-sitting-at-event-22669860/",
+                                          "id":  "rId9",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://www.pexels.com/photo/people-standing-near-a-stall-14471096/",
+                                          "id":  "rId10",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://www.pexels.com/photo/golden-columns-and-colorful-flowers-on-stage-14395559/",
+                                          "id":  "rId11",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://www.pexels.com/photo/exciting-cricket-match-at-hyderabad-stadium-36950379/",
+                                          "id":  "rId12",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://www.pexels.com/photo/indian-media-coverage-event-in-ahmedabad-35743103/",
+                                          "id":  "rId13",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://pixabay.com/videos/party-crowd-dancers-dance-lights-236095/",
+                                          "id":  "rId14",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://pixabay.com/videos/concert-festival-crowd-people-197621/",
+                                          "id":  "rId15",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://mixkit.co/free-stock-video/event/",
+                                          "id":  "rId16",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://mixkit.co/free-stock-video/festival/",
+                                          "id":  "rId17",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://www.pexels.com/search/videos/concert%20event/",
+                                          "id":  "rId18",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://www.pexels.com/search/videos/indian%20wedding%20stage/",
+                                          "id":  "rId19",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://www.pexels.com/license/",
+                                          "id":  "rId20",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://pixabay.com/service/license-summary/",
+                                          "id":  "rId21",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://mixkit.co/license/modal/videoFree/",
+                                          "id":  "rId22",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      },
+                                      {
+                                          "url":  "https://mixkit.co/license/",
+                                          "id":  "rId23",
+                                          "type":  "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink"
+                                      }
+                                  ],
+        "sha256":  "6664B6204C33B8B2BB5D8274E5642CB24DE54483FEE32DD723CC2B974EBDC74F",
+        "embeddedMedia":  [
+
+                          ],
+        "file":  "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx"
+    }
+]

@@ -228,6 +228,60 @@ export const IMAGE_REGISTRY: Record<CanonicalImageId, CanonicalImageAsset> = {
 };
 
 export const VIDEO_REGISTRY: Record<VideoAssetId, CanonicalVideoAsset> = {
+  'VID-15': {
+    id: 'VID-15',
+    title: 'Press interaction',
+    orientation: 'landscape',
+    aspectRatio: '16:9',
+    posterUrl: getPublicAssetUrl('assets/service-media/press-briefing-poster.webp'),
+    posterWidth: 1280,
+    posterHeight: 720,
+    primary: {
+      url: getPublicAssetUrl('assets/service-media/press-briefing.mp4'),
+      width: 1280,
+      height: 720,
+      durationSeconds: 10,
+      codec: 'h264',
+      hasAudio: false,
+    },
+    isStockVisual: true,
+  },
+  'VID-16': {
+    id: 'VID-16',
+    title: 'Corporate meeting',
+    orientation: 'landscape',
+    aspectRatio: '16:9',
+    posterUrl: getPublicAssetUrl('assets/service-media/business-meeting-poster.webp'),
+    posterWidth: 1280,
+    posterHeight: 720,
+    primary: {
+      url: getPublicAssetUrl('assets/service-media/business-meeting.mp4'),
+      width: 1280,
+      height: 720,
+      durationSeconds: 12,
+      codec: 'h264',
+      hasAudio: false,
+    },
+    isStockVisual: true,
+  },
+  'VID-17': {
+    id: 'VID-17',
+    title: 'Interactive participation',
+    orientation: 'landscape',
+    aspectRatio: '16:9',
+    posterUrl: getPublicAssetUrl('assets/service-media/participation-poster.webp'),
+    posterWidth: 1280,
+    posterHeight: 720,
+    primary: {
+      url: getPublicAssetUrl('assets/service-media/participation.mp4'),
+      width: 1280,
+      height: 720,
+      durationSeconds: 7,
+      codec: 'h264',
+      hasAudio: false,
+    },
+    isStockVisual: true,
+  },
   'VID-01': {
     id: 'VID-01',
     title: 'Dandiya Nights Crowd Vertical',
@@ -460,6 +514,14 @@ export const VIDEO_REGISTRY: Record<VideoAssetId, CanonicalVideoAsset> = {
       codec: 'h264',
       hasAudio: false,
     },
+    alternate: {
+      url: getPublicAssetUrl('assets/weddings/wedding-stage-720p.mp4'),
+      width: 1280,
+      height: 720,
+      durationSeconds: 12.48,
+      codec: 'h264',
+      hasAudio: false,
+    },
     isStockVisual: true,
   },
   'VID-13': {
@@ -493,6 +555,46 @@ export const VIDEO_REGISTRY: Record<VideoAssetId, CanonicalVideoAsset> = {
       width: 720,
       height: 1280,
       durationSeconds: 12.0,
+      codec: 'h264',
+      hasAudio: false,
+    },
+    isStockVisual: true,
+  },
+  'VID-18': {
+    id: 'VID-18',
+    title: 'Aerial Sports Stadium Bowl & Athletics Track',
+    orientation: 'landscape',
+    aspectRatio: '16:9',
+    posterUrl: getPublicAssetUrl('assets/sports-entertainment/sports-stadium-aerial-poster.webp'),
+    posterWidth: 1280,
+    posterHeight: 720,
+    primary: {
+      url: getPublicAssetUrl('assets/sports-entertainment/sports-stadium-aerial-720p.mp4'),
+      width: 1280,
+      height: 720,
+      durationSeconds: 7.57,
+      codec: 'h264',
+      hasAudio: false,
+    },
+    isStockVisual: true,
+    publishingNote:
+      'Mixkit Stock Video Free aerial sports arena visual (ID 4262); minor seat graphics visible at distance with no venue endorsement.',
+  },
+  'VID-19': {
+    id: 'VID-19',
+    title: 'Electronic Live Festival Stage Lighting & Audience',
+    orientation: 'landscape',
+    aspectRatio: '16:9',
+    posterUrl: getPublicAssetUrl(
+      'assets/sports-entertainment/electronic-festival-stage-poster.webp',
+    ),
+    posterWidth: 1280,
+    posterHeight: 720,
+    primary: {
+      url: getPublicAssetUrl('assets/sports-entertainment/electronic-festival-stage-720p.mp4'),
+      width: 1280,
+      height: 720,
+      durationSeconds: 10.0,
       codec: 'h264',
       hasAudio: false,
     },
@@ -594,6 +696,560 @@ function makeRender3DAsset(
 }
 
 export const UPGRADED_PHOTO_REGISTRY: Record<UpgradedPhotoId, ResponsiveMediaAsset> = {
+  'PHOTO-PR-INTERVIEW': {
+    id: 'PHOTO-PR-INTERVIEW',
+    title: 'Outdoor Interview Production',
+    alt: 'Camera operators recording two seated participants during an outdoor interview',
+    aspectRatio: '6240:4159',
+    naturalWidth: 6240,
+    naturalHeight: 4159,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/pr-media/outdoor-interview-480w.webp'),
+        width: 480,
+        height: 319,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/pr-media/outdoor-interview-768w.webp'),
+        width: 768,
+        height: 512,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/pr-media/outdoor-interview-1280w.webp'),
+        width: 1280,
+        height: 853,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/pr-media/outdoor-interview-1920w.webp'),
+        width: 1920,
+        height: 1279,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote:
+      'Pexels Free License, Luis Quintero, 8456858. Illustrative stock, not our equipment or team; docs/phase-26/asset-manifest.json',
+  },
+  'PHOTO-PR-CAMERA': {
+    id: 'PHOTO-PR-CAMERA',
+    title: 'Camera Production on Set',
+    alt: 'Crew operating a professional camera rig on a filming set',
+    aspectRatio: '2500:1667',
+    naturalWidth: 2500,
+    naturalHeight: 1667,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/pr-media/camera-production-480w.webp'),
+        width: 480,
+        height: 319,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/pr-media/camera-production-768w.webp'),
+        width: 768,
+        height: 512,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/pr-media/camera-production-1280w.webp'),
+        width: 1280,
+        height: 854,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/pr-media/camera-production-1920w.webp'),
+        width: 1920,
+        height: 1280,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote:
+      'Pexels Free License, Maksim Romashkin, 13812424. Illustrative stock, not our equipment or team; docs/phase-26/asset-manifest.json',
+  },
+  'PHOTO-DIGITAL-WORKSPACE': {
+    id: 'PHOTO-DIGITAL-WORKSPACE',
+    title: 'Multimedia editing workspace',
+    alt: 'A desk with monitors, microphone and keyboard used for multimedia editing',
+    aspectRatio: '5568:3712',
+    naturalWidth: 5568,
+    naturalHeight: 3712,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/digital/multimedia-workspace-480w.webp'),
+        width: 480,
+        height: 320,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/digital/multimedia-workspace-768w.webp'),
+        width: 768,
+        height: 512,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/digital/multimedia-workspace-1280w.webp'),
+        width: 1280,
+        height: 853,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/digital/multimedia-workspace-1920w.webp'),
+        width: 1920,
+        height: 1280,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote:
+      'Pexels Free License, Amar Preciado, 11063289. Illustrative stock; not an owned studio or client project. docs/phase-25/asset-manifest.json',
+  },
+  'PHOTO-VISUAL-EDITOR': {
+    id: 'PHOTO-VISUAL-EDITOR',
+    title: 'Visual editing in progress',
+    alt: 'An editor reviewing imagery across two monitors in a production workspace',
+    aspectRatio: '4160:6240',
+    naturalWidth: 4160,
+    naturalHeight: 6240,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/digital/visual-editor-480w.webp'),
+        width: 480,
+        height: 720,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/digital/visual-editor-768w.webp'),
+        width: 768,
+        height: 1152,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/digital/visual-editor-1280w.webp'),
+        width: 1280,
+        height: 1920,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/digital/visual-editor-1920w.webp'),
+        width: 1920,
+        height: 2880,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote:
+      'Pexels Free License, Ron Lach, 8100060. Illustrative stock; not an owned studio or client project. docs/phase-25/asset-manifest.json',
+  },
+  'PHOTO-SPORTS-STADIUM': {
+    id: 'PHOTO-SPORTS-STADIUM',
+    title: 'Crowded Stadium Grandstands at Sporting Event',
+    alt: 'Tiered sports stadium seating filled with spectators watching a live sporting occasion',
+    aspectRatio: '3:2',
+    naturalWidth: 4416,
+    naturalHeight: 2944,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/sports-entertainment/sports-stadium-crowd-480w.webp'),
+        width: 480,
+        height: 320,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/sports-entertainment/sports-stadium-crowd-768w.webp'),
+        width: 768,
+        height: 512,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/sports-entertainment/sports-stadium-crowd-1280w.webp'),
+        width: 1280,
+        height: 853,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/sports-entertainment/sports-stadium-crowd-1920w.webp'),
+        width: 1920,
+        height: 1280,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote: 'Pexels Free License (photo ID 40317576) — unbranded stadium spectator seating.',
+  },
+  'PHOTO-CONCERT-ARENA': {
+    id: 'PHOTO-CONCERT-ARENA',
+    title: 'Arena Live Concert Stage Lighting & Crowd',
+    alt: 'Large indoor arena concert audience facing a glowing warm-amber illuminated performance stage',
+    aspectRatio: '3:2',
+    naturalWidth: 5472,
+    naturalHeight: 3648,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/sports-entertainment/concert-stage-lights-480w.webp'),
+        width: 480,
+        height: 320,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/sports-entertainment/concert-stage-lights-768w.webp'),
+        width: 768,
+        height: 512,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/sports-entertainment/concert-stage-lights-1280w.webp'),
+        width: 1280,
+        height: 853,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/sports-entertainment/concert-stage-lights-1920w.webp'),
+        width: 1920,
+        height: 1280,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote: 'Pexels Free License (photo ID 17718209) — live arena concert lighting & crowd.',
+  },
+  'PHOTO-FESTIVAL-DUSK': {
+    id: 'PHOTO-FESTIVAL-DUSK',
+    title: 'Outdoor Music Festival Stage at Dusk',
+    alt: 'Outdoor evening festival crowd silhouetted in front of a bright wide stage structure',
+    aspectRatio: '3:2',
+    naturalWidth: 5000,
+    naturalHeight: 3340,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/sports-entertainment/festival-outdoor-crowd-480w.webp'),
+        width: 480,
+        height: 320,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/sports-entertainment/festival-outdoor-crowd-768w.webp'),
+        width: 768,
+        height: 513,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/sports-entertainment/festival-outdoor-crowd-1280w.webp'),
+        width: 1280,
+        height: 855,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/sports-entertainment/festival-outdoor-crowd-1920w.webp'),
+        width: 1920,
+        height: 1283,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote: 'Pexels Free License (photo ID 15203359) — outdoor festival audience & mainstage.',
+  },
+  'PHOTO-STAGE-PREP': {
+    id: 'PHOTO-STAGE-PREP',
+    title: 'Pre-Show Empty Stage Deck & Production Ladders',
+    alt: 'Prepared empty stage floor with access ladders, suspended curtain borders and wall-mounted production lights prior to audience entry',
+    aspectRatio: '3:2',
+    naturalWidth: 5472,
+    naturalHeight: 3648,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/sports-entertainment/stage-setup-prep-480w.webp'),
+        width: 480,
+        height: 320,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/sports-entertainment/stage-setup-prep-768w.webp'),
+        width: 768,
+        height: 512,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/sports-entertainment/stage-setup-prep-1280w.webp'),
+        width: 1280,
+        height: 853,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/sports-entertainment/stage-setup-prep-1920w.webp'),
+        width: 1920,
+        height: 1280,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote: 'Pexels Free License (photo ID 29858811) — genuine empty venue setup & stage prep.',
+  },
+  'PHOTO-SOUND-CONSOLE': {
+    id: 'PHOTO-SOUND-CONSOLE',
+    title: 'Live Event Audio Mixing Console & Fader Controls',
+    alt: 'Sound technician adjusting illuminated channels and meter levels on an audio mixing console during live event coordination',
+    aspectRatio: '9:16',
+    naturalWidth: 2384,
+    naturalHeight: 4240,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/sports-entertainment/sound-mixing-console-480w.webp'),
+        width: 480,
+        height: 854,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/sports-entertainment/sound-mixing-console-768w.webp'),
+        width: 768,
+        height: 1366,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/sports-entertainment/sound-mixing-console-1280w.webp'),
+        width: 1280,
+        height: 2277,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/sports-entertainment/sound-mixing-console-1920w.webp'),
+        width: 1920,
+        height: 3415,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote: 'Pexels Free License (photo ID 4889280) — clean live sound console controls.',
+  },
+  'PHOTO-STAGE-SPOTS': {
+    id: 'PHOTO-STAGE-SPOTS',
+    title: 'Architectural Arena Spotlights Illuminating Stage',
+    alt: 'Focused triple overhead stage spotlight beams slicing through dark venue haze',
+    aspectRatio: '2:3',
+    naturalWidth: 3264,
+    naturalHeight: 4928,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/sports-entertainment/stage-spotlight-beam-480w.webp'),
+        width: 480,
+        height: 725,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/sports-entertainment/stage-spotlight-beam-768w.webp'),
+        width: 768,
+        height: 1160,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/sports-entertainment/stage-spotlight-beam-1280w.webp'),
+        width: 1280,
+        height: 1933,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/sports-entertainment/stage-spotlight-beam-1920w.webp'),
+        width: 1920,
+        height: 2899,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote: 'Pexels Free License (photo ID 5389619) — clean atmospheric stage spotlights.',
+  },
+  'PHOTO-NIGHT-CROWD': {
+    id: 'PHOTO-NIGHT-CROWD',
+    title: 'Live Nighttime Audience Under Stage Glow',
+    alt: 'Standing audience in an atmospheric venue illuminated by cool teal overhead lighting',
+    aspectRatio: '2:3',
+    naturalWidth: 4597,
+    naturalHeight: 6896,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/sports-entertainment/night-concert-audience-480w.webp'),
+        width: 480,
+        height: 721,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/sports-entertainment/night-concert-audience-768w.webp'),
+        width: 768,
+        height: 1152,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/sports-entertainment/night-concert-audience-1280w.webp'),
+        width: 1280,
+        height: 1921,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/sports-entertainment/night-concert-audience-1920w.webp'),
+        width: 1920,
+        height: 2880,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote: 'Pexels Free License (photo ID 26447525) — atmospheric live entertainment crowd.',
+  },
+  'PHOTO-WEDDING-PREP': {
+    id: 'PHOTO-WEDDING-PREP',
+    title: 'wedding-preparation',
+    alt: 'A decorator arranging flowers beneath a chandelier during wedding preparation',
+    aspectRatio: '4480:6720',
+    naturalWidth: 4480,
+    naturalHeight: 6720,
+    category: 'stock-photo',
+    sourceNote:
+      'Pexels free licensed photograph; see docs/phase-23/03-online-media-research-and-licensing.md.',
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/weddings/wedding-preparation-480w.webp'),
+        width: 480,
+        height: 720,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/weddings/wedding-preparation-768w.webp'),
+        width: 768,
+        height: 1152,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/weddings/wedding-preparation-1280w.webp'),
+        width: 1280,
+        height: 1920,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/weddings/wedding-preparation-1920w.webp'),
+        width: 1920,
+        height: 2880,
+      },
+    },
+  },
+  'PHOTO-WEDDING-TABLE': {
+    id: 'PHOTO-WEDDING-TABLE',
+    title: 'wedding-table',
+    alt: 'Finished wedding table setting with floral arrangements and pastel details',
+    aspectRatio: '3120:4680',
+    naturalWidth: 3120,
+    naturalHeight: 4680,
+    category: 'stock-photo',
+    sourceNote:
+      'Pexels free licensed photograph; see docs/phase-23/03-online-media-research-and-licensing.md.',
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/weddings/wedding-table-480w.webp'),
+        width: 480,
+        height: 720,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/weddings/wedding-table-768w.webp'),
+        width: 768,
+        height: 1152,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/weddings/wedding-table-1280w.webp'),
+        width: 1280,
+        height: 1920,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/weddings/wedding-table-1920w.webp'),
+        width: 1920,
+        height: 2880,
+      },
+    },
+  },
+  'PHOTO-WEDDING-FLORALS': {
+    id: 'PHOTO-WEDDING-FLORALS',
+    title: 'wedding-florals',
+    alt: 'Wedding reception table with colorful floral centerpieces and glassware',
+    aspectRatio: '4459:6689',
+    naturalWidth: 4459,
+    naturalHeight: 6689,
+    category: 'stock-photo',
+    sourceNote:
+      'Pexels free licensed photograph; see docs/phase-23/03-online-media-research-and-licensing.md.',
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/weddings/wedding-florals-480w.webp'),
+        width: 480,
+        height: 720,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/weddings/wedding-florals-768w.webp'),
+        width: 768,
+        height: 1153,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/weddings/wedding-florals-1280w.webp'),
+        width: 1280,
+        height: 1920,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/weddings/wedding-florals-1920w.webp'),
+        width: 1920,
+        height: 2880,
+      },
+    },
+  },
+  'PHOTO-EXHIBITION-HALL': {
+    id: 'PHOTO-EXHIBITION-HALL',
+    title: 'exhibition-hall',
+    alt: 'Visitors exploring modular displays inside a bright exhibition hall',
+    aspectRatio: '6000:4000',
+    naturalWidth: 6000,
+    naturalHeight: 4000,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/service-media/exhibition-hall-480w.webp'),
+        width: 480,
+        height: 320,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/service-media/exhibition-hall-768w.webp'),
+        width: 768,
+        height: 512,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/service-media/exhibition-hall-1280w.webp'),
+        width: 1280,
+        height: 853,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/service-media/exhibition-hall-1920w.webp'),
+        width: 1920,
+        height: 1280,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote:
+      'Pexels licensed stock; illustrative, not The Hype Co. project work. See docs/service-media-and-content/03-media-asset-manifest.json.',
+  },
+  'PHOTO-WEDDING-MANDAP': {
+    id: 'PHOTO-WEDDING-MANDAP',
+    title: 'wedding-mandap',
+    alt: 'Indian wedding mandap with floral garlands, seating and traditional decor',
+    aspectRatio: '4160:6240',
+    naturalWidth: 4160,
+    naturalHeight: 6240,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/service-media/wedding-mandap-480w.webp'),
+        width: 480,
+        height: 720,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/service-media/wedding-mandap-768w.webp'),
+        width: 768,
+        height: 1152,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/service-media/wedding-mandap-1280w.webp'),
+        width: 1280,
+        height: 1920,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/service-media/wedding-mandap-1920w.webp'),
+        width: 1920,
+        height: 2880,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote:
+      'Pexels licensed stock; illustrative, not The Hype Co. project work. See docs/service-media-and-content/03-media-asset-manifest.json.',
+  },
+  'PHOTO-PARTICIPATION': {
+    id: 'PHOTO-PARTICIPATION',
+    title: 'participation',
+    alt: 'Two participants wearing VR headsets in an interactive neon-lit experience',
+    aspectRatio: '6053:4035',
+    naturalWidth: 6053,
+    naturalHeight: 4035,
+    variants: {
+      '480': {
+        url: getPublicAssetUrl('assets/service-media/participation-480w.webp'),
+        width: 480,
+        height: 320,
+      },
+      '768': {
+        url: getPublicAssetUrl('assets/service-media/participation-768w.webp'),
+        width: 768,
+        height: 512,
+      },
+      '1280': {
+        url: getPublicAssetUrl('assets/service-media/participation-1280w.webp'),
+        width: 1280,
+        height: 853,
+      },
+      '1920': {
+        url: getPublicAssetUrl('assets/service-media/participation-1920w.webp'),
+        width: 1920,
+        height: 1280,
+      },
+    },
+    category: 'stock-photo',
+    sourceNote:
+      'Pexels licensed stock; illustrative, not The Hype Co. project work. See docs/service-media-and-content/03-media-asset-manifest.json.',
+  },
   'PHOTO-CONF-HALL': makePhotoAsset(
     'PHOTO-CONF-HALL',
     'photo-conference-hall',
@@ -652,7 +1308,7 @@ export const UPGRADED_PHOTO_REGISTRY: Record<UpgradedPhotoId, ResponsiveMediaAss
     'PHOTO-NETWORKING',
     'photo-networking-hall',
     'Indoor Hall Audience & Overhead Production Truss',
-    'Attendees gathered beneath an indoor hall production truss system and wide presentation screen',
+    'Delegates seated beneath a high white ceiling facing a conference presentation screen',
     { w480: [480, 320], w768: [768, 512], w1280: [1280, 853], w1920: [1920, 1280] },
     '3:2',
     'Unsplash (Jakob Dalbjörn, photo ID cuKJre3nyYc) — Indoor networking & truss setup.',
@@ -821,3 +1477,246 @@ export function getRender3DSrcSet(id: Render3DId): string {
     .map((w) => `${variants[w as ImageWidth]!.url} ${w}w`)
     .join(', ');
 }
+
+export interface ClientDocumentMediaProvenance {
+  assetId: 'BRAND-01' | CanonicalImageId | VideoAssetId;
+  docxSource: 'source-assets/image.webp' | 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx';
+  docxHyperlinkId: string | null;
+  classification:
+    | 'client-supplied-original-brand'
+    | 'client-recommended-stock-photo'
+    | 'client-recommended-stock-video';
+  licenseStatus: 'proprietary-brand' | 'verified-commercial-free';
+  cautionOrExclusion: string | null;
+  activePlacement: readonly string[];
+  preparedPendingTargets: readonly string[];
+}
+
+/**
+ * Single-source provenance index linking Word-document media references (`BRAND-01`, `IMG-01..05`, `VID-01..14`)
+ * back to canonical registries above without introducing duplicate runtime assets.
+ */
+export const CLIENT_DOCUMENT_MEDIA_INVENTORY: readonly ClientDocumentMediaProvenance[] = [
+  {
+    assetId: 'BRAND-01',
+    docxSource: 'source-assets/image.webp',
+    docxHyperlinkId: null,
+    classification: 'client-supplied-original-brand',
+    licenseStatus: 'proprietary-brand',
+    cautionOrExclusion: null,
+    activePlacement: ['Header', 'Preloader', 'SEO/Favicon'],
+    preparedPendingTargets: ['SRV-05..08', '/work'],
+  },
+  {
+    assetId: 'IMG-01',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId9',
+    classification: 'client-recommended-stock-photo',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: [
+      'Home Showcase Marquee + Card 01',
+      'About Mission & Vision',
+      'Services SRV-01',
+      'Events Detail Gallery',
+    ],
+    preparedPendingTargets: ['work/corporate-events'],
+  },
+  {
+    assetId: 'IMG-02',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId10',
+    classification: 'client-recommended-stock-photo',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion:
+      'Excluded from exhibition/activation showcases due to visible third-party street signage; DesignSystemPage only.',
+    activePlacement: ['DesignSystemPage sample'],
+    preparedPendingTargets: [],
+  },
+  {
+    assetId: 'IMG-03',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId11',
+    classification: 'client-recommended-stock-photo',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: [
+      'Home Showcase Marquee + Card 02',
+      'Home Services Node Weddings',
+      'About Gallery',
+      'Services SRV-05',
+    ],
+    preparedPendingTargets: ['services/05-weddings', 'work/weddings'],
+  },
+  {
+    assetId: 'IMG-04',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId12',
+    classification: 'client-recommended-stock-photo',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: 'Contains stadium sponsor boards; use only with explicit stock disclosure.',
+    activePlacement: ['Home Showcase Card 05 (disclosed)'],
+    preparedPendingTargets: ['services/06-sports-entertainment', 'work/concerts-festivals'],
+  },
+  {
+    assetId: 'IMG-05',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId13',
+    classification: 'client-recommended-stock-photo',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion:
+      'Contains visible TV channel microphone logos (Zee Media / News Capital); avoided across active pages in favor of PHOTO-PRESS.',
+    activePlacement: [],
+    preparedPendingTargets: ['services/08-pr-media (editorial caution only)'],
+  },
+  {
+    assetId: 'VID-01',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId14',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: ['Home Mobile Hero (9:16)'],
+    preparedPendingTargets: ['work/concerts-festivals'],
+  },
+  {
+    assetId: 'VID-02',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId15',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: ['Home Desktop Hero (16:9)'],
+    preparedPendingTargets: ['work/concerts-festivals'],
+  },
+  {
+    assetId: 'VID-03',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId16',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: ['Home Showcase Card 04 hover', 'Services SRV-04', 'Events Detail Gallery'],
+    preparedPendingTargets: ['work/corporate-events'],
+  },
+  {
+    assetId: 'VID-04',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId16',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: ['Home Showcase Marquee'],
+    preparedPendingTargets: ['work/corporate-events', 'services/06-sports-entertainment'],
+  },
+  {
+    assetId: 'VID-05',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId16',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: ['Home Showcase Card 01 hover', 'Services SRV-01', 'Events Detail Hero'],
+    preparedPendingTargets: ['work/corporate-events'],
+  },
+  {
+    assetId: 'VID-06',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId17',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion:
+      'Contains UK festival booth signage; reserved for pending public festival archive.',
+    activePlacement: [],
+    preparedPendingTargets: ['work/concerts-festivals'],
+  },
+  {
+    assetId: 'VID-07',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId17',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: ['Home Services Node Digital', 'About Gallery', 'Services SRV-07'],
+    preparedPendingTargets: ['services/07-digital-communication', 'work/brand-activations'],
+  },
+  {
+    assetId: 'VID-08',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId17',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: [
+      'Home Showcase Marquee + Card 05 hover',
+      'Home Services Node Sports',
+      'Services SRV-06',
+    ],
+    preparedPendingTargets: ['services/06-sports-entertainment', 'work/concerts-festivals'],
+  },
+  {
+    assetId: 'VID-09',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId18',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: ['Home Showcase Marquee + Card 03'],
+    preparedPendingTargets: ['services/06-sports-entertainment', 'work/concerts-festivals'],
+  },
+  {
+    assetId: 'VID-10',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId18',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion:
+      'Contains visible stage truss banner ("ALSEACE 20"); archived for festival reference only.',
+    activePlacement: [],
+    preparedPendingTargets: ['services/06-sports-entertainment', 'work/concerts-festivals'],
+  },
+  {
+    assetId: 'VID-11',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId18',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: ['Home Showcase Card 03 hover', 'About Gallery', 'Events Detail Gallery'],
+    preparedPendingTargets: ['services/06-sports-entertainment', 'work/concerts-festivals'],
+  },
+  {
+    assetId: 'VID-12',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId19',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: ['Home Showcase Card 02 hover', 'Services SRV-05'],
+    preparedPendingTargets: ['services/05-weddings', 'work/weddings'],
+  },
+  {
+    assetId: 'VID-13',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId19',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: [
+      'Home Showcase Card 06 hover',
+      'About Process Execution + Gallery',
+      'Events Detail Gallery',
+    ],
+    preparedPendingTargets: ['services/05-weddings', 'work/weddings'],
+  },
+  {
+    assetId: 'VID-14',
+    docxSource: 'The_Hype_Co_Stock_Visual_Asset_Guide (1).docx',
+    docxHyperlinkId: 'rId19',
+    classification: 'client-recommended-stock-video',
+    licenseStatus: 'verified-commercial-free',
+    cautionOrExclusion: null,
+    activePlacement: ['About Gallery'],
+    preparedPendingTargets: ['services/05-weddings', 'work/weddings'],
+  },
+];

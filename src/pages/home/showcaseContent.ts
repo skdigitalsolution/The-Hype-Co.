@@ -124,14 +124,14 @@ export const SHOWCASE_CARDS: ReadonlyArray<ShowcaseCardItem> = [
     serviceCategory: 'Exhibitions & Activations',
     atmosphereTitle: 'Stall & Experience Spaces',
     primaryKind: 'image',
-    upgradedPhotoId: 'PHOTO-CLEAN-BOOTH',
+    upgradedPhotoId: 'PHOTO-EXHIBITION-HALL',
     hoverPosterVideoId: 'VID-03',
-    alt: UPGRADED_PHOTO_REGISTRY['PHOTO-CLEAN-BOOTH'].alt,
+    alt: UPGRADED_PHOTO_REGISTRY['PHOTO-EXHIBITION-HALL'].alt,
     hoverAlt: 'Evening hospitality table atmosphere at a curated gala event',
     objectPosition: 'center center',
     isStockIllustration: true,
     publishingReviewNote:
-      'Upgraded Phase 21.1 clean modular booth visual replacing flagged street stall proxy (IMG-02).',
+      'Licensed real exhibition hall photography; illustrative stock, not client work.',
   },
   {
     id: 'showcase-05',

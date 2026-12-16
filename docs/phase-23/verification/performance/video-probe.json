@@ -1,0 +1,13 @@
+{
+  "bytes": 1121283,
+  "fastStart": true,
+  "streams": [
+    {
+      "codec": "h264",
+      "type": "video",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "duration": "12.500000"
+}

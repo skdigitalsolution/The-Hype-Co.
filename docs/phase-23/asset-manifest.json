@@ -1,0 +1,837 @@
+{
+  "date": "2026-12-15",
+  "selected": [
+    {
+      "assetId": "IMG-03",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/golden-columns-and-colorful-flowers-on-stage-14395559/",
+      "creator": "BANU FILM ADS",
+      "licence": "Pexels License (Free for commercial use, no attribution required)",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "source-assets/license-proofs/img_03_pexels_14395559.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Indian wedding stage decorated with golden columns and floral garlands",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-05",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/images/pexels-photo-14395559.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/images/weddings/indian-wedding-stage-480w.webp",
+          "bytes": 37768,
+          "sha256": "e22a2ac171c97e292bbb11dfbe5f2ff4786b4243510353556da8aa0c28ffae4c"
+        },
+        {
+          "path": "public/assets/images/weddings/indian-wedding-stage-768w.webp",
+          "bytes": 84736,
+          "sha256": "ea01120e9069986f291d8aab0b20f20bf14269e57ca96d846cee6f92aa926d98"
+        },
+        {
+          "path": "public/assets/images/weddings/indian-wedding-stage-1280w.webp",
+          "bytes": 197144,
+          "sha256": "b4f40381b08dcacdf0d885366ecf19788dcdde0f278131d7882bf45180a67aee"
+        },
+        {
+          "path": "public/assets/images/weddings/indian-wedding-stage-1920w.webp",
+          "bytes": 390114,
+          "sha256": "0d74aefc755e729296a7a5c32662cdeb7a6f716553a42e3744962cab883976fa"
+        }
+      ],
+      "websiteSections": [
+        "Wedding introduction, category, gallery, capabilities or process, per typed content"
+      ],
+      "publicationStatus": "Integrated in local pre-release website as labelled illustrative stock",
+      "originalFileIntegrity": {
+        "bytes": 3650487,
+        "sha256": "fbeefa6e01dcc7c47ee81d5f22ebaaf339c217a8e691da3d9ffa76a99eab2640"
+      },
+      "optimizedVariants": [
+        {
+          "path": "public/assets/images/weddings/indian-wedding-stage-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 37768,
+          "sha256": "e22a2ac171c97e292bbb11dfbe5f2ff4786b4243510353556da8aa0c28ffae4c"
+        },
+        {
+          "path": "public/assets/images/weddings/indian-wedding-stage-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 84736,
+          "sha256": "ea01120e9069986f291d8aab0b20f20bf14269e57ca96d846cee6f92aa926d98"
+        },
+        {
+          "path": "public/assets/images/weddings/indian-wedding-stage-1280w.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 197144,
+          "sha256": "b4f40381b08dcacdf0d885366ecf19788dcdde0f278131d7882bf45180a67aee"
+        },
+        {
+          "path": "public/assets/images/weddings/indian-wedding-stage-1920w.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 390114,
+          "sha256": "0d74aefc755e729296a7a5c32662cdeb7a6f716553a42e3744962cab883976fa"
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-WEDDING-MANDAP",
+      "sourceDocument": null,
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/elegant-outdoor-indian-wedding-mandap-decor-39797465/",
+      "creator": "Uday Ahir",
+      "licence": "Pexels License",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "Individual asset page opened with web tool on 2026-12-15; free label verified. Visual proof in verification/new-media-proof.png.",
+      "downloadDate": "2026-12-15",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Indian wedding mandap with floral garlands, seating and traditional decor",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-05",
+          "section": "introduction"
+        },
+        {
+          "service": "SRV-05",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-05",
+          "section": "services overview"
+        }
+      ],
+      "originalFile": "source-assets/service-media/wedding-mandap.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/service-media/wedding-mandap-480w.webp",
+          "bytes": 47040,
+          "sha256": "c4d4563dee996fae0d7b7afa66d55c2fb6ac909217528a9467fcc52646b72090"
+        },
+        {
+          "path": "public/assets/service-media/wedding-mandap-768w.webp",
+          "bytes": 100822,
+          "sha256": "31ee5bfa19567c262f13bd92fc82ad6cf215fa5988b19f128350656c966c90f4"
+        },
+        {
+          "path": "public/assets/service-media/wedding-mandap-1280w.webp",
+          "bytes": 235600,
+          "sha256": "9eafd6cc9637aa5269792bee58bf01f3c74395108b36a905e3c2ef4c8d611984"
+        },
+        {
+          "path": "public/assets/service-media/wedding-mandap-1920w.webp",
+          "bytes": 440414,
+          "sha256": "00868037c9564d57a5872dc83bc582f48056a4d4b490377f603b9be287d5f37c"
+        }
+      ],
+      "sourceNote": "Pexels licensed stock; illustrative, not The Hype Co. project work. See docs/service-media-and-content/03-media-asset-manifest.json.",
+      "websiteSections": [
+        "Wedding introduction, category, gallery, capabilities or process, per typed content"
+      ],
+      "publicationStatus": "Integrated in local pre-release website as labelled illustrative stock",
+      "originalFileIntegrity": {
+        "bytes": 2564826,
+        "sha256": "95caf6b8b14c9406e2b50c1811ccdfc4d0a8dcaaf09d6fc6a40dc50383281eb4"
+      },
+      "optimizedVariants": [
+        {
+          "path": "public/assets/service-media/wedding-mandap-480w.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 47040,
+          "sha256": "c4d4563dee996fae0d7b7afa66d55c2fb6ac909217528a9467fcc52646b72090"
+        },
+        {
+          "path": "public/assets/service-media/wedding-mandap-768w.webp",
+          "width": 768,
+          "height": 1152,
+          "bytes": 100822,
+          "sha256": "31ee5bfa19567c262f13bd92fc82ad6cf215fa5988b19f128350656c966c90f4"
+        },
+        {
+          "path": "public/assets/service-media/wedding-mandap-1280w.webp",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 235600,
+          "sha256": "9eafd6cc9637aa5269792bee58bf01f3c74395108b36a905e3c2ef4c8d611984"
+        },
+        {
+          "path": "public/assets/service-media/wedding-mandap-1920w.webp",
+          "width": 1920,
+          "height": 2880,
+          "bytes": 440414,
+          "sha256": "00868037c9564d57a5872dc83bc582f48056a4d4b490377f603b9be287d5f37c"
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-BANQUET",
+      "sourceDocument": null,
+      "sourceWebsite": "Unsplash",
+      "originalUrl": "https://unsplash.com/photos/Srus1IfxzUc",
+      "creator": "Francesco Liotti",
+      "licence": "Unsplash License",
+      "licenceUrl": "https://unsplash.com/license",
+      "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+      "downloadDate": null,
+      "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Warmly illuminated evening celebration reception tables with glassware, floral accents and ambient string lighting",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-05",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/visual-upgrade/real-photography/photo-banquet-decor.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-banquet-decor-480w.webp",
+          "bytes": 62910,
+          "sha256": "4790a695be889b8eb912cb871cd5f9d8123a4f3686b667b28ac575d4d41dd289"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-banquet-decor-768w.webp",
+          "bytes": 122424,
+          "sha256": "50e0f628696fefa34f24ffb52c6699a74d13f09cd65b02d467a11c8b0c6d9a81"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-banquet-decor-1280w.webp",
+          "bytes": 244988,
+          "sha256": "c9c25d6669c9b9223cc0fb5262f94f130774f3549ea0d1c88c014e8638d0e6fe"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-banquet-decor-1920w.webp",
+          "bytes": 497988,
+          "sha256": "2008b23600542f327959e5b3de71ba24c9b1b3a452fcd67ddf829b29c8aa3e96"
+        }
+      ],
+      "sourceNote": "Unsplash (Francesco Liotti, photo ID Srus1IfxzUc) — Free license, hospitality setup.",
+      "websiteSections": [
+        "Wedding introduction, category, gallery, capabilities or process, per typed content"
+      ],
+      "publicationStatus": "Integrated in local pre-release website as labelled illustrative stock",
+      "originalFileIntegrity": {
+        "bytes": 931002,
+        "sha256": "cfe350d79fcbc4224973430864ddaf744964f5439963480b3d62eff8c6ba53f5"
+      },
+      "optimizedVariants": [
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-banquet-decor-480w.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 62910,
+          "sha256": "4790a695be889b8eb912cb871cd5f9d8123a4f3686b667b28ac575d4d41dd289"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-banquet-decor-768w.webp",
+          "width": 768,
+          "height": 960,
+          "bytes": 122424,
+          "sha256": "50e0f628696fefa34f24ffb52c6699a74d13f09cd65b02d467a11c8b0c6d9a81"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-banquet-decor-1280w.webp",
+          "width": 1280,
+          "height": 1600,
+          "bytes": 244988,
+          "sha256": "c9c25d6669c9b9223cc0fb5262f94f130774f3549ea0d1c88c014e8638d0e6fe"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-banquet-decor-1920w.webp",
+          "width": 1920,
+          "height": 2400,
+          "bytes": 497988,
+          "sha256": "2008b23600542f327959e5b3de71ba24c9b1b3a452fcd67ddf829b29c8aa3e96"
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-WEDDING-PREP",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/woman-preparing-wedding-decoration-24896793/",
+      "creator": "Oleskandra Biliak",
+      "licence": "Pexels License; individual Free label verified 2026-12-15",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "downloadDate": "2026-12-15",
+      "mediaType": "photograph",
+      "originalFile": "source-assets/phase-23/wedding-preparation.jpg",
+      "authenticity": "licensed stock; not The Hype Co. project work",
+      "actualVisualSubject": "A decorator arranging flowers beneath a chandelier during wedding preparation",
+      "websiteSections": [
+        "Wedding introduction, category, gallery, capabilities or process, per typed content"
+      ],
+      "publicationStatus": "Integrated in local pre-release website as labelled illustrative stock",
+      "originalFileIntegrity": {
+        "bytes": 2347619,
+        "sha256": "2fbb32b7d6831a00390ca170b76dc4f423c9f2ffa6239dbd09ef1fd5dc9a64e2"
+      },
+      "optimizedVariants": [
+        {
+          "path": "public/assets/weddings/wedding-preparation-480w.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 27924,
+          "sha256": "d565bb6ce9197a5389ab7403564d48f2b0fef486b40fcded00e6cf610b4474e9"
+        },
+        {
+          "path": "public/assets/weddings/wedding-preparation-768w.webp",
+          "width": 768,
+          "height": 1152,
+          "bytes": 54758,
+          "sha256": "fca5aacfaad8d95a83700298dc0d9a18593903bcc6add3125e19a5460269f64f"
+        },
+        {
+          "path": "public/assets/weddings/wedding-preparation-1280w.webp",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 116220,
+          "sha256": "04ad9aff2f94ce60da393a892d2d64572c47f6b38b128719076382ee33ff59b2"
+        },
+        {
+          "path": "public/assets/weddings/wedding-preparation-1920w.webp",
+          "width": 1920,
+          "height": 2880,
+          "bytes": 210934,
+          "sha256": "b839456da7ce51a23b12a0931374e1598a0c3fc8262099d3634f4b9893f7bbaf"
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-WEDDING-TABLE",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/wedding-day-preparation-16660111/",
+      "creator": "Tuğba Kobal Yılmaz",
+      "licence": "Pexels License; individual Free label verified 2026-12-15",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "downloadDate": "2026-12-15",
+      "mediaType": "photograph",
+      "originalFile": "source-assets/phase-23/wedding-table.jpg",
+      "authenticity": "licensed stock; not The Hype Co. project work",
+      "actualVisualSubject": "Finished wedding table setting with floral arrangements and pastel details",
+      "websiteSections": [
+        "Wedding introduction, category, gallery, capabilities or process, per typed content"
+      ],
+      "publicationStatus": "Integrated in local pre-release website as labelled illustrative stock",
+      "originalFileIntegrity": {
+        "bytes": 605316,
+        "sha256": "4f20bcf6eb4608235698af62b257f21e10361b57f679b32a769d4ebf293079c2"
+      },
+      "optimizedVariants": [
+        {
+          "path": "public/assets/weddings/wedding-table-480w.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 26458,
+          "sha256": "1ba6664f16a072c9a41a83dcd3ff8533a7f7ee3416cd249dd5132ab778ec6a6d"
+        },
+        {
+          "path": "public/assets/weddings/wedding-table-768w.webp",
+          "width": 768,
+          "height": 1152,
+          "bytes": 49182,
+          "sha256": "b6cb1dad899f4e70db7f8023697dad113b8ea41125639c05538213b849ec10b2"
+        },
+        {
+          "path": "public/assets/weddings/wedding-table-1280w.webp",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 95068,
+          "sha256": "400129c5f50ebba001f857df682069ff31433f809dd7d7dc74b553ad67291bb3"
+        },
+        {
+          "path": "public/assets/weddings/wedding-table-1920w.webp",
+          "width": 1920,
+          "height": 2880,
+          "bytes": 159604,
+          "sha256": "2523eddf883d31a8c5e1e721a4c6c50450125dd379ae1ce8504c960457837a88"
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-WEDDING-FLORALS",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/a-table-with-wedding-decorations-24023403/",
+      "creator": "Ahmed",
+      "licence": "Pexels License; individual Free label verified 2026-12-15",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "downloadDate": "2026-12-15",
+      "mediaType": "photograph",
+      "originalFile": "source-assets/phase-23/wedding-florals.jpg",
+      "authenticity": "licensed stock; not The Hype Co. project work",
+      "actualVisualSubject": "Wedding reception table with colorful floral centerpieces and glassware",
+      "websiteSections": [
+        "Wedding introduction, category, gallery, capabilities or process, per typed content"
+      ],
+      "publicationStatus": "Integrated in local pre-release website as labelled illustrative stock",
+      "originalFileIntegrity": {
+        "bytes": 2004181,
+        "sha256": "bd8b087d588b40d7cf5467973af4d706519f257de64614767f54be3597a9088e"
+      },
+      "optimizedVariants": [
+        {
+          "path": "public/assets/weddings/wedding-florals-480w.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 30296,
+          "sha256": "94b9c3a83e7a589cc3e599cb60385f29f4fd69e19a66535a05fc560c604b6cac"
+        },
+        {
+          "path": "public/assets/weddings/wedding-florals-768w.webp",
+          "width": 768,
+          "height": 1153,
+          "bytes": 54988,
+          "sha256": "d224a7435a1169d14a63ce423b03cc7fc34ee97c4ae67f89569e44460ffa05e1"
+        },
+        {
+          "path": "public/assets/weddings/wedding-florals-1280w.webp",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 102388,
+          "sha256": "7350a0d248e7e3cffed3ad833c97f5a4b195418e7d0a7fa5484edcf56987b119"
+        },
+        {
+          "path": "public/assets/weddings/wedding-florals-1920w.webp",
+          "width": 1920,
+          "height": 2880,
+          "bytes": 175088,
+          "sha256": "9be840305612df07b1c11abf1bb734e797da1e130f086307e969206dc8d5f8d9"
+        }
+      ]
+    },
+    {
+      "assetId": "VID-12",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/video/elegant-indian-wedding-stage-decor-in-gold-29277601/",
+      "creator": "Syed Hassan",
+      "licence": "Pexels License (Free for commercial use)",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "source-assets/license-proofs/vid_12_pexels_29277601_wedding_gold.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "video",
+      "actualVisualSubject": "Indian Wedding Gold Stage Decor",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-05",
+          "section": "hero"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/videos/pexels-video-29277601-wedding-gold.mp4",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+          "bytes": 3829409,
+          "sha256": "80866d415fb4e7691ef692bf05a70cff45942d74af91ae28793d80589f4dd643"
+        },
+        {
+          "path": "public/assets/posters/indian-wedding-gold-poster.webp",
+          "bytes": 154250,
+          "sha256": "0c856dea4edf296ad362b51a54e3608f6d364898fca447e3f812d3093b77598c"
+        }
+      ],
+      "websiteSections": [
+        "Hero",
+        "Gallery wedding detail"
+      ],
+      "publicationStatus": "Integrated in local pre-release website as labelled illustrative stock",
+      "originalFileIntegrity": {
+        "bytes": 34271360,
+        "sha256": "30e45b2378a19b9e011110267364e73570fa5c0a3694caf3d9b699b8aaecf1f2"
+      },
+      "optimizedVariants": [
+        {
+          "path": "public/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+          "url": "/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+          "width": 1920,
+          "height": 1080,
+          "durationSeconds": 12.48,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        {
+          "path": "public/assets/posters/indian-wedding-gold-poster.webp",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "public/assets/weddings/wedding-stage-720p.mp4",
+          "width": 1280,
+          "height": 720,
+          "bytes": 1121283,
+          "sha256": "aa6d48be7bc1144b14603a32de19d235cd605cc788b6d5c648fb40ce03544428",
+          "use": "Selected wedding Hero/gallery alternate; other pages retain legacy primary"
+        },
+        {
+          "path": "public/assets/weddings/wedding-stage-poster.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 116036,
+          "sha256": "ca2d5a9395870a606639e96841eddcf7d2c42dc5748a81acdac7c5d7fc78e29c",
+          "use": "Prepared matching poster; current shared player also retains its existing matching source-clip poster"
+        }
+      ]
+    },
+    {
+      "assetId": "VID-03",
+      "sourceDocument": "The_Hype_Co_Stock_Visual_Asset_Guide (1).docx",
+      "sourceWebsite": "Mixkit",
+      "originalUrl": "https://mixkit.co/free-stock-video/gala-party-seen-from-above-a-table-5227/",
+      "creator": "Mixkit (Envato)",
+      "licence": "Mixkit Stock Video Free License (Commercial allowed)",
+      "licenceUrl": "https://mixkit.co/license/modal/videoFree/",
+      "licenceEvidence": "source-assets/license-proofs/vid_03_mixkit_5227_gala_party.png",
+      "downloadDate": "2026-12-10",
+      "mediaType": "video",
+      "actualVisualSubject": "Gala Party Table Atmosphere",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-04",
+          "section": "experience gallery"
+        }
+      ],
+      "originalFile": "source-assets/media-originals/videos/mixkit-5227-gala-party.mp4",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/videos/events/gala-party-720p.mp4",
+          "bytes": 1508707,
+          "sha256": "d366fe8c24c777671ffadb31bb46b153f7b3351f911b1740aa6aefba874b9f07"
+        },
+        {
+          "path": "public/assets/posters/gala-party-poster.webp",
+          "bytes": 56800,
+          "sha256": "c445306e6ef2a7eb389cc75b4d058dc02874395bcb9a5ee6a131a76ce1fd8ac2"
+        }
+      ],
+      "websiteSections": [
+        "Gallery manual social clip"
+      ],
+      "publicationStatus": "Integrated in local pre-release website as labelled illustrative stock",
+      "originalFileIntegrity": {
+        "bytes": 4953003,
+        "sha256": "e9a801c3396ca5bf9241f00f0630b255e65d2063072d6ca801606c2143e4d1cf"
+      },
+      "optimizedVariants": [
+        {
+          "path": "public/assets/videos/events/gala-party-720p.mp4",
+          "url": "/assets/videos/events/gala-party-720p.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 15.56,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        {
+          "path": "public/assets/posters/gala-party-poster.webp",
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-CONF-HALL",
+      "sourceDocument": null,
+      "sourceWebsite": "Unsplash",
+      "originalUrl": "https://unsplash.com/photos/F2KRf_QfCqw",
+      "creator": "Headway",
+      "licence": "Unsplash License",
+      "licenceUrl": "https://unsplash.com/license",
+      "licenceEvidence": "Prior phase photography ledger and original source note; library license rechecked 2026-12-15.",
+      "downloadDate": null,
+      "downloadDateNote": "Prior-phase date was not preserved in the photography ledger; no new download this phase.",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Delegates seated in rows facing a dimly lit conference keynote presentation",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-01",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-04",
+          "section": "introduction"
+        },
+        {
+          "service": "SRV-04",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-01",
+          "section": "services overview"
+        }
+      ],
+      "originalFile": "source-assets/visual-upgrade/real-photography/photo-conference-hall.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-hall-480w.webp",
+          "bytes": 13790,
+          "sha256": "dd0296893abe6e22ba4d15b1717445d388b8542d58b0b65cc594700c55fda94b"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-hall-768w.webp",
+          "bytes": 25976,
+          "sha256": "7d2945cf819064bd5c32d69d5376e0ade81d8bc1aad415a6ee1881f225248213"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-hall-1280w.webp",
+          "bytes": 55710,
+          "sha256": "8873c60a4ad430b239d38faddc64ef589afe788e7d5f3e235e004d031fda6678"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-hall-1920w.webp",
+          "bytes": 112852,
+          "sha256": "bcda9ba08eb6b1441136dad7f2f8fe78fa84a96128aa7c345fb0e9ffc5993917"
+        }
+      ],
+      "sourceNote": "Unsplash (Headway, photo ID F2KRf_QfCqw) — Free commercial license, unbranded crowd.",
+      "websiteSections": [
+        "Related services"
+      ],
+      "publicationStatus": "Integrated in local pre-release website as labelled illustrative stock",
+      "originalFileIntegrity": {
+        "bytes": 254876,
+        "sha256": "8d2df1543c53a8d28b370f7ddfad98a07b52ec0489d6940f9057f7cc30484293"
+      },
+      "optimizedVariants": [
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-hall-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13790,
+          "sha256": "dd0296893abe6e22ba4d15b1717445d388b8542d58b0b65cc594700c55fda94b"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-hall-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 25976,
+          "sha256": "7d2945cf819064bd5c32d69d5376e0ade81d8bc1aad415a6ee1881f225248213"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-hall-1280w.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 55710,
+          "sha256": "8873c60a4ad430b239d38faddc64ef589afe788e7d5f3e235e004d031fda6678"
+        },
+        {
+          "path": "public/assets/visual-upgrade/photography/photo-conference-hall-1920w.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 112852,
+          "sha256": "bcda9ba08eb6b1441136dad7f2f8fe78fa84a96128aa7c345fb0e9ffc5993917"
+        }
+      ]
+    },
+    {
+      "assetId": "PHOTO-PARTICIPATION",
+      "sourceDocument": null,
+      "sourceWebsite": "Pexels",
+      "originalUrl": "https://www.pexels.com/photo/two-people-using-virtual-reality-headsets-7562280/",
+      "creator": "SHVETS production",
+      "licence": "Pexels License",
+      "licenceUrl": "https://www.pexels.com/license/",
+      "licenceEvidence": "Individual asset page opened with web tool on 2026-12-15; free label verified. Visual proof in verification/new-media-proof.png.",
+      "downloadDate": "2026-12-15",
+      "mediaType": "photograph",
+      "actualVisualSubject": "Two participants wearing VR headsets in an interactive neon-lit experience",
+      "authenticity": "licensed illustrative stock; not client project media",
+      "serviceAssignments": [
+        {
+          "service": "SRV-03",
+          "section": "experience gallery"
+        },
+        {
+          "service": "SRV-03",
+          "section": "services overview"
+        }
+      ],
+      "originalFile": "source-assets/service-media/participation.jpg",
+      "optimizedFiles": [
+        {
+          "path": "public/assets/service-media/participation-480w.webp",
+          "bytes": 13098,
+          "sha256": "dded23dae73e71c47b767b6142f0818d365fbb7bc48ffdb5277e41d2fa2afce6"
+        },
+        {
+          "path": "public/assets/service-media/participation-768w.webp",
+          "bytes": 27010,
+          "sha256": "780c09b06d069eb2b3b4f4bc8437c52446265ab006c9249fad17d444c235c1c0"
+        },
+        {
+          "path": "public/assets/service-media/participation-1280w.webp",
+          "bytes": 59430,
+          "sha256": "e5688bf047654275ba8047af5fa1d2a1caf1fe2a822842641a459786f0e54c18"
+        },
+        {
+          "path": "public/assets/service-media/participation-1920w.webp",
+          "bytes": 112156,
+          "sha256": "75f36555dbb87f8d5f7ac9c8b14b7c7874bc91ee8983aa71eee637736f2dc695"
+        }
+      ],
+      "sourceNote": "Pexels licensed stock; illustrative, not The Hype Co. project work. See docs/service-media-and-content/03-media-asset-manifest.json.",
+      "websiteSections": [
+        "Related services"
+      ],
+      "publicationStatus": "Integrated in local pre-release website as labelled illustrative stock",
+      "originalFileIntegrity": {
+        "bytes": 1963085,
+        "sha256": "358fad27180e6a00f4d5d1dab497d7b28f055c342bb62444d0453e317c863905"
+      },
+      "optimizedVariants": [
+        {
+          "path": "public/assets/service-media/participation-480w.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13098,
+          "sha256": "dded23dae73e71c47b767b6142f0818d365fbb7bc48ffdb5277e41d2fa2afce6"
+        },
+        {
+          "path": "public/assets/service-media/participation-768w.webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 27010,
+          "sha256": "780c09b06d069eb2b3b4f4bc8437c52446265ab006c9249fad17d444c235c1c0"
+        },
+        {
+          "path": "public/assets/service-media/participation-1280w.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 59430,
+          "sha256": "e5688bf047654275ba8047af5fa1d2a1caf1fe2a822842641a459786f0e54c18"
+        },
+        {
+          "path": "public/assets/service-media/participation-1920w.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 112156,
+          "sha256": "75f36555dbb87f8d5f7ac9c8b14b7c7874bc91ee8983aa71eee637736f2dc695"
+        }
+      ]
+    }
+  ],
+  "reviewedNotSelected": [
+    {
+      "assetId": "VID-01",
+      "subject": "Dandiya Nights Crowd Vertical",
+      "selected": false,
+      "reason": "Cultural/public celebration footage is not a wedding ceremony."
+    },
+    {
+      "assetId": "VID-14",
+      "subject": "Ornate Architectural Event Venue",
+      "selected": false,
+      "reason": "Ornate architecture is not evidence of a wedding or completed client work."
+    }
+  ],
+  "newPhotoVariants": [
+    {
+      "name": "wedding-preparation",
+      "original": "source-assets/phase-23/wedding-preparation.jpg",
+      "width": 4480,
+      "height": 6720,
+      "variants": {
+        "480": {
+          "url": "assets/weddings/wedding-preparation-480w.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 27924
+        },
+        "768": {
+          "url": "assets/weddings/wedding-preparation-768w.webp",
+          "width": 768,
+          "height": 1152,
+          "bytes": 54758
+        },
+        "1280": {
+          "url": "assets/weddings/wedding-preparation-1280w.webp",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 116220
+        },
+        "1920": {
+          "url": "assets/weddings/wedding-preparation-1920w.webp",
+          "width": 1920,
+          "height": 2880,
+          "bytes": 210934
+        }
+      }
+    },
+    {
+      "name": "wedding-table",
+      "original": "source-assets/phase-23/wedding-table.jpg",
+      "width": 3120,
+      "height": 4680,
+      "variants": {
+        "480": {
+          "url": "assets/weddings/wedding-table-480w.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 26458
+        },
+        "768": {
+          "url": "assets/weddings/wedding-table-768w.webp",
+          "width": 768,
+          "height": 1152,
+          "bytes": 49182
+        },
+        "1280": {
+          "url": "assets/weddings/wedding-table-1280w.webp",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 95068
+        },
+        "1920": {
+          "url": "assets/weddings/wedding-table-1920w.webp",
+          "width": 1920,
+          "height": 2880,
+          "bytes": 159604
+        }
+      }
+    },
+    {
+      "name": "wedding-florals",
+      "original": "source-assets/phase-23/wedding-florals.jpg",
+      "width": 4459,
+      "height": 6689,
+      "variants": {
+        "480": {
+          "url": "assets/weddings/wedding-florals-480w.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 30296
+        },
+        "768": {
+          "url": "assets/weddings/wedding-florals-768w.webp",
+          "width": 768,
+          "height": 1153,
+          "bytes": 54988
+        },
+        "1280": {
+          "url": "assets/weddings/wedding-florals-1280w.webp",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 102388
+        },
+        "1920": {
+          "url": "assets/weddings/wedding-florals-1920w.webp",
+          "width": 1920,
+          "height": 2880,
+          "bytes": 175088
+        }
+      }
+    }
+  ],
+  "copyApproval": "Proposed original marketing content; client approval pending; no new credential or partnership claims."
+}

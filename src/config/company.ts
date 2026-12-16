@@ -18,6 +18,7 @@ export const COMPANY_CONFIG: CompanyConfig = {
     email: 'connectjavedkshaikh@gmail.com',
     emailHref: 'mailto:connectjavedkshaikh@gmail.com',
     streetAddress: undefined,
+    mapUrl: undefined,
     officeHours: undefined,
     whatsappUrl: undefined,
   },

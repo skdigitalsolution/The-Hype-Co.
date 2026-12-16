@@ -19,9 +19,22 @@ export function ServicesContactSection() {
           <MagneticCTA
             size="lg"
             label={SERVICES_CONTACT_CONTENT.ctaLabel}
-            onClick={(event) => triggerContactAction(event)}
+            onClick={(event) =>
+              triggerContactAction(event, { mode: 'contact', sourceSection: 'services-closing' })
+            }
             dialogId="global-contact"
           />
+          <button
+            type="button"
+            className="sdetail-quote-pill"
+            aria-haspopup="dialog"
+            aria-controls="global-contact"
+            onClick={(event) =>
+              triggerContactAction(event, { mode: 'quote', sourceSection: 'services-quote' })
+            }
+          >
+            Request Event Quote <span aria-hidden="true">↗</span>
+          </button>
         </div>
       </div>
     </section>

@@ -1,0 +1,3 @@
+# Preparation in the same gallery
+Five distinct preparation subjects across the page: empty-stage/pre-show Hero PHOTO-STAGE-PREP; lighting equipment PHOTO-STAGE-RIG; active sound desk PHOTO-SOUND-CONSOLE; decorator arranging wedding flowers PHOTO-WEDDING-PREP; camera crew on set PHOTO-PR-CAMERA. Their actual visual subjects were inspected in the selected-media sheet and source registry. A finished event was not relabelled build footage.
+The Behind the Scenes category reveals four gallery items plus the contextual BEFORE THE SHOW BEGINS. note. Hero media is not duplicated. All remain licensed stock, not company staff, facilities, inventories or actual completed event preparation. No extra About atmosphere section was copied or redesigned.

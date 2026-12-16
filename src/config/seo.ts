@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { COMPANY_CONFIG } from '@/config/company';
-import { APP_ROUTES } from '@/config/routes';
+import { APP_ROUTES, IMPLEMENTED_SERVICE_SLUGS } from '@/config/routes';
+import { SERVICE_CATEGORIES } from '@/data/services';
+import type { ServiceSlug } from '@/types/service';
 
 export const SEO_DEFAULTS = {
   title: 'The Hype Co. | Events, Exhibitions & Experiences',
@@ -73,6 +75,15 @@ export function getRouteSeoMeta(pathname: string): RouteSeoMeta {
     };
   }
 
+  if (pathname === APP_ROUTES.WORK) {
+    return {
+      title: 'Work & Experiences | The Hype Co.',
+      description:
+        'Explore an illustrative gallery of event environments, exhibitions, celebrations and visual communication across The Hype Co. service categories.',
+      robots: 'noindex, nofollow',
+    };
+  }
+
   if (pathname === APP_ROUTES.SERVICES) {
     return {
       title: 'Event & Exhibition Services | The Hype Co.',
@@ -115,9 +126,48 @@ export function getRouteSeoMeta(pathname: string): RouteSeoMeta {
       robots: 'noindex, nofollow',
     };
   }
+  if (pathname === '/services/weddings-social-celebrations') {
+    return {
+      title: 'Weddings & Social Celebrations | The Hype Co.',
+      description:
+        "Explore The Hype Co.'s wedding and social celebration services, including creative concepts, design, production and on-ground coordination.",
+      robots: 'noindex, nofollow',
+    };
+  }
+  if (pathname === '/services/sports-entertainment') {
+    return {
+      title: 'Sports & Entertainment | The Hype Co.',
+      description:
+        "Explore The Hype Co.'s sports and entertainment services, including live events, concert experiences, creative production and on-ground event coordination.",
+      robots: 'noindex, nofollow',
+    };
+  }
+  if (pathname === '/services/digital-integrated-communication') {
+    return {
+      title: 'Digital & Integrated Communication | The Hype Co.',
+      description:
+        'Explore digital and integrated communication with The Hype Co.: creative concepts, visual direction and coordinated brand presentation shaped around your event brief.',
+      robots: 'noindex, nofollow',
+    };
+  }
+
+  if (pathname === '/services/pr-media-engagement') {
+    return {
+      title: 'PR & Media Engagement | The Hype Co.',
+      description:
+        'Explore PR and media engagement with The Hype Co.: creative concepts, presentation design and coordinated event production shaped around your communication brief.',
+      robots: 'noindex, nofollow',
+    };
+  }
+
+  const service = SERVICE_CATEGORIES.find((item) => item.route === pathname);
   return {
-    title: `Scheduled Future Page | ${COMPANY_CONFIG.legalTitle}`,
-    description: SEO_DEFAULTS.description,
+    title: service
+      ? `${service.title} | ${COMPANY_CONFIG.legalTitle}`
+      : `Scheduled Future Page | ${COMPANY_CONFIG.legalTitle}`,
+    description: service
+      ? `Explore ${service.title} with The Hype Co.: creative planning, production coordination and on-ground execution shaped around your brief.`
+      : SEO_DEFAULTS.description,
     robots: 'noindex, nofollow',
   };
 }
@@ -144,13 +194,13 @@ export function useRouteSeo(pathname: string): void {
     upsertMetaTag('description', meta.description);
     upsertMetaTag('robots', meta.robots);
     const siteUrl = resolveConfirmedSiteUrl(import.meta.env.VITE_SITE_URL);
+    const serviceMatch = SERVICE_CATEGORIES.find((item) => item.route === pathname);
     const implemented =
       pathname === APP_ROUTES.HOME ||
       pathname === APP_ROUTES.ABOUT ||
       pathname === APP_ROUTES.SERVICES ||
-      pathname === '/services/events-live-experiences' ||
-      pathname === '/services/exhibitions-trade-shows-conferences' ||
-      pathname === '/services/experiential-marketing-brand-activations';
+      pathname === APP_ROUTES.WORK ||
+      (serviceMatch ? IMPLEMENTED_SERVICE_SLUGS.has(serviceMatch.slug as ServiceSlug) : false);
     const canonical = siteUrl && implemented ? siteUrl + (pathname === '/' ? '/' : pathname) : null;
     let link = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (canonical) {

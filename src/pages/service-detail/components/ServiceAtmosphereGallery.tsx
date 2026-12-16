@@ -1,5 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
-import { IMAGE_REGISTRY, VIDEO_REGISTRY, getImageSrcSet } from '@/data/assets';
+import {
+  IMAGE_REGISTRY,
+  UPGRADED_PHOTO_REGISTRY,
+  VIDEO_REGISTRY,
+  getImageSrcSet,
+  getUpgradedPhotoSrcSet,
+} from '@/data/assets';
 import { useDocumentVisible } from '@/hooks/useDocumentVisible';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
@@ -30,8 +36,8 @@ function GalleryTile({
   const videoRef = useRef<HTMLVideoElement>(null);
   const reducedMotion = useReducedMotion();
   const docVisible = useDocumentVisible();
-  const { isMobileMenuOpen, isContactOpen } = useInteraction();
-  const overlayOpen = isMobileMenuOpen || isContactOpen;
+  const { isMobileMenuOpen, isContactOpen, isPreloaderActive } = useInteraction();
+  const overlayOpen = isMobileMenuOpen || isContactOpen || isPreloaderActive;
 
   const [inView, setInView] = useState(false);
   const [userPaused, setUserPaused] = useState(false);
@@ -39,10 +45,15 @@ function GalleryTile({
   const [videoFailed, setVideoFailed] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
 
-  const imageAsset = tile.imageId ? IMAGE_REGISTRY[tile.imageId] : undefined;
+  const imageAsset = tile.upgradedPhotoId
+    ? UPGRADED_PHOTO_REGISTRY[tile.upgradedPhotoId]
+    : tile.imageId
+      ? IMAGE_REGISTRY[tile.imageId]
+      : undefined;
   const videoAsset = tile.videoId ? VIDEO_REGISTRY[tile.videoId] : undefined;
   const slotId = `gallery-${tile.id}`;
   const hasPlayableVideo = Boolean(tile.useVideoPlayer && videoAsset);
+  const autoPlay = tile.autoPlay !== false;
 
   useEffect(() => {
     const el = frameRef.current;
@@ -51,7 +62,7 @@ function GalleryTile({
       ([entry]) => {
         const visible = entry.isIntersecting;
         setInView(visible);
-        if (visible && !userPaused && !reducedMotion) {
+        if (visible && (autoPlay || userPlayRequested) && !userPaused && !reducedMotion) {
           onClaimVideo(slotId);
         } else if (!visible) {
           onReleaseVideo(slotId);
@@ -64,13 +75,23 @@ function GalleryTile({
       observer.disconnect();
       onReleaseVideo(slotId);
     };
-  }, [hasPlayableVideo, onClaimVideo, onReleaseVideo, reducedMotion, slotId, userPaused]);
+  }, [
+    autoPlay,
+    hasPlayableVideo,
+    onClaimVideo,
+    onReleaseVideo,
+    reducedMotion,
+    slotId,
+    userPaused,
+    userPlayRequested,
+  ]);
 
   const shouldMountVideo =
     hasPlayableVideo &&
     Boolean(videoAsset) &&
     !reducedMotion &&
     !videoFailed &&
+    (autoPlay || userPlayRequested) &&
     (inView || userPlayRequested);
 
   const canPlay =
@@ -79,7 +100,7 @@ function GalleryTile({
     !overlayOpen &&
     !userPaused &&
     inView &&
-    (activeVideoSlot === slotId || userPlayRequested);
+    activeVideoSlot === slotId;
 
   useEffect(() => {
     const el = videoRef.current;
@@ -113,7 +134,11 @@ function GalleryTile({
   };
 
   const imgSrc = imageAsset ? imageAsset.variants[1280].url : (videoAsset?.posterUrl ?? '');
-  const imgSrcSet = imageAsset ? getImageSrcSet(imageAsset.id) : undefined;
+  const imgSrcSet = tile.upgradedPhotoId
+    ? getUpgradedPhotoSrcSet(tile.upgradedPhotoId)
+    : tile.imageId
+      ? getImageSrcSet(tile.imageId)
+      : undefined;
   const imgWidth = imageAsset ? imageAsset.variants[1280].width : (videoAsset?.posterWidth ?? 1280);
   const imgHeight = imageAsset
     ? imageAsset.variants[1280].height
@@ -147,7 +172,12 @@ function GalleryTile({
           <video
             ref={videoRef}
             className={`sdetail-gallery-video${isPlaying ? ' is-playing' : ''}`}
-            src={videoAsset.primary.url}
+            src={
+              (tile.videoVariant === 'alternate'
+                ? (videoAsset.alternate ?? videoAsset.primary)
+                : videoAsset.primary
+              ).url
+            }
             poster={videoAsset.posterUrl}
             muted
             loop

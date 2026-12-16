@@ -1,0 +1,3 @@
+# Hero
+Canonical PR & Media Engagement name; MAKE YOUR / MESSAGE HEARD.; PR, Media, Engagement labels. Shared masked reveal, perspective media reveal and preloader handoff retained. Stable outer anchors separate placement from animated inner labels; mobile uses the established relative-flow treatment.
+VID-15 is the actual relevant press-interaction clip with its matching optimized WebP poster and separate existing cinema container. Probe evidence verifies H.264, no audio and moov before mdat. Descriptive alt and visible disclosure identify it as silent illustrative stock, not a real client spokesperson or media partnership. No essential spoken message is presented, so no fabricated transcript/captions.

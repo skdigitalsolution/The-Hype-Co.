@@ -1,0 +1,139 @@
+[
+  {
+    "test": "keyboard-enter",
+    "before": "false",
+    "after": "true"
+  },
+  {
+    "test": "touch-toggle",
+    "after": "false"
+  },
+  {
+    "test": "playback",
+    "selector": ".sdetail-hero-media-frame",
+    "loaded": {
+      "mounted": true,
+      "paused": false,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/weddings/wedding-stage-720p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "paused": true,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/weddings/wedding-stage-720p.mp4",
+      "playing": 0
+    },
+    "replayed": {
+      "mounted": true,
+      "paused": false,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/weddings/wedding-stage-720p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "paused": true,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/weddings/wedding-stage-720p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "paused": true,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/weddings/wedding-stage-720p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "test": "playback",
+    "selector": ".sdetail-gallery-tile:nth-child(3) .sdetail-gallery-frame",
+    "loaded": {
+      "mounted": true,
+      "paused": false,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/weddings/wedding-stage-720p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": true,
+      "paused": true,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/weddings/wedding-stage-720p.mp4",
+      "playing": 0
+    },
+    "replayed": {
+      "mounted": true,
+      "paused": false,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/weddings/wedding-stage-720p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "paused": true,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/weddings/wedding-stage-720p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "paused": true,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/weddings/wedding-stage-720p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "test": "manual-before-click",
+    "mounted": false
+  },
+  {
+    "test": "playback",
+    "selector": ".sdetail-gallery-tile:nth-child(8) .sdetail-gallery-frame",
+    "loaded": {
+      "mounted": true,
+      "paused": false,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/videos/events/gala-party-720p.mp4",
+      "playing": 1
+    },
+    "paused": {
+      "mounted": false,
+      "paused": true,
+      "playing": 0
+    },
+    "replayed": {
+      "mounted": true,
+      "paused": false,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/videos/events/gala-party-720p.mp4",
+      "playing": 1
+    },
+    "overlay": {
+      "mounted": true,
+      "paused": true,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/videos/events/gala-party-720p.mp4",
+      "playing": 0
+    },
+    "offscreen": {
+      "mounted": true,
+      "paused": true,
+      "ready": 4,
+      "url": "http://127.0.0.1:4179/assets/videos/events/gala-party-720p.mp4",
+      "playing": 0
+    }
+  },
+  {
+    "test": "mobile-menu-pauses",
+    "paused": true
+  },
+  {
+    "test": "document-hidden-pauses",
+    "hidden": true,
+    "paused": true
+  }
+]

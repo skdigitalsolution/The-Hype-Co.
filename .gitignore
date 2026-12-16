@@ -37,3 +37,6 @@ tools/.phase212-browser*/
 
 tools/.phase213-baseline/
 tools/.phase213-edge/
+tools/.phase25-browser/
+tools/.phase25-chrome/
+tools/.phase25-edge/

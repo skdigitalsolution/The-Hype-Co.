@@ -1,0 +1,106 @@
+{
+  "desktop": [
+    {
+      "run": 1,
+      "lcp": 260,
+      "lcpEl": "IMG",
+      "fcp": 112,
+      "cls": 0,
+      "longTasks": 15,
+      "requests": 25,
+      "transferredKB": 4811
+    },
+    {
+      "run": 2,
+      "lcp": 340,
+      "lcpEl": "IMG",
+      "fcp": 112,
+      "cls": 0,
+      "longTasks": 59,
+      "requests": 25,
+      "transferredKB": 4491
+    },
+    {
+      "run": 3,
+      "lcp": 240,
+      "lcpEl": "IMG",
+      "fcp": 96,
+      "cls": 0,
+      "longTasks": 16,
+      "requests": 25,
+      "transferredKB": 4875
+    },
+    {
+      "run": 4,
+      "lcp": 252,
+      "lcpEl": "IMG",
+      "fcp": 108,
+      "cls": 0,
+      "longTasks": 32,
+      "requests": 25,
+      "transferredKB": 3979
+    },
+    {
+      "run": 5,
+      "lcp": 284,
+      "lcpEl": "IMG",
+      "fcp": 168,
+      "cls": 0,
+      "longTasks": 36,
+      "requests": 25,
+      "transferredKB": 4555
+    }
+  ],
+  "mobile": [
+    {
+      "run": 1,
+      "lcp": 224,
+      "lcpEl": "IMG",
+      "fcp": 100,
+      "cls": 0.000217,
+      "longTasks": 35,
+      "requests": 25,
+      "transferredKB": 4018
+    },
+    {
+      "run": 2,
+      "lcp": 224,
+      "lcpEl": "IMG",
+      "fcp": 108,
+      "cls": 0.000217,
+      "longTasks": 18,
+      "requests": 25,
+      "transferredKB": 4274
+    },
+    {
+      "run": 3,
+      "lcp": 220,
+      "lcpEl": "IMG",
+      "fcp": 104,
+      "cls": 0.000217,
+      "longTasks": 12,
+      "requests": 25,
+      "transferredKB": 4658
+    },
+    {
+      "run": 4,
+      "lcp": 212,
+      "lcpEl": "IMG",
+      "fcp": 96,
+      "cls": 0.000217,
+      "longTasks": 34,
+      "requests": 25,
+      "transferredKB": 3954
+    },
+    {
+      "run": 5,
+      "lcp": 220,
+      "lcpEl": "IMG",
+      "fcp": 100,
+      "cls": 0.000217,
+      "longTasks": 15,
+      "requests": 25,
+      "transferredKB": 4274
+    }
+  ]
+}

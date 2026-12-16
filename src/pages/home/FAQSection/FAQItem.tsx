@@ -1,4 +1,4 @@
-﻿import { useLayoutEffect, useRef } from 'react';
+import { useLayoutEffect, useRef } from 'react';
 import { gsap } from '@/animations/core/gsap';
 import { MOTION_DURATION, MOTION_EASE } from '@/animations/presets/motionTokens';
 import { COMPANY_CONFIG } from '@/config/company';
@@ -97,7 +97,9 @@ export function FAQItem({
                     type="button"
                     aria-haspopup="dialog"
                     aria-controls="global-contact"
-                    onClick={triggerContactAction}
+                    onClick={(event) =>
+                      triggerContactAction(event, { mode: 'contact', sourceSection: 'home-faq' })
+                    }
                   >
                     Discuss your project
                   </button>

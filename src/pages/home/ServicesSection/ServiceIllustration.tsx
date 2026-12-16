@@ -13,8 +13,8 @@ interface ServiceIllustrationProps {
 const NODE_VISUAL_SOURCES: Record<ServiceIllustrationKind, { src: string; isDarkTone?: boolean }> =
   {
     events: { src: RENDER_3D_REGISTRY['3D-EVENTS-RIG'].variants[480].url, isDarkTone: true },
-    exhibitions: { src: RENDER_3D_REGISTRY['3D-EXHIB-HERO'].variants[480].url },
-    activations: { src: RENDER_3D_REGISTRY['3D-EXP-HERO'].variants[480].url },
+    exhibitions: { src: UPGRADED_PHOTO_REGISTRY['PHOTO-EXHIBITION-HALL'].variants[480].url },
+    activations: { src: UPGRADED_PHOTO_REGISTRY['PHOTO-PARTICIPATION'].variants[480].url },
     mice: { src: UPGRADED_PHOTO_REGISTRY['PHOTO-CONF-HALL'].variants[480].url, isDarkTone: true },
     weddings: { src: IMAGE_REGISTRY['IMG-03'].variants[480].url },
     sports: { src: VIDEO_REGISTRY['VID-08'].posterUrl, isDarkTone: true },

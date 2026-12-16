@@ -1,0 +1,53 @@
+[
+  {
+    "test": "visible",
+    "hidden": false,
+    "playing": 1
+  },
+  {
+    "test": "document-hidden",
+    "hidden": true,
+    "playing": 0
+  },
+  {
+    "test": "visible-again",
+    "hidden": false,
+    "playing": 1
+  },
+  {
+    "test": "offscreen",
+    "hidden": false,
+    "playing": 0
+  },
+  {
+    "test": "mobile-visible",
+    "hidden": false,
+    "playing": 1
+  },
+  {
+    "headerButtons": [
+      {
+        "label": "Let's Talk",
+        "controls": "global-contact"
+      },
+      {
+        "label": "Open navigation menu",
+        "controls": "mobile-navigation-drawer"
+      },
+      {
+        "label": null,
+        "controls": null
+      }
+    ]
+  },
+  {
+    "test": "mobile-menu-open",
+    "hidden": false,
+    "playing": 0
+  },
+  {
+    "test": "mobile-menu-closed",
+    "hidden": false,
+    "playing": 1
+  }
+]

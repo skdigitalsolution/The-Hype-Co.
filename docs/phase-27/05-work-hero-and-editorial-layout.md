@@ -1,0 +1,4 @@
+# Hero and editorial sequence
+THIS IS WHAT / HYPE LOOKS LIKE. uses existing display proportions, masked lines, orange heading, black Experience studies/In focus stickers and fixed-Header clearance. First line aligns right, second left, following the archived Work composition. Mobile labels use the established relative flow to avoid type obstruction. No full-screen video banner.
+PHOTO-STAGE-PREP is a real empty-stage/pre-show setup photograph, reserved for the Hero and not repeated in the gallery. It replaces the reference's illustrative visual role without copying the illustration. Supporting prose describes possibilities; the explicit gallery disclosure prevents completed-work implications.
+Sequence: editorial Hero/photo/disclosure; Experiences in Focus with category/format pills; unified editorial media listing including preparation; Work enquiry band with DrawSVG accent; one shared Footer. Separate duplicate photography/video/BTS sections were unnecessary.

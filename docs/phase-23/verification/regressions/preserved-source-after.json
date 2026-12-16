@@ -1,0 +1,52 @@
+[
+  {
+    "file": "src/config/routes.ts",
+    "sha256": "7e821ec2adf0f5c13f20b1f750481c3418643ecd1138e6e4aa90d9ab9312ddf0",
+    "unchanged": true
+  },
+  {
+    "file": "src/app/router.tsx",
+    "sha256": "f3ee1d8ec613e3f0e5ffe63a581a2d165aa8d3fcdf781f490acd38dfc6fc152d",
+    "unchanged": true
+  },
+  {
+    "file": "src/components/layout/Header/Header.tsx",
+    "sha256": "5a1390b33e7ea7cf730e8a12cd9fe5f34f93db0af125252e7084d27533e2cd3a",
+    "unchanged": true
+  },
+  {
+    "file": "src/components/layout/Header/DesktopNavigation.tsx",
+    "sha256": "150f3b4d1207dbfd96a38af525e2573de76aec98425f88053436d8bad0c28bbe",
+    "unchanged": true
+  },
+  {
+    "file": "src/components/layout/Preloader/Preloader.tsx",
+    "sha256": "eb4cea6840be0323798ba496b9c2a0b7c7c980f3e6a999b2aaaf761d48261a93",
+    "unchanged": true
+  },
+  {
+    "file": "src/providers/InteractionProvider.tsx",
+    "sha256": "0159ce38d6d3677d87bb779a29298461bc747c0403f890a313a4d54b1757de54",
+    "unchanged": true
+  },
+  {
+    "file": "src/pages/service-detail/mice-corporate-travel/MiceCorporateTravelPage.tsx",
+    "sha256": "998dd805ac3a127cd24207846d29472941009a593c8fa5a1b7e14b741c9faf4a",
+    "unchanged": true
+  },
+  {
+    "file": "src/pages/service-detail/sports-entertainment/content.ts",
+    "sha256": "6eee1a89b383a8d8b8ac3600603d544155085d9843e51a4e8c11798051a554bc",
+    "unchanged": true
+  },
+  {
+    "file": "src/pages/service-detail/digital-integrated-communication/content.ts",
+    "sha256": "1700e0a697e7d237b55c42e93a333744f50f797f3a32464d0966a987a2bd5953",
+    "unchanged": true
+  },
+  {
+    "file": "src/pages/service-detail/pr-media-engagement/content.ts",
+    "sha256": "9ccb1637a483f78d71c0e65959aa68db055f69c80b24cead35bea9d8c3bd4665",
+    "unchanged": true
+  }
+]

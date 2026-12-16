@@ -1,0 +1,2076 @@
+{
+  "date": "2026-12-16",
+  "centralRegistry": "src/data/assets.ts",
+  "types": "src/types/media.ts",
+  "note": "src/data/media.ts is absent; existing central assets.ts architecture retained.",
+  "registry": {
+    "images": {
+      "IMG-01": {
+        "id": "IMG-01",
+        "title": "Corporate Event Auditorium",
+        "altTemplate": "Audience seated in a corporate event auditorium under stage lighting",
+        "aspectRatio": "3:2",
+        "orientation": "landscape",
+        "naturalWidth": 5478,
+        "naturalHeight": 3652,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 320,
+            "url": "/assets/images/events/corporate-event-auditorium-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 512,
+            "url": "/assets/images/events/corporate-event-auditorium-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 853,
+            "url": "/assets/images/events/corporate-event-auditorium-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 1280,
+            "url": "/assets/images/events/corporate-event-auditorium-1920w.webp"
+          }
+        },
+        "isStockVisual": true,
+        "publishingNote": "Shared canonical image for Events, MICE & Digital support; stock visual only."
+      },
+      "IMG-02": {
+        "id": "IMG-02",
+        "title": "Indian Event Booth",
+        "altTemplate": "Evening crowd gathered around an illuminated outdoor event stall in India",
+        "aspectRatio": "3:4",
+        "orientation": "portrait",
+        "naturalWidth": 6936,
+        "naturalHeight": 9248,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 640,
+            "url": "/assets/images/exhibitions/indian-event-booth-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 1024,
+            "url": "/assets/images/exhibitions/indian-event-booth-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 1707,
+            "url": "/assets/images/exhibitions/indian-event-booth-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 2560,
+            "url": "/assets/images/exhibitions/indian-event-booth-1920w.webp"
+          }
+        },
+        "isStockVisual": true,
+        "publishingNote": "Street booth atmosphere proxy; not a corporate trade-show booth."
+      },
+      "IMG-03": {
+        "id": "IMG-03",
+        "title": "Indian Wedding Stage",
+        "altTemplate": "Indian wedding stage decorated with golden columns and floral garlands",
+        "aspectRatio": "3:2",
+        "orientation": "landscape",
+        "naturalWidth": 6720,
+        "naturalHeight": 4480,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 320,
+            "url": "/assets/images/weddings/indian-wedding-stage-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 512,
+            "url": "/assets/images/weddings/indian-wedding-stage-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 853,
+            "url": "/assets/images/weddings/indian-wedding-stage-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 1280,
+            "url": "/assets/images/weddings/indian-wedding-stage-1920w.webp"
+          }
+        },
+        "isStockVisual": true
+      },
+      "IMG-04": {
+        "id": "IMG-04",
+        "title": "Hyderabad Cricket Stadium",
+        "altTemplate": "Packed cricket stadium stands in India during a live match",
+        "aspectRatio": "3:4",
+        "orientation": "portrait",
+        "naturalWidth": 4284,
+        "naturalHeight": 5712,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 640,
+            "url": "/assets/images/sports-entertainment/hyderabad-cricket-stadium-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 1024,
+            "url": "/assets/images/sports-entertainment/hyderabad-cricket-stadium-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 1707,
+            "url": "/assets/images/sports-entertainment/hyderabad-cricket-stadium-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 2560,
+            "url": "/assets/images/sports-entertainment/hyderabad-cricket-stadium-1920w.webp"
+          }
+        },
+        "isStockVisual": true,
+        "publishingNote": "Contains third-party stadium sponsor boards; use only for sports context."
+      },
+      "IMG-05": {
+        "id": "IMG-05",
+        "title": "Media & Press Coverage",
+        "altTemplate": "Journalists and broadcast camera crews covering an Indian press event",
+        "aspectRatio": "3:2",
+        "orientation": "landscape",
+        "naturalWidth": 6000,
+        "naturalHeight": 4000,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 320,
+            "url": "/assets/images/pr-media/media-press-coverage-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 512,
+            "url": "/assets/images/pr-media/media-press-coverage-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 853,
+            "url": "/assets/images/pr-media/media-press-coverage-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 1280,
+            "url": "/assets/images/pr-media/media-press-coverage-1920w.webp"
+          }
+        },
+        "isStockVisual": true,
+        "publishingNote": "Visible third-party media mic branding; editorial category illustration only."
+      }
+    },
+    "photos": {
+      "PHOTO-PR-INTERVIEW": {
+        "id": "PHOTO-PR-INTERVIEW",
+        "title": "Outdoor Interview Production",
+        "alt": "Camera operators recording two seated participants during an outdoor interview",
+        "aspectRatio": "6240:4159",
+        "naturalWidth": 6240,
+        "naturalHeight": 4159,
+        "variants": {
+          "480": {
+            "url": "/assets/pr-media/outdoor-interview-480w.webp",
+            "width": 480,
+            "height": 319
+          },
+          "768": {
+            "url": "/assets/pr-media/outdoor-interview-768w.webp",
+            "width": 768,
+            "height": 512
+          },
+          "1280": {
+            "url": "/assets/pr-media/outdoor-interview-1280w.webp",
+            "width": 1280,
+            "height": 853
+          },
+          "1920": {
+            "url": "/assets/pr-media/outdoor-interview-1920w.webp",
+            "width": 1920,
+            "height": 1279
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels Free License, Luis Quintero, 8456858. Illustrative stock, not our equipment or team; docs/phase-26/asset-manifest.json"
+      },
+      "PHOTO-PR-CAMERA": {
+        "id": "PHOTO-PR-CAMERA",
+        "title": "Camera Production on Set",
+        "alt": "Crew operating a professional camera rig on a filming set",
+        "aspectRatio": "2500:1667",
+        "naturalWidth": 2500,
+        "naturalHeight": 1667,
+        "variants": {
+          "480": {
+            "url": "/assets/pr-media/camera-production-480w.webp",
+            "width": 480,
+            "height": 319
+          },
+          "768": {
+            "url": "/assets/pr-media/camera-production-768w.webp",
+            "width": 768,
+            "height": 512
+          },
+          "1280": {
+            "url": "/assets/pr-media/camera-production-1280w.webp",
+            "width": 1280,
+            "height": 854
+          },
+          "1920": {
+            "url": "/assets/pr-media/camera-production-1920w.webp",
+            "width": 1920,
+            "height": 1280
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels Free License, Maksim Romashkin, 13812424. Illustrative stock, not our equipment or team; docs/phase-26/asset-manifest.json"
+      },
+      "PHOTO-DIGITAL-WORKSPACE": {
+        "id": "PHOTO-DIGITAL-WORKSPACE",
+        "title": "Multimedia editing workspace",
+        "alt": "A desk with monitors, microphone and keyboard used for multimedia editing",
+        "aspectRatio": "5568:3712",
+        "naturalWidth": 5568,
+        "naturalHeight": 3712,
+        "variants": {
+          "480": {
+            "url": "/assets/digital/multimedia-workspace-480w.webp",
+            "width": 480,
+            "height": 320
+          },
+          "768": {
+            "url": "/assets/digital/multimedia-workspace-768w.webp",
+            "width": 768,
+            "height": 512
+          },
+          "1280": {
+            "url": "/assets/digital/multimedia-workspace-1280w.webp",
+            "width": 1280,
+            "height": 853
+          },
+          "1920": {
+            "url": "/assets/digital/multimedia-workspace-1920w.webp",
+            "width": 1920,
+            "height": 1280
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels Free License, Amar Preciado, 11063289. Illustrative stock; not an owned studio or client project. docs/phase-25/asset-manifest.json"
+      },
+      "PHOTO-VISUAL-EDITOR": {
+        "id": "PHOTO-VISUAL-EDITOR",
+        "title": "Visual editing in progress",
+        "alt": "An editor reviewing imagery across two monitors in a production workspace",
+        "aspectRatio": "4160:6240",
+        "naturalWidth": 4160,
+        "naturalHeight": 6240,
+        "variants": {
+          "480": {
+            "url": "/assets/digital/visual-editor-480w.webp",
+            "width": 480,
+            "height": 720
+          },
+          "768": {
+            "url": "/assets/digital/visual-editor-768w.webp",
+            "width": 768,
+            "height": 1152
+          },
+          "1280": {
+            "url": "/assets/digital/visual-editor-1280w.webp",
+            "width": 1280,
+            "height": 1920
+          },
+          "1920": {
+            "url": "/assets/digital/visual-editor-1920w.webp",
+            "width": 1920,
+            "height": 2880
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels Free License, Ron Lach, 8100060. Illustrative stock; not an owned studio or client project. docs/phase-25/asset-manifest.json"
+      },
+      "PHOTO-SPORTS-STADIUM": {
+        "id": "PHOTO-SPORTS-STADIUM",
+        "title": "Crowded Stadium Grandstands at Sporting Event",
+        "alt": "Tiered sports stadium seating filled with spectators watching a live sporting occasion",
+        "aspectRatio": "3:2",
+        "naturalWidth": 4416,
+        "naturalHeight": 2944,
+        "variants": {
+          "480": {
+            "url": "/assets/sports-entertainment/sports-stadium-crowd-480w.webp",
+            "width": 480,
+            "height": 320
+          },
+          "768": {
+            "url": "/assets/sports-entertainment/sports-stadium-crowd-768w.webp",
+            "width": 768,
+            "height": 512
+          },
+          "1280": {
+            "url": "/assets/sports-entertainment/sports-stadium-crowd-1280w.webp",
+            "width": 1280,
+            "height": 853
+          },
+          "1920": {
+            "url": "/assets/sports-entertainment/sports-stadium-crowd-1920w.webp",
+            "width": 1920,
+            "height": 1280
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels Free License (photo ID 40317576) — unbranded stadium spectator seating."
+      },
+      "PHOTO-CONCERT-ARENA": {
+        "id": "PHOTO-CONCERT-ARENA",
+        "title": "Arena Live Concert Stage Lighting & Crowd",
+        "alt": "Large indoor arena concert audience facing a glowing warm-amber illuminated performance stage",
+        "aspectRatio": "3:2",
+        "naturalWidth": 5472,
+        "naturalHeight": 3648,
+        "variants": {
+          "480": {
+            "url": "/assets/sports-entertainment/concert-stage-lights-480w.webp",
+            "width": 480,
+            "height": 320
+          },
+          "768": {
+            "url": "/assets/sports-entertainment/concert-stage-lights-768w.webp",
+            "width": 768,
+            "height": 512
+          },
+          "1280": {
+            "url": "/assets/sports-entertainment/concert-stage-lights-1280w.webp",
+            "width": 1280,
+            "height": 853
+          },
+          "1920": {
+            "url": "/assets/sports-entertainment/concert-stage-lights-1920w.webp",
+            "width": 1920,
+            "height": 1280
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels Free License (photo ID 17718209) — live arena concert lighting & crowd."
+      },
+      "PHOTO-FESTIVAL-DUSK": {
+        "id": "PHOTO-FESTIVAL-DUSK",
+        "title": "Outdoor Music Festival Stage at Dusk",
+        "alt": "Outdoor evening festival crowd silhouetted in front of a bright wide stage structure",
+        "aspectRatio": "3:2",
+        "naturalWidth": 5000,
+        "naturalHeight": 3340,
+        "variants": {
+          "480": {
+            "url": "/assets/sports-entertainment/festival-outdoor-crowd-480w.webp",
+            "width": 480,
+            "height": 320
+          },
+          "768": {
+            "url": "/assets/sports-entertainment/festival-outdoor-crowd-768w.webp",
+            "width": 768,
+            "height": 513
+          },
+          "1280": {
+            "url": "/assets/sports-entertainment/festival-outdoor-crowd-1280w.webp",
+            "width": 1280,
+            "height": 855
+          },
+          "1920": {
+            "url": "/assets/sports-entertainment/festival-outdoor-crowd-1920w.webp",
+            "width": 1920,
+            "height": 1283
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels Free License (photo ID 15203359) — outdoor festival audience & mainstage."
+      },
+      "PHOTO-STAGE-PREP": {
+        "id": "PHOTO-STAGE-PREP",
+        "title": "Pre-Show Empty Stage Deck & Production Ladders",
+        "alt": "Prepared empty stage floor with access ladders, suspended curtain borders and wall-mounted production lights prior to audience entry",
+        "aspectRatio": "3:2",
+        "naturalWidth": 5472,
+        "naturalHeight": 3648,
+        "variants": {
+          "480": {
+            "url": "/assets/sports-entertainment/stage-setup-prep-480w.webp",
+            "width": 480,
+            "height": 320
+          },
+          "768": {
+            "url": "/assets/sports-entertainment/stage-setup-prep-768w.webp",
+            "width": 768,
+            "height": 512
+          },
+          "1280": {
+            "url": "/assets/sports-entertainment/stage-setup-prep-1280w.webp",
+            "width": 1280,
+            "height": 853
+          },
+          "1920": {
+            "url": "/assets/sports-entertainment/stage-setup-prep-1920w.webp",
+            "width": 1920,
+            "height": 1280
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels Free License (photo ID 29858811) — genuine empty venue setup & stage prep."
+      },
+      "PHOTO-SOUND-CONSOLE": {
+        "id": "PHOTO-SOUND-CONSOLE",
+        "title": "Live Event Audio Mixing Console & Fader Controls",
+        "alt": "Sound technician adjusting illuminated channels and meter levels on an audio mixing console during live event coordination",
+        "aspectRatio": "9:16",
+        "naturalWidth": 2384,
+        "naturalHeight": 4240,
+        "variants": {
+          "480": {
+            "url": "/assets/sports-entertainment/sound-mixing-console-480w.webp",
+            "width": 480,
+            "height": 854
+          },
+          "768": {
+            "url": "/assets/sports-entertainment/sound-mixing-console-768w.webp",
+            "width": 768,
+            "height": 1366
+          },
+          "1280": {
+            "url": "/assets/sports-entertainment/sound-mixing-console-1280w.webp",
+            "width": 1280,
+            "height": 2277
+          },
+          "1920": {
+            "url": "/assets/sports-entertainment/sound-mixing-console-1920w.webp",
+            "width": 1920,
+            "height": 3415
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels Free License (photo ID 4889280) — clean live sound console controls."
+      },
+      "PHOTO-STAGE-SPOTS": {
+        "id": "PHOTO-STAGE-SPOTS",
+        "title": "Architectural Arena Spotlights Illuminating Stage",
+        "alt": "Focused triple overhead stage spotlight beams slicing through dark venue haze",
+        "aspectRatio": "2:3",
+        "naturalWidth": 3264,
+        "naturalHeight": 4928,
+        "variants": {
+          "480": {
+            "url": "/assets/sports-entertainment/stage-spotlight-beam-480w.webp",
+            "width": 480,
+            "height": 725
+          },
+          "768": {
+            "url": "/assets/sports-entertainment/stage-spotlight-beam-768w.webp",
+            "width": 768,
+            "height": 1160
+          },
+          "1280": {
+            "url": "/assets/sports-entertainment/stage-spotlight-beam-1280w.webp",
+            "width": 1280,
+            "height": 1933
+          },
+          "1920": {
+            "url": "/assets/sports-entertainment/stage-spotlight-beam-1920w.webp",
+            "width": 1920,
+            "height": 2899
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels Free License (photo ID 5389619) — clean atmospheric stage spotlights."
+      },
+      "PHOTO-NIGHT-CROWD": {
+        "id": "PHOTO-NIGHT-CROWD",
+        "title": "Live Nighttime Audience Under Stage Glow",
+        "alt": "Standing audience in an atmospheric venue illuminated by cool teal overhead lighting",
+        "aspectRatio": "2:3",
+        "naturalWidth": 4597,
+        "naturalHeight": 6896,
+        "variants": {
+          "480": {
+            "url": "/assets/sports-entertainment/night-concert-audience-480w.webp",
+            "width": 480,
+            "height": 721
+          },
+          "768": {
+            "url": "/assets/sports-entertainment/night-concert-audience-768w.webp",
+            "width": 768,
+            "height": 1152
+          },
+          "1280": {
+            "url": "/assets/sports-entertainment/night-concert-audience-1280w.webp",
+            "width": 1280,
+            "height": 1921
+          },
+          "1920": {
+            "url": "/assets/sports-entertainment/night-concert-audience-1920w.webp",
+            "width": 1920,
+            "height": 2880
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels Free License (photo ID 26447525) — atmospheric live entertainment crowd."
+      },
+      "PHOTO-WEDDING-PREP": {
+        "id": "PHOTO-WEDDING-PREP",
+        "title": "wedding-preparation",
+        "alt": "A decorator arranging flowers beneath a chandelier during wedding preparation",
+        "aspectRatio": "4480:6720",
+        "naturalWidth": 4480,
+        "naturalHeight": 6720,
+        "category": "stock-photo",
+        "sourceNote": "Pexels free licensed photograph; see docs/phase-23/03-online-media-research-and-licensing.md.",
+        "variants": {
+          "480": {
+            "url": "/assets/weddings/wedding-preparation-480w.webp",
+            "width": 480,
+            "height": 720
+          },
+          "768": {
+            "url": "/assets/weddings/wedding-preparation-768w.webp",
+            "width": 768,
+            "height": 1152
+          },
+          "1280": {
+            "url": "/assets/weddings/wedding-preparation-1280w.webp",
+            "width": 1280,
+            "height": 1920
+          },
+          "1920": {
+            "url": "/assets/weddings/wedding-preparation-1920w.webp",
+            "width": 1920,
+            "height": 2880
+          }
+        }
+      },
+      "PHOTO-WEDDING-TABLE": {
+        "id": "PHOTO-WEDDING-TABLE",
+        "title": "wedding-table",
+        "alt": "Finished wedding table setting with floral arrangements and pastel details",
+        "aspectRatio": "3120:4680",
+        "naturalWidth": 3120,
+        "naturalHeight": 4680,
+        "category": "stock-photo",
+        "sourceNote": "Pexels free licensed photograph; see docs/phase-23/03-online-media-research-and-licensing.md.",
+        "variants": {
+          "480": {
+            "url": "/assets/weddings/wedding-table-480w.webp",
+            "width": 480,
+            "height": 720
+          },
+          "768": {
+            "url": "/assets/weddings/wedding-table-768w.webp",
+            "width": 768,
+            "height": 1152
+          },
+          "1280": {
+            "url": "/assets/weddings/wedding-table-1280w.webp",
+            "width": 1280,
+            "height": 1920
+          },
+          "1920": {
+            "url": "/assets/weddings/wedding-table-1920w.webp",
+            "width": 1920,
+            "height": 2880
+          }
+        }
+      },
+      "PHOTO-WEDDING-FLORALS": {
+        "id": "PHOTO-WEDDING-FLORALS",
+        "title": "wedding-florals",
+        "alt": "Wedding reception table with colorful floral centerpieces and glassware",
+        "aspectRatio": "4459:6689",
+        "naturalWidth": 4459,
+        "naturalHeight": 6689,
+        "category": "stock-photo",
+        "sourceNote": "Pexels free licensed photograph; see docs/phase-23/03-online-media-research-and-licensing.md.",
+        "variants": {
+          "480": {
+            "url": "/assets/weddings/wedding-florals-480w.webp",
+            "width": 480,
+            "height": 720
+          },
+          "768": {
+            "url": "/assets/weddings/wedding-florals-768w.webp",
+            "width": 768,
+            "height": 1153
+          },
+          "1280": {
+            "url": "/assets/weddings/wedding-florals-1280w.webp",
+            "width": 1280,
+            "height": 1920
+          },
+          "1920": {
+            "url": "/assets/weddings/wedding-florals-1920w.webp",
+            "width": 1920,
+            "height": 2880
+          }
+        }
+      },
+      "PHOTO-EXHIBITION-HALL": {
+        "id": "PHOTO-EXHIBITION-HALL",
+        "title": "exhibition-hall",
+        "alt": "Visitors exploring modular displays inside a bright exhibition hall",
+        "aspectRatio": "6000:4000",
+        "naturalWidth": 6000,
+        "naturalHeight": 4000,
+        "variants": {
+          "480": {
+            "url": "/assets/service-media/exhibition-hall-480w.webp",
+            "width": 480,
+            "height": 320
+          },
+          "768": {
+            "url": "/assets/service-media/exhibition-hall-768w.webp",
+            "width": 768,
+            "height": 512
+          },
+          "1280": {
+            "url": "/assets/service-media/exhibition-hall-1280w.webp",
+            "width": 1280,
+            "height": 853
+          },
+          "1920": {
+            "url": "/assets/service-media/exhibition-hall-1920w.webp",
+            "width": 1920,
+            "height": 1280
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels licensed stock; illustrative, not The Hype Co. project work. See docs/service-media-and-content/03-media-asset-manifest.json."
+      },
+      "PHOTO-WEDDING-MANDAP": {
+        "id": "PHOTO-WEDDING-MANDAP",
+        "title": "wedding-mandap",
+        "alt": "Indian wedding mandap with floral garlands, seating and traditional decor",
+        "aspectRatio": "4160:6240",
+        "naturalWidth": 4160,
+        "naturalHeight": 6240,
+        "variants": {
+          "480": {
+            "url": "/assets/service-media/wedding-mandap-480w.webp",
+            "width": 480,
+            "height": 720
+          },
+          "768": {
+            "url": "/assets/service-media/wedding-mandap-768w.webp",
+            "width": 768,
+            "height": 1152
+          },
+          "1280": {
+            "url": "/assets/service-media/wedding-mandap-1280w.webp",
+            "width": 1280,
+            "height": 1920
+          },
+          "1920": {
+            "url": "/assets/service-media/wedding-mandap-1920w.webp",
+            "width": 1920,
+            "height": 2880
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels licensed stock; illustrative, not The Hype Co. project work. See docs/service-media-and-content/03-media-asset-manifest.json."
+      },
+      "PHOTO-PARTICIPATION": {
+        "id": "PHOTO-PARTICIPATION",
+        "title": "participation",
+        "alt": "Two participants wearing VR headsets in an interactive neon-lit experience",
+        "aspectRatio": "6053:4035",
+        "naturalWidth": 6053,
+        "naturalHeight": 4035,
+        "variants": {
+          "480": {
+            "url": "/assets/service-media/participation-480w.webp",
+            "width": 480,
+            "height": 320
+          },
+          "768": {
+            "url": "/assets/service-media/participation-768w.webp",
+            "width": 768,
+            "height": 512
+          },
+          "1280": {
+            "url": "/assets/service-media/participation-1280w.webp",
+            "width": 1280,
+            "height": 853
+          },
+          "1920": {
+            "url": "/assets/service-media/participation-1920w.webp",
+            "width": 1920,
+            "height": 1280
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Pexels licensed stock; illustrative, not The Hype Co. project work. See docs/service-media-and-content/03-media-asset-manifest.json."
+      },
+      "PHOTO-CONF-HALL": {
+        "id": "PHOTO-CONF-HALL",
+        "title": "Corporate Conference Audience Session",
+        "alt": "Delegates seated in rows facing a dimly lit conference keynote presentation",
+        "aspectRatio": "3:2",
+        "naturalWidth": 1920,
+        "naturalHeight": 1280,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 320,
+            "url": "/assets/visual-upgrade/photography/photo-conference-hall-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 512,
+            "url": "/assets/visual-upgrade/photography/photo-conference-hall-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 853,
+            "url": "/assets/visual-upgrade/photography/photo-conference-hall-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 1280,
+            "url": "/assets/visual-upgrade/photography/photo-conference-hall-1920w.webp"
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Unsplash (Headway, photo ID F2KRf_QfCqw) — Free commercial license, unbranded crowd."
+      },
+      "PHOTO-STAGE-RIG": {
+        "id": "PHOTO-STAGE-RIG",
+        "title": "Backstage Lighting Truss & Production Setup",
+        "alt": "Stage production lighting towers, folded aluminum deck risers and road cases prepared prior to showtime",
+        "aspectRatio": "3:2",
+        "naturalWidth": 1920,
+        "naturalHeight": 1280,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 320,
+            "url": "/assets/visual-upgrade/photography/photo-stage-lighting-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 512,
+            "url": "/assets/visual-upgrade/photography/photo-stage-lighting-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 853,
+            "url": "/assets/visual-upgrade/photography/photo-stage-lighting-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 1280,
+            "url": "/assets/visual-upgrade/photography/photo-stage-lighting-1920w.webp"
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Unsplash (Ambitious Studio | Rick Barrett, photo ID dadr6UMaAoA) — Free license, unbranded rigging."
+      },
+      "PHOTO-BANQUET": {
+        "id": "PHOTO-BANQUET",
+        "title": "Formal Reception Banquet Table Setting",
+        "alt": "Warmly illuminated evening celebration reception tables with glassware, floral accents and ambient string lighting",
+        "aspectRatio": "4:5",
+        "naturalWidth": 1920,
+        "naturalHeight": 2400,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 600,
+            "url": "/assets/visual-upgrade/photography/photo-banquet-decor-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 960,
+            "url": "/assets/visual-upgrade/photography/photo-banquet-decor-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 1600,
+            "url": "/assets/visual-upgrade/photography/photo-banquet-decor-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 2400,
+            "url": "/assets/visual-upgrade/photography/photo-banquet-decor-1920w.webp"
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Unsplash (Francesco Liotti, photo ID Srus1IfxzUc) — Free license, hospitality setup."
+      },
+      "PHOTO-PRESS": {
+        "id": "PHOTO-PRESS",
+        "title": "Press & Stage Microphone Podium",
+        "alt": "Unbranded stage briefing microphone on a sleek dark stand inside an event hall with soft bokeh lighting",
+        "aspectRatio": "3:2",
+        "naturalWidth": 1920,
+        "naturalHeight": 1283,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 321,
+            "url": "/assets/visual-upgrade/photography/photo-press-briefing-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 513,
+            "url": "/assets/visual-upgrade/photography/photo-press-briefing-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 855,
+            "url": "/assets/visual-upgrade/photography/photo-press-briefing-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 1283,
+            "url": "/assets/visual-upgrade/photography/photo-press-briefing-1920w.webp"
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Unsplash (Clint Patterson, photo ID Wce1i00U8eM) — Unbranded press briefing equipment."
+      },
+      "PHOTO-PODIUM": {
+        "id": "PHOTO-PODIUM",
+        "title": "Keynote Speaking Podium on Timber Stage",
+        "alt": "Acrylic and aluminum presentation lectern lit from above on a warm timber conference stage",
+        "aspectRatio": "4:5",
+        "naturalWidth": 1920,
+        "naturalHeight": 2400,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 600,
+            "url": "/assets/visual-upgrade/photography/photo-podium-stage-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 960,
+            "url": "/assets/visual-upgrade/photography/photo-podium-stage-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 1600,
+            "url": "/assets/visual-upgrade/photography/photo-podium-stage-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 2400,
+            "url": "/assets/visual-upgrade/photography/photo-podium-stage-1920w.webp"
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Unsplash (Wesley Tingey, photo ID bWRX_obQAl8) — Clean keynote podium."
+      },
+      "PHOTO-CLEAN-BOOTH": {
+        "id": "PHOTO-CLEAN-BOOTH",
+        "title": "Modern Clean Exhibition Booth & Timber Wall",
+        "alt": "Contemporary minimalist modular exhibition stand with white front counter, backlit wall spotlights and fluted timber wall backdrop",
+        "aspectRatio": "3:2",
+        "naturalWidth": 1920,
+        "naturalHeight": 1280,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 320,
+            "url": "/assets/visual-upgrade/photography/photo-clean-booth-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 512,
+            "url": "/assets/visual-upgrade/photography/photo-clean-booth-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 853,
+            "url": "/assets/visual-upgrade/photography/photo-clean-booth-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 1280,
+            "url": "/assets/visual-upgrade/photography/photo-clean-booth-1920w.webp"
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Unsplash (Mockaps, photo ID ZwUi6HyUVlQ) — Clean unbranded exhibition stand."
+      },
+      "PHOTO-NETWORKING": {
+        "id": "PHOTO-NETWORKING",
+        "title": "Indoor Hall Audience & Overhead Production Truss",
+        "alt": "Delegates seated beneath a high white ceiling facing a conference presentation screen",
+        "aspectRatio": "3:2",
+        "naturalWidth": 1920,
+        "naturalHeight": 1280,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 320,
+            "url": "/assets/visual-upgrade/photography/photo-networking-hall-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 512,
+            "url": "/assets/visual-upgrade/photography/photo-networking-hall-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 853,
+            "url": "/assets/visual-upgrade/photography/photo-networking-hall-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 1280,
+            "url": "/assets/visual-upgrade/photography/photo-networking-hall-1920w.webp"
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Unsplash (Jakob Dalbjörn, photo ID cuKJre3nyYc) — Indoor networking & truss setup."
+      },
+      "PHOTO-SEMINAR": {
+        "id": "PHOTO-SEMINAR",
+        "title": "Delegate Note-Taking During Seminar Session",
+        "alt": "Close-up view of conference participants taking notes during a corporate learning session",
+        "aspectRatio": "3:2",
+        "naturalWidth": 1920,
+        "naturalHeight": 1280,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 320,
+            "url": "/assets/visual-upgrade/photography/photo-seminar-notes-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 512,
+            "url": "/assets/visual-upgrade/photography/photo-seminar-notes-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 853,
+            "url": "/assets/visual-upgrade/photography/photo-seminar-notes-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 1280,
+            "url": "/assets/visual-upgrade/photography/photo-seminar-notes-1920w.webp"
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Unsplash (The Climate Reality Project, photo ID Hb6uWq0i4MI) — Clean delegate focus."
+      },
+      "PHOTO-MEETING-CIRCLE": {
+        "id": "PHOTO-MEETING-CIRCLE",
+        "title": "Corporate Workshop & Meeting Hall Setup",
+        "alt": "Unbranded conference and workshop hall with timber beam ceiling lighting, projection screen and circular delegate seating prepared prior to a session",
+        "aspectRatio": "3:4",
+        "naturalWidth": 1920,
+        "naturalHeight": 2558,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 640,
+            "url": "/assets/visual-upgrade/photography/photo-meeting-circle-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 1023,
+            "url": "/assets/visual-upgrade/photography/photo-meeting-circle-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 1705,
+            "url": "/assets/visual-upgrade/photography/photo-meeting-circle-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 2558,
+            "url": "/assets/visual-upgrade/photography/photo-meeting-circle-1920w.webp"
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Unsplash (Kin Shing Lai, photo ID Bx7nJG0x6xo) — Free commercial license, unbranded meeting space."
+      },
+      "PHOTO-CONF-SEATING": {
+        "id": "PHOTO-CONF-SEATING",
+        "title": "Plenary Conference Hall Seating Preparation",
+        "alt": "Rows of upholstered woven cream and charcoal seating arranged across a plenary conference hall ahead of delegate arrival",
+        "aspectRatio": "2:3",
+        "naturalWidth": 1920,
+        "naturalHeight": 2880,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 720,
+            "url": "/assets/visual-upgrade/photography/photo-conference-seating-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 1152,
+            "url": "/assets/visual-upgrade/photography/photo-conference-seating-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 1920,
+            "url": "/assets/visual-upgrade/photography/photo-conference-seating-1280w.webp"
+          },
+          "1920": {
+            "width": 1920,
+            "height": 2880,
+            "url": "/assets/visual-upgrade/photography/photo-conference-seating-1920w.webp"
+          }
+        },
+        "category": "stock-photo",
+        "sourceNote": "Unsplash (Wesley Tingey, photo ID lOe0QvadnI0) — Free commercial license, unbranded conference hall."
+      }
+    },
+    "videos": {
+      "VID-15": {
+        "id": "VID-15",
+        "title": "Press interaction",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/service-media/press-briefing-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/service-media/press-briefing.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 10,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-16": {
+        "id": "VID-16",
+        "title": "Corporate meeting",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/service-media/business-meeting-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/service-media/business-meeting.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 12,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-17": {
+        "id": "VID-17",
+        "title": "Interactive participation",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/service-media/participation-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/service-media/participation.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 7,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-01": {
+        "id": "VID-01",
+        "title": "Dandiya Nights Crowd Vertical",
+        "orientation": "portrait",
+        "aspectRatio": "9:16",
+        "posterUrl": "/assets/posters/hero-mobile-poster.webp",
+        "posterWidth": 720,
+        "posterHeight": 1280,
+        "primary": {
+          "url": "/assets/videos/hero/hero-mobile-720p.mp4",
+          "width": 720,
+          "height": 1280,
+          "durationSeconds": 11.63,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "alternate": {
+          "url": "/assets/videos/hero/hero-mobile-1080p.mp4",
+          "width": 1080,
+          "height": 1920,
+          "durationSeconds": 11.63,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-02": {
+        "id": "VID-02",
+        "title": "Nighttime Concert Festival Aerial",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/posters/hero-desktop-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/videos/hero/hero-desktop-1080p.mp4",
+          "width": 1920,
+          "height": 1080,
+          "durationSeconds": 10.01,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "alternate": {
+          "url": "/assets/videos/hero/hero-desktop-720p.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 10.01,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-03": {
+        "id": "VID-03",
+        "title": "Gala Party Table Atmosphere",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/posters/gala-party-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/videos/events/gala-party-720p.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 15.56,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-04": {
+        "id": "VID-04",
+        "title": "DJ Playing on Stage",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/posters/dj-stage-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/videos/events/dj-stage-720p.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 9.48,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-05": {
+        "id": "VID-05",
+        "title": "Audience at a Concert",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/posters/concert-audience-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/videos/events/concert-audience-720p.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 7,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-06": {
+        "id": "VID-06",
+        "title": "Festival Grounds Hyperlapse",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/posters/festival-hyperlapse-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/videos/festivals/festival-hyperlapse-720p.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 9.58,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true,
+        "publishingNote": "Contains daytime UK festival booth signage."
+      },
+      "VID-07": {
+        "id": "VID-07",
+        "title": "DJ Stage with Matrix LED Screens",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/posters/dj-led-stage-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/videos/festivals/dj-led-stage-720p.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 10.03,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-08": {
+        "id": "VID-08",
+        "title": "Evening Music Festival Audience",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/posters/festival-audience-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/videos/festivals/festival-audience-720p.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 5.2,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-09": {
+        "id": "VID-09",
+        "title": "Nighttime Cultural Music Event",
+        "orientation": "portrait",
+        "aspectRatio": "9:16",
+        "posterUrl": "/assets/posters/cultural-night-event-poster.webp",
+        "posterWidth": 720,
+        "posterHeight": 1280,
+        "primary": {
+          "url": "/assets/videos/concerts/cultural-night-event-720p.mp4",
+          "width": 720,
+          "height": 1280,
+          "durationSeconds": 17.43,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-10": {
+        "id": "VID-10",
+        "title": "Overhead Outdoor Concert Stage",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/posters/overhead-outdoor-concert-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/videos/concerts/overhead-outdoor-concert-1080p.mp4",
+          "width": 1920,
+          "height": 1080,
+          "durationSeconds": 12.01,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true,
+        "publishingNote": "Contains visible 'ALSEACE 20' stage truss banner."
+      },
+      "VID-11": {
+        "id": "VID-11",
+        "title": "Energetic Concert with Confetti",
+        "orientation": "portrait",
+        "aspectRatio": "9:16",
+        "posterUrl": "/assets/posters/concert-confetti-poster.webp",
+        "posterWidth": 720,
+        "posterHeight": 1280,
+        "primary": {
+          "url": "/assets/videos/concerts/concert-confetti-720p.mp4",
+          "width": 720,
+          "height": 1280,
+          "durationSeconds": 8.43,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-12": {
+        "id": "VID-12",
+        "title": "Indian Wedding Gold Stage Decor",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/posters/indian-wedding-gold-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/videos/weddings/indian-wedding-gold-1080p.mp4",
+          "width": 1920,
+          "height": 1080,
+          "durationSeconds": 12.48,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "alternate": {
+          "url": "/assets/weddings/wedding-stage-720p.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 12.48,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-13": {
+        "id": "VID-13",
+        "title": "Illuminated Event Stage Architecture",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/posters/illuminated-event-stage-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/videos/weddings/illuminated-event-stage-1080p.mp4",
+          "width": 1920,
+          "height": 1080,
+          "durationSeconds": 12,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-14": {
+        "id": "VID-14",
+        "title": "Ornate Architectural Event Venue",
+        "orientation": "portrait",
+        "aspectRatio": "9:16",
+        "posterUrl": "/assets/posters/ornate-event-venue-poster.webp",
+        "posterWidth": 720,
+        "posterHeight": 1280,
+        "primary": {
+          "url": "/assets/videos/weddings/ornate-event-venue-720p.mp4",
+          "width": 720,
+          "height": 1280,
+          "durationSeconds": 12,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      },
+      "VID-18": {
+        "id": "VID-18",
+        "title": "Aerial Sports Stadium Bowl & Athletics Track",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/sports-entertainment/sports-stadium-aerial-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/sports-entertainment/sports-stadium-aerial-720p.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 7.57,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true,
+        "publishingNote": "Mixkit Stock Video Free aerial sports arena visual (ID 4262); minor seat graphics visible at distance with no venue endorsement."
+      },
+      "VID-19": {
+        "id": "VID-19",
+        "title": "Electronic Live Festival Stage Lighting & Audience",
+        "orientation": "landscape",
+        "aspectRatio": "16:9",
+        "posterUrl": "/assets/sports-entertainment/electronic-festival-stage-poster.webp",
+        "posterWidth": 1280,
+        "posterHeight": 720,
+        "primary": {
+          "url": "/assets/sports-entertainment/electronic-festival-stage-720p.mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 10,
+          "codec": "h264",
+          "hasAudio": false
+        },
+        "isStockVisual": true
+      }
+    },
+    "renders": {
+      "3D-ABOUT-PORTAL": {
+        "id": "3D-ABOUT-PORTAL",
+        "title": "Conceptual Stage Door Portal 3D Render",
+        "alt": "Minimalist matte cream stone portal frame with double matte obsidian doors slightly ajar revealing warm orange studio light",
+        "aspectRatio": "3:2",
+        "naturalWidth": 1248,
+        "naturalHeight": 832,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 320,
+            "url": "/assets/visual-upgrade/3d/about-portal-3d-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 512,
+            "url": "/assets/visual-upgrade/3d/about-portal-3d-768w.webp"
+          },
+          "1280": {
+            "width": 1248,
+            "height": 832,
+            "url": "/assets/visual-upgrade/3d/about-portal-3d-1280w.webp"
+          }
+        },
+        "category": "conceptual-3d-render",
+        "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 21.1). Not a completed venue photograph."
+      },
+      "3D-SERVICES-ORBIT": {
+        "id": "3D-SERVICES-ORBIT",
+        "title": "Conceptual Orbital Discipline Model 3D Render",
+        "alt": "Tactile studio scale maquette showing cream and blush circular stage plinths aligned along a brushed vermilion track",
+        "aspectRatio": "16:9",
+        "naturalWidth": 1280,
+        "naturalHeight": 720,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 270,
+            "url": "/assets/visual-upgrade/3d/services-orbit-3d-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 432,
+            "url": "/assets/visual-upgrade/3d/services-orbit-3d-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 720,
+            "url": "/assets/visual-upgrade/3d/services-orbit-3d-1280w.webp"
+          }
+        },
+        "category": "conceptual-3d-render",
+        "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 21.1)."
+      },
+      "3D-EVENTS-RIG": {
+        "id": "3D-EVENTS-RIG",
+        "title": "Conceptual Live Stage Production Rig 3D Render",
+        "alt": "Architectural 3D dark studio visualization of a box-truss spotlight grid, speaker arrays and multi-level concert stage platform",
+        "aspectRatio": "4:3",
+        "naturalWidth": 1152,
+        "naturalHeight": 864,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 360,
+            "url": "/assets/visual-upgrade/3d/events-stage-rig-3d-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 576,
+            "url": "/assets/visual-upgrade/3d/events-stage-rig-3d-768w.webp"
+          },
+          "1280": {
+            "width": 1152,
+            "height": 864,
+            "url": "/assets/visual-upgrade/3d/events-stage-rig-3d-1280w.webp"
+          }
+        },
+        "category": "conceptual-3d-render",
+        "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 21.1). Not an engineering drawing."
+      },
+      "3D-EXHIB-HERO": {
+        "id": "3D-EXHIB-HERO",
+        "title": "Conceptual 3D Exhibition Pavilion",
+        "alt": "Three-quarter architectural 3D model of a modern trade show pavilion with pale oak floor deck, blush acoustic slats, backlit niche and reception counter",
+        "aspectRatio": "16:9",
+        "naturalWidth": 1280,
+        "naturalHeight": 720,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 270,
+            "url": "/assets/visual-upgrade/3d/exhibitions-pavilion-hero-3d-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 432,
+            "url": "/assets/visual-upgrade/3d/exhibitions-pavilion-hero-3d-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 720,
+            "url": "/assets/visual-upgrade/3d/exhibitions-pavilion-hero-3d-1280w.webp"
+          }
+        },
+        "category": "conceptual-3d-render",
+        "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 21.1). Not a completed exhibition booth."
+      },
+      "3D-EXHIB-STAGE-01": {
+        "id": "3D-EXHIB-STAGE-01",
+        "title": "Pavilion Assembly Stage 01: Floor Platform",
+        "alt": "Raised pale oak exhibition platform with brushed aluminum perimeter trim on a seamless warm studio floor",
+        "aspectRatio": "16:9",
+        "naturalWidth": 1280,
+        "naturalHeight": 720,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 270,
+            "url": "/assets/visual-upgrade/3d/exhibitions-stage-01-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 432,
+            "url": "/assets/visual-upgrade/3d/exhibitions-stage-01-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 720,
+            "url": "/assets/visual-upgrade/3d/exhibitions-stage-01-1280w.webp"
+          }
+        },
+        "category": "conceptual-3d-render",
+        "sourceNote": "Camera-locked 3D progressive render (Stage 01)."
+      },
+      "3D-EXHIB-STAGE-03": {
+        "id": "3D-EXHIB-STAGE-03",
+        "title": "Pavilion Assembly Stage 03: Display Walls",
+        "alt": "Oak floor deck with matte steel canopy frame, blush acoustic walls and recessed central wall bay added",
+        "aspectRatio": "16:9",
+        "naturalWidth": 1280,
+        "naturalHeight": 720,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 270,
+            "url": "/assets/visual-upgrade/3d/exhibitions-stage-03-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 432,
+            "url": "/assets/visual-upgrade/3d/exhibitions-stage-03-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 720,
+            "url": "/assets/visual-upgrade/3d/exhibitions-stage-03-1280w.webp"
+          }
+        },
+        "category": "conceptual-3d-render",
+        "sourceNote": "Camera-locked 3D progressive render (Stage 03)."
+      },
+      "3D-EXHIB-STAGE-04": {
+        "id": "3D-EXHIB-STAGE-04",
+        "title": "Pavilion Assembly Stage 04: Reception Counter",
+        "alt": "Front curved off-white reception desk placed on the front-left aisle alongside completed pavilion wall modules",
+        "aspectRatio": "16:9",
+        "naturalWidth": 1280,
+        "naturalHeight": 720,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 270,
+            "url": "/assets/visual-upgrade/3d/exhibitions-stage-04-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 432,
+            "url": "/assets/visual-upgrade/3d/exhibitions-stage-04-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 720,
+            "url": "/assets/visual-upgrade/3d/exhibitions-stage-04-1280w.webp"
+          }
+        },
+        "category": "conceptual-3d-render",
+        "sourceNote": "Camera-locked 3D progressive render (Stage 04)."
+      },
+      "3D-EXHIB-STAGE-05": {
+        "id": "3D-EXHIB-STAGE-05",
+        "title": "Pavilion Assembly Stage 05: Branded Surfaces",
+        "alt": "Reception desk finished with vermilion orange accent panel and overhead black canopy illuminated with orange trim",
+        "aspectRatio": "16:9",
+        "naturalWidth": 1280,
+        "naturalHeight": 720,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 270,
+            "url": "/assets/visual-upgrade/3d/exhibitions-stage-05-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 432,
+            "url": "/assets/visual-upgrade/3d/exhibitions-stage-05-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 720,
+            "url": "/assets/visual-upgrade/3d/exhibitions-stage-05-1280w.webp"
+          }
+        },
+        "category": "conceptual-3d-render",
+        "sourceNote": "Camera-locked 3D progressive render (Stage 05)."
+      },
+      "3D-EXHIB-EXPLODED": {
+        "id": "3D-EXHIB-EXPLODED",
+        "title": "Exploded Modular Exhibition Display Stack 3D Render",
+        "alt": "Four separated architectural exhibition components hovering vertically: overhead black fascia, backlit panel, display desk and oak plinth",
+        "aspectRatio": "3:4",
+        "naturalWidth": 864,
+        "naturalHeight": 1152,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 640,
+            "url": "/assets/visual-upgrade/3d/exhibitions-exploded-3d-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 1024,
+            "url": "/assets/visual-upgrade/3d/exhibitions-exploded-3d-768w.webp"
+          },
+          "1280": {
+            "width": 864,
+            "height": 1152,
+            "url": "/assets/visual-upgrade/3d/exhibitions-exploded-3d-1280w.webp"
+          }
+        },
+        "category": "conceptual-3d-render",
+        "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 21.1)."
+      },
+      "3D-EXP-HERO": {
+        "id": "3D-EXP-HERO",
+        "title": "Conceptual Brand Activation Hub 3D Render",
+        "alt": "Radial architectural 3D installation showing a dark slatted cylindrical experience hub surrounded by blush and vermilion interaction stations",
+        "aspectRatio": "16:9",
+        "naturalWidth": 1280,
+        "naturalHeight": 720,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 270,
+            "url": "/assets/visual-upgrade/3d/experiential-hero-3d-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 432,
+            "url": "/assets/visual-upgrade/3d/experiential-hero-3d-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 720,
+            "url": "/assets/visual-upgrade/3d/experiential-hero-3d-1280w.webp"
+          }
+        },
+        "category": "conceptual-3d-render",
+        "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 21.1). Not a client activation campaign."
+      },
+      "3D-EXP-CAPS": {
+        "id": "3D-EXP-CAPS",
+        "title": "Conceptual Pentagonal Experience Monolith 3D Render",
+        "alt": "Dark charcoal faceted pentagonal frame housing brushed vermilion aluminum cylinder and frosted vertical diffusers on studio sweep",
+        "aspectRatio": "3:4",
+        "naturalWidth": 864,
+        "naturalHeight": 1152,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 640,
+            "url": "/assets/visual-upgrade/3d/experiential-caps-3d-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 1024,
+            "url": "/assets/visual-upgrade/3d/experiential-caps-3d-768w.webp"
+          },
+          "1280": {
+            "width": 864,
+            "height": 1152,
+            "url": "/assets/visual-upgrade/3d/experiential-caps-3d-1280w.webp"
+          }
+        },
+        "category": "conceptual-3d-render",
+        "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 21.1)."
+      },
+      "3D-MICE-HERO": {
+        "id": "3D-MICE-HERO",
+        "title": "Conceptual MICE & Corporate Journey Globe 3D Render",
+        "alt": "Matte obsidian metallic wireframe globe encircled by a sculptural burnt-orange orbital ribbon on a warm travertine cream stone plinth alongside an obsidian folio case against soft blush studio background",
+        "aspectRatio": "16:9",
+        "naturalWidth": 1280,
+        "naturalHeight": 720,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 270,
+            "url": "/assets/visual-upgrade/3d/mice-hero-3d-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 432,
+            "url": "/assets/visual-upgrade/3d/mice-hero-3d-768w.webp"
+          },
+          "1280": {
+            "width": 1280,
+            "height": 720,
+            "url": "/assets/visual-upgrade/3d/mice-hero-3d-1280w.webp"
+          }
+        },
+        "category": "conceptual-3d-render",
+        "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 22). Not a documented client travel itinerary or airline partnership."
+      },
+      "3D-MICE-CAPS": {
+        "id": "3D-MICE-CAPS",
+        "title": "Conceptual Layered Conference Amphitheater Architectural 3D Render",
+        "alt": "Three-tier architectural cutaway sculpture in pale oak and cream mineral stone crowned by a matte obsidian executive briefing mezzanine ring with subtle burnt-orange trim lighting",
+        "aspectRatio": "3:4",
+        "naturalWidth": 864,
+        "naturalHeight": 1152,
+        "variants": {
+          "480": {
+            "width": 480,
+            "height": 640,
+            "url": "/assets/visual-upgrade/3d/mice-caps-3d-480w.webp"
+          },
+          "768": {
+            "width": 768,
+            "height": 1024,
+            "url": "/assets/visual-upgrade/3d/mice-caps-3d-768w.webp"
+          },
+          "1280": {
+            "width": 864,
+            "height": 1152,
+            "url": "/assets/visual-upgrade/3d/mice-caps-3d-1280w.webp"
+          }
+        },
+        "category": "conceptual-3d-render",
+        "sourceNote": "Original Nano Banana 3D conceptual studio render (Phase 22). Not an actual venue engineering model."
+      }
+    }
+  },
+  "priorManifests": [
+    "docs/client-media-integration/02-extracted-media-inventory.json",
+    "docs/phase-02/asset-manifest.json",
+    "docs/phase-03/production-asset-manifest.json",
+    "docs/phase-21-logo-preloader/asset-manifest.json",
+    "docs/phase-21-visual-upgrade/05-new-media-asset-manifest.json",
+    "docs/phase-21-visual-upgrade/verification/before/before-inventory.json",
+    "docs/phase-23/asset-manifest.json",
+    "docs/phase-24/asset-manifest.json",
+    "docs/phase-25/asset-manifest.json",
+    "docs/phase-26/asset-manifest.json",
+    "docs/service-media-and-content/03-media-asset-manifest.json"
+  ],
+  "selected": [
+    {
+      "id": "conference",
+      "title": "A room for ideas",
+      "category": "corporate-events",
+      "serviceId": "SRV-01",
+      "assetId": "PHOTO-CONF-HALL",
+      "alternativeText": "Delegates seated facing a conference presentation",
+      "description": "Delegates seated facing a conference presentation",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-CONF-HALL",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "exhibition",
+      "title": "Spaces to discover",
+      "category": "exhibitions",
+      "serviceId": "SRV-02",
+      "assetId": "PHOTO-EXHIBITION-HALL",
+      "alternativeText": "Visitors moving through an exhibition hall with display stands",
+      "description": "Visitors moving through an exhibition hall with display stands",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-EXHIBITION-HALL",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "mandap",
+      "title": "A setting for celebration",
+      "category": "weddings",
+      "serviceId": "SRV-05",
+      "assetId": "PHOTO-WEDDING-MANDAP",
+      "alternativeText": "A floral wedding mandap prepared for a celebration",
+      "description": "A floral wedding mandap prepared for a celebration",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-WEDDING-MANDAP",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "business-motion",
+      "title": "Conversations in motion",
+      "category": "corporate-events",
+      "serviceId": "SRV-01",
+      "assetId": "VID-16",
+      "alternativeText": "Colleagues seated at a conference table with microphones during a business meeting",
+      "description": "Colleagues seated at a conference table with microphones during a business meeting",
+      "mediaType": "video",
+      "sourceClassification": "licensed-illustrative-video",
+      "sourceReference": "src/data/assets.ts#VID-16",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "participation",
+      "title": "Immersive participation",
+      "category": "brand-activations",
+      "serviceId": "SRV-03",
+      "assetId": "PHOTO-PARTICIPATION",
+      "alternativeText": "Two participants using VR headsets in an immersive experience; illustrative audience interaction",
+      "description": "Two participants using VR headsets in an immersive experience; illustrative audience interaction",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-PARTICIPATION",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "concert-arena",
+      "title": "In the spotlight",
+      "category": "concerts",
+      "serviceId": "SRV-06",
+      "assetId": "PHOTO-CONCERT-ARENA",
+      "alternativeText": "A concert arena filled with an audience beneath warm stage lighting",
+      "description": "A concert arena filled with an audience beneath warm stage lighting",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-CONCERT-ARENA",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "stadium",
+      "title": "Shared anticipation",
+      "category": "sports",
+      "serviceId": "SRV-06",
+      "assetId": "PHOTO-SPORTS-STADIUM",
+      "alternativeText": "Spectators filling tiered stadium grandstands",
+      "description": "Spectators filling tiered stadium grandstands",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-SPORTS-STADIUM",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "wedding-motion",
+      "title": "Celebration in motion",
+      "category": "weddings",
+      "serviceId": "SRV-05",
+      "assetId": "VID-12",
+      "alternativeText": "A decorated wedding environment with warm golden details",
+      "description": "A decorated wedding environment with warm golden details",
+      "mediaType": "video",
+      "sourceClassification": "licensed-illustrative-video",
+      "sourceReference": "src/data/assets.ts#VID-12",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "wedding-table",
+      "title": "Around the table",
+      "category": "weddings",
+      "serviceId": "SRV-05",
+      "assetId": "PHOTO-WEDDING-TABLE",
+      "alternativeText": "A reception table arranged with floral details and place settings",
+      "description": "A reception table arranged with floral details and place settings",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-WEDDING-TABLE",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "meeting-room",
+      "title": "Ready to gather",
+      "category": "mice",
+      "serviceId": "SRV-04",
+      "assetId": "PHOTO-MEETING-CIRCLE",
+      "alternativeText": "An unbranded meeting space with a projection screen and circular seating",
+      "description": "An unbranded meeting space with a projection screen and circular seating",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-MEETING-CIRCLE",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "multimedia",
+      "title": "Preparing the visual story",
+      "category": "digital",
+      "serviceId": "SRV-07",
+      "assetId": "PHOTO-DIGITAL-WORKSPACE",
+      "alternativeText": "Monitors, microphone and keyboard on a multimedia editing desk",
+      "description": "Monitors, microphone and keyboard on a multimedia editing desk",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-DIGITAL-WORKSPACE",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "concert-motion",
+      "title": "Energy after dark",
+      "category": "concerts",
+      "serviceId": "SRV-06",
+      "assetId": "VID-19",
+      "alternativeText": "An electronic festival stage and audience under amber lighting",
+      "description": "An electronic festival stage and audience under amber lighting",
+      "mediaType": "video",
+      "sourceClassification": "licensed-illustrative-video",
+      "sourceReference": "src/data/assets.ts#VID-19",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "media-interview",
+      "title": "Space for a conversation",
+      "category": "pr",
+      "serviceId": "SRV-08",
+      "assetId": "PHOTO-PR-INTERVIEW",
+      "alternativeText": "Camera operators filming two seated participants in an outdoor interview",
+      "description": "Camera operators filming two seated participants in an outdoor interview",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-PR-INTERVIEW",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "floral-detail",
+      "title": "The details that frame it",
+      "category": "weddings",
+      "serviceId": "SRV-05",
+      "assetId": "PHOTO-WEDDING-FLORALS",
+      "alternativeText": "Floral decoration arranged for a wedding celebration",
+      "description": "Floral decoration arranged for a wedding celebration",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-WEDDING-FLORALS",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "led-motion",
+      "title": "A visual rhythm",
+      "category": "digital",
+      "serviceId": "SRV-07",
+      "assetId": "VID-07",
+      "alternativeText": "A DJ stage with LED display surfaces and moving light",
+      "description": "A DJ stage with LED display surfaces and moving light",
+      "mediaType": "video",
+      "sourceClassification": "licensed-illustrative-video",
+      "sourceReference": "src/data/assets.ts#VID-07",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "microphone",
+      "title": "Before the first word",
+      "category": "pr",
+      "serviceId": "SRV-08",
+      "assetId": "PHOTO-PRESS",
+      "alternativeText": "An unbranded microphone in a presentation environment",
+      "description": "An unbranded microphone in a presentation environment",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-PRESS",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "rigging",
+      "title": "Behind the stage",
+      "category": "behind-the-scenes",
+      "serviceId": "SRV-01",
+      "assetId": "PHOTO-STAGE-RIG",
+      "alternativeText": "Lighting towers, stage equipment and road cases prepared before a show",
+      "description": "Lighting towers, stage equipment and road cases prepared before a show",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-STAGE-RIG",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "sound",
+      "title": "At the sound desk",
+      "category": "behind-the-scenes",
+      "serviceId": "SRV-06",
+      "assetId": "PHOTO-SOUND-CONSOLE",
+      "alternativeText": "Hands adjusting illuminated channels on an audio mixing console",
+      "description": "Hands adjusting illuminated channels on an audio mixing console",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-SOUND-CONSOLE",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "press-motion",
+      "title": "In conversation",
+      "category": "pr",
+      "serviceId": "SRV-08",
+      "assetId": "VID-15",
+      "alternativeText": "A spokesperson responding to reporters with microphones",
+      "description": "A spokesperson responding to reporters with microphones",
+      "mediaType": "video",
+      "sourceClassification": "licensed-illustrative-video",
+      "sourceReference": "src/data/assets.ts#VID-15",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "wedding-preparation",
+      "title": "Before guests arrive",
+      "category": "behind-the-scenes",
+      "serviceId": "SRV-05",
+      "assetId": "PHOTO-WEDDING-PREP",
+      "alternativeText": "Wedding preparation and decorative details before the occasion",
+      "description": "Wedding preparation and decorative details before the occasion",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-WEDDING-PREP",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    },
+    {
+      "id": "camera-crew",
+      "title": "On the production side",
+      "category": "behind-the-scenes",
+      "serviceId": "SRV-08",
+      "assetId": "PHOTO-PR-CAMERA",
+      "alternativeText": "Crew operating a camera rig on a filming set",
+      "description": "Crew operating a camera rig on a filming set",
+      "mediaType": "photo",
+      "sourceClassification": "licensed-illustrative-photograph",
+      "sourceReference": "src/data/assets.ts#PHOTO-PR-CAMERA",
+      "projectVerificationStatus": "not-a-client-project",
+      "publicationApprovalStatus": "pending"
+    }
+  ],
+  "heroAsset": "PHOTO-STAGE-PREP",
+  "verifiedProjects": [],
+  "projectEvidence": "src/data/clientProof.ts exports an empty featuredProjects array; DOCX audit contains no genuine project records."
+}

@@ -47,7 +47,9 @@ export function DesktopNavigation() {
 
         <MagneticCTA
           label={HEADER_META_TEXT.ctaLabel}
-          onClick={triggerContactAction}
+          onClick={(event) =>
+            triggerContactAction(event, { mode: 'contact', sourceSection: 'desktop-header' })
+          }
           dialogId="global-contact"
           size="nav"
         />

@@ -1,0 +1,4 @@
+# Media and performance
+Two original JPEGs retained in source-assets/phase-26; eight 480/768/1280/1920 WebPs in public/assets/pr-media. Existing assets.ts and media types hold both entries; ServicePhoto supplies srcSet, sizes, correct dimensions and lazy below-fold loading. No competing registry or new dependency.
+VID-15 is reused: probe verifies H.264, muted/no audio, fast-start atom order and matching poster. Decorative playback retains single-active arbitration, offscreen/overlay/document visibility pause and reduced-motion fallback. Videos are not all preloaded.
+Five desktop and five mobile-viewport cold cache-disabled local production-preview runs capture LCP element/FCP/CLS/bytes/requests/long tasks/playing count and route resources. No CPU/network throttling, Lighthouse or real-user performance claims. Exact numbers and route chunk sizes are in the completion report and raw performance JSON.

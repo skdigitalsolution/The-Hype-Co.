@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "events-live-experiences",
+    "canonical": "Events & Live Experiences",
+    "title": "Events & Live Experiences | The Hype Co.",
+    "cta": "Discuss Your Event — Events & Live Experiences",
+    "robots": "noindex, nofollow"
+  },
+  {
+    "slug": "exhibitions-trade-shows-conferences",
+    "canonical": "Exhibitions, Trade Shows & Conferences",
+    "title": "Exhibitions, Trade Shows & Conferences | The Hype Co.",
+    "cta": "Discuss Your Exhibition — Exhibitions, Trade Shows & Conferences",
+    "robots": "noindex, nofollow"
+  },
+  {
+    "slug": "experiential-marketing-brand-activations",
+    "canonical": "Experiential Marketing & Brand Activations",
+    "title": "Experiential Marketing & Brand Activations | The Hype Co.",
+    "cta": "Discuss Your Activation — Experiential Marketing & Brand Activations",
+    "robots": "noindex, nofollow"
+  },
+  {
+    "slug": "mice-corporate-travel",
+    "canonical": "MICE & Corporate Travel",
+    "title": "MICE & Corporate Travel | The Hype Co.",
+    "cta": "Plan Your MICE Event — MICE & Corporate Travel",
+    "robots": "noindex, nofollow"
+  },
+  {
+    "slug": "weddings-social-celebrations",
+    "canonical": "Weddings & Social Celebrations",
+    "title": "Weddings & Social Celebrations | The Hype Co.",
+    "cta": "Plan Your Celebration — Weddings & Social Celebrations",
+    "robots": "noindex, nofollow"
+  },
+  {
+    "slug": "sports-entertainment",
+    "canonical": "Sports & Entertainment",
+    "title": "Sports & Entertainment | The Hype Co.",
+    "cta": "Plan Your Live Event — Sports & Entertainment",
+    "robots": "noindex, nofollow"
+  },
+  {
+    "slug": "digital-integrated-communication",
+    "canonical": "Digital & Integrated Communication",
+    "title": "Digital & Integrated Communication | The Hype Co.",
+    "cta": "Discuss Your Visuals — Digital & Integrated Communication",
+    "robots": "noindex, nofollow"
+  },
+  {
+    "slug": "pr-media-engagement",
+    "canonical": "PR & Media Engagement",
+    "title": "PR & Media Engagement | The Hype Co.",
+    "cta": "Plan Your Media Event — PR & Media Engagement",
+    "robots": "noindex, nofollow"
+  },
+  {
+    "test": "overview-canonical-labels",
+    "nav": [
+      {
+        "visible": "01Events & Live",
+        "accessible": "View Events & Live Experiences"
+      },
+      {
+        "visible": "02Exhibitions",
+        "accessible": "View Exhibitions, Trade Shows & Conferences"
+      },
+      {
+        "visible": "03Brand Activations",
+        "accessible": "View Experiential Marketing & Brand Activations"
+      },
+      {
+        "visible": "04MICE & Travel",
+        "accessible": "View MICE & Corporate Travel"
+      },
+      {
+        "visible": "05Weddings & Social",
+        "accessible": "View Weddings & Social Celebrations"
+      },
+      {
+        "visible": "06Sports & Concerts",
+        "accessible": "View Sports & Entertainment"
+      },
+      {
+        "visible": "07Digital & Visual",
+        "accessible": "View Digital & Integrated Communication"
+      },
+      {
+        "visible": "08PR & Media",
+        "accessible": "View PR & Media Engagement"
+      }
+    ],
+    "links": [
+      "Explore Events & Live Experiences",
+      "Explore Exhibitions, Trade Shows & Conferences",
+      "Explore Experiential Marketing & Brand Activations",
+      "Explore MICE & Corporate Travel",
+      "Explore Weddings & Social Celebrations",
+      "Explore Sports & Entertainment",
+      "Explore Digital & Integrated Communication",
+      "Explore PR & Media Engagement"
+    ]
+  }
+]

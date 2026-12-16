@@ -1,0 +1,4 @@
+# Contact and integration
+Discuss Your Media Experience opens the existing global ContactModal with SRV-08. Existing drafts, conflict switch/keep behavior, focus restoration, Escape dismissal and owner-keyed locks remain unchanged. No extra form, contact route, submission or modal expansion.
+Related SRV-07, SRV-03 and SRV-01 links use the existing component with distinct 16:9 thumbnails. Central dedicated-page metadata now includes SRV-08, activating existing references without duplicating route logic. This indicates implementation availability, not client approval or Phase 25 full acceptance.
+Services Overview retains 08 PR & Media, sticky navigator, capsules, media container and motion, with the new outdoor interview photograph and existing press clip. Its caption says licensed illustrative stock. Shared Header/Footer are unchanged; one Footer per service page.

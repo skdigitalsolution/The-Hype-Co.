@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+const root='docs/phase-25/verification/';
+const read=p=>JSON.parse(fs.readFileSync(root+p));
+const lifecycle=read('regressions/chrome-lifecycle.json');
+const matrix=read('regressions/viewports.json');
+const rows=read('performance/cold-5x5.json').rows;
+const range=a=>a.length?{min:Math.min(...a),max:Math.max(...a)}:null;
+const report={viewports:matrix.filter(r=>r.h).length,overflow:matrix.filter(r=>r.overflow),lifecycle:{transitions:lifecycle.length,duplicateIds:lifecycle.filter(r=>r.duplicateIds.length),detached:lifecycle.filter(r=>r.detached),orphanedSamples:lifecycle.filter(r=>r.orphanedObservers),broken:lifecycle.filter(r=>r.broken.length),locks:lifecycle.filter(r=>r.locked),replays:lifecycle.filter(r=>r.intro),footerCounts:[...new Set(lifecycle.map(r=>r.footer))],tickerCounts:[...new Set(lifecycle.map(r=>r.ticker))]},performance:[1440,390].map(w=>{const a=rows.filter(r=>r.w===w);return{w,lcp:range(a.flatMap(r=>r.lcp.slice(-1).map(e=>e.ms))),fcp:range(a.map(r=>r.fcp).filter(Number.isFinite)),cls:range(a.map(r=>r.cls)),bytes:range(a.map(r=>r.bytes)),requests:range(a.map(r=>r.requests)),maxPlaying:Math.max(...a.map(r=>r.playing)),missingLcp:a.filter(r=>!r.lcp.length).length}}),interactions:read('regressions/interactions.json'),settled:read('regressions/settled-observers.json'),distPrivate:[]};
+const walk=p=>fs.readdirSync(p,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(p+'/'+e.name):[p+'/'+e.name]);report.distPrivate=walk('dist').filter(p=>/\.docx$|source-assets|\.env$|\.zip$|credentials/i.test(p));
+report.routeChunks=walk('dist/assets').filter(p=>p.includes('DigitalVisualPage')).map(p=>({p,bytes:fs.statSync(p).size}));
+fs.writeFileSync(root+'regressions/summary.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));
