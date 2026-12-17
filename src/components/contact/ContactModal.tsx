@@ -4,7 +4,7 @@ import { gsap } from '@/animations/core/gsap';
 import { MOTION_DURATION, MOTION_EASE } from '@/animations/presets/motionTokens';
 import { COMPANY_CONFIG } from '@/config/company';
 import { BRAND_LOGO } from '@/data/assets';
-import { CONTACT_MODAL_COPY } from '@/features/contact/contactModes';
+import { CONTACT_MODAL_COPY, CONTACT_MODE_CONFIG } from '@/features/contact/contactModes';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { ContactForm } from './ContactForm';
@@ -174,8 +174,36 @@ export function ContactModal() {
                   <span data-hero-line>{CONTACT_MODAL_COPY.headingLines[0]}</span>{' '}
                   <span data-hero-line>{CONTACT_MODAL_COPY.headingLines[1]}</span>
                 </HeroHeading>
-                <FloatingPill>Contact Us</FloatingPill>
-                <FloatingPill>Get a Quote</FloatingPill>
+                <FloatingPill
+                  aria-hidden="true"
+                  placement={{
+                    line: 0,
+                    x: 0.72,
+                    y: 0.78,
+                    angle: 5,
+                    mobileLine: 0,
+                    mobileX: 0.68,
+                    mobileY: 0.78,
+                    mobileAngle: 5,
+                  }}
+                >
+                  {CONTACT_MODE_CONFIG.contact.tabLabel}
+                </FloatingPill>
+                <FloatingPill
+                  aria-hidden="true"
+                  placement={{
+                    line: 1,
+                    x: 0.38,
+                    y: 0.84,
+                    angle: -5,
+                    mobileLine: 1,
+                    mobileX: 0.32,
+                    mobileY: 0.84,
+                    mobileAngle: -5,
+                  }}
+                >
+                  {CONTACT_MODE_CONFIG.quote.tabLabel}
+                </FloatingPill>
               </HeroComposition>
               <p id="contact-modal-description">{CONTACT_MODAL_COPY.supportingCopy}</p>
               <div className="contact-direct" aria-label="Direct company contact actions">

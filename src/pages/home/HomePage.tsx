@@ -6,7 +6,12 @@ import {
   MOTION_OFFSET,
   MOTION_STAGGER,
 } from '@/animations/presets/motionTokens';
-import { HeroComposition, HeroHeading, FloatingPill } from '@/components/ui/HeroHeading';
+import {
+  HeroComposition,
+  HeroHeading,
+  FloatingPill,
+  type PillPlacement,
+} from '@/components/ui/HeroHeading';
 import { Footer } from '@/components/layout/Footer/Footer';
 import { useInteraction } from '@/hooks/useInteraction';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
@@ -20,6 +25,39 @@ import { ServicesSection } from './ServicesSection/ServicesSection';
 import { ShowcaseSection } from './ShowcaseSection/ShowcaseSection';
 import { homeContent } from './homeContent';
 import './hero.css';
+
+const HOME_PILL_PLACEMENTS: readonly PillPlacement[] = [
+  {
+    line: 0,
+    x: 0.72,
+    y: 0.76,
+    angle: -7,
+    mobileLine: 0,
+    mobileX: 0.72,
+    mobileY: 0.76,
+    mobileAngle: -6,
+  },
+  {
+    line: 1,
+    x: 0.44,
+    y: 0.16,
+    angle: 5,
+    mobileLine: 1,
+    mobileX: 0.24,
+    mobileY: 0.8,
+    mobileAngle: 5,
+  },
+  {
+    line: 2,
+    x: 0.62,
+    y: 0.84,
+    angle: -5,
+    mobileLine: 2,
+    mobileX: 0.68,
+    mobileY: 0.84,
+    mobileAngle: -5,
+  },
+];
 
 export function HomePage() {
   const hero = useRef<HTMLElement>(null);
@@ -121,9 +159,9 @@ export function HomePage() {
             </span>
           </HeroHeading>
           <ul className="home-hero-services" aria-label="Services" role="list">
-            {homeContent.services.map((service) => (
+            {homeContent.services.map((service, index) => (
               <li key={service.label} className="home-hero-service">
-                <FloatingPill className="home-hero-pill">
+                <FloatingPill className="home-hero-pill" placement={HOME_PILL_PLACEMENTS[index]}>
                   <span className="home-hero-pill-mask">
                     <span className="home-hero-pill-label">{service.label}</span>
                   </span>

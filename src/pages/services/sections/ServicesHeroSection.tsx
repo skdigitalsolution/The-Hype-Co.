@@ -27,10 +27,34 @@ export function ServicesHeroSection() {
             </span>
           </HeroHeading>
 
-          <FloatingPill className="services-hero-pill services-hero-pill-a">
+          <FloatingPill
+            className="services-hero-pill services-hero-pill-a"
+            placement={{
+              line: 0,
+              x: 0.72,
+              y: 0.18,
+              angle: 6,
+              mobileLine: 0,
+              mobileX: 0.68,
+              mobileY: 0.78,
+              mobileAngle: 5,
+            }}
+          >
             {SERVICES_HERO_CONTENT.pills[0]}
           </FloatingPill>
-          <FloatingPill className="services-hero-pill services-hero-pill-b">
+          <FloatingPill
+            className="services-hero-pill services-hero-pill-b"
+            placement={{
+              line: 1,
+              x: 0.36,
+              y: 0.84,
+              angle: -6,
+              mobileLine: 1,
+              mobileX: 0.34,
+              mobileY: 0.84,
+              mobileAngle: -5,
+            }}
+          >
             {SERVICES_HERO_CONTENT.pills[1]}
           </FloatingPill>
         </HeroComposition>

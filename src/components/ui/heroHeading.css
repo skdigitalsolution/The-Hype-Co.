@@ -1,26 +1,31 @@
 .hero-composition.hero-composition {
   position: relative;
   isolation: isolate;
-  padding-bottom: clamp(0.75rem, 1.5vw, 1.75rem);
+  padding-bottom: clamp(0.95rem, 2.2vw, 2.25rem);
 }
+
 .hero-composition[data-hero-pill-count='1'] {
-  padding-bottom: clamp(1.75rem, 2vw, 2rem);
+  padding-bottom: clamp(1.75rem, 2.4vw, 2.5rem);
 }
+
 .hero-composition[data-hero-variant='development'] {
   margin-top: calc(max(4.5rem, 4.65em) + 1rem);
 }
+
 .hero-composition [data-hero-fallback] > [data-hero-line] {
   display: block;
 }
+
 .hero-composition .hero-heading.hero-heading {
   font-family: var(--font-display);
   font-weight: 800;
   letter-spacing: -0.025em;
-  line-height: 0.98;
+  line-height: 0.86;
   text-transform: uppercase;
   color: var(--color-interactive-primary-hover);
   margin: 0;
 }
+
 .hero-composition .hero-pill-anchor.hero-pill-anchor {
   position: absolute;
   display: block;
@@ -29,15 +34,17 @@
   right: auto;
   bottom: auto;
   width: max-content;
-  max-width: calc(100% - 1rem);
+  max-width: calc(100% - 0.75rem);
   z-index: 3;
   transform: rotate(var(--hero-angle, -6deg));
   margin: 0;
   pointer-events: none;
 }
+
 .hero-composition:not([data-hero-ready]) .hero-pill-anchor {
   visibility: hidden;
 }
+
 .hero-composition .hero-pill.hero-pill {
   position: static !important;
   display: inline-flex;
@@ -45,84 +52,105 @@
   inset: auto !important;
   margin: 0 !important;
   min-height: 0 !important;
-  padding: 0.48em 0.95em !important;
+  padding: 0.44em 0.96em !important;
   border: 0 !important;
-  border-radius: 999px;
-  box-shadow: none;
+  outline: 0 !important;
+  border-radius: 9999px;
+  box-shadow: none !important;
   transform: none;
   background: var(--color-brand-black);
   color: var(--color-brand-cream);
-  font: 500 clamp(0.6875rem, 1.05vw, 1.0625rem)/1.2 var(--font-body) !important;
+  font: 500 clamp(0.6875rem, 1vw, 1.025rem) / 1.2 var(--font-body) !important;
   white-space: nowrap;
 }
+
 .hero-composition .hero-pill-anchor .hero-pill {
   rotate: none;
 }
+
+/* Orange pill variation intended only over dark typography — never over orange display text. */
 .hero-composition .hero-pill[data-hero-tone='orange'] {
   background: var(--color-brand-primary);
   color: var(--color-brand-black);
 }
-.hero-composition .hero-pill .home-hero-pill-label {
-  display: block;
-}
+
+.hero-composition .hero-pill .home-hero-pill-label,
 .hero-composition .hero-pill .home-hero-pill-mask {
   display: block;
 }
+
 .hero-composition .hero-heading[data-hero-fallback] {
   font-size: clamp(2.6rem, 9vw, 10rem);
 }
+
 .hero-composition .home-hero-services {
   position: static;
   display: contents;
   margin: 0;
 }
+
 .hero-composition .home-hero-service {
   display: contents;
 }
+
 .hero-composition .home-hero-service .hero-pill-anchor {
   visibility: visible;
 }
+
 .hero-composition .home-hero-heading {
-  font-size: clamp(2.5rem, 7.7vw, 9.5rem);
+  font-size: clamp(2.6rem, 7.65vw, 9.5rem);
 }
+
 .hero-composition .home-hero-heading .home-hero-phrase {
   white-space: nowrap;
 }
+
 .hero-composition .work-hero-line,
 .hero-composition .services-hero-line,
-.hero-composition .sdetail-hero-line {
+.hero-composition .sdetail-hero-line,
+.hero-composition .about-title-line {
   line-height: inherit;
 }
+
 .contact-intro .hero-composition .hero-heading {
   color: var(--color-brand-cream);
 }
+
 .hero-composition[data-hero-variant='contact'] {
   margin-bottom: 1rem;
 }
+
 @media (max-width: 991px) {
   .hero-composition .home-hero-heading {
-    font-size: clamp(2.5rem, 13.2vw, 8.5rem);
+    font-size: clamp(2.5rem, 12.8vw, 7.8rem);
   }
 }
+
 @media (max-width: 767px) {
   .hero-composition .hero-heading.hero-heading {
-    line-height: 1.04;
+    line-height: 0.9;
   }
+
   .hero-composition .sdetail-hero-title,
   .hero-composition .services-hero-title,
   .hero-composition .work-hero-line {
-    font-size: clamp(2.5rem, 14.8vw, 7rem);
+    font-size: clamp(2.35rem, 13.8vw, 6.8rem);
   }
+
   .hero-composition .about-title-line {
-    font-size: clamp(3rem, 15vw, 7rem);
+    font-size: clamp(2.6rem, 14.4vw, 6.8rem);
   }
+
   .hero-composition .hero-pill.hero-pill {
-    font-size: clamp(0.6875rem, 2.7vw, 0.875rem) !important;
+    font-size: clamp(0.6875rem, 2.45vw, 0.85rem) !important;
+    padding: 0.4em 0.85em !important;
   }
+
   .hero-composition .home-hero-service:nth-child(n) {
     margin: 0;
   }
 }
+
 @media (forced-colors: active) {
   .hero-composition .hero-pill {
     background: CanvasText;

@@ -345,8 +345,36 @@ export function Component() {
               <span data-floating-anchor="production">doors open</span>
             </span>
           </HeroHeading>
-          <FloatingPill className="about-hero-tag">Planning</FloatingPill>
-          <FloatingPill className="about-hero-tag second">Production</FloatingPill>
+          <FloatingPill
+            className="about-hero-tag"
+            placement={{
+              line: 0,
+              x: 0.64,
+              y: 0.78,
+              angle: 6,
+              mobileLine: 0,
+              mobileX: 0.28,
+              mobileY: 0.78,
+              mobileAngle: -5,
+            }}
+          >
+            Planning
+          </FloatingPill>
+          <FloatingPill
+            className="about-hero-tag second"
+            placement={{
+              line: 1,
+              x: 0.34,
+              y: 0.84,
+              angle: -6,
+              mobileLine: 1,
+              mobileX: 0.66,
+              mobileY: 0.84,
+              mobileAngle: 6,
+            }}
+          >
+            Production
+          </FloatingPill>
         </HeroComposition>
         <div className="about-hero-bottom">
           <figure className="about-hero-media">

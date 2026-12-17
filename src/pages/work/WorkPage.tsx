@@ -125,8 +125,36 @@ export function Component() {
               HYPE LOOKS LIKE.
             </span>
           </HeroHeading>
-          <FloatingPill data-work-label>Experience studies</FloatingPill>
-          <FloatingPill data-work-label>In focus</FloatingPill>
+          <FloatingPill
+            data-work-label
+            placement={{
+              line: 0,
+              x: 0.68,
+              y: 0.8,
+              angle: 5,
+              mobileLine: 0,
+              mobileX: 0.66,
+              mobileY: 0.8,
+              mobileAngle: 5,
+            }}
+          >
+            Experience studies
+          </FloatingPill>
+          <FloatingPill
+            data-work-label
+            placement={{
+              line: 1,
+              x: 0.24,
+              y: 0.84,
+              angle: -6,
+              mobileLine: 1,
+              mobileX: 0.26,
+              mobileY: 0.84,
+              mobileAngle: -6,
+            }}
+          >
+            In focus
+          </FloatingPill>
         </HeroComposition>
         <div className="work-hero-bottom">
           <figure data-work-hero-media>

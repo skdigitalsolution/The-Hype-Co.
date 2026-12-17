@@ -1,6 +1,11 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link } from 'react-router';
-import { HeroComposition, HeroHeading, FloatingPill } from '@/components/ui/HeroHeading';
+import {
+  HeroComposition,
+  HeroHeading,
+  FloatingPill,
+  type PillPlacement,
+} from '@/components/ui/HeroHeading';
 import { APP_ROUTES } from '@/config/routes';
 import { IMAGE_REGISTRY, VIDEO_REGISTRY, getImageSrcSet } from '@/data/assets';
 import { useDocumentVisible } from '@/hooks/useDocumentVisible';
@@ -17,6 +22,266 @@ interface ServiceDetailHeroProps {
 }
 
 const HERO_SLOT_ID = 'hero-media';
+
+/** Bespoke per-service pill placements matched to each two-line headline silhouette. */
+const SERVICE_HERO_PLACEMENTS: Record<string, readonly PillPlacement[]> = {
+  'Events & Live Experiences': [
+    {
+      line: 0,
+      x: 0.62,
+      y: 0.78,
+      angle: 5,
+      mobileLine: 0,
+      mobileX: 0.62,
+      mobileY: 0.78,
+      mobileAngle: 5,
+    },
+    {
+      line: 1,
+      x: 0.34,
+      y: 0.84,
+      angle: -6,
+      mobileLine: 1,
+      mobileX: 0.36,
+      mobileY: 0.84,
+      mobileAngle: -5,
+    },
+  ],
+  'Exhibitions, Trade Shows & Conferences': [
+    {
+      line: 0,
+      x: 0.24,
+      y: 0.16,
+      angle: -6,
+      mobileLine: 0,
+      mobileX: 0.22,
+      mobileY: 0.16,
+      mobileAngle: -5,
+    },
+    {
+      line: 0,
+      x: 0.78,
+      y: 0.78,
+      angle: 6,
+      mobileLine: 0,
+      mobileX: 0.78,
+      mobileY: 0.78,
+      mobileAngle: 5,
+    },
+    {
+      line: 1,
+      x: 0.56,
+      y: 0.84,
+      angle: -5,
+      mobileLine: 1,
+      mobileX: 0.54,
+      mobileY: 0.84,
+      mobileAngle: -5,
+    },
+  ],
+  'Experiential Marketing & Brand Activations': [
+    {
+      line: 0,
+      x: 0.24,
+      y: 0.8,
+      angle: -6,
+      mobileLine: 0,
+      mobileX: 0.26,
+      mobileY: 0.8,
+      mobileAngle: -5,
+    },
+    {
+      line: 0,
+      x: 0.76,
+      y: 0.18,
+      angle: 6,
+      mobileLine: 0,
+      mobileX: 0.74,
+      mobileY: 0.18,
+      mobileAngle: 5,
+    },
+    {
+      line: 1,
+      x: 0.52,
+      y: 0.84,
+      angle: -5,
+      mobileLine: 1,
+      mobileX: 0.52,
+      mobileY: 0.84,
+      mobileAngle: -5,
+    },
+  ],
+  'MICE & Corporate Travel': [
+    {
+      line: 0,
+      x: 0.22,
+      y: 0.16,
+      angle: -6,
+      mobileLine: 0,
+      mobileX: 0.22,
+      mobileY: 0.14,
+      mobileAngle: -5,
+    },
+    {
+      line: 0,
+      x: 0.78,
+      y: 0.78,
+      angle: 5,
+      mobileLine: 0,
+      mobileX: 0.78,
+      mobileY: 0.44,
+      mobileAngle: 5,
+    },
+    {
+      line: 1,
+      x: 0.24,
+      y: 0.84,
+      angle: -5,
+      mobileLine: 1,
+      mobileX: 0.22,
+      mobileY: 0.82,
+      mobileAngle: -5,
+    },
+    {
+      line: 1,
+      x: 0.78,
+      y: 0.2,
+      angle: 6,
+      mobileLine: 1,
+      mobileX: 0.78,
+      mobileY: 0.76,
+      mobileAngle: 5,
+    },
+  ],
+  'Weddings & Social Celebrations': [
+    {
+      line: 0,
+      x: 0.24,
+      y: 0.78,
+      angle: -6,
+      mobileLine: 0,
+      mobileX: 0.24,
+      mobileY: 0.78,
+      mobileAngle: -5,
+    },
+    {
+      line: 0,
+      x: 0.78,
+      y: 0.18,
+      angle: 6,
+      mobileLine: 0,
+      mobileX: 0.76,
+      mobileY: 0.18,
+      mobileAngle: 5,
+    },
+    {
+      line: 1,
+      x: 0.5,
+      y: 0.84,
+      angle: -5,
+      mobileLine: 1,
+      mobileX: 0.5,
+      mobileY: 0.84,
+      mobileAngle: -5,
+    },
+  ],
+  'Sports & Entertainment': [
+    {
+      line: 0,
+      x: 0.22,
+      y: 0.18,
+      angle: -6,
+      mobileLine: 0,
+      mobileX: 0.22,
+      mobileY: 0.18,
+      mobileAngle: -5,
+    },
+    {
+      line: 0,
+      x: 0.76,
+      y: 0.78,
+      angle: 5,
+      mobileLine: 0,
+      mobileX: 0.76,
+      mobileY: 0.78,
+      mobileAngle: 5,
+    },
+    {
+      line: 1,
+      x: 0.48,
+      y: 0.84,
+      angle: -5,
+      mobileLine: 1,
+      mobileX: 0.5,
+      mobileY: 0.84,
+      mobileAngle: -5,
+    },
+  ],
+  'Digital & Integrated Communication': [
+    {
+      line: 0,
+      x: 0.24,
+      y: 0.8,
+      angle: -6,
+      mobileLine: 0,
+      mobileX: 0.24,
+      mobileY: 0.8,
+      mobileAngle: -5,
+    },
+    {
+      line: 0,
+      x: 0.76,
+      y: 0.18,
+      angle: 6,
+      mobileLine: 0,
+      mobileX: 0.76,
+      mobileY: 0.18,
+      mobileAngle: 5,
+    },
+    {
+      line: 1,
+      x: 0.56,
+      y: 0.84,
+      angle: -5,
+      mobileLine: 1,
+      mobileX: 0.52,
+      mobileY: 0.84,
+      mobileAngle: -5,
+    },
+  ],
+  'PR & Media Engagement': [
+    {
+      line: 0,
+      x: 0.24,
+      y: 0.18,
+      angle: -6,
+      mobileLine: 0,
+      mobileX: 0.24,
+      mobileY: 0.18,
+      mobileAngle: -5,
+    },
+    {
+      line: 0,
+      x: 0.74,
+      y: 0.8,
+      angle: 6,
+      mobileLine: 0,
+      mobileX: 0.74,
+      mobileY: 0.8,
+      mobileAngle: 5,
+    },
+    {
+      line: 1,
+      x: 0.5,
+      y: 0.84,
+      angle: -5,
+      mobileLine: 1,
+      mobileX: 0.5,
+      mobileY: 0.84,
+      mobileAngle: -5,
+    },
+  ],
+};
 
 /**
  * Editorial detail-page hero inspired by Two26 project-detail compositions:
@@ -156,18 +421,13 @@ export function ServiceDetailHero({
 
           {hero.pills.map((pill, idx) => {
             const letter = (['a', 'b', 'c', 'd'] as const)[idx] ?? 'c';
+            const customPlacements = SERVICE_HERO_PLACEMENTS[hero.canonicalTitle];
             return (
               <FloatingPill
                 key={pill}
                 className={`sdetail-hero-pill sdetail-hero-pill-${letter}`}
-                tone={
-                  (hero.canonicalTitle.includes('MICE') && (idx === 1 || idx === 3)) ||
-                  ((hero.canonicalTitle.includes('Exhibitions') ||
-                    hero.canonicalTitle.includes('Experiential')) &&
-                    idx === 2)
-                    ? 'orange'
-                    : 'black'
-                }
+                tone="black"
+                placement={customPlacements?.[idx]}
               >
                 {pill}
               </FloatingPill>
